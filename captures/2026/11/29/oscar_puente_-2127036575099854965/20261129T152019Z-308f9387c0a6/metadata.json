@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "capture_id": "2127036575099854965-20261129T152019Z-308f9387c0a6",
+    "tweet_id": "2127036575099854965",
+    "username": "oscar_puente_",
+    "source_url": "https://x.com/oscar_puente_/status/2127036575099854965",
+    "post_published_at_utc": "2026-11-29T13:46:52Z",
+    "capture_requested_at_utc": "2026-11-29T15:20:10Z",
+    "local_archive_completed_at_utc": "2026-11-29T15:20:19Z",
+    "record_prepared_at_utc": "2026-11-29T15:21:13Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "Microlink Screenshot API",
+    "microlink_asset_url": "https://iad.microlink.io/TU-i44187Oz5_05AKvg-ADr_kkdOn0StI1XgkCnELeRYXOdsSTyyfMcwVDGWaXFRmyy5eB5l9jUvLHHxdGLTmg.png",
+    "request_parameters": {
+        "url": "https://x.com/oscar_puente_/status/2127036575099854965",
+        "screenshot": "true",
+        "meta": "false",
+        "prerender": "true",
+        "screenshot.type": "png",
+        "waitForTimeout": "3s",
+        "styles": "#layers,[role=\"dialog\"],[aria-modal=\"true\"],[data-testid=\"mask\"]{display:none!important}",
+        "viewport.width": 1000,
+        "viewport.height": 1200,
+        "data.pageText.selector": "body",
+        "data.pageText.attr": "text"
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 397406,
+        "width": 2000,
+        "height": 2400,
+        "sha256": "308f9387c0a6e936340e6f6de4584e334b04459f3577ed1e503dfee4ba70720c"
+    },
+    "archive_repositories": [
+        "platformalerts/gobiernoalerta"
+    ],
+    "github_path": "captures/2026/11/29/oscar_puente_-2127036575099854965/20261129T152019Z-308f9387c0a6"
+}
