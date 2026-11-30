@@ -1,0 +1,54 @@
+{
+    "schema_version": 1,
+    "capture_id": "2127535406597984425-20261130T225034Z-76195b2ad2fa",
+    "tweet_id": "2127535406597984425",
+    "username": "oscar_puente_",
+    "source_url": "https://x.com/oscar_puente_/status/2127535406597984425",
+    "post_published_at_utc": "2026-11-30T22:49:03Z",
+    "capture_requested_at_utc": "2026-11-30T22:50:29Z",
+    "local_archive_completed_at_utc": "2026-11-30T22:50:34Z",
+    "record_prepared_at_utc": "2026-11-30T22:51:02Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2127535406597984425.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2127535406597984425&lang=es&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2127535406597984425&lang=es&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 1726,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 1788,
+            "sha256": "ce02ff1559e3f9491d618fbf2dfabc169f31e67e02f319724bdda27dd7327763"
+        },
+        "content_validation": "post_permalink_and_collected_text",
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 645420,
+        "width": 1080,
+        "height": 1726,
+        "sha256": "76195b2ad2fa025135a3b2f25d9eb1a15ce8d3d287fee82159ff5d1ad7209004"
+    },
+    "archive_repositories": [
+        "platformalerts/gobiernoalerta"
+    ],
+    "github_path": "captures/2026/11/30/oscar_puente_-2127535406597984425/20261130T225034Z-76195b2ad2fa"
+}
