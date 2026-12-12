@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "capture_id": "2131834996680012034-20261212T193507Z-9c53d7b76ed9",
+    "tweet_id": "2131834996680012034",
+    "username": "oscar_puente_",
+    "source_url": "https://x.com/oscar_puente_/status/2131834996680012034",
+    "post_published_at_utc": "2026-12-12T19:34:05Z",
+    "capture_requested_at_utc": "2026-12-12T19:35:02Z",
+    "local_archive_completed_at_utc": "2026-12-12T19:35:07Z",
+    "record_prepared_at_utc": "2026-12-12T19:36:02Z",
+    "provider_rendered_at_utc": null,
+    "provider_cache_status": "unknown",
+    "provider": "shot-scraper",
+    "microlink_asset_url": null,
+    "local_asset_url": "https://barredo.work/alerts/tweet_screenshots/2131834996680012034.png",
+    "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2131834996680012034&lang=es&theme=light",
+    "capture_method": "official_x_embed",
+    "request_parameters": {
+        "tool": "shot-scraper",
+        "version": "1.12",
+        "render_url": "https://platform.twitter.com/embed/Tweet.html?id=2131834996680012034&lang=es&theme=light",
+        "viewport": {
+            "width": 1000,
+            "height": 1200,
+            "device_scale_factor": 2
+        },
+        "layout": "adaptive_x_widget_v2",
+        "frame": {
+            "width": 1080,
+            "height": 2007,
+            "padding": 24
+        },
+        "widget": {
+            "width": 1100,
+            "height": 2088,
+            "sha256": "13923c367f610351545813d36c78d48cdd78e39de35972fcd76e1b27f5a0155d"
+        },
+        "content_validation": "post_permalink_and_collected_text_v2",
+        "rendered_post": {
+            "requested_id": "2131834996680012034",
+            "id": "2131537634942128525",
+            "url": "https://x.com/mrspain71/status/2131537634942128525",
+            "relation": "retweet"
+        },
+        "authenticated": false
+    },
+    "capture_configuration_source": "saved_request_parameters",
+    "image": {
+        "filename": "screenshot.png",
+        "media_type": "image/png",
+        "bytes": 788222,
+        "width": 1080,
+        "height": 2007,
+        "sha256": "9c53d7b76ed9db7d87c829470ca227c5f64c644112be18f9e1a6fcb914a823a5"
+    },
+    "archive_repositories": [
+        "platformalerts/gobiernoalerta"
+    ],
+    "github_path": "captures/2026/12/12/oscar_puente_-2131834996680012034/20261212T193507Z-9c53d7b76ed9"
+}
