@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 155709116_UNFOLLOW_ierrejon_PalomaTSaenz_fe328edaf412
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @ierrejon (ID 482389606) https://x.com/ierrejon
+Target: @PalomaTSaenz (ID unknown) https://x.com/PalomaTSaenz
+Observed at (UTC): 2026-12-15T15:57:09.116Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 5006
+Legacy username list only. File modification time (UTC): 2026-12-14T17:51:24Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): fec30c8b9338cc3fa3341e875d7d002f4b67aa8c1d616c77716fec88c0604e65
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 5007
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-15T15:57:06.335Z to 2026-12-15T15:57:06.842Z, HTTP 200, SHA-256 54db915fa8ba86f288afa6d7f33009430dfc9e513e034c5be12e9527044cbd0e
+Page 2: 2026-12-15T15:57:06.845Z to 2026-12-15T15:57:07.575Z, HTTP 200, SHA-256 397ce3a293f8eef51c185898faded83eca6c5baf6c87f9585f37270c5a13d903
+Page 3: 2026-12-15T15:57:07.582Z to 2026-12-15T15:57:08.001Z, HTTP 200, SHA-256 9193c06892622462b1a31bce4590404cabca23f14a48465e842bf7e7c2d2da91
+Page 4: 2026-12-15T15:57:08.006Z to 2026-12-15T15:57:08.424Z, HTTP 200, SHA-256 dd1ad4c844025b0d800bd2d5ee0354de8d0b64cd0e39ffb5ccf2f5a3e6a0c8cc
+Page 5: 2026-12-15T15:57:08.430Z to 2026-12-15T15:57:08.896Z, HTTP 200, SHA-256 9b93e7cdafdb707fd161d662ae50b414fe38a024131a70abd7cd78d2159b7187
+Page 6: 2026-12-15T15:57:08.901Z to 2026-12-15T15:57:09.116Z, HTTP 200, SHA-256 f0f30ff669c19c68ef405453654f4fbdd323f06a9d4745231bf9691008160ffe
+Private snapshot SHA-256 (uncompressed): f035c443f3f2e79ed0687af5940f71516e5da84639ce44690d9f038a69b664ea
