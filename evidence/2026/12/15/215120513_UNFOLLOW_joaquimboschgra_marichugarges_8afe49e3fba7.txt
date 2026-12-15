@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 215120513_UNFOLLOW_joaquimboschgra_marichugarges_8afe49e3fba7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @joaquimboschgra (ID 337016752) https://x.com/joaquimboschgra
+Target: @marichugarges (ID 840851881534619649) https://x.com/marichugarges
+X account fields (JSON extract): {"id":"840851881534619649","name":"Maritxu ✊ #LosMenoresNoSeTocan","username":"marichugarges"}
+Observed at (UTC): 2026-12-15T21:51:20.513Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2570
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T15:02:09.790Z to 2026-12-15T15:02:10.239Z, HTTP 200, SHA-256 0b6f7e75b94e335017b4061ecab12305a37323425cba5265c8dee6ae541c419d
+Page 2: 2026-12-15T15:02:10.244Z to 2026-12-15T15:02:10.669Z, HTTP 200, SHA-256 b8cff009f2f29c476ad7e650de1d2862644d559168e09be8406dd3c058eb161e
+Page 3: 2026-12-15T15:02:10.673Z to 2026-12-15T15:02:11.005Z, HTTP 200, SHA-256 e79fa76e6f700b2b58b6a1df273ec6fffb7a8851c5e68183a2651fda1b7abbdd
+Private snapshot SHA-256 (uncompressed): b277dae44e7e09eb390c031b7ab69da08308b2ff0af31201c1af60475488b528
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2569
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T21:51:19.340Z to 2026-12-15T21:51:19.741Z, HTTP 200, SHA-256 0b6f7e75b94e335017b4061ecab12305a37323425cba5265c8dee6ae541c419d
+Page 2: 2026-12-15T21:51:19.745Z to 2026-12-15T21:51:20.139Z, HTTP 200, SHA-256 5fd634d66cdbd93a7009825afa3fcf2eba8d7aa99f4b2fe3f160a2c6f6fe6bf5
+Page 3: 2026-12-15T21:51:20.145Z to 2026-12-15T21:51:20.513Z, HTTP 200, SHA-256 7e7a4ae5b6946aae4e4937c3ff5e50fd491fc9678c2f075baa476889ae82332c
+Private snapshot SHA-256 (uncompressed): 380bb0054f6c244adc7d4c30fe566c64c17130aefcf30a920cf0917f533608e5
