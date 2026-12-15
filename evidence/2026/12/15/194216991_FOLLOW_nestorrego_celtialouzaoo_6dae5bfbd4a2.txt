@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 194216991_FOLLOW_nestorrego_celtialouzaoo_6dae5bfbd4a2
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @nestorrego (ID 435720619) https://x.com/nestorrego
+Target: @celtialouzaoo (ID 1496239336312000514) https://x.com/celtialouzaoo
+X account fields (JSON extract): {"id":"1496239336312000514","name":"Celtia Louzao Ferro","username":"celtialouzaoo"}
+Observed at (UTC): 2026-12-15T19:42:16.991Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3233
+Legacy username list only. File modification time (UTC): 2026-12-14T17:06:15Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): d8cc30e7928203303ec0c378ffac6dbb919bfede5dfa233138f92f401a974d44
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3235
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T19:42:15.562Z to 2026-12-15T19:42:15.892Z, HTTP 200, SHA-256 aaacb0fbb3eec367a69ac7096f2028c21ccd66b3272251096f10b4cca1a9ea7b
+Page 2: 2026-12-15T19:42:15.898Z to 2026-12-15T19:42:16.326Z, HTTP 200, SHA-256 4cc3cc4d1a5dbb4dd2672d90f3daabcb265e14e949e2837d246a6eeabef62383
+Page 3: 2026-12-15T19:42:16.334Z to 2026-12-15T19:42:16.712Z, HTTP 200, SHA-256 888638c22b2c2a390ca6a78406f3371e6ca393edbf3b33b19b309ce183e7de51
+Page 4: 2026-12-15T19:42:16.716Z to 2026-12-15T19:42:16.991Z, HTTP 200, SHA-256 12f4b9e5dd74a7502193c6370d08af4bd07c4652fbbd5586afc759538ccab5ee
+Private snapshot SHA-256 (uncompressed): d3b1be04a1e9ef04bd3bbdb647d645c558069ed2e18d486da3094663d1ec4485
