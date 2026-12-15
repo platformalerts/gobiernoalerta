@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 141809782_UNFOLLOW_mavichina_pablocottondj_7ecc91f46a05
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @mavichina (ID 121173499) https://x.com/mavichina
+Target: @pablocottondj (ID unknown) https://x.com/pablocottondj
+Observed at (UTC): 2026-12-15T14:18:09.782Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4123
+Legacy username list only. File modification time (UTC): 2026-12-15T05:18:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 7fd37312c505c618646ba97deeedd0cdbb294aa701afd1c9134c98b62d4e2ffa
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4122
+GET https://api.twitter.com/2/users/121173499/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T14:18:07.755Z to 2026-12-15T14:18:08.359Z, HTTP 200, SHA-256 406c58a124f0949a33d23d424b6b38f6b3920e3804203b1f1a54e3aa7ca69fd4
+Page 2: 2026-12-15T14:18:08.364Z to 2026-12-15T14:18:08.757Z, HTTP 200, SHA-256 64026c70a571261949a373c1cc94219a13117894c74b89e2ae202e0d5fdc0cbb
+Page 3: 2026-12-15T14:18:08.764Z to 2026-12-15T14:18:09.154Z, HTTP 200, SHA-256 30eb20f7b7c163fa20c3f3295ea30b993f8b1a92447760de334d3fc892a15416
+Page 4: 2026-12-15T14:18:09.158Z to 2026-12-15T14:18:09.517Z, HTTP 200, SHA-256 cc97993c27632c698dde24d5f09d68846207cd1536921f9ede40a550a95fabba
+Page 5: 2026-12-15T14:18:09.521Z to 2026-12-15T14:18:09.782Z, HTTP 200, SHA-256 c7cd528f71e1a5532ac9ee3014ee5ce275cdca296f817f46ebd3c4a6fb14daf2
+Private snapshot SHA-256 (uncompressed): e44db0b895532469c2e55c8e8986ae6d76237f6c97969e2e67384f966c2c0c6f
