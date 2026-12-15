@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 135211927_UNFOLLOW_ehbilducongreso_joanguirado_b7e7d0e49372
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @ehbilducongreso (ID 381128084) https://x.com/ehbilducongreso
+Target: @joanguirado (ID unknown) https://x.com/joanguirado
+Observed at (UTC): 2026-12-15T13:52:11.927Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2982
+Legacy username list only. File modification time (UTC): 2026-12-14T20:02:17Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): da49f32d07b6cb91b064339416c3c23e72ae0005ab6a37170982af266f800728
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2981
+GET https://api.twitter.com/2/users/381128084/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T13:52:10.578Z to 2026-12-15T13:52:11.071Z, HTTP 200, SHA-256 f4f09b184709ea6d9cf142e185bcbeefb37758779c78f5b18cbbbd6758ae8101
+Page 2: 2026-12-15T13:52:11.076Z to 2026-12-15T13:52:11.475Z, HTTP 200, SHA-256 9976f0edece4bcc6a070d388c74062e9f6006a85092478be1dd87a1dd75444f2
+Page 3: 2026-12-15T13:52:11.481Z to 2026-12-15T13:52:11.927Z, HTTP 200, SHA-256 a0441a62271941f1f2c52f363f9f26e6cc67f1ca740d8e968b388e6946afabd0
+Private snapshot SHA-256 (uncompressed): 31eea5e98fc73c46ad794a054333cbb260ab9546f49f400fcd38f422a1182a9b
