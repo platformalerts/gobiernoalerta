@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 180709345_FOLLOW_isidregavin_Lleidacat1_343f04fb8dc7
+Change: FOLLOW (inferred from account IDs)
+Source: @isidregavin (ID 800579120) https://x.com/isidregavin
+Target: @Lleidacat1 (ID 900651254208241669) https://x.com/Lleidacat1
+X account fields (JSON extract): {"id":"900651254208241669","name":"Lleidacat1","username":"Lleidacat1"}
+Observed at (UTC): 2026-12-15T18:07:09.345Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 503
+GET https://api.twitter.com/2/users/800579120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T13:06:12.694Z to 2026-12-15T13:06:13.073Z, HTTP 200, SHA-256 a8b16467233d69bda4ce8c7b8c75e0881baeeaf6e65553a81bacd4d66195b328
+Private snapshot SHA-256 (uncompressed): 3d967699e16e3a79799f101b25f5a16b45ededecb0ee6f0cf7456d2dd9012a3c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 504
+GET https://api.twitter.com/2/users/800579120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T18:07:09.047Z to 2026-12-15T18:07:09.345Z, HTTP 200, SHA-256 d29f45cf464d9cce9e4fdfed300843ab94c6ea60747ec4d73bb4bc6248841a26
+Private snapshot SHA-256 (uncompressed): 23f4885c4e249eae0b02ea2ffffc1c956b526bea13e77d090e682ce179ea6629
