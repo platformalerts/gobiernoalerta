@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 220008389_FOLLOW_patxilopez_Pedro_CastilloM_f79aeacb45ae
+Change: FOLLOW (inferred from account IDs)
+Source: @patxilopez (ID 16084460) https://x.com/patxilopez
+Target: @Pedro_CastilloM (ID 904385876) https://x.com/Pedro_CastilloM
+X account fields (JSON extract): {"id":"904385876","name":"Pedro Castillo","username":"Pedro_CastilloM"}
+Observed at (UTC): 2026-12-15T22:00:08.389Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2631
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T13:40:06.043Z to 2026-12-15T13:40:06.482Z, HTTP 200, SHA-256 a04028681afa8bc0061d2757b62e4932e7183bd62207a5a9fc46586c5be3ae2b
+Page 2: 2026-12-15T13:40:06.489Z to 2026-12-15T13:40:06.958Z, HTTP 200, SHA-256 174b09f3a23ffcd8f898514a17d0dc2f35f263734e49300df4fab78aa0f7f91c
+Page 3: 2026-12-15T13:40:06.963Z to 2026-12-15T13:40:07.644Z, HTTP 200, SHA-256 64b533ccce76a71bb89c12db0e3d6320724487c906f82ebd771c0a2a6a86636e
+Private snapshot SHA-256 (uncompressed): 7d4a9a0568b99e1dc7f1e865c1a7c45ef089f8b7b372a084ea3a8dd773fa223f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2632
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T22:00:06.956Z to 2026-12-15T22:00:07.637Z, HTTP 200, SHA-256 a04028681afa8bc0061d2757b62e4932e7183bd62207a5a9fc46586c5be3ae2b
+Page 2: 2026-12-15T22:00:07.641Z to 2026-12-15T22:00:08.080Z, HTTP 200, SHA-256 66f386b4c95f981c95608d284ab87009270c15e6c9c653e9c20528378f6c7a17
+Page 3: 2026-12-15T22:00:08.084Z to 2026-12-15T22:00:08.389Z, HTTP 200, SHA-256 7cb61d2e5c59e997fbe4f372c9881513836bc2dbc25a8346eab2315e5af36bf9
+Private snapshot SHA-256 (uncompressed): 24fbd646aca37804bbe5684eca3c20f6356e6e612b14697b914da79f45569beb
