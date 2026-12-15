@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 174208315_FOLLOW_santi_mbarajas_jrubiomart_cdee3190d817
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @santi_mbarajas (ID 853997057656401921) https://x.com/santi_mbarajas
+Target: @jrubiomart (ID 211883050) https://x.com/jrubiomart
+X account fields (JSON extract): {"id":"211883050","name":"Juan Rubio Martín","username":"jrubiomart"}
+Observed at (UTC): 2026-12-15T17:42:08.315Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1245
+Legacy username list only. File modification time (UTC): 2026-12-15T07:28:07Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 7c486c81f6b9bb9ecce3cd3c2d81579bec13dba2e9312080f184b63181974016
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1246
+GET https://api.twitter.com/2/users/853997057656401921/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T17:42:07.670Z to 2026-12-15T17:42:08.040Z, HTTP 200, SHA-256 8f5df45df0d327889d5222b44c325dc2a03beaeb40e33167d17b13141f1d98cd
+Page 2: 2026-12-15T17:42:08.045Z to 2026-12-15T17:42:08.315Z, HTTP 200, SHA-256 bde4b37f48a46e2368ddb718f15712597affc5d59153b219796d6393f3503c80
+Private snapshot SHA-256 (uncompressed): 8716a04d65bde5b5384545a57c74b4453e92e8a29ffd96cf95708e5daea64f61
