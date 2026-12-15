@@ -1,0 +1,29 @@
+Platform Alerts | X following list observation
+Evidence ID: 121413852_UNFOLLOW_pabloiglesias_Teresanosepuede_998fc0b53e62
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @pabloiglesias (ID 158342368) https://x.com/pabloiglesias
+Target: @Teresanosepuede (ID unknown) https://x.com/Teresanosepuede
+Observed at (UTC): 2026-12-15T12:14:13.852Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 7932
+Legacy username list only. File modification time (UTC): 2026-12-15T06:25:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): d44a3272bd1d97641881f2db180e4f8dcb4246bd1269d125dff1088940e65fef
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 7933
+GET https://api.twitter.com/2/users/158342368/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-15T12:14:10.404Z to 2026-12-15T12:14:10.944Z, HTTP 200, SHA-256 19368716f87a56622f907b4600b3aab3e3cea248b211b6cf83e8d8dd6359c7ca
+Page 2: 2026-12-15T12:14:10.950Z to 2026-12-15T12:14:11.359Z, HTTP 200, SHA-256 2e75d40f1b89a8f6fd5d7a6d48e9eb667a77ef0722d9520f235a3e7bc3303d74
+Page 3: 2026-12-15T12:14:11.366Z to 2026-12-15T12:14:11.746Z, HTTP 200, SHA-256 988204214abc133f680b16e35739eac06976f7807fec9ed5710459d609085ab3
+Page 4: 2026-12-15T12:14:11.751Z to 2026-12-15T12:14:12.132Z, HTTP 200, SHA-256 c7c4c3b82b913743d98f1fcd8a4a4544491b8526c3180b42234f244070c48f28
+Page 5: 2026-12-15T12:14:12.135Z to 2026-12-15T12:14:12.505Z, HTTP 200, SHA-256 b8eacb24deac8a04500f23616bdd03d9e3257ff9d876b139cf81273b07f9b319
+Page 6: 2026-12-15T12:14:12.511Z to 2026-12-15T12:14:12.985Z, HTTP 200, SHA-256 60b1c7e157d22a6a4e4fa6d51dcfe3eb3521810d07b24bc573e01fae1c64371b
+Page 7: 2026-12-15T12:14:12.990Z to 2026-12-15T12:14:13.424Z, HTTP 200, SHA-256 48cc7945085e39fea7cd62711ebd5c8fb62d85b9165a2805e6645792768020be
+Page 8: 2026-12-15T12:14:13.429Z to 2026-12-15T12:14:13.852Z, HTTP 200, SHA-256 8bb704d9ce942c4828b588a19c2dfcd73df29ccd96e6299152b8e9dea4abbdab
+Private snapshot SHA-256 (uncompressed): 2fe5d3e58caf4de8b35dc56b87988347746983debbc35015df9a4ea19333f162
