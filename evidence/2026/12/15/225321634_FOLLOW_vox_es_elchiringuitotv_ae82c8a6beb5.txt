@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 225321634_FOLLOW_vox_es_elchiringuitotv_ae82c8a6beb5
+Change: FOLLOW (inferred from account IDs)
+Source: @vox_es (ID 2201623465) https://x.com/vox_es
+Target: @elchiringuitotv (ID 18905975) https://x.com/elchiringuitotv
+X account fields (JSON extract): {"id":"18905975","name":"El Chiringuito TV","username":"elchiringuitotv"}
+Observed at (UTC): 2026-12-15T22:53:21.634Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1913
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T15:21:20.920Z to 2026-12-15T15:21:21.332Z, HTTP 200, SHA-256 37b331afbfed403f08954c92616f9e1d09f06bf4f08238dd545d9a9eeac09d31
+Page 2: 2026-12-15T15:21:21.334Z to 2026-12-15T15:21:21.717Z, HTTP 200, SHA-256 afc97ee126c29b78093726063d9520839f8f28baba657575c222c0a610f48068
+Private snapshot SHA-256 (uncompressed): 883f90ef751b1976a8159a389fba2fabf7a9b12790fd9886d959092d7a72dd19
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1915
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T22:53:20.558Z to 2026-12-15T22:53:21.190Z, HTTP 200, SHA-256 02b55863c26e3f032f748709c146d4696830ec706aaebf5e14a05fbf8cb1dbce
+Page 2: 2026-12-15T22:53:21.195Z to 2026-12-15T22:53:21.634Z, HTTP 200, SHA-256 6d10835f462c663835c607949ca1e9312460a1b6f38f308f93931b03f3356294
+Private snapshot SHA-256 (uncompressed): 5be646b2f61bd88c88dcbd7d271d61018057a47d9c1b4db792d88aa872d8a70e
