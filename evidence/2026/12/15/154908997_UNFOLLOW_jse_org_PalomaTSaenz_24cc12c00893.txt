@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 154908997_UNFOLLOW_jse_org_PalomaTSaenz_24cc12c00893
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @jse_org (ID 93033748) https://x.com/jse_org
+Target: @PalomaTSaenz (ID unknown) https://x.com/PalomaTSaenz
+Observed at (UTC): 2026-12-15T15:49:08.997Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2655
+Legacy username list only. File modification time (UTC): 2026-12-15T05:36:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): ed3e85f036552c76879ba24e0c9535e9e718a57058c2e81697ff83ae51fbdeda
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2654
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T15:49:07.578Z to 2026-12-15T15:49:08.239Z, HTTP 200, SHA-256 69bb9cb1efc266869c0cd92a0dc536b39beff583bd2685dfcbe2ed45cf214411
+Page 2: 2026-12-15T15:49:08.244Z to 2026-12-15T15:49:08.637Z, HTTP 200, SHA-256 0e6e19b9cf3886708c6a1f5a8305db1e5d77456da5fc0de724fd7ab93a9d6403
+Page 3: 2026-12-15T15:49:08.640Z to 2026-12-15T15:49:08.997Z, HTTP 200, SHA-256 40118e3bfbd256c0fdb58a1dc0f41169e62edc6ff741ba64dd4818223f78dbf5
+Private snapshot SHA-256 (uncompressed): 3b913dd744b0b721d14f037f04a53af7274db266f0314d8377fc1c8f8570f916
