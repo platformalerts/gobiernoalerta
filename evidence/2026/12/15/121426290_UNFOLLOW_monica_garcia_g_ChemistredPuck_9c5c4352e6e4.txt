@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 121426290_UNFOLLOW_monica_garcia_g_ChemistredPuck_9c5c4352e6e4
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @monica_garcia_g (ID 561857372) https://x.com/monica_garcia_g
+Target: @ChemistredPuck (ID unknown) https://x.com/ChemistredPuck
+Observed at (UTC): 2026-12-15T12:14:26.290Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3246
+Legacy username list only. File modification time (UTC): 2026-12-13T10:03:18Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 0dee26fc63a0f89ec792269469c71eacfce47cb20540ae3c4c06f461a222163c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3245
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T12:14:24.509Z to 2026-12-15T12:14:24.888Z, HTTP 200, SHA-256 f6323c6b0d9a7e859b662ef4737e062cf02c2a2a739032e0b3656f99cae1834d
+Page 2: 2026-12-15T12:14:24.892Z to 2026-12-15T12:14:25.514Z, HTTP 200, SHA-256 808de928a6a763054608600c955f9b96bd818677cd603c4183f3d60494ae4cc3
+Page 3: 2026-12-15T12:14:25.518Z to 2026-12-15T12:14:26.009Z, HTTP 200, SHA-256 a9122383587ec62f2ad92a9e23a657413752e62ed52e077cd4cd9c811ffc8177
+Page 4: 2026-12-15T12:14:26.013Z to 2026-12-15T12:14:26.290Z, HTTP 200, SHA-256 c9b51d9b070172bb6689b02ff16010cb9a45ea8f8577abdbf39c2a0e59c57ed5
+Private snapshot SHA-256 (uncompressed): 9d01ea4ca8c752bce1932ab28ec583cc649592800040f0c87039aa2bcb58fd2b
