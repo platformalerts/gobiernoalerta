@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 140613384_FOLLOW_andaluciajunta_FranciscoPacorx_e4ab26f18862
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @andaluciajunta (ID 384257137) https://x.com/andaluciajunta
+Target: @FranciscoPacorx (ID 929541596) https://x.com/FranciscoPacorx
+X account fields (JSON extract): {"id":"929541596","name":"Francisco Triviño Tarradas","username":"FranciscoPacorx"}
+Observed at (UTC): 2026-12-15T14:06:13.384Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3681
+Legacy username list only. File modification time (UTC): 2026-12-15T09:16:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): f4eb56ea442d9c5d5ebef7bc46af13f0dbdf1c8708bce3c61c0e49010f3fe5f5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3682
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T14:06:11.669Z to 2026-12-15T14:06:12.054Z, HTTP 200, SHA-256 c082173e35b10497af5eacec0f796ae051cc51e420b622b4679c20ae47d5ea39
+Page 2: 2026-12-15T14:06:12.058Z to 2026-12-15T14:06:12.421Z, HTTP 200, SHA-256 84e8677e90941f2c807b77edc10ef00d52d16b227725fb970f743072e88be03e
+Page 3: 2026-12-15T14:06:12.423Z to 2026-12-15T14:06:13.050Z, HTTP 200, SHA-256 b9a738c04b288eb01a6ee12129e8a016bba6d35092bd06f4e271c47508c7f816
+Page 4: 2026-12-15T14:06:13.052Z to 2026-12-15T14:06:13.384Z, HTTP 200, SHA-256 e8160f5c85f70c958ae77c1892bc64a2a1ac568a448f0d4df1bf68243d813d60
+Private snapshot SHA-256 (uncompressed): 987d7cb6f6abdfe42ba95ced378001bcb8f265aea62ca3e8c397d1a32f936a79
