@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 175720743_UNFOLLOW_maspais_es_IbonGutierrez_f2a289dc2350
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @maspais_es (ID 1173373987726008321) https://x.com/maspais_es
+Target: @IbonGutierrez (ID unknown) https://x.com/IbonGutierrez
+Observed at (UTC): 2026-12-15T17:57:20.743Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 600
+Legacy username list only. File modification time (UTC): 2026-12-15T11:45:22Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): d24fbf0af4daa3b57c9170934c082ecbfc2d5b128b7b6784f6e049c1ee08e461
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 599
+GET https://api.twitter.com/2/users/1173373987726008321/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T17:57:20.365Z to 2026-12-15T17:57:20.743Z, HTTP 200, SHA-256 76ae6bbc0e6ea91a7cf918441238503927cb644b09975c363d19c0d40093a711
+Private snapshot SHA-256 (uncompressed): de4f3ae939e9d12c4f4d17ee2f082012023e471909394169974da9c7b285cb1c
