@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 130522457_UNFOLLOW_patxilopez_fckmaga112_65bad620472d
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @patxilopez (ID 16084460) https://x.com/patxilopez
+Target: @fckmaga112 (ID unknown) https://x.com/fckmaga112
+Observed at (UTC): 2026-12-15T13:05:22.457Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2632
+Legacy username list only. File modification time (UTC): 2026-12-14T14:35:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 7735fc947176ac3a279d8621b572dfb41296ccdbd403c76127f61fde1bad210e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2631
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T13:05:20.548Z to 2026-12-15T13:05:21.337Z, HTTP 200, SHA-256 a04028681afa8bc0061d2757b62e4932e7183bd62207a5a9fc46586c5be3ae2b
+Page 2: 2026-12-15T13:05:21.341Z to 2026-12-15T13:05:21.919Z, HTTP 200, SHA-256 174b09f3a23ffcd8f898514a17d0dc2f35f263734e49300df4fab78aa0f7f91c
+Page 3: 2026-12-15T13:05:21.924Z to 2026-12-15T13:05:22.457Z, HTTP 200, SHA-256 64b533ccce76a71bb89c12db0e3d6320724487c906f82ebd771c0a2a6a86636e
+Private snapshot SHA-256 (uncompressed): 9cc0b2e6b9e8dcbb37ba05e2ee99d5a2d2f89104787e8b4f62918a925d76e51d
