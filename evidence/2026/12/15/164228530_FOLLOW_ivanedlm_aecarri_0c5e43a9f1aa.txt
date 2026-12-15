@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 164228530_FOLLOW_ivanedlm_aecarri_0c5e43a9f1aa
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @ivanedlm (ID 48976307) https://x.com/ivanedlm
+Target: @aecarri (ID 54346649) https://x.com/aecarri
+X account fields (JSON extract): {"id":"54346649","name":"Antonio Ecarri A.","username":"aecarri"}
+Observed at (UTC): 2026-12-15T16:42:28.530Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4326
+Legacy username list only. File modification time (UTC): 2026-12-15T06:12:26Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 46347efefedb483df01291a884465cb2f2c2e0b145c2e40f3c29a5c4f8f9191f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4328
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T16:42:26.206Z to 2026-12-15T16:42:26.647Z, HTTP 200, SHA-256 a423a3fec36f8b1b46776f8c91c785c3bcb554f46c45812216e046a30e4b7f53
+Page 2: 2026-12-15T16:42:26.651Z to 2026-12-15T16:42:27.269Z, HTTP 200, SHA-256 83c52fa09dce9c5f3d594d5c5fec670c6e2736ff4deb8f7e67cab3d6e832bd49
+Page 3: 2026-12-15T16:42:27.275Z to 2026-12-15T16:42:27.794Z, HTTP 200, SHA-256 1e9ed4173b297357db81d696930d16d1a584ce89ae61f8b2868685b733eef5f7
+Page 4: 2026-12-15T16:42:27.799Z to 2026-12-15T16:42:28.243Z, HTTP 200, SHA-256 9c115628fc0c3770c64721a111ca125fb72afa7c45eb99e29e457b13eb16b3e0
+Page 5: 2026-12-15T16:42:28.247Z to 2026-12-15T16:42:28.530Z, HTTP 200, SHA-256 da332a1dbc3c44f2b408dc21a88c22f99b93f5c8c514f91918ca06adfe76f676
+Private snapshot SHA-256 (uncompressed): d57b17666e6f2553fecc39970f3265cff0990ab89b779f57e725301f6c016fea
