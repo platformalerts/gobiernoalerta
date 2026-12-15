@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 211321828_FOLLOW_adrianvl1982_roberluos_53bf215ab856
+Change: FOLLOW (inferred from account IDs)
+Source: @adrianvl1982 (ID 763382833) https://x.com/adrianvl1982
+Target: @roberluos (ID 280704932) https://x.com/roberluos
+X account fields (JSON extract): {"id":"280704932","name":"Roberto González","username":"roberluos"}
+Observed at (UTC): 2026-12-15T21:13:21.828Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1417
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T17:08:11.028Z to 2026-12-15T17:08:11.429Z, HTTP 200, SHA-256 920b7e7c0d8d0f77023d8f678dfeb88345010356e2352ca7a6f5330ac286f34f
+Page 2: 2026-12-15T17:08:11.431Z to 2026-12-15T17:08:11.734Z, HTTP 200, SHA-256 fa14330579f2b552333aa81403d1d618fd6bf7d1ac35319e0100dd0a0f549487
+Private snapshot SHA-256 (uncompressed): 08036731815003c4a18ae25de171885eafc3653d88655e8617e925555154b121
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1418
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:13:21.101Z to 2026-12-15T21:13:21.522Z, HTTP 200, SHA-256 56025fc1342a546877aa934d0b9c516043d9a0f0cca60a942f2cf8d6091c54b9
+Page 2: 2026-12-15T21:13:21.528Z to 2026-12-15T21:13:21.828Z, HTTP 200, SHA-256 aa2c55fe5051d079a4b73ed511629bd9b5d0a077ca12d3cd3d04892a23bc1167
+Private snapshot SHA-256 (uncompressed): 19c76ed11c9a88ba3bafa2d604287b5b48e815614de6ed38155fe72b9bf12cb0
