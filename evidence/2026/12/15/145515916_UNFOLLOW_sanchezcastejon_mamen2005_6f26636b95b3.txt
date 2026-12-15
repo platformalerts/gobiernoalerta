@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 145515916_UNFOLLOW_sanchezcastejon_mamen2005_6f26636b95b3
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @sanchezcastejon (ID 68740712) https://x.com/sanchezcastejon
+Target: @mamen2005 (ID unknown) https://x.com/mamen2005
+Observed at (UTC): 2026-12-15T14:55:15.916Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 5616
+Legacy username list only. File modification time (UTC): 2026-12-15T10:36:20Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): df3d6da52f9b585470124821ac24508a1c32d2e3b0deeacf5a43710428b12b70
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 5616
+GET https://api.twitter.com/2/users/68740712/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-15T14:55:13.443Z to 2026-12-15T14:55:13.922Z, HTTP 200, SHA-256 afac18bd9f1eef882fdbee3c30938f7732da41ffa92f6400c3dc143aa3f038b4
+Page 2: 2026-12-15T14:55:13.927Z to 2026-12-15T14:55:14.358Z, HTTP 200, SHA-256 8a3da3971ec1189e984548d178bc75a3e547d7a52a46fa23362d00f13694d755
+Page 3: 2026-12-15T14:55:14.362Z to 2026-12-15T14:55:14.747Z, HTTP 200, SHA-256 84f7f06a24aabce22592d7c0ba6870cae9676f4bd777c8116c999c7e41f49228
+Page 4: 2026-12-15T14:55:14.751Z to 2026-12-15T14:55:15.188Z, HTTP 200, SHA-256 b18db353701452ad46087bcc6dec05154d341e76ced47fc2f854f9689637b0a6
+Page 5: 2026-12-15T14:55:15.192Z to 2026-12-15T14:55:15.569Z, HTTP 200, SHA-256 4114695272326d29a83fe0181f5af1aa5957f3fa0709a02323bf1d29caf1c5c2
+Page 6: 2026-12-15T14:55:15.574Z to 2026-12-15T14:55:15.916Z, HTTP 200, SHA-256 15c21712df813728795fb8d3cf50c8625fcdd754c4207066ec6a60f24474436a
+Private snapshot SHA-256 (uncompressed): bf18c16bd3a5dd9083a9f1f231efea66000698cd6b7a9ecabe83b301e4e31d94
