@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 161230092_UNFOLLOW_instrabajoyss_PalomaTSaenz_3be91a1e3e1a
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @instrabajoyss (ID 827258953926995969) https://x.com/instrabajoyss
+Target: @PalomaTSaenz (ID unknown) https://x.com/PalomaTSaenz
+Observed at (UTC): 2026-12-15T16:12:30.092Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4320
+Legacy username list only. File modification time (UTC): 2026-12-15T05:39:17Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): edf14d4469bafc752fcf06ff4d546a1f6882667a52067b75f8f55e34024ffeac
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4319
+GET https://api.twitter.com/2/users/827258953926995969/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T16:12:27.910Z to 2026-12-15T16:12:28.357Z, HTTP 200, SHA-256 eed63d425aee7ccad1ccd0726b206a78086cdc7ea494fc39bdb2c195e724efb4
+Page 2: 2026-12-15T16:12:28.361Z to 2026-12-15T16:12:28.835Z, HTTP 200, SHA-256 d3a542c3ba8e9bada3c0bd46a5aaa0a3b1701a662549078283ef96ff010b5464
+Page 3: 2026-12-15T16:12:28.837Z to 2026-12-15T16:12:29.419Z, HTTP 200, SHA-256 9bbb1b73b96fb34cfb05b3556e0efa5fe90468e7f1ed0d6a537e37a130e54ad2
+Page 4: 2026-12-15T16:12:29.424Z to 2026-12-15T16:12:29.786Z, HTTP 200, SHA-256 2d1b7c6149209eca0d645c31a2a8a1643ad2cdd630d8db9870611076841b6d31
+Page 5: 2026-12-15T16:12:29.790Z to 2026-12-15T16:12:30.092Z, HTTP 200, SHA-256 b8238d1b98853d1a42f6b5902cab94d192670a3ebaeb138c1a5ba5e6409c37fb
+Private snapshot SHA-256 (uncompressed): ca297472204216298363dda6a8d50df4e71da62b3d651675fc586ff46ea68734
