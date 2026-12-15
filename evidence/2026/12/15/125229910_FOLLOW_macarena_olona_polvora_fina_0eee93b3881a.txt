@@ -1,0 +1,33 @@
+Platform Alerts | X following list observation
+Evidence ID: 125229910_FOLLOW_macarena_olona_polvora_fina_0eee93b3881a
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @macarena_olona (ID 1109573601995440129) https://x.com/macarena_olona
+Target: @polvora_fina (ID 462923254) https://x.com/polvora_fina
+X account fields (JSON extract): {"id":"462923254","name":"Polvora Fina","username":"polvora_fina"}
+Observed at (UTC): 2026-12-15T12:52:29.910Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 10013
+Legacy username list only. File modification time (UTC): 2026-12-14T15:53:24Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): dc9d3d641f39c3dc5735cbbc28c3f49f99ebc86158bcc2ddbeba06eeb9304ad7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 10014
+GET https://api.twitter.com/2/users/1109573601995440129/following?max_results=1000
+Pages: 11 (no further token)
+Page 1: 2026-12-15T12:52:25.527Z to 2026-12-15T12:52:25.946Z, HTTP 200, SHA-256 cf79a1897e007bc39c0c754d3ef6919b820692c3c79b03b959fadff31c9305ce
+Page 2: 2026-12-15T12:52:25.949Z to 2026-12-15T12:52:26.334Z, HTTP 200, SHA-256 97921425406e3121973e12fbfcaa7b788b4779513d561c0ca4e76af46594ae38
+Page 3: 2026-12-15T12:52:26.344Z to 2026-12-15T12:52:26.710Z, HTTP 200, SHA-256 261ee4396448c66a946b4e8b6569091fc6f6c8d6f6b17c35917e8af09491d1fc
+Page 4: 2026-12-15T12:52:26.719Z to 2026-12-15T12:52:27.281Z, HTTP 200, SHA-256 18aa5eb980ffb153683b29e17312051634d5b01aed99f9bb52d370e7ed556b45
+Page 5: 2026-12-15T12:52:27.292Z to 2026-12-15T12:52:27.658Z, HTTP 200, SHA-256 12a33e26b591e4ce2760871c7ac14e7cc9e3f95f0a6c156fa351f1b7d5cc1662
+Page 6: 2026-12-15T12:52:27.667Z to 2026-12-15T12:52:28.066Z, HTTP 200, SHA-256 415e0131a0039fc6a10b98c1d7ff30c905ae84c8519904790a08337626c1e1c4
+Page 7: 2026-12-15T12:52:28.079Z to 2026-12-15T12:52:28.424Z, HTTP 200, SHA-256 499e0d588c29ad8d88d08b2ae3c9f4efca22fa26790f425970fb8561e3ccd531
+Page 8: 2026-12-15T12:52:28.434Z to 2026-12-15T12:52:28.814Z, HTTP 200, SHA-256 71453dcd94a7065c64defabf27af47634cba5308221c1c66fec23af1211399a8
+Page 9: 2026-12-15T12:52:28.819Z to 2026-12-15T12:52:29.298Z, HTTP 200, SHA-256 a151af42492f77dc76cb986e018177e7cf9dce20916d9b996b7743df0090af28
+Page 10: 2026-12-15T12:52:29.302Z to 2026-12-15T12:52:29.665Z, HTTP 200, SHA-256 8d1c1cc59896f6cc7249a38bc4a9449c525bd4c367c90457f1dbda7cddf90f4f
+Page 11: 2026-12-15T12:52:29.676Z to 2026-12-15T12:52:29.910Z, HTTP 200, SHA-256 6aa4b16197cd383f6f75a8ed0a334b64dd5b30a5a2f7c06fd17a1e2072781e65
+Private snapshot SHA-256 (uncompressed): a9a83dea6f3c958db53e42b0d5db6e6f27efd5a36b803249cc97122a5afab219
