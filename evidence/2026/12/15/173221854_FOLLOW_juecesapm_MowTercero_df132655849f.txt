@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 173221854_FOLLOW_juecesapm_MowTercero_df132655849f
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @juecesapm (ID 2392695583) https://x.com/juecesapm
+Target: @MowTercero (ID 1502225526873858053) https://x.com/MowTercero
+X account fields (JSON extract): {"id":"1502225526873858053","name":"Mow","username":"MowTercero"}
+Observed at (UTC): 2026-12-15T17:32:21.854Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4834
+Legacy username list only. File modification time (UTC): 2026-12-14T16:27:22Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 1cd8ebf5acf9316d7717938f46f202ab97414a46ee343e225bacc025ddaf0741
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4835
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T17:32:19.788Z to 2026-12-15T17:32:20.302Z, HTTP 200, SHA-256 1301be8a470a5da091dbf763aaafcaa290e20e0a755e59788298d9a218e4ca4a
+Page 2: 2026-12-15T17:32:20.307Z to 2026-12-15T17:32:20.751Z, HTTP 200, SHA-256 603dbd3a055c7ab976c40f0ff87e0507cbd33a5f5f59735d80bea910ae0d50a3
+Page 3: 2026-12-15T17:32:20.757Z to 2026-12-15T17:32:21.136Z, HTTP 200, SHA-256 d3f019fe5131190c0a27290e1bb6e10fa679f21829e5050132eb97cc50fe863c
+Page 4: 2026-12-15T17:32:21.141Z to 2026-12-15T17:32:21.491Z, HTTP 200, SHA-256 edf013e1cb87c5d75fbd1226279cf64aa3c1b96c8a81af53ad5445698f4e33a9
+Page 5: 2026-12-15T17:32:21.496Z to 2026-12-15T17:32:21.854Z, HTTP 200, SHA-256 51702b6a565739f2d7706d6369c5d0bfc6b14187fb3cd084500a5ddc0dde3203
+Private snapshot SHA-256 (uncompressed): 5565d37ea1baf87726a2f932bb3cebb49cac8652937b857b273540392e534f2d
