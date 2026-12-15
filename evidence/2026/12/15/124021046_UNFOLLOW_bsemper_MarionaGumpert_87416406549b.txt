@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 124021046_UNFOLLOW_bsemper_MarionaGumpert_87416406549b
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @bsemper (ID 1151557338) https://x.com/bsemper
+Target: @MarionaGumpert (ID unknown) https://x.com/MarionaGumpert
+Observed at (UTC): 2026-12-15T12:40:21.046Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2828
+Legacy username list only. File modification time (UTC): 2026-12-15T06:24:24Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): eea6ed0450097e5ae0dd665de8448c63997f9f0a4eab43c7923bc92e2ac26c68
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2827
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T12:40:18.558Z to 2026-12-15T12:40:19.466Z, HTTP 200, SHA-256 139fcaed748f5aebb8d4e4b74cc2720b9e50118b539c3d280c0bc7df731f9425
+Page 2: 2026-12-15T12:40:19.470Z to 2026-12-15T12:40:20.199Z, HTTP 200, SHA-256 1dda9bca9da33ed33f0fdda7f0f4c6fa4c2289b525e666b75694348e0a5e38f3
+Page 3: 2026-12-15T12:40:20.204Z to 2026-12-15T12:40:21.046Z, HTTP 200, SHA-256 43a613606059078f235b8626d6cc8bacab8f90c7536e2941f54d7d0b2daffda5
+Private snapshot SHA-256 (uncompressed): eef5baf6050715bc3589ede36afff0962e1436fac581bbb80879cbe4d574956e
