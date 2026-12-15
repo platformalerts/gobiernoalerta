@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 232311685_FOLLOW_jon_echeverria__sethbannon_c9f205a7999d
+Change: FOLLOW (inferred from account IDs)
+Source: @jon_echeverria_ (ID 1184913506522546176) https://x.com/jon_echeverria_
+Target: @sethbannon (ID 29174698) https://x.com/sethbannon
+X account fields (JSON extract): {"id":"29174698","name":"Seth Bannon","username":"sethbannon"}
+Observed at (UTC): 2026-12-15T23:23:11.685Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1106
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T22:34:12.358Z to 2026-12-15T22:34:12.923Z, HTTP 200, SHA-256 515bb3c36d04cc1101a7a4d6df590d009c26921efc4544f5ec26e4f5e20af715
+Page 2: 2026-12-15T22:34:12.928Z to 2026-12-15T22:34:13.190Z, HTTP 200, SHA-256 0ff332cf61098237c53d6de97ca80d6acea4e8374eff072045d72ff3b46f66f7
+Private snapshot SHA-256 (uncompressed): a5c8a2242caf04ff3de30b4d61d9d20de7dcdd7520a7be5ce3c491f3d7383307
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1107
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T23:23:11.051Z to 2026-12-15T23:23:11.423Z, HTTP 200, SHA-256 a68f336f474c276b06cc22598ccd6f92e5eee05dfadca0a32d34c8491de2edab
+Page 2: 2026-12-15T23:23:11.429Z to 2026-12-15T23:23:11.685Z, HTTP 200, SHA-256 63166dbdc66ed42dfe05d22b21a945f1767bb41c6f7e7b5005a14b5f007cf0f7
+Private snapshot SHA-256 (uncompressed): fe227a82912e6c1afc6c320f5840703937341aec0f1103090e497115d37e54bc
