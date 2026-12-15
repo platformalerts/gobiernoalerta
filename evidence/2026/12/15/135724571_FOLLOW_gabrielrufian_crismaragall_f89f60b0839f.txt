@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 135724571_FOLLOW_gabrielrufian_crismaragall_f89f60b0839f
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @gabrielrufian (ID 2904896141) https://x.com/gabrielrufian
+Target: @crismaragall (ID 1058314830) https://x.com/crismaragall
+X account fields (JSON extract): {"id":"1058314830","name":"Cristina Maragall","username":"crismaragall"}
+Observed at (UTC): 2026-12-15T13:57:24.571Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4877
+Legacy username list only. File modification time (UTC): 2026-12-15T00:41:07Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 12f97956e3f64e23cb7265caa4289838dc58ec8645b50b3b83383ce552121a0e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4879
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T13:57:22.584Z to 2026-12-15T13:57:22.927Z, HTTP 200, SHA-256 dbb0120436708a3476faec8d411ed163ece7374376624bf6ee538518aff1b8a4
+Page 2: 2026-12-15T13:57:22.930Z to 2026-12-15T13:57:23.347Z, HTTP 200, SHA-256 2f4ef0e1957ede3a646ccf920df2c27f79e7187e16e05a4c6a03df5418131b27
+Page 3: 2026-12-15T13:57:23.350Z to 2026-12-15T13:57:23.761Z, HTTP 200, SHA-256 501f324c566a3fb0b823ea8e7f4882e2eac599ed26af87ad9f64e645484f0d4b
+Page 4: 2026-12-15T13:57:23.766Z to 2026-12-15T13:57:24.152Z, HTTP 200, SHA-256 63a14d64cc220fd11a88013ca96615f5a9406c9fc6b72ebef28cc00538306b25
+Page 5: 2026-12-15T13:57:24.156Z to 2026-12-15T13:57:24.571Z, HTTP 200, SHA-256 a860ad7b685698381de1615e7ace23edcc5b5818972a4dbd4e73d44e5e363a66
+Private snapshot SHA-256 (uncompressed): d685a4fdc8e709405bd1400207a8de3da8f90d15a33f22668903bc5f2fa525e4
