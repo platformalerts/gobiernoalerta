@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 221928706_FOLLOW_jmilei_Ziberial_9f414bccb62a
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @jmilei (ID 4020276615) https://x.com/jmilei
+Target: @Ziberial (ID 29536477) https://x.com/Ziberial
+X account fields (JSON extract): {"id":"29536477","name":"Ziberial","username":"Ziberial"}
+Observed at (UTC): 2026-12-15T22:19:28.706Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1451
+Legacy username list only. File modification time (UTC): 2026-12-14T10:25:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 03aa879ae66680d01945cb3647b5aac659c5996256fbcb2c0869571b7f8ad030
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1451
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T22:19:27.935Z to 2026-12-15T22:19:28.367Z, HTTP 200, SHA-256 97aa240d0c7df697226f89358b6b1e79a20e08afed2ae03a0c66cac6ccddf021
+Page 2: 2026-12-15T22:19:28.371Z to 2026-12-15T22:19:28.706Z, HTTP 200, SHA-256 a3597d9cf0acd8ea1a166344c09ffd8949a73b4aaa5265078bc5fdfe9ea85102
+Private snapshot SHA-256 (uncompressed): d5bbe762e05f579f7f416b99bef88e3822df7481947db605137e2dfa2a606250
