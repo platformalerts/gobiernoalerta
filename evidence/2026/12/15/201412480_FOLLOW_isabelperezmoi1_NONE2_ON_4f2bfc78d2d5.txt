@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 201412480_FOLLOW_isabelperezmoi1_NONE2_ON_4f2bfc78d2d5
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @isabelperezmoi1 (ID 1138024185148641280) https://x.com/isabelperezmoi1
+Target: @NONE2_ON (ID 459202451) https://x.com/NONE2_ON
+X account fields (JSON extract): {"id":"459202451","name":"NONE2_,","username":"NONE2_ON"}
+Observed at (UTC): 2026-12-15T20:14:12.480Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4993
+Legacy username list only. File modification time (UTC): 2026-12-15T09:57:36Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 5c33228895897ca3d80545d5e185cb1219649085ded9ca050d5f37b57fa51287
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4994
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T20:14:10.274Z to 2026-12-15T20:14:10.790Z, HTTP 200, SHA-256 d5260962597879b91a7d64d3d059f5659704d30d18c9bec3ecaf44e55052f54a
+Page 2: 2026-12-15T20:14:10.796Z to 2026-12-15T20:14:11.197Z, HTTP 200, SHA-256 68837a2cdef87233db1202a92110f7bb86e1b236ee284c14d1239ad284e4adae
+Page 3: 2026-12-15T20:14:11.202Z to 2026-12-15T20:14:11.607Z, HTTP 200, SHA-256 550844cc6a40765f596d8e3b33d6a79f651105b293b17807577ccedba1a2b611
+Page 4: 2026-12-15T20:14:11.612Z to 2026-12-15T20:14:12.087Z, HTTP 200, SHA-256 b0d4b0cebbd3aebe2a109e3e26f568e594c412917582dd76a4f0f0c8afea95ad
+Page 5: 2026-12-15T20:14:12.094Z to 2026-12-15T20:14:12.480Z, HTTP 200, SHA-256 039cb567327344a02aaf132de21c5ecca52e8051d3fa076c16c858c58f29213e
+Private snapshot SHA-256 (uncompressed): 9415657981d32b04ff136f5940f60e9adb743f9b1e05a7de5b68249a57b624ad
