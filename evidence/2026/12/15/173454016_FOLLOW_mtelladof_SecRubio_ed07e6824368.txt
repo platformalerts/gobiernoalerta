@@ -1,0 +1,29 @@
+Platform Alerts | X following list observation
+Evidence ID: 173454016_FOLLOW_mtelladof_SecRubio_ed07e6824368
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @mtelladof (ID 294046649) https://x.com/mtelladof
+Target: @SecRubio (ID 1858947201709305856) https://x.com/SecRubio
+X account fields (JSON extract): {"id":"1858947201709305856","name":"Secretary Marco Rubio","username":"SecRubio"}
+Observed at (UTC): 2026-12-15T17:34:54.016Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 6089
+Legacy username list only. File modification time (UTC): 2026-12-14T22:18:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 5f8405be9d82e8121e28704e516508a6a0ec1d0980f08981c09c0be6cf220a64
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 6089
+GET https://api.twitter.com/2/users/294046649/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-15T17:34:50.938Z to 2026-12-15T17:34:51.451Z, HTTP 200, SHA-256 e7f9c6bac05c1583825b4c5e539062a798ba7a558627524994519327b041ed02
+Page 2: 2026-12-15T17:34:51.452Z to 2026-12-15T17:34:51.933Z, HTTP 200, SHA-256 55cec4ef2fee1baee6c167a9f73d77d6e9af00c42dc986312b89c2b5ef9ced32
+Page 3: 2026-12-15T17:34:51.936Z to 2026-12-15T17:34:52.309Z, HTTP 200, SHA-256 d8414fb2c720b059655a529ad06ce36850662ef4247df73acd279cb882d1006d
+Page 4: 2026-12-15T17:34:52.314Z to 2026-12-15T17:34:52.705Z, HTTP 200, SHA-256 3003c7ac115490ea4978a413cc14b832c45f8e1f8b15bf0c53ee3536bd5c964f
+Page 5: 2026-12-15T17:34:52.712Z to 2026-12-15T17:34:53.141Z, HTTP 200, SHA-256 039399ffb74efb39861ab09181a862dd518c385cfd73cb77fe0920f302aee196
+Page 6: 2026-12-15T17:34:53.147Z to 2026-12-15T17:34:53.732Z, HTTP 200, SHA-256 6e8b8c179a821b6db4fb10094c5ed1892bdce6ad515e8bb0f07b6822fe6a5123
+Page 7: 2026-12-15T17:34:53.736Z to 2026-12-15T17:34:54.016Z, HTTP 200, SHA-256 8474cdd8001b97f51d3adb616532b7732a61c41356422ffbc5e2d3180aabe072
+Private snapshot SHA-256 (uncompressed): 8fa9ddaa6f2458ad5415485d838eaf401c7d3d4f4eeffc9546a85f622cef52c9
