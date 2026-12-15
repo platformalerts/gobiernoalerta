@@ -1,0 +1,29 @@
+Platform Alerts | X following list observation
+Evidence ID: 172220141_FOLLOW_jorgebuxade_LaMadreDeSatan_c67d1d7fb6a2
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @jorgebuxade (ID 154110601) https://x.com/jorgebuxade
+Target: @LaMadreDeSatan (ID 1400034025671204865) https://x.com/LaMadreDeSatan
+X account fields (JSON extract): {"id":"1400034025671204865","name":"La Madre de Satán","username":"LaMadreDeSatan"}
+Observed at (UTC): 2026-12-15T17:22:20.141Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 6302
+Legacy username list only. File modification time (UTC): 2026-12-15T11:40:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): ce48d2e1fd2a3cee38d496d8ea5909b73de93de449d32089531c42f55a0ca042
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 6302
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-15T17:22:17.211Z to 2026-12-15T17:22:17.621Z, HTTP 200, SHA-256 656a6a44728dfc100a1cd311c1a3e9a217126d9f3a18eeeb4b25d8115777ff1e
+Page 2: 2026-12-15T17:22:17.626Z to 2026-12-15T17:22:18.053Z, HTTP 200, SHA-256 a09d8d1382ba3b119e53af75ff5ea847d319d86de53ef773dd55e5cd73770322
+Page 3: 2026-12-15T17:22:18.063Z to 2026-12-15T17:22:18.494Z, HTTP 200, SHA-256 b85bcb34c0f2ce7079d8f82d3c01b31e62f62081f2c7cf60400a5abe7e364429
+Page 4: 2026-12-15T17:22:18.507Z to 2026-12-15T17:22:18.972Z, HTTP 200, SHA-256 ba9f3ed8f9ee9dd3393ee504af2cab8cc72e0b309117ac460ef023f978b41a76
+Page 5: 2026-12-15T17:22:18.983Z to 2026-12-15T17:22:19.455Z, HTTP 200, SHA-256 feb7aa3b23c669cfa66ea57463e1304dab8c1d7dcd6e434b28780c4cddc06ce3
+Page 6: 2026-12-15T17:22:19.463Z to 2026-12-15T17:22:19.849Z, HTTP 200, SHA-256 1665fca9105f70e0a6818b669b61d8448094be773c7cec028d552d8e11a08f2e
+Page 7: 2026-12-15T17:22:19.860Z to 2026-12-15T17:22:20.141Z, HTTP 200, SHA-256 6002d1b88d3d12a79e0f605a0cebfb3ba380a45b7931ded5e77879be40963386
+Private snapshot SHA-256 (uncompressed): 5818ffbe7065439c406c51731b55be1f824f1aacd98e05e7fc9df89c72ec0963
