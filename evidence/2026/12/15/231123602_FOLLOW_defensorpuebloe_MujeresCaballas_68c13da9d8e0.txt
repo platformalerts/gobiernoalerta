@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 231123602_FOLLOW_defensorpuebloe_MujeresCaballas_68c13da9d8e0
+Change: FOLLOW (inferred from account IDs)
+Source: @defensorpuebloe (ID 522335113) https://x.com/defensorpuebloe
+Target: @MujeresCaballas (ID 2112455415044714496) https://x.com/MujeresCaballas
+X account fields (JSON extract): {"id":"2112455415044714496","name":"Mujeres Caballas","username":"MujeresCaballas"}
+Observed at (UTC): 2026-12-15T23:11:23.602Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 279
+GET https://api.twitter.com/2/users/522335113/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T16:53:22.233Z to 2026-12-15T16:53:22.530Z, HTTP 200, SHA-256 0aec3340f0ddb1454c4e8377fe7d23124cf59073652ba92253010de750d22021
+Private snapshot SHA-256 (uncompressed): 30509b6ed3e7aaff22cdaa24bc2ee90aa539a657ba87003d668e224d6ccd97c1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 280
+GET https://api.twitter.com/2/users/522335113/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T23:11:23.286Z to 2026-12-15T23:11:23.602Z, HTTP 200, SHA-256 626ee9d5d51c1b67807de385e82ae03253656f2f80da7a7d4aa4be59820e2107
+Private snapshot SHA-256 (uncompressed): d1ede05586380f8ebdbc2a30d597a9c2077658b4e6539b388d22fa7fd8e3d6d4
