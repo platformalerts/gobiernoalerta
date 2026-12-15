@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 133307483_FOLLOW_jorditurull_joan200011_7676a8148211
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @jorditurull (ID 1070697151) https://x.com/jorditurull
+Target: @joan200011 (ID 1613953119532060698) https://x.com/joan200011
+X account fields (JSON extract): {"id":"1613953119532060698","name":"JoanC Otger58","username":"joan200011"}
+Observed at (UTC): 2026-12-15T13:33:07.483Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4527
+Legacy username list only. File modification time (UTC): 2026-12-13T07:08:16Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): f1d8858212a9fee5068faaf12d32731dc83d5c78ba10da56d955e9d3e4747e6e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4528
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T13:33:05.447Z to 2026-12-15T13:33:05.860Z, HTTP 200, SHA-256 ca8cb8ce0f8a5fd5adabf020fc4a1174e3583079283ec19bc7575899802901c0
+Page 2: 2026-12-15T13:33:05.865Z to 2026-12-15T13:33:06.332Z, HTTP 200, SHA-256 410bddca7239ac97d0c3a5689ba75f800eddc6a334347fde17a28891f9d3ecb9
+Page 3: 2026-12-15T13:33:06.340Z to 2026-12-15T13:33:06.715Z, HTTP 200, SHA-256 0cd3b92e90ae9bc3dbabdae7b3ed973440b25f8f991e1de578c2a0632d84e757
+Page 4: 2026-12-15T13:33:06.717Z to 2026-12-15T13:33:07.186Z, HTTP 200, SHA-256 ff0c5b10d7ffa4eb34892eb01fdc11b615ad877b0ae67343834a72a2f88a27fb
+Page 5: 2026-12-15T13:33:07.190Z to 2026-12-15T13:33:07.483Z, HTTP 200, SHA-256 f021e925d667232336b8c61b7dae3c53471db1aa48dd64ccd7da7ddb8342579e
+Private snapshot SHA-256 (uncompressed): 6099b53841f541dfa4ec28a7bb46285bb2409a431916e24a81050e3c8a9abe30
