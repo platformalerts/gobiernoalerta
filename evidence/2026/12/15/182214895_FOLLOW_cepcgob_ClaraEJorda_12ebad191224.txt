@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 182214895_FOLLOW_cepcgob_ClaraEJorda_12ebad191224
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @cepcgob (ID 538513844) https://x.com/cepcgob
+Target: @ClaraEJorda (ID 1405473975862546434) https://x.com/ClaraEJorda
+X account fields (JSON extract): {"id":"1405473975862546434","name":"Clara Esteve-Jordà","username":"ClaraEJorda"}
+Observed at (UTC): 2026-12-15T18:22:14.895Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1753
+Legacy username list only. File modification time (UTC): 2026-12-15T03:41:20Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 20a31bb3640792ec7778e261884e2f68219dccdaf0cb1d09dc2ac2a4d7493c06
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1756
+GET https://api.twitter.com/2/users/538513844/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T18:22:14.141Z to 2026-12-15T18:22:14.547Z, HTTP 200, SHA-256 aedc7c977d602c9130ec632e269fe2fec12245fac6054e248882311f38fd934f
+Page 2: 2026-12-15T18:22:14.552Z to 2026-12-15T18:22:14.895Z, HTTP 200, SHA-256 11ae3e67b637e73144b40634059b09d6d9551df20a9d60d92fe081bfa3e4290a
+Private snapshot SHA-256 (uncompressed): 13a95f5bb1bfb41260d656c92780655c241282d5a473ef3a0b3b40ba4daad0fe
