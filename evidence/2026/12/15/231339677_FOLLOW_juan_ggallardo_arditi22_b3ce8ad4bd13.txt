@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 231339677_FOLLOW_juan_ggallardo_arditi22_b3ce8ad4bd13
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @juan_ggallardo (ID 207116400) https://x.com/juan_ggallardo
+Target: @arditi22 (ID 1428444357816897538) https://x.com/arditi22
+X account fields (JSON extract): {"id":"1428444357816897538","name":"Edward","username":"arditi22"}
+Observed at (UTC): 2026-12-15T23:13:39.677Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3434
+Legacy username list only. File modification time (UTC): 2026-12-15T07:57:20Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 72da6691000560a2573757c8a787596bb7130a1517c9362cd023cf93b35905c8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T23:13:38.108Z to 2026-12-15T23:13:38.542Z, HTTP 200, SHA-256 04e578e61a3bee1be16ff63f9875f0f99ad8eaff775a3b49dc08c198f6ddbb45
+Page 2: 2026-12-15T23:13:38.550Z to 2026-12-15T23:13:38.922Z, HTTP 200, SHA-256 5aefcc56e427a174432a38d20b61c8904e1d4ed3577814c43b031776bd9fae65
+Page 3: 2026-12-15T23:13:38.928Z to 2026-12-15T23:13:39.343Z, HTTP 200, SHA-256 e9f81056c850a3665aa2d4552d56d84479c5d532366c1ea8cfc4966b1d606336
+Page 4: 2026-12-15T23:13:39.348Z to 2026-12-15T23:13:39.677Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): 6d52bc243094fcf593a12b14a6e29eb6b3173891eb084423a477fc41c1d8ccf0
