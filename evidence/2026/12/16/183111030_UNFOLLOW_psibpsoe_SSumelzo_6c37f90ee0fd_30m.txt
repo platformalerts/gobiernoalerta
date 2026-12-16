@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183111030_UNFOLLOW_psibpsoe_SSumelzo_6c37f90ee0fd.txt
+Original SHA-256: 8afe96aa7b1288989f4fe64570d2fcd155472a45cc0abe68f8073ae21cc756c9
+Change: UNFOLLOW @psibpsoe (ID 36335926) -> @SSumelzo (ID unknown)
+Original observation (UTC): 2026-12-16T18:31:11.030Z
+Verified at (UTC): 2026-12-16T19:01:16.758Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T18:31:13.126Z
+Profile response SHA-256: 468e4d898407997e24c09a02cb7523c1369f75781f54a87478ddb2c3a13b1ced
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1542
+GET https://api.twitter.com/2/users/36335926/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:01:15.846Z to 2026-12-16T19:01:16.456Z, HTTP 200, SHA-256 9819cbefeba6a9954a87de02dc1b4af5bd96033f8bd049c9b155362656806da4
+Page 2: 2026-12-16T19:01:16.458Z to 2026-12-16T19:01:16.758Z, HTTP 200, SHA-256 174dcd31f2557b9e53bfdf8740d7b9c521ce403f96cb59b5d22eb9221ae4baa2
+Private snapshot SHA-256 (uncompressed): f782f55795b0134851eb7b45ca50b2717d903e21cdbdac6a6809c69dd5c99d5a
