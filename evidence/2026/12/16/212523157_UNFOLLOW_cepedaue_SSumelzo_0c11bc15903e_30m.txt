@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212523157_UNFOLLOW_cepedaue_SSumelzo_0c11bc15903e.txt
+Original SHA-256: d8508d1a1d6c6a4d30375a3d5198dc1be553b82ebefd663e2a7d532ef2f315ed
+Change: UNFOLLOW @cepedaue (ID 912313223155736576) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T21:25:23.157Z
+Verified at (UTC): 2026-12-16T21:55:26.563Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T21:25:25.057Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1195
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T21:55:25.855Z to 2026-12-16T21:55:26.240Z, HTTP 200, SHA-256 c46dc666ff36bd6aa1fea17cf5ad0647e0b6dda99c1e7220536795343c673e97
+Page 2: 2026-12-16T21:55:26.243Z to 2026-12-16T21:55:26.563Z, HTTP 200, SHA-256 9e67d846b32cdd47b97e35edbcd2fac8d926e27d3df799866a4179526b4e7555
+Private snapshot SHA-256 (uncompressed): 1d9df13b855db43a6be07672276ee87e6e795dc93c64a58ba096dc9f783b1038
