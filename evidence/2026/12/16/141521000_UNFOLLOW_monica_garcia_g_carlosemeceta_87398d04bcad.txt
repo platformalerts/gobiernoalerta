@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 141521000_UNFOLLOW_monica_garcia_g_carlosemeceta_87398d04bcad
+Change: UNFOLLOW (inferred from account IDs)
+Source: @monica_garcia_g (ID 561857372) https://x.com/monica_garcia_g
+Target: @carlosemeceta (ID 2936946441) https://x.com/carlosemeceta
+X account fields (JSON extract): {"id":"2936946441","name":"Carlos Mora Zafra 💚","username":"carlosemeceta"}
+Observed at (UTC): 2026-12-16T14:15:21.000Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3246
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T02:07:06.935Z to 2026-12-16T02:07:07.357Z, HTTP 200, SHA-256 04a7581e33adb5812d18645fa95f1c50bf280e2a4d4d05de5765ad786835f3a9
+Page 2: 2026-12-16T02:07:07.362Z to 2026-12-16T02:07:07.892Z, HTTP 200, SHA-256 1192ccb256d748596a848096dbfbd300224e70ee3548bd74daf9268c591a62b7
+Page 3: 2026-12-16T02:07:07.901Z to 2026-12-16T02:07:08.292Z, HTTP 200, SHA-256 afd789161bbce750d52c8dd29521d0537f03e0d23af0a5cdbfa9b1ea2628480d
+Page 4: 2026-12-16T02:07:08.295Z to 2026-12-16T02:07:08.540Z, HTTP 200, SHA-256 f866866c812d5d0cd19dd18ed180d1ec79e144dc3e8e1e9b2145def5bafb7543
+Private snapshot SHA-256 (uncompressed): 2522caa0c1506ebeea903b8268fcfb59acb574a43700aa3a1091d4bb638c7008
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3244
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T14:15:19.562Z to 2026-12-16T14:15:19.975Z, HTTP 200, SHA-256 f6323c6b0d9a7e859b662ef4737e062cf02c2a2a739032e0b3656f99cae1834d
+Page 2: 2026-12-16T14:15:19.979Z to 2026-12-16T14:15:20.389Z, HTTP 200, SHA-256 808de928a6a763054608600c955f9b96bd818677cd603c4183f3d60494ae4cc3
+Page 3: 2026-12-16T14:15:20.395Z to 2026-12-16T14:15:20.745Z, HTTP 200, SHA-256 c056ec3ed89a4770ef006da87cc53594bbeb7411a3852edc7d58eb98a72a52c8
+Page 4: 2026-12-16T14:15:20.747Z to 2026-12-16T14:15:21.000Z, HTTP 200, SHA-256 dde731169d74cd415f4556030c9a1b008101acb0fb9bf6c432865a2da3ed3432
+Private snapshot SHA-256 (uncompressed): e8be355c60072aa06c336072f266411e459ea272f9011d180ca61a2509f02cc9
