@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 010708416_FOLLOW_lilithverstryng_VarshaGandikota_72108dda6822
+Change: FOLLOW (inferred from account IDs)
+Source: @lilithverstryng (ID 4355812876) https://x.com/lilithverstryng
+Target: @VarshaGandikota (ID 1264038801883701248) https://x.com/VarshaGandikota
+X account fields (JSON extract): {"id":"1264038801883701248","name":"Varsha Gandikota-Nellutla","username":"VarshaGandikota"}
+Observed at (UTC): 2026-12-16T01:07:08.416Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1650
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T11:56:07.727Z to 2026-12-15T11:56:08.186Z, HTTP 200, SHA-256 d77de49c29ad597a56163a1182039052cd841a55b5f75cc36151b350a357a203
+Page 2: 2026-12-15T11:56:08.188Z to 2026-12-15T11:56:08.574Z, HTTP 200, SHA-256 7d2559f9d863e2695b6b4359edd8a66db42778575461774c89e29efd3618f995
+Private snapshot SHA-256 (uncompressed): 5e4e7bfaf166f9b676bb75f68841589060a20725783a420d85574cbec29f85ce
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1652
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T01:07:07.691Z to 2026-12-16T01:07:08.098Z, HTTP 200, SHA-256 94aac4a8d44784a0cb6a125632e279c9d6f4c1cadb74cdcc497e64a12f84e7d4
+Page 2: 2026-12-16T01:07:08.105Z to 2026-12-16T01:07:08.416Z, HTTP 200, SHA-256 c2f5ef36a98e85876a9cfbcf91b411551b946f14d4efb93097d23d10723121fc
+Private snapshot SHA-256 (uncompressed): f06242bc5e6f25855616f24fadde86a3909771a8fcac65cbc8786c0d7c772c2e
