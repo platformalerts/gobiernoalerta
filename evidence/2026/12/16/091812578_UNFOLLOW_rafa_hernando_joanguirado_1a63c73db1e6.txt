@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 091812578_UNFOLLOW_rafa_hernando_joanguirado_1a63c73db1e6
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @rafa_hernando (ID 380456440) https://x.com/rafa_hernando
+Target: @joanguirado (ID unknown) https://x.com/joanguirado
+Observed at (UTC): 2026-12-16T09:18:12.578Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1118
+Legacy username list only. File modification time (UTC): 2026-12-14T00:49:10Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 748557c7922d4d4be3ff83057a9de428d43cf52b51d0811c8442f8361e815b10
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1117
+GET https://api.twitter.com/2/users/380456440/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T09:18:11.902Z to 2026-12-16T09:18:12.332Z, HTTP 200, SHA-256 37906f10885f2147a413a0e6b48408f51d4d543fe329968f117dc4815a79218f
+Page 2: 2026-12-16T09:18:12.337Z to 2026-12-16T09:18:12.578Z, HTTP 200, SHA-256 177865097b9c2649706f038f2f26168d570db0eb3c912bf260e6f6d3f77e49d5
+Private snapshot SHA-256 (uncompressed): 010860745725cda7122aa6eb0afdcd212de1f03dc61e878d78e739b2c08996a7
