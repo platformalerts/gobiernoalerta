@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170918539_UNFOLLOW_jmalbares_SSumelzo_a4834f8dd7d6.txt
+Original SHA-256: 4853cb6baac85f25b80050e5b2c328e1a4811b85a65aef9e0b6303287c1ba9ae
+Change: UNFOLLOW @jmalbares (ID 1126761835519139840) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T17:09:18.539Z
+Verified at (UTC): 2026-12-16T17:39:20.195Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T17:09:23.001Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 296
+GET https://api.twitter.com/2/users/1126761835519139840/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T17:39:19.920Z to 2026-12-16T17:39:20.195Z, HTTP 200, SHA-256 47767c061d2ddc75b708deaf53b85a641a309af264a5e23a8b747e39722b2830
+Private snapshot SHA-256 (uncompressed): f56f955683c639271598f8cf917c228e2ba7cbd687780f5b93546abe548c2ec9
