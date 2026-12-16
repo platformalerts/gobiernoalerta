@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103727900_UNFOLLOW_sumar_carlosemeceta_bdc927c5d2be.txt
+Original SHA-256: 7fde9f8a4ad6cc02d8883da7c38cad82547007d2abfac468dbaf5310583c28db
+Change: UNFOLLOW @sumar (ID 1535297915412955137) -> @carlosemeceta (ID 2936946441)
+Original observation (UTC): 2026-12-16T10:37:27.900Z
+Verified at (UTC): 2026-12-16T11:07:39.132Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T10:37:33.277Z
+Profile response SHA-256: a673108fedb347fa67764c3f9593e3f61dc732f3ae88a8f39a630b8947cfa58a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 320
+GET https://api.twitter.com/2/users/1535297915412955137/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T11:07:38.858Z to 2026-12-16T11:07:39.132Z, HTTP 200, SHA-256 42b9a1ee045be44db0a769103fb954e3b78219aa4bb0edeaf1ded2ab47c9e22f
+Private snapshot SHA-256 (uncompressed): d4d6e49e2614c1aa2501e6dadae69b09e66396b8a4081225b2298a29a7d3ad9b
