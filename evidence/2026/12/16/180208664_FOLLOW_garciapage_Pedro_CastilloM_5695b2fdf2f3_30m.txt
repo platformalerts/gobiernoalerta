@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180208664_FOLLOW_garciapage_Pedro_CastilloM_5695b2fdf2f3.txt
+Original SHA-256: fe47ecec48efffca2ac461ae61ba8891ca9f13d9f18c76e92bb30b5db94df777
+Change: FOLLOW @garciapage (ID 162409872) -> @Pedro_CastilloM (ID 904385876)
+Original observation (UTC): 2026-12-16T18:02:08.664Z
+Verified at (UTC): 2026-12-16T18:32:20.820Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:02:12.190Z
+Profile response SHA-256: 34a8bf459e7ad3f463fd3a9d7a557b139a171c26b1e04f36d32d01d96b002b65
+Latest visible post (UTC): 2026-12-15T21:25:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4140
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T18:32:18.841Z to 2026-12-16T18:32:19.259Z, HTTP 200, SHA-256 6e31d85d3db631350c5efd6bca46147822d8ce6cfa9b7f34ba103f65f852d4dd
+Page 2: 2026-12-16T18:32:19.261Z to 2026-12-16T18:32:19.728Z, HTTP 200, SHA-256 4bf7f046513374e96375a9d3d5f8f5de751b9b11c8dc2451811772a645cc8ffb
+Page 3: 2026-12-16T18:32:19.737Z to 2026-12-16T18:32:20.120Z, HTTP 200, SHA-256 9912d636c9f74bc2a197db85f40166f57f5a14909329f08c3227f1c3c303ca1b
+Page 4: 2026-12-16T18:32:20.125Z to 2026-12-16T18:32:20.561Z, HTTP 200, SHA-256 696ab7c2d5c0f7286b3ee5d0ad206bd9f097d3ba6626214ceb5582562b4d7b78
+Page 5: 2026-12-16T18:32:20.567Z to 2026-12-16T18:32:20.820Z, HTTP 200, SHA-256 ed110be0c5da8bd098a86ef039d47e5ff32cb1daff2984c56630de910dfec285
+Private snapshot SHA-256 (uncompressed): dddc303379762e37756ef95a1fbf724de7dd0c6a892b0aab7c69ab6b898bbc02
