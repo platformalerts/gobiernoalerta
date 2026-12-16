@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 100511066_FOLLOW_quimtorraipla_rogerstaeugenia_00a58a7749a0
+Change: FOLLOW (inferred from account IDs)
+Source: @quimtorraipla (ID 4703390322) https://x.com/quimtorraipla
+Target: @rogerstaeugenia (ID 117115868) https://x.com/rogerstaeugenia
+X account fields (JSON extract): {"id":"117115868","name":"Roger Castellanos Corbera","username":"rogerstaeugenia"}
+Observed at (UTC): 2026-12-16T10:05:11.066Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1532
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T03:54:37.697Z to 2026-12-16T03:54:38.199Z, HTTP 200, SHA-256 38d7156d82ff4be2bba46b48799ba04aa50440473cb123ba9c2509563a3ac863
+Page 2: 2026-12-16T03:54:38.203Z to 2026-12-16T03:54:38.524Z, HTTP 200, SHA-256 ce92041c512e4189b121dbe31fd817d40d4fe28bc37cbe380bbbc0b2e42b4dda
+Private snapshot SHA-256 (uncompressed): 7606aa899fb150c49a99f295c9c5bd0440629f4aa2e08b4dc79da2352c8afee9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1533
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T10:05:10.218Z to 2026-12-16T10:05:10.691Z, HTTP 200, SHA-256 b67c17ed76370f40c74d054f6b9e896f4f4dce86610b6347db6c45c96d5b129b
+Page 2: 2026-12-16T10:05:10.700Z to 2026-12-16T10:05:11.066Z, HTTP 200, SHA-256 61f38a8f933c5dca105866bbeee2c4816d860207c1ce8d276250521642a69ad8
+Private snapshot SHA-256 (uncompressed): 4655f4982ce6dd4731aa6ca83c403c7f8a3b6d01d36b3eae3481810169baf935
