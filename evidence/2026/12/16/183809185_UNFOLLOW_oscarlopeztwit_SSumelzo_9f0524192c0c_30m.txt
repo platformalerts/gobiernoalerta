@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183809185_UNFOLLOW_oscarlopeztwit_SSumelzo_9f0524192c0c.txt
+Original SHA-256: ce54c64e939d1172b182634bc3a6984b9c41e6bb5f3ff98f663750946e27e03f
+Change: UNFOLLOW @oscarlopeztwit (ID 242080654) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T18:38:09.185Z
+Verified at (UTC): 2026-12-16T19:08:10.769Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T18:38:11.058Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1746
+GET https://api.twitter.com/2/users/242080654/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:08:09.929Z to 2026-12-16T19:08:10.308Z, HTTP 200, SHA-256 73d1c5f3ba61b84aeafc55bae5a25d1c2e25cbeeb5f9cef9b03e18a0754a29af
+Page 2: 2026-12-16T19:08:10.310Z to 2026-12-16T19:08:10.769Z, HTTP 200, SHA-256 6189958979f03734cbafede75d8777754c61d91d4c043cf13b55ebc58c8afb66
+Private snapshot SHA-256 (uncompressed): c8feb5671957ac383b694a0bf56247a262fdcfa4d02d55ac7e31fe2cb5c12f05
