@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220720169_UNFOLLOW_juecesapm_CarlitosDuess_0e56709ff14f.txt
+Original SHA-256: f29d059740ab2ea673c5736cce17730ee5161d3233f7f8d10a52b4577c33a63e
+Change: UNFOLLOW @juecesapm (ID 2392695583) -> @CarlitosDuess (ID 3003311447)
+Original observation (UTC): 2026-12-16T22:07:20.169Z
+Verified at (UTC): 2026-12-16T22:37:29.899Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T22:07:22.061Z
+Profile response SHA-256: 55a83176ec4917ec68042d997d6345090b3cc82fe8a183556d6c264c53e4b30b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4833
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T22:37:27.854Z to 2026-12-16T22:37:28.276Z, HTTP 200, SHA-256 990d91ca3decf95f3b144f18f7cb08c085f2423cb3fa2411634b1a8d7e90ce8e
+Page 2: 2026-12-16T22:37:28.279Z to 2026-12-16T22:37:28.640Z, HTTP 200, SHA-256 8f675324bf96e39e54984ef7dc57542e0120d3913a681f833de63f53a69a702a
+Page 3: 2026-12-16T22:37:28.643Z to 2026-12-16T22:37:29.111Z, HTTP 200, SHA-256 5d98bfc93141d8596013af3abb25f66bfc2f713a95b3f61923b6f078d8fb33b0
+Page 4: 2026-12-16T22:37:29.116Z to 2026-12-16T22:37:29.509Z, HTTP 200, SHA-256 c1c882cce6c3055e2550f32d5f7def291bb5fb16a56e115997994438bac23d56
+Page 5: 2026-12-16T22:37:29.515Z to 2026-12-16T22:37:29.899Z, HTTP 200, SHA-256 0f36fbfb199f608560882a7ebf9b12eb171faec00d2f05d635bc3662e28e9400
+Private snapshot SHA-256 (uncompressed): 2671ad4f8acb105ae352ac4fab6336000bf2e5b6b4cbc56c0a0c2d5953a9fe9c
