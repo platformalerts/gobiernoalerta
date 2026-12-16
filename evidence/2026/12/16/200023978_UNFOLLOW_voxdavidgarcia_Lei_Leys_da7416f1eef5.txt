@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 200023978_UNFOLLOW_voxdavidgarcia_Lei_Leys_da7416f1eef5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @Lei_Leys (ID 4182023541) https://x.com/Lei_Leys
+X account fields (JSON extract): {"id":"4182023541","name":"ELLA 💫","username":"Lei_Leys"}
+Observed at (UTC): 2026-12-16T20:00:23.978Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2867
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T02:40:14.512Z to 2026-12-16T02:40:15.021Z, HTTP 200, SHA-256 a7caa63002c0063b08e41b6d8898972702bb7f6ca23a42eed2d8b96e272c5f06
+Page 2: 2026-12-16T02:40:15.026Z to 2026-12-16T02:40:15.550Z, HTTP 200, SHA-256 869227f38772373c55369d4fa8b5e4712bfe87d6b7b7555b3932d1cdb71debbe
+Page 3: 2026-12-16T02:40:15.558Z to 2026-12-16T02:40:15.942Z, HTTP 200, SHA-256 af0e0a3f036ac43559e99d43799724ba96608acf8d0a25c2e144be7772b1e8a6
+Private snapshot SHA-256 (uncompressed): 3aa723c8b2d30832c7d6ba1bc2eca1285a6d888cc93f049b4dc2baa9fd2081c1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2865
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T20:00:22.634Z to 2026-12-16T20:00:23.073Z, HTTP 200, SHA-256 a7caa63002c0063b08e41b6d8898972702bb7f6ca23a42eed2d8b96e272c5f06
+Page 2: 2026-12-16T20:00:23.079Z to 2026-12-16T20:00:23.492Z, HTTP 200, SHA-256 869227f38772373c55369d4fa8b5e4712bfe87d6b7b7555b3932d1cdb71debbe
+Page 3: 2026-12-16T20:00:23.496Z to 2026-12-16T20:00:23.978Z, HTTP 200, SHA-256 467c8415703d0d6629f7f583a5f509d5b79705026678429a77d9b896382ea98a
+Private snapshot SHA-256 (uncompressed): 5dee4adc85b299b57fbd63811b3e4dc061aacc2f29270cdb7ef012ab466b536f
