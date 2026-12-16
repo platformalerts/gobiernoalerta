@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 174203876_FOLLOW_aemet_esp_fran40tf_8ff11b843af0
+Change: FOLLOW (inferred from account IDs)
+Source: @aemet_esp (ID 1060403089) https://x.com/aemet_esp
+Target: @fran40tf (ID 229588148) https://x.com/fran40tf
+X account fields (JSON extract): {"id":"229588148","name":"☀⛅️️fran40 ☔️","username":"fran40tf"}
+Observed at (UTC): 2026-12-16T17:42:03.876Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 620
+GET https://api.twitter.com/2/users/1060403089/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T13:42:17.366Z to 2026-12-16T13:42:17.659Z, HTTP 200, SHA-256 d817e07d79148587fa5f4921fa9c0e2cb0a8c6112a63198de4bb19448e59d983
+Private snapshot SHA-256 (uncompressed): 0a9fa174a0cee6e775ea0302570602598974cee8a9fc4da7814a2db8b0f729a8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 621
+GET https://api.twitter.com/2/users/1060403089/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T17:42:03.541Z to 2026-12-16T17:42:03.876Z, HTTP 200, SHA-256 044652c8d319d627ad51ac530bd28d25a362835e133c9d6d1a9d489305d1db85
+Private snapshot SHA-256 (uncompressed): 276dd5e6022fdaa83c49ec22f06a97919495698e4d4799f4b12618b862734da2
