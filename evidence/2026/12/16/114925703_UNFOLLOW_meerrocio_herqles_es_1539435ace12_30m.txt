@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114925703_UNFOLLOW_meerrocio_herqles_es_1539435ace12.txt
+Original SHA-256: 5b61cdf9ccc7132962e7974ab570696663b91db0a9793f6d80d7318fecb896ca
+Change: UNFOLLOW @meerrocio (ID 4525423215) -> @herqles_es (ID 1336091302593769473)
+Original observation (UTC): 2026-12-16T11:49:25.703Z
+Verified at (UTC): 2026-12-16T12:19:34.760Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T11:49:26.991Z
+Profile response SHA-256: b25296b5ad606a65560941eb5839b8c83954384038d281196915b50962478f9a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1944
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T12:19:33.857Z to 2026-12-16T12:19:34.259Z, HTTP 200, SHA-256 ecba7854ba79e73b3f9baee7ef4fc8b1c4f9cc763f2877af2cd235856b55e6af
+Page 2: 2026-12-16T12:19:34.262Z to 2026-12-16T12:19:34.760Z, HTTP 200, SHA-256 d212c53af27f820a9d1861b627d47fa9cad7a3a9a1ddf80d6e9ccdab1260c39c
+Private snapshot SHA-256 (uncompressed): ecf88bd4c96d9364a578154e265e0f651b4e1ab5ff08020af2553a93cdbdbff5
