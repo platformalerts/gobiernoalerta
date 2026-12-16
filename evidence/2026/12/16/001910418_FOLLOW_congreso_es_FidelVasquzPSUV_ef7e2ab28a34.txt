@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 001910418_FOLLOW_congreso_es_FidelVasquzPSUV_ef7e2ab28a34
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @congreso_es (ID 44091448) https://x.com/congreso_es
+Target: @FidelVasquzPSUV (ID 129863001) https://x.com/FidelVasquzPSUV
+X account fields (JSON extract): {"id":"129863001","name":"FIDEL E. VASQUEZ I.","username":"FidelVasquzPSUV"}
+Observed at (UTC): 2026-12-16T00:19:10.418Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1296
+Legacy username list only. File modification time (UTC): 2026-12-14T15:15:10Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 192ce29d63b71020f488c404c3ae86b10a10d362f8df0955884583c5a48e0842
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1297
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T00:19:09.784Z to 2026-12-16T00:19:10.132Z, HTTP 200, SHA-256 b0cbe7fc8d7e174e9357b78c822462d114aa540679408a6d6035596141087db7
+Page 2: 2026-12-16T00:19:10.138Z to 2026-12-16T00:19:10.418Z, HTTP 200, SHA-256 f9bd25521e8752c669c25ab20e9f670f1c17e662ec7f56558c03f7f9c6a06fac
+Private snapshot SHA-256 (uncompressed): cc63a1c05018b7684175fed7ad6532b7434a6b85bf010f33fd9cbae09f03e1fb
