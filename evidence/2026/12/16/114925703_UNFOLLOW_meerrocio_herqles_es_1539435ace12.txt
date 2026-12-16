@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 114925703_UNFOLLOW_meerrocio_herqles_es_1539435ace12
+Change: UNFOLLOW (inferred from account IDs)
+Source: @meerrocio (ID 4525423215) https://x.com/meerrocio
+Target: @herqles_es (ID 1336091302593769473) https://x.com/herqles_es
+X account fields (JSON extract): {"id":"1336091302593769473","name":"HerQles","username":"herqles_es"}
+Observed at (UTC): 2026-12-16T11:49:25.703Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1945
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T22:23:13.432Z to 2026-12-15T22:23:13.861Z, HTTP 200, SHA-256 79ac98d07449184ae593dfe835ae9b06ad701da85f5584e3cf8e74d4777e9e42
+Page 2: 2026-12-15T22:23:13.865Z to 2026-12-15T22:23:14.283Z, HTTP 200, SHA-256 5c3d9c21d6363123e5e310a368407fb975ac8c520a38fea16269022a74935b89
+Private snapshot SHA-256 (uncompressed): 19df01321594d0deeac078aa6f39479e4d73a8b4bc454547e35d3e84118d6d37
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1944
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T11:49:24.973Z to 2026-12-16T11:49:25.345Z, HTTP 200, SHA-256 ecba7854ba79e73b3f9baee7ef4fc8b1c4f9cc763f2877af2cd235856b55e6af
+Page 2: 2026-12-16T11:49:25.348Z to 2026-12-16T11:49:25.703Z, HTTP 200, SHA-256 d212c53af27f820a9d1861b627d47fa9cad7a3a9a1ddf80d6e9ccdab1260c39c
+Private snapshot SHA-256 (uncompressed): 0c5d223686703fe94161c6f62c389de6b832217ae61c8fdfb0e8c6c5f2ff0d17
