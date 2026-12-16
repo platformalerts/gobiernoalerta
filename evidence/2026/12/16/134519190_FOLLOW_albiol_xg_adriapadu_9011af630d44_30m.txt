@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134519190_FOLLOW_albiol_xg_adriapadu_9011af630d44.txt
+Original SHA-256: e3cb68d77d1cb94f9c963f4e1341b54704e513630fdf45ff010d9fa1b108473c
+Change: FOLLOW @albiol_xg (ID 243153735) -> @adriapadu (ID 1528455472268943361)
+Original observation (UTC): 2026-12-16T13:45:19.190Z
+Verified at (UTC): 2026-12-16T14:15:20.582Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T13:45:28.068Z
+Profile response SHA-256: e5a2463c23644fcbe6e4450d9c27ccdc0ebbdc5d6bdf13ffc062569288b02bdc
+Latest visible post (UTC): 2026-12-16T13:33:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1521
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T14:15:19.860Z to 2026-12-16T14:15:20.210Z, HTTP 200, SHA-256 272beb34ad9ad1aaf9884be8427687bfcab1f028f3879e0f906429ccdfed40d9
+Page 2: 2026-12-16T14:15:20.213Z to 2026-12-16T14:15:20.582Z, HTTP 200, SHA-256 96531d2f014f22427ebd04b1ca711edce25030fa493c9305758338668db1921b
+Private snapshot SHA-256 (uncompressed): 1a830d0065325ce7c424c698d4d5b481c1582b872cc15f913f44b347b2fe10e2
