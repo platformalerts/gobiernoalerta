@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 205212354_FOLLOW_victorcaminovlc_danielgalvalizi_33bd4602363e
+Change: FOLLOW (inferred from account IDs)
+Source: @victorcaminovlc (ID 295284777) https://x.com/victorcaminovlc
+Target: @danielgalvalizi (ID 159979641) https://x.com/danielgalvalizi
+X account fields (JSON extract): {"id":"159979641","name":"Daniel Galvalizi","username":"danielgalvalizi"}
+Observed at (UTC): 2026-12-16T20:52:12.354Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3615
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T11:01:09.747Z to 2026-12-16T11:01:10.127Z, HTTP 200, SHA-256 5259976642b6561e29317331350313194ed730cada8e3996110cf91ec936e996
+Page 2: 2026-12-16T11:01:10.135Z to 2026-12-16T11:01:10.490Z, HTTP 200, SHA-256 67f05f6b78f03d8dfc1b0c34ff2f39b842caa57f0bbe671d442fa16df6dbef29
+Page 3: 2026-12-16T11:01:10.492Z to 2026-12-16T11:01:10.894Z, HTTP 200, SHA-256 6e311257b0f99638f6885980944cdf9d8d0d3ed87e1280c09d467adaa24430e4
+Page 4: 2026-12-16T11:01:10.900Z to 2026-12-16T11:01:11.185Z, HTTP 200, SHA-256 756518378c97db2f2fcd4ad0f2083d9158b69011c292447fcb7e0a17e5c4b0a8
+Private snapshot SHA-256 (uncompressed): 8c140b72b060ff687e5596b6724433e4f5ff645016095ec304b2f47ad3895368
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3616
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T20:52:10.571Z to 2026-12-16T20:52:11.183Z, HTTP 200, SHA-256 87f856d74a0f0f4f69798b27a1865254c67e3669cd50661a5178dcdf9a6e0699
+Page 2: 2026-12-16T20:52:11.187Z to 2026-12-16T20:52:11.562Z, HTTP 200, SHA-256 68e2eac928e42f6b17e9e3c53197c510ac8ccc4ee52dbdfc9b0570f2093d5461
+Page 3: 2026-12-16T20:52:11.568Z to 2026-12-16T20:52:11.976Z, HTTP 200, SHA-256 5007ade5dc8137c3ec892e182ae83965e185d3acd441f658b40922af5c7e883b
+Page 4: 2026-12-16T20:52:11.978Z to 2026-12-16T20:52:12.354Z, HTTP 200, SHA-256 47d0d4b1345187deb90e0584ae84af4d2657d7a4062088bb0710440927ad362a
+Private snapshot SHA-256 (uncompressed): a088522fb7a488e059664067e4dfa9c2067e2c9df657a9264f77af8da113a37f
