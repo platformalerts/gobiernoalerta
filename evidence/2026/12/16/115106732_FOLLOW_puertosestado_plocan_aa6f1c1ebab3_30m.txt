@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115106732_FOLLOW_puertosestado_plocan_aa6f1c1ebab3.txt
+Original SHA-256: 9111254378d6b01ff248a01de5c4b296fc50b6bf87b45e2e82c226cda2f08fa2
+Change: FOLLOW @puertosestado (ID 1095843602) -> @plocan (ID 35423310)
+Original observation (UTC): 2026-12-16T11:51:06.732Z
+Verified at (UTC): 2026-12-16T12:21:15.318Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T11:51:15.500Z
+Profile response SHA-256: 2bb9fe6e2880126babf95fb6d4af2a50de74657d1a976ae26584c94ffecdcc56
+Latest visible post (UTC): 2026-12-15T15:32:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2989
+GET https://api.twitter.com/2/users/1095843602/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T12:21:12.849Z to 2026-12-16T12:21:13.516Z, HTTP 200, SHA-256 e832c09fd79dd43dd317269b09b76c2f39621a63b3f2fc631d1872e2c732dedc
+Page 2: 2026-12-16T12:21:13.519Z to 2026-12-16T12:21:14.210Z, HTTP 200, SHA-256 db3a3d5659e462606852335bb555f608578630406519887229b5c3427e78bc61
+Page 3: 2026-12-16T12:21:14.215Z to 2026-12-16T12:21:15.318Z, HTTP 200, SHA-256 4d458672771c208012e2e77b788b6e4949cc55262e41cdda19c25daed6e84a1c
+Private snapshot SHA-256 (uncompressed): 77bbdd8dfb5be5a07d3643d7729dcbd17be5ada8da379d748250af17e7e3de5d
