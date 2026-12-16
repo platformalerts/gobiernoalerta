@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200023978_UNFOLLOW_voxdavidgarcia_jota_leon_d7e0c40f7b63.txt
+Original SHA-256: 2fc42f1924c5f527c97185da0dd7a3feb77433d9e2733870f8412ce9cc7900ff
+Change: UNFOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @jota_leon (ID 247270220)
+Original observation (UTC): 2026-12-16T20:00:23.978Z
+Verified at (UTC): 2026-12-16T20:30:29.237Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T20:00:28.393Z
+Profile response SHA-256: b5928fa320464b0190ae010d4d2281dee03be3a5bfb9f691628ff068ce710910
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2865
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T20:30:27.949Z to 2026-12-16T20:30:28.475Z, HTTP 200, SHA-256 a7caa63002c0063b08e41b6d8898972702bb7f6ca23a42eed2d8b96e272c5f06
+Page 2: 2026-12-16T20:30:28.479Z to 2026-12-16T20:30:28.867Z, HTTP 200, SHA-256 869227f38772373c55369d4fa8b5e4712bfe87d6b7b7555b3932d1cdb71debbe
+Page 3: 2026-12-16T20:30:28.877Z to 2026-12-16T20:30:29.237Z, HTTP 200, SHA-256 467c8415703d0d6629f7f583a5f509d5b79705026678429a77d9b896382ea98a
+Private snapshot SHA-256 (uncompressed): b9f6ca0cf18c07661d494c010978073fab00d281109c059e08e63c9c4ccc2188
