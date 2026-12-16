@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163726978_UNFOLLOW_irenemontero_SSumelzo_0ea87fdf1b8c.txt
+Original SHA-256: f05bf20e8672a66bcf5a65ab5c03e959b52ed8921879d93f07ea35c05224a3c0
+Change: UNFOLLOW @irenemontero (ID 372812630) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T16:37:26.978Z
+Verified at (UTC): 2026-12-16T17:07:34.036Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T16:37:34.313Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2300
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T17:07:32.858Z to 2026-12-16T17:07:33.232Z, HTTP 200, SHA-256 79faf2089b4c0fe27c76c6384770a49c4af74dfeeeb5f6a1bceddd7aa624e631
+Page 2: 2026-12-16T17:07:33.234Z to 2026-12-16T17:07:33.664Z, HTTP 200, SHA-256 e4ded21274f469b829496be2622e3d56a22ed81f9b1406aeca48268bb690655e
+Page 3: 2026-12-16T17:07:33.669Z to 2026-12-16T17:07:34.036Z, HTTP 200, SHA-256 7f42bf8d420330d7a52391b9b7c4a33f3ba7a49d58a58c32275cf4b35a1d8c79
+Private snapshot SHA-256 (uncompressed): fb4fbdcccf5ffc4502a58277052decb93041e44b2ff65942283bdeea98cbf40d
