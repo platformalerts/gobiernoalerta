@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 152006847_UNFOLLOW_transparencia_e_ATUspain_c6cf89dde71e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @transparencia_e (ID 2717723220) https://x.com/transparencia_e
+Target: @ATUspain (ID 636126399) https://x.com/ATUspain
+X account fields (JSON extract): {"id":"636126399","name":"TRANSPARENCIAUNIV","username":"ATUspain"}
+Observed at (UTC): 2026-12-16T15:20:06.847Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 359
+GET https://api.twitter.com/2/users/2717723220/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T12:51:05.740Z to 2026-12-16T12:51:06.133Z, HTTP 200, SHA-256 fde5d8f8933f5e3876e2c4e710b835f7530a775e5e9d1a0c1b3961b2ea016a81
+Private snapshot SHA-256 (uncompressed): 35ccefa04951647ba362cdfefedc974dd998afb4c2e09c821283bb6f9c46fe77
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 358
+GET https://api.twitter.com/2/users/2717723220/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:20:06.527Z to 2026-12-16T15:20:06.847Z, HTTP 200, SHA-256 aaf74c9ac57953b5055039c419f9543fc96e0ef9ec7d969d5dce880bcbb17025
+Private snapshot SHA-256 (uncompressed): 09762a66dc27b108fae182ee3c8093ed8f97550973ef7012f1d482f0b7a76613
