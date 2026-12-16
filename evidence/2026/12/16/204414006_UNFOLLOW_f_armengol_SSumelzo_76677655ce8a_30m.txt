@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204414006_UNFOLLOW_f_armengol_SSumelzo_76677655ce8a.txt
+Original SHA-256: 8602dd294c390c2c3499a7acadcf16ba3756e7b9cd90ead9eaf47cf08f9abc72
+Change: UNFOLLOW @f_armengol (ID 466593375) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T20:44:14.006Z
+Verified at (UTC): 2026-12-16T21:14:23.329Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T20:44:23.098Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3135
+GET https://api.twitter.com/2/users/466593375/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T21:14:21.856Z to 2026-12-16T21:14:22.210Z, HTTP 200, SHA-256 cb326aa6a3264db693f6f39bbbec76e5fdbdd8e7541ba9a9a5a04797b08fff87
+Page 2: 2026-12-16T21:14:22.214Z to 2026-12-16T21:14:22.545Z, HTTP 200, SHA-256 d0f480aeb2e40d3525ee9675375381f26fd1152140e40b7a58d713d9796ab92e
+Page 3: 2026-12-16T21:14:22.550Z to 2026-12-16T21:14:23.060Z, HTTP 200, SHA-256 e45d98d75041c2f936aeeeae69ce31eaff665fbbeb29e1b17423c238cea2cf58
+Page 4: 2026-12-16T21:14:23.065Z to 2026-12-16T21:14:23.329Z, HTTP 200, SHA-256 bbdad2b03d6e8a344b9e07ec1a8d8cf90476d426f52d45966cac06285f7a1fa5
+Private snapshot SHA-256 (uncompressed): 2a3816411f3cd7732439dd59332123bfa043c6c44a3afce36a658d346e254553
