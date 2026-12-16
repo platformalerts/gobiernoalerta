@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 171606121_UNFOLLOW_mguardiolam_Bartolomlascas1_185b7a9f0b50
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @mguardiolam (ID 1490631187232178177) https://x.com/mguardiolam
+Target: @Bartolomlascas1 (ID unknown) https://x.com/Bartolomlascas1
+Observed at (UTC): 2026-12-16T17:16:06.121Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3256
+Legacy username list only. File modification time (UTC): 2026-12-15T03:11:41Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 14596f8830f09e670791867a988f3988070f417b6f4aaa6eb4aa2880bb5aff69
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3255
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T17:16:04.718Z to 2026-12-16T17:16:05.137Z, HTTP 200, SHA-256 9a9b118fc3396d275b8046d64f11254efaebec7251a2f08364f5cb16d68209f5
+Page 2: 2026-12-16T17:16:05.140Z to 2026-12-16T17:16:05.510Z, HTTP 200, SHA-256 ff140c8fbc662c7ba079a0363b8e1893431391604476fd960af3e2e81225ee0a
+Page 3: 2026-12-16T17:16:05.513Z to 2026-12-16T17:16:05.846Z, HTTP 200, SHA-256 1488a544cbad22436bbd5204e5549f342b0a243f127f8a861b032cc8af88f638
+Page 4: 2026-12-16T17:16:05.849Z to 2026-12-16T17:16:06.121Z, HTTP 200, SHA-256 16beddb14ac369128a9bfc8a5c088ea48c4866f0110b99afbefb3ee9f34a2c29
+Private snapshot SHA-256 (uncompressed): add2fbc42dbb4984ef9f07dc45458116f758239a8a2903a858a5bfa6fef594b4
