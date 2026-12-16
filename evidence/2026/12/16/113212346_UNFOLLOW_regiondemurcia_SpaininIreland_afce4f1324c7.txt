@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 113212346_UNFOLLOW_regiondemurcia_SpaininIreland_afce4f1324c7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @regiondemurcia (ID 99904689) https://x.com/regiondemurcia
+Target: @SpaininIreland (ID 2362493821) https://x.com/SpaininIreland
+X account fields (JSON extract): {"id":"2362493821","name":"Spain in Ireland","username":"SpaininIreland"}
+Observed at (UTC): 2026-12-16T11:32:12.346Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1264
+GET https://api.twitter.com/2/users/99904689/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T08:02:11.175Z to 2026-12-16T08:02:11.725Z, HTTP 200, SHA-256 4854d4d82199115efa5dbceddd66ab258fc04b0ada15caf9544a4a7d64f8d32c
+Page 2: 2026-12-16T08:02:11.729Z to 2026-12-16T08:02:11.982Z, HTTP 200, SHA-256 7e43a9a05b8f50387edfca3828d408fba68de4c10beedaf8d3d367717d111948
+Private snapshot SHA-256 (uncompressed): 28d6d78d4e93f6a6928f75ef03858d5bcba607cfba0df83fe37a876bb26023b4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1263
+GET https://api.twitter.com/2/users/99904689/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T11:32:11.494Z to 2026-12-16T11:32:12.017Z, HTTP 200, SHA-256 7e2502a8d7527386588d2dd7df564ca6d896ef9397c9e43bd6717372dbbd48c8
+Page 2: 2026-12-16T11:32:12.025Z to 2026-12-16T11:32:12.346Z, HTTP 200, SHA-256 234cc066459c19b78d134ff39115c9313b3a7d2284d35d44c10218dbf5f8f553
+Private snapshot SHA-256 (uncompressed): 63275a95c9851380ce91ec0185428265f325e44eecbc831d8d454a70ecd83f22
