@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 115106732_FOLLOW_puertosestado_plocan_aa6f1c1ebab3
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @puertosestado (ID 1095843602) https://x.com/puertosestado
+Target: @plocan (ID 35423310) https://x.com/plocan
+X account fields (JSON extract): {"id":"35423310","name":"Plataforma Oceánica de Canarias (PLOCAN)","username":"plocan"}
+Observed at (UTC): 2026-12-16T11:51:06.732Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2987
+Legacy username list only. File modification time (UTC): 2026-12-15T05:42:11Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 7b6269b7956afceeb1fc36bcbda23bda38a0a2b898c4a92043cc719fcb5ab29f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2989
+GET https://api.twitter.com/2/users/1095843602/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T11:51:05.496Z to 2026-12-16T11:51:05.911Z, HTTP 200, SHA-256 e832c09fd79dd43dd317269b09b76c2f39621a63b3f2fc631d1872e2c732dedc
+Page 2: 2026-12-16T11:51:05.916Z to 2026-12-16T11:51:06.303Z, HTTP 200, SHA-256 db3a3d5659e462606852335bb555f608578630406519887229b5c3427e78bc61
+Page 3: 2026-12-16T11:51:06.307Z to 2026-12-16T11:51:06.732Z, HTTP 200, SHA-256 4d458672771c208012e2e77b788b6e4949cc55262e41cdda19c25daed6e84a1c
+Private snapshot SHA-256 (uncompressed): cae8c2248f9f9c6ad67f32d22ff3e716d50e0ab76ed8d0d8b411ff2d50f29e72
