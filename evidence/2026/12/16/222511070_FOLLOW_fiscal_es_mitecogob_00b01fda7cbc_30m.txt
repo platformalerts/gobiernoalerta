@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222511070_FOLLOW_fiscal_es_mitecogob_00b01fda7cbc.txt
+Original SHA-256: 30a917bc61bb8e80956205eaa3039681a74a0ef9c85a1ca16cc76da8420fad8b
+Change: FOLLOW @fiscal_es (ID 969654082901299202) -> @mitecogob (ID 1005028594136092673)
+Original observation (UTC): 2026-12-16T22:25:11.070Z
+Verified at (UTC): 2026-12-16T22:55:19.106Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:25:14.061Z
+Profile response SHA-256: 8b2438c7689087a7a4fe88e56d96de0de7c42f291e5c60e1f6f16d125d536771
+Latest visible post (UTC): 2026-12-16T17:30:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 192
+GET https://api.twitter.com/2/users/969654082901299202/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:55:18.868Z to 2026-12-16T22:55:19.106Z, HTTP 200, SHA-256 5ef0cec7636cf082aaf88b0ef8225f9d9a5e5cbe769263f6e604148df83c8803
+Private snapshot SHA-256 (uncompressed): c7536f78b039951617d5c73b1113285d3ac99a9bd41f385c731262291126e1c2
