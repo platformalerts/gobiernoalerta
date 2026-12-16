@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 145515813_UNFOLLOW_iratxegarper_SSumelzo_337f3895662e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @iratxegarper (ID 900231078) https://x.com/iratxegarper
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-16T14:55:15.813Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3452
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T20:25:18.626Z to 2026-12-15T20:25:19.193Z, HTTP 200, SHA-256 cb5899abc8f80a869873051009e0fdc66baaa82d54c634aff8d2f479eeabe38f
+Page 2: 2026-12-15T20:25:19.199Z to 2026-12-15T20:25:19.643Z, HTTP 200, SHA-256 078de9918e620a34f216b1216a3bebfabd69d8930d5a9428c5071ea7cedd1d3f
+Page 3: 2026-12-15T20:25:19.649Z to 2026-12-15T20:25:20.058Z, HTTP 200, SHA-256 4311c01f39d31dc90b6cc261894e337f63b0e9ddf543cc1bd353fa204d03b849
+Page 4: 2026-12-15T20:25:20.063Z to 2026-12-15T20:25:20.359Z, HTTP 200, SHA-256 1b9957be47b78a1a0908eb3527bc05cec5b70d8f8ae416fa7f54752e67fa7e74
+Private snapshot SHA-256 (uncompressed): 8fa5edae45b57395b583d7376ac527c88db979020752bdea616c1384fcfa1215
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3451
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T14:55:14.328Z to 2026-12-16T14:55:14.738Z, HTTP 200, SHA-256 cb5899abc8f80a869873051009e0fdc66baaa82d54c634aff8d2f479eeabe38f
+Page 2: 2026-12-16T14:55:14.742Z to 2026-12-16T14:55:15.094Z, HTTP 200, SHA-256 078de9918e620a34f216b1216a3bebfabd69d8930d5a9428c5071ea7cedd1d3f
+Page 3: 2026-12-16T14:55:15.100Z to 2026-12-16T14:55:15.491Z, HTTP 200, SHA-256 707a5e6cfdb2d528b00d0054895d1b6c5eb86fdf7a760307c5260cb9410785b5
+Page 4: 2026-12-16T14:55:15.495Z to 2026-12-16T14:55:15.813Z, HTTP 200, SHA-256 624d3537c8822cb517867154afe1e4ee32c3ecfb136d63b3f37891faf455f2b5
+Private snapshot SHA-256 (uncompressed): 0816ff6b8992296f3749eee4c8fcaf90f42f26954278a6d5944ab7e93e74ad4f
