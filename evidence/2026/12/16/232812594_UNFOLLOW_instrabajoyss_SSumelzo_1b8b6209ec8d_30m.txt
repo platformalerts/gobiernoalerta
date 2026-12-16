@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232812594_UNFOLLOW_instrabajoyss_SSumelzo_1b8b6209ec8d.txt
+Original SHA-256: 5ee8dba78cd169e25288923c77e1860be41af0da06cad23dacc2853784c2d03f
+Change: UNFOLLOW @instrabajoyss (ID 827258953926995969) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T23:28:12.594Z
+Verified at (UTC): 2026-12-16T23:58:19.135Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T23:28:18.457Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4318
+GET https://api.twitter.com/2/users/827258953926995969/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T23:58:16.959Z to 2026-12-16T23:58:17.339Z, HTTP 200, SHA-256 6f233e8a6f4696371c308b4f9ebc766387e5ac663cc6e12b0b6e01e68b1a213a
+Page 2: 2026-12-16T23:58:17.342Z to 2026-12-16T23:58:17.759Z, HTTP 200, SHA-256 26d29256d19627d41d44da80b8a4e352a50a2ff6cab052dc244dcf7ad2932766
+Page 3: 2026-12-16T23:58:17.764Z to 2026-12-16T23:58:18.368Z, HTTP 200, SHA-256 8c466a31ad4a2f0eda0905b412b4132a68602b1b78d5916cb19093d9978164b8
+Page 4: 2026-12-16T23:58:18.374Z to 2026-12-16T23:58:18.887Z, HTTP 200, SHA-256 9dc512e431306cdabe7def444e4ca7544785450549a79ef7d09305d6225564da
+Page 5: 2026-12-16T23:58:18.890Z to 2026-12-16T23:58:19.135Z, HTTP 200, SHA-256 1fe39f3ea0c7c300b7c6b8d343ad2e46282cfc6941fb5ebb9932ab9fc5fa5428
+Private snapshot SHA-256 (uncompressed): f9e961e0e484956e32823445eb081ee085b880fd969c05e644a24d5818252271
