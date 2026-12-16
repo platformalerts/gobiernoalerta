@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145515813_UNFOLLOW_iratxegarper_SSumelzo_337f3895662e.txt
+Original SHA-256: 975c73debdb2e606ea18a2387b2a7cf3c844539324f842de13e93e0e59771653
+Change: UNFOLLOW @iratxegarper (ID 900231078) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T14:55:15.813Z
+Verified at (UTC): 2026-12-16T15:25:21.361Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T14:55:22.798Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3451
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T15:25:19.865Z to 2026-12-16T15:25:20.259Z, HTTP 200, SHA-256 cb5899abc8f80a869873051009e0fdc66baaa82d54c634aff8d2f479eeabe38f
+Page 2: 2026-12-16T15:25:20.264Z to 2026-12-16T15:25:20.648Z, HTTP 200, SHA-256 078de9918e620a34f216b1216a3bebfabd69d8930d5a9428c5071ea7cedd1d3f
+Page 3: 2026-12-16T15:25:20.654Z to 2026-12-16T15:25:21.055Z, HTTP 200, SHA-256 707a5e6cfdb2d528b00d0054895d1b6c5eb86fdf7a760307c5260cb9410785b5
+Page 4: 2026-12-16T15:25:21.061Z to 2026-12-16T15:25:21.361Z, HTTP 200, SHA-256 624d3537c8822cb517867154afe1e4ee32c3ecfb136d63b3f37891faf455f2b5
+Private snapshot SHA-256 (uncompressed): b715035377ce8618f4db8dc3222272eece8d4217c2fb321ac77b7daf8995dde8
