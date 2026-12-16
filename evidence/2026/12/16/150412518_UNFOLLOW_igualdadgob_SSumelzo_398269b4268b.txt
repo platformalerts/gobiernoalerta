@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 150412518_UNFOLLOW_igualdadgob_SSumelzo_398269b4268b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @igualdadgob (ID 1021401178272395264) https://x.com/igualdadgob
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-16T15:04:12.518Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 862
+GET https://api.twitter.com/2/users/1021401178272395264/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T13:31:07.550Z to 2026-12-16T13:31:07.963Z, HTTP 200, SHA-256 e0f98a69b95a34dd4285cb01c86db87b11f0e4ca2b6b898f78010fcf838e332d
+Private snapshot SHA-256 (uncompressed): 2d1202747570d19ac31db556752f35c9cac2f9588199e0bab1e0ff1c80b0894f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 861
+GET https://api.twitter.com/2/users/1021401178272395264/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:04:12.114Z to 2026-12-16T15:04:12.518Z, HTTP 200, SHA-256 4d012568e43e8fa9d480a2b926f9b96a2f4e2e0357493cf226132ec3407cce48
+Private snapshot SHA-256 (uncompressed): 86d813950a826443cf9cca9bd8a4609b0690bdfa68f9c040fb4c3129a0065c36
