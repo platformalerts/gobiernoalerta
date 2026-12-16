@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 180208664_UNFOLLOW_garciapage_SSumelzo_63cf8faa2d3c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @garciapage (ID 162409872) https://x.com/garciapage
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-16T18:02:08.664Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4140
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T13:23:49.279Z to 2026-12-15T13:23:49.755Z, HTTP 200, SHA-256 6e31d85d3db631350c5efd6bca46147822d8ce6cfa9b7f34ba103f65f852d4dd
+Page 2: 2026-12-15T13:23:49.759Z to 2026-12-15T13:23:50.187Z, HTTP 200, SHA-256 01dca46946803f59e2628df3b3851afe993f3d9024ae43cabccb37fc452e639d
+Page 3: 2026-12-15T13:23:50.189Z to 2026-12-15T13:23:50.562Z, HTTP 200, SHA-256 9912d636c9f74bc2a197db85f40166f57f5a14909329f08c3227f1c3c303ca1b
+Page 4: 2026-12-15T13:23:50.566Z to 2026-12-15T13:23:51.085Z, HTTP 200, SHA-256 696ab7c2d5c0f7286b3ee5d0ad206bd9f097d3ba6626214ceb5582562b4d7b78
+Page 5: 2026-12-15T13:23:51.088Z to 2026-12-15T13:23:51.345Z, HTTP 200, SHA-256 ed110be0c5da8bd098a86ef039d47e5ff32cb1daff2984c56630de910dfec285
+Private snapshot SHA-256 (uncompressed): 0dbe32a1692ddae1de59e8d2865a3a716fe84070865449c494479f77c66f58b2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4140
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T18:02:06.124Z to 2026-12-16T18:02:06.589Z, HTTP 200, SHA-256 6e31d85d3db631350c5efd6bca46147822d8ce6cfa9b7f34ba103f65f852d4dd
+Page 2: 2026-12-16T18:02:06.594Z to 2026-12-16T18:02:07.024Z, HTTP 200, SHA-256 4bf7f046513374e96375a9d3d5f8f5de751b9b11c8dc2451811772a645cc8ffb
+Page 3: 2026-12-16T18:02:07.029Z to 2026-12-16T18:02:07.659Z, HTTP 200, SHA-256 9912d636c9f74bc2a197db85f40166f57f5a14909329f08c3227f1c3c303ca1b
+Page 4: 2026-12-16T18:02:07.662Z to 2026-12-16T18:02:08.327Z, HTTP 200, SHA-256 696ab7c2d5c0f7286b3ee5d0ad206bd9f097d3ba6626214ceb5582562b4d7b78
+Page 5: 2026-12-16T18:02:08.328Z to 2026-12-16T18:02:08.664Z, HTTP 200, SHA-256 ed110be0c5da8bd098a86ef039d47e5ff32cb1daff2984c56630de910dfec285
+Private snapshot SHA-256 (uncompressed): 63a5f1f41ad57bcaa1d58f9ee95f00f5b794a6bbd740834c52ef02062b67da62
