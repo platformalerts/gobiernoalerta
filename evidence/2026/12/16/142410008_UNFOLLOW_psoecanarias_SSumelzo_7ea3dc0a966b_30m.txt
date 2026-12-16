@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142410008_UNFOLLOW_psoecanarias_SSumelzo_7ea3dc0a966b.txt
+Original SHA-256: d55e1d68734044022d3539d80e95ceea8e4373acfac0f08919d898376dca419e
+Change: UNFOLLOW @psoecanarias (ID 153351659) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T14:24:10.008Z
+Verified at (UTC): 2026-12-16T14:54:15.814Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T14:24:20.053Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2898
+GET https://api.twitter.com/2/users/153351659/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T14:54:14.612Z to 2026-12-16T14:54:14.993Z, HTTP 200, SHA-256 5af658bd7f8321f9d377700241dcdc5d3c919fb16d1e6d355eaefebf1f26afc1
+Page 2: 2026-12-16T14:54:14.999Z to 2026-12-16T14:54:15.417Z, HTTP 200, SHA-256 43e089be1a77014aeeaf7237a2e1da029ea04dd2404eadf439fd909b844921e6
+Page 3: 2026-12-16T14:54:15.419Z to 2026-12-16T14:54:15.814Z, HTTP 200, SHA-256 522e953ecc3ae53a410f894a69ee4f9d7e5ff9cb445b679e09b38b09784c8784
+Private snapshot SHA-256 (uncompressed): c6e4504bb6f86b80e8e53c553d5aa8d5ef06fa565c145e4f51000521a3374442
