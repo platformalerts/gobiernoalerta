@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150412518_UNFOLLOW_igualdadgob_SSumelzo_398269b4268b.txt
+Original SHA-256: df350aa5983f836b7d0321f65b8020e19aa9e9109700da5459b38aeba23af627
+Change: UNFOLLOW @igualdadgob (ID 1021401178272395264) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T15:04:12.518Z
+Verified at (UTC): 2026-12-16T15:34:17.211Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T15:04:13.157Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 861
+GET https://api.twitter.com/2/users/1021401178272395264/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:34:16.848Z to 2026-12-16T15:34:17.211Z, HTTP 200, SHA-256 4d012568e43e8fa9d480a2b926f9b96a2f4e2e0357493cf226132ec3407cce48
+Private snapshot SHA-256 (uncompressed): b4d9169d4c8ce6df1426d21aff608a43ba0f5d34adb94d23cbee0f8342fc0b8d
