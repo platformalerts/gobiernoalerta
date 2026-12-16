@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091812578_UNFOLLOW_rafa_hernando_joanguirado_1a63c73db1e6.txt
+Original SHA-256: 4b410244ea00306a4ee63ad393b44518c3f8d99330602e78de958cb3748b4e59
+Change: UNFOLLOW @rafa_hernando (ID 380456440) -> @joanguirado (ID unknown)
+Original observation (UTC): 2026-12-16T09:18:12.578Z
+Verified at (UTC): 2026-12-16T09:48:15.480Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T09:33:59.593Z
+Profile response SHA-256: 9c2d1f2194611f4c5e98bd7582fbf5dc2a02796649b037ddac37b04f843b9c2d
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1117
+GET https://api.twitter.com/2/users/380456440/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T09:48:14.845Z to 2026-12-16T09:48:15.240Z, HTTP 200, SHA-256 37906f10885f2147a413a0e6b48408f51d4d543fe329968f117dc4815a79218f
+Page 2: 2026-12-16T09:48:15.242Z to 2026-12-16T09:48:15.480Z, HTTP 200, SHA-256 177865097b9c2649706f038f2f26168d570db0eb3c912bf260e6f6d3f77e49d5
+Private snapshot SHA-256 (uncompressed): 70e188a9f809a5d81c23095d52b141e9162c58f04b1bae12641a62cfa3007d65
