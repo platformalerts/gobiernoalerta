@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 031510685_FOLLOW_cayetanaat_KemiBadenoch_fe68c68d76fe
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @cayetanaat (ID 303168830) https://x.com/cayetanaat
+Target: @KemiBadenoch (ID 4010545737) https://x.com/KemiBadenoch
+X account fields (JSON extract): {"id":"4010545737","name":"Kemi Badenoch","username":"KemiBadenoch"}
+Observed at (UTC): 2026-12-16T03:15:10.685Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 752
+Legacy username list only. File modification time (UTC): 2026-12-15T00:35:17Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 01a1f202a0e571ff08f678e10732a1ae9e12c0071f9cf74d19d49746cf673b7f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 753
+GET https://api.twitter.com/2/users/303168830/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T03:15:10.348Z to 2026-12-16T03:15:10.685Z, HTTP 200, SHA-256 8b4c7f8f9eeacc31851d903a6a327ff584f283b72e8fe6efa6c586b93a8aea7f
+Private snapshot SHA-256 (uncompressed): 4631d40e12454b15e36db3d0da0ef7c9c7d659bf2db482fa7e00cf09d50398fd
