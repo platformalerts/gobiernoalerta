@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215712053_UNFOLLOW_instcervantes_SSumelzo_a52c7416a9b3.txt
+Original SHA-256: 45659b95e55e98b74d4172aeb46676918b1ee0013aa0283cc44799a0683b51e2
+Change: UNFOLLOW @instcervantes (ID 267110606) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T21:57:12.053Z
+Verified at (UTC): 2026-12-16T22:27:15.006Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T21:57:14.065Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2234
+GET https://api.twitter.com/2/users/267110606/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T22:27:13.864Z to 2026-12-16T22:27:14.347Z, HTTP 200, SHA-256 5f1ca68840285e73e254b08f42a46b8895af62d6e6e4275a4c081040f3f2accd
+Page 2: 2026-12-16T22:27:14.350Z to 2026-12-16T22:27:14.746Z, HTTP 200, SHA-256 6fc680746c27cd5c72d903a5121a14fc510d0541fd353ca06cc93c5b45e19d66
+Page 3: 2026-12-16T22:27:14.751Z to 2026-12-16T22:27:15.006Z, HTTP 200, SHA-256 c3ef0cb6ef3e6aa9b0989b545ec6b3206e38a665d13901da5fb7d4755a25edca
+Private snapshot SHA-256 (uncompressed): a0124ad5643f8372e42e2fd4f988faff41ecc7d4381a54505f2e5cdbdfc3a201
