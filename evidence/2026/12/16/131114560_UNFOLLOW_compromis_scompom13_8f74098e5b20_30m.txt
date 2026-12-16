@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131114560_UNFOLLOW_compromis_scompom13_8f74098e5b20.txt
+Original SHA-256: 02201eaa4aa2dd19f10f7b2c639e18c35207f69424b562adfeb7d9257d4a3383
+Change: UNFOLLOW @compromis (ID 148867925) -> @scompom13 (ID 296763968)
+Original observation (UTC): 2026-12-16T13:11:14.560Z
+Verified at (UTC): 2026-12-16T13:41:21.114Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T13:11:25.206Z
+Profile response SHA-256: deb5ca41c488d1311694178573b702f7a61aebf862019f63dfc4c73efbe58718
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4668
+GET https://api.twitter.com/2/users/148867925/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T13:41:18.853Z to 2026-12-16T13:41:19.263Z, HTTP 200, SHA-256 398c5d8f55429462ff00fcdf7858c1434bb83f7b7372f086b0158b2ab772e2e4
+Page 2: 2026-12-16T13:41:19.266Z to 2026-12-16T13:41:19.955Z, HTTP 200, SHA-256 7bdc75044f38e98a7423073fd9fcf9848ed6d7a2521ec44eeb909cc4c9ba9d75
+Page 3: 2026-12-16T13:41:19.958Z to 2026-12-16T13:41:20.333Z, HTTP 200, SHA-256 523b1c8d3746652792053c1f12974005014394a9fe896b68526f07d966179541
+Page 4: 2026-12-16T13:41:20.335Z to 2026-12-16T13:41:20.693Z, HTTP 200, SHA-256 2e10482219a607ea1ccf6cbe9e7230fbc3613b978ae75ebe7de379af3f87dc09
+Page 5: 2026-12-16T13:41:20.695Z to 2026-12-16T13:41:21.114Z, HTTP 200, SHA-256 e36af73cd411d3b4b48878f7455ef09cf011847fa6c80ac0f90b50250aea2894
+Private snapshot SHA-256 (uncompressed): 482978c82e7d7b9b4ff7d2a66e7038289dc00ed92f06c9f9a152e59dbc346a53
