@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 021936261_FOLLOW_adrianvl1982_telemadrid_aaea85fd53a4
+Change: FOLLOW (inferred from account IDs)
+Source: @adrianvl1982 (ID 763382833) https://x.com/adrianvl1982
+Target: @telemadrid (ID 31430065) https://x.com/telemadrid
+X account fields (JSON extract): {"id":"31430065","name":"Telemadrid","username":"telemadrid"}
+Observed at (UTC): 2026-12-16T02:19:36.261Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1418
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:13:21.101Z to 2026-12-15T21:13:21.522Z, HTTP 200, SHA-256 56025fc1342a546877aa934d0b9c516043d9a0f0cca60a942f2cf8d6091c54b9
+Page 2: 2026-12-15T21:13:21.528Z to 2026-12-15T21:13:21.828Z, HTTP 200, SHA-256 aa2c55fe5051d079a4b73ed511629bd9b5d0a077ca12d3cd3d04892a23bc1167
+Private snapshot SHA-256 (uncompressed): 19c76ed11c9a88ba3bafa2d604287b5b48e815614de6ed38155fe72b9bf12cb0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1419
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T02:19:35.554Z to 2026-12-16T02:19:35.955Z, HTTP 200, SHA-256 7a035f927acb40ea181f7b9b050cfde01c6c3560512ea085614892ced6ca57da
+Page 2: 2026-12-16T02:19:35.960Z to 2026-12-16T02:19:36.261Z, HTTP 200, SHA-256 bbeb8c63f2e75fac0b3005e214e8dfe0e1cafe7e7110829e761f92cf0b2da02d
+Private snapshot SHA-256 (uncompressed): cf75c7adb9cd195138fbd525f9cb1aa3765c3166caf51594a7413e123f0bbd97
