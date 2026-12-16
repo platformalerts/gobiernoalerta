@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192826014_UNFOLLOW_ayto_sevilla_sreviejo_dea9409b568e.txt
+Original SHA-256: 74e45898a5fcdb6b08f5d7f0a05062465649d501b541796aaadcae279626a50d
+Change: UNFOLLOW @ayto_sevilla (ID 500706654) -> @sreviejo (ID 241252655)
+Original observation (UTC): 2026-12-16T19:28:26.014Z
+Verified at (UTC): 2026-12-16T19:58:29.154Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T19:28:30.531Z
+Profile response SHA-256: 126dc428e86fd9a8804e00331acbb29643bec1fd785f9f290e9a7c336ceff031
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5348
+GET https://api.twitter.com/2/users/500706654/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-16T19:58:26.468Z to 2026-12-16T19:58:26.925Z, HTTP 200, SHA-256 88d7304aa170f84144374fe79c0f326598e2fe5c13668c2b0df327dc1af978ff
+Page 2: 2026-12-16T19:58:26.931Z to 2026-12-16T19:58:27.502Z, HTTP 200, SHA-256 436501e303424fac377a65d4476df0a04732ba0ee575c6b834477dfd5f4cb895
+Page 3: 2026-12-16T19:58:27.508Z to 2026-12-16T19:58:27.870Z, HTTP 200, SHA-256 226156345c6b2f95b6d6b9c7bfaea95e43693316d84351044c8bb1914f267335
+Page 4: 2026-12-16T19:58:27.872Z to 2026-12-16T19:58:28.269Z, HTTP 200, SHA-256 30d57522040132fe9a2fe3e4b96befe11b3375429c50906baa7aa62e807696e6
+Page 5: 2026-12-16T19:58:28.274Z to 2026-12-16T19:58:28.872Z, HTTP 200, SHA-256 34e1bcbce58f64e1a731c0a024e66c964b3016cdafb6163f0f46b82bb4dd0517
+Page 6: 2026-12-16T19:58:28.876Z to 2026-12-16T19:58:29.154Z, HTTP 200, SHA-256 bbae5edd4680d553d23c21633e36f188bd4220f5c2a2f2c31431df7a0144688f
+Private snapshot SHA-256 (uncompressed): f539ef281a276c4141d9ec7c8f29347324423ca315cc4a4a5d9cff22af2b5caa
