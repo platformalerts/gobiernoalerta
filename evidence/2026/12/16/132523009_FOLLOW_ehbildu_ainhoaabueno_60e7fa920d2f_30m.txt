@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132523009_FOLLOW_ehbildu_ainhoaabueno_60e7fa920d2f.txt
+Original SHA-256: 93e59cd845f6a4e83312f5803b3c7a4f006bfb4007ce1704849d18dac0a75a06
+Change: FOLLOW @ehbildu (ID 601887686) -> @ainhoaabueno (ID 1664984506275700739)
+Original observation (UTC): 2026-12-16T13:25:23.009Z
+Verified at (UTC): 2026-12-16T13:55:26.681Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T13:25:25.900Z
+Profile response SHA-256: ab2e8527617a1f991b24846c4b471bb40545d01751d2f29eecf8f92f9d82a67a
+Latest visible post (UTC): 2026-12-14T20:21:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1407
+GET https://api.twitter.com/2/users/601887686/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T13:55:25.854Z to 2026-12-16T13:55:26.346Z, HTTP 200, SHA-256 bc14ed6b026524a2d1577dee73a96c702bcbef59325994634fc8eca7e5618b2e
+Page 2: 2026-12-16T13:55:26.349Z to 2026-12-16T13:55:26.681Z, HTTP 200, SHA-256 2bc527a1b6b545694f6039561d86033b9179778c08ed8c3e572291ca10a65098
+Private snapshot SHA-256 (uncompressed): 259509318db59cc481104fd63ddaf648baff8a2dc9c5c7663d8a233decd81455
