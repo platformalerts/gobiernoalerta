@@ -1,0 +1,29 @@
+Platform Alerts | X following list observation
+Evidence ID: 025843958_FOLLOW_ppmadrid_fer_gh90_c035fa6206cd
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @ppmadrid (ID 18979745) https://x.com/ppmadrid
+Target: @fer_gh90 (ID 123329751) https://x.com/fer_gh90
+X account fields (JSON extract): {"id":"123329751","name":"Fernando González","username":"fer_gh90"}
+Observed at (UTC): 2026-12-16T02:58:43.958Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 6114
+Legacy username list only. File modification time (UTC): 2026-12-15T10:46:09Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): be12e4a5fecedb619d2a89e47f5e0d62c4b8aae0dafc5063b4f7770216c56527
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 6115
+GET https://api.twitter.com/2/users/18979745/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-16T02:58:41.109Z to 2026-12-16T02:58:41.549Z, HTTP 200, SHA-256 be36732afcba798a23a768a57d3efcc14c333aba50a99e8ceeb9b72437c7cfc4
+Page 2: 2026-12-16T02:58:41.553Z to 2026-12-16T02:58:42.061Z, HTTP 200, SHA-256 ddc4694aa862878a425ba0bd912048ccab8e092c252793b680cb93352a9e3c90
+Page 3: 2026-12-16T02:58:42.064Z to 2026-12-16T02:58:42.529Z, HTTP 200, SHA-256 4eabb5818f8c787db38d3ce1273b3ab9ca378af2a405db8c5358be0d373eb710
+Page 4: 2026-12-16T02:58:42.530Z to 2026-12-16T02:58:43.015Z, HTTP 200, SHA-256 46232fb7557eae963c1992cf5eee88b058698b89ff63d32e647930b70b0d64b5
+Page 5: 2026-12-16T02:58:43.018Z to 2026-12-16T02:58:43.378Z, HTTP 200, SHA-256 82ae056de62942a1b96b0e6b7cddf55b841506f600733616aa334837861899b8
+Page 6: 2026-12-16T02:58:43.381Z to 2026-12-16T02:58:43.710Z, HTTP 200, SHA-256 50be1a238f87f72c374bf5ba1eca34b4a2f7a5c614dc56d9dce8b6543253a440
+Page 7: 2026-12-16T02:58:43.717Z to 2026-12-16T02:58:43.958Z, HTTP 200, SHA-256 4b5d6c0634261128ef044a94c90aacede35a17d34d66bc5713756cf46a1a0636
+Private snapshot SHA-256 (uncompressed): 57d2ee8768347fd83d126564ccb74741ccf4dce0287577a97634fe6ac3f91cfa
