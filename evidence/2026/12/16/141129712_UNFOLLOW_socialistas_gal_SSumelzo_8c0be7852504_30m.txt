@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141129712_UNFOLLOW_socialistas_gal_SSumelzo_8c0be7852504.txt
+Original SHA-256: 965aa5e726eb553ab7289db7e42265d450d2d2ddd5e4764b31e8882312526862
+Change: UNFOLLOW @socialistas_gal (ID 14273735) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T14:11:29.712Z
+Verified at (UTC): 2026-12-16T14:41:35.212Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T14:11:30.121Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1369
+GET https://api.twitter.com/2/users/14273735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T14:41:34.543Z to 2026-12-16T14:41:34.926Z, HTTP 200, SHA-256 280f985cdd2a1f43ef94ec67920aefd5fcfc85a7487514682123b0da6ba63a7f
+Page 2: 2026-12-16T14:41:34.928Z to 2026-12-16T14:41:35.212Z, HTTP 200, SHA-256 9aa229234a339a0a24f680d7047ac980f25b40927a4ce4e55052a321b79aa878
+Private snapshot SHA-256 (uncompressed): a793d047b7f0ca28764657bdf632ae5f2f6f48236069f09a614d840a99a46506
