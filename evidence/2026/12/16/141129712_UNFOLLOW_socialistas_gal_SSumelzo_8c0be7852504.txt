@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 141129712_UNFOLLOW_socialistas_gal_SSumelzo_8c0be7852504
+Change: UNFOLLOW (inferred from account IDs)
+Source: @socialistas_gal (ID 14273735) https://x.com/socialistas_gal
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-16T14:11:29.712Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1370
+GET https://api.twitter.com/2/users/14273735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T06:38:13.827Z to 2026-12-16T06:38:14.201Z, HTTP 200, SHA-256 6ec63df7d3f963f62b2d870e808006a360f2b6fd2427b632d37579ba53d6e90a
+Page 2: 2026-12-16T06:38:14.206Z to 2026-12-16T06:38:14.472Z, HTTP 200, SHA-256 c063c123c36814d3c003c1c7bd1bac52f69e8c3a93b39c907c836e2286f3dd45
+Private snapshot SHA-256 (uncompressed): 6feaf0435b014aef6dd451cb547f785d9200d85892098650b9d9ffa846b44448
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1369
+GET https://api.twitter.com/2/users/14273735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T14:11:28.816Z to 2026-12-16T14:11:29.428Z, HTTP 200, SHA-256 280f985cdd2a1f43ef94ec67920aefd5fcfc85a7487514682123b0da6ba63a7f
+Page 2: 2026-12-16T14:11:29.430Z to 2026-12-16T14:11:29.712Z, HTTP 200, SHA-256 9aa229234a339a0a24f680d7047ac980f25b40927a4ce4e55052a321b79aa878
+Private snapshot SHA-256 (uncompressed): 18e75b931de8953b5864e4e453982e69016e7f0521db9bba5f954bb6ce4c32f5
