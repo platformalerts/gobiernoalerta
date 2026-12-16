@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121925949_FOLLOW_gabrielrufian_alvarorivasexta_936a13f5f549.txt
+Original SHA-256: d1aa8774a1d257933d2df3bf4a5931e7a33c7125011ffd8b118bfc402b7c1f6d
+Change: FOLLOW @gabrielrufian (ID 2904896141) -> @alvarorivasexta (ID 437831304)
+Original observation (UTC): 2026-12-16T12:19:25.949Z
+Verified at (UTC): 2026-12-16T12:49:34.079Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T12:19:35.138Z
+Profile response SHA-256: ab9ad2ee1166898246dc5b889dec6231eb890f0f8a51387c67f9cde70eb1183b
+Latest visible post (UTC): 2026-12-16T10:05:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4880
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T12:49:31.855Z to 2026-12-16T12:49:32.245Z, HTTP 200, SHA-256 213eb961984997739a584835a7623f48911ce565d5827e33c2ee30a02d06fcf7
+Page 2: 2026-12-16T12:49:32.248Z to 2026-12-16T12:49:32.705Z, HTTP 200, SHA-256 53e24643fe446c480f6635a6ba7c5856532f0cce06256175ef0657cd03ca61bd
+Page 3: 2026-12-16T12:49:32.708Z to 2026-12-16T12:49:33.142Z, HTTP 200, SHA-256 6d1f1060a6dafd48211ffd8571b471dd1db63dca7791d7994a3717ce35382c87
+Page 4: 2026-12-16T12:49:33.145Z to 2026-12-16T12:49:33.565Z, HTTP 200, SHA-256 9d0f6e248101ffe9991d145aae7f3549a6a65e9e4ece82751f1b376faef52a5b
+Page 5: 2026-12-16T12:49:33.567Z to 2026-12-16T12:49:34.079Z, HTTP 200, SHA-256 2da783c152800be8824ad0a4c4acdf2875e3783f656bb26f315942337a6301cf
+Private snapshot SHA-256 (uncompressed): 00b5b0fff5d456941b6f9a9a26e93a20d260fb66f26fd6ae261cf5338ace82de
