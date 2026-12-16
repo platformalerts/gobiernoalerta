@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223807506_UNFOLLOW_pabloechenique_SSumelzo_38844403f418.txt
+Original SHA-256: a1f472463cfdb6d19c8ba8177a90113d1b0bc2581fa0b99b9628d76e054e58d1
+Change: UNFOLLOW @pabloechenique (ID 25555639) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T22:38:07.506Z
+Verified at (UTC): 2026-12-16T23:08:18.916Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T22:38:14.090Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2683
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T23:08:17.598Z to 2026-12-16T23:08:18.168Z, HTTP 200, SHA-256 f62411575d7fc3884ff23c09186c2b6f7aff8e8dd132c7c6701be793b29b0884
+Page 2: 2026-12-16T23:08:18.170Z to 2026-12-16T23:08:18.564Z, HTTP 200, SHA-256 d4fee03a1c60a43f97157765a51b50b55d4af439cb6eaa03136c69329e82d672
+Page 3: 2026-12-16T23:08:18.570Z to 2026-12-16T23:08:18.916Z, HTTP 200, SHA-256 e45029a87b40a6b481bcdf3f7b79217f67cc41a905ac0d967212f5e871694757
+Private snapshot SHA-256 (uncompressed): 67de7bf3745d3d91951fdef6081e9f0209b0e6e6f1a2739610512c98c1e9aa4c
