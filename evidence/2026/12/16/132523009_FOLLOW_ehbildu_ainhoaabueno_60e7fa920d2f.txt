@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 132523009_FOLLOW_ehbildu_ainhoaabueno_60e7fa920d2f
+Change: FOLLOW (inferred from account IDs)
+Source: @ehbildu (ID 601887686) https://x.com/ehbildu
+Target: @ainhoaabueno (ID 1664984506275700739) https://x.com/ainhoaabueno
+X account fields (JSON extract): {"id":"1664984506275700739","name":"Ainhoa Bueno","username":"ainhoaabueno"}
+Observed at (UTC): 2026-12-16T13:25:23.009Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1405
+GET https://api.twitter.com/2/users/601887686/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T03:19:52.261Z to 2026-12-16T03:19:52.664Z, HTTP 200, SHA-256 578744bd5cf1747d4fd9b3a684a73292ad26747cd40ef4434936c96c2e8863b5
+Page 2: 2026-12-16T03:19:52.667Z to 2026-12-16T03:19:52.932Z, HTTP 200, SHA-256 e0c1555c30a057fa0f3a6ead394b1fa2f6c423670ed30185c39c99972c807bc6
+Private snapshot SHA-256 (uncompressed): b909d072561289fe4d9cb5aff6735c33e8fc53eb50aaa5518838676e88453f55
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1407
+GET https://api.twitter.com/2/users/601887686/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T13:25:22.057Z to 2026-12-16T13:25:22.669Z, HTTP 200, SHA-256 bc14ed6b026524a2d1577dee73a96c702bcbef59325994634fc8eca7e5618b2e
+Page 2: 2026-12-16T13:25:22.672Z to 2026-12-16T13:25:23.009Z, HTTP 200, SHA-256 2bc527a1b6b545694f6039561d86033b9179778c08ed8c3e572291ca10a65098
+Private snapshot SHA-256 (uncompressed): 621665e648e5dc9d18502779c1c41149562b080f592d9ace9f20e60bba016d5c
