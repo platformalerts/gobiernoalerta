@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 232714639_UNFOLLOW_maecgob_SSumelzo_70c7800a1407
+Change: UNFOLLOW (inferred from account IDs)
+Source: @maecgob (ID 522128259) https://x.com/maecgob
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-16T23:27:14.639Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 363
+GET https://api.twitter.com/2/users/522128259/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T05:26:05.957Z to 2026-12-16T05:26:06.210Z, HTTP 200, SHA-256 cfa6ab66d4325246721216d5c36dee8537ac8cb1a5deaad5a5dd125456763c06
+Private snapshot SHA-256 (uncompressed): 0c5a02c11aa1a1d96dbfce6da8023b4753ebd506c492b4cf851c697d32d0962f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 362
+GET https://api.twitter.com/2/users/522128259/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T23:27:14.350Z to 2026-12-16T23:27:14.639Z, HTTP 200, SHA-256 9f103e198e6c5da26b5530ddfe5f2bd301895acaebd9b0d27f962e10d7a8b07f
+Private snapshot SHA-256 (uncompressed): b36cbf40b5ca18bc109ad8020e5be54853acec7403ab7cc4efb12160eed29aab
