@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140618351_UNFOLLOW_senadoesp_SSumelzo_6b0ae6cdeb04.txt
+Original SHA-256: 64d3b8c6d354caa455590d9e5c77bbb2034f9a6fb5d914b57ecead2009dcc1af
+Change: UNFOLLOW @senadoesp (ID 712338200) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T14:06:18.351Z
+Verified at (UTC): 2026-12-16T14:36:21.758Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T14:06:28.042Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1434
+GET https://api.twitter.com/2/users/712338200/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T14:36:20.858Z to 2026-12-16T14:36:21.432Z, HTTP 200, SHA-256 38a37a715062fa23eacf90c84687551c9d10fa6b78670e1000768046eb6f7865
+Page 2: 2026-12-16T14:36:21.436Z to 2026-12-16T14:36:21.758Z, HTTP 200, SHA-256 5b41ee337fa8d2d85e992f980606ee2950caaf48fd05fa4a85a7ba5ccb847095
+Private snapshot SHA-256 (uncompressed): 9c689c94ddd9bcedef13e103a9e8485d20a3ae2f2a11f132205e5ac890fb743d
