@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 200111844_UNFOLLOW_pilar_alegria_SSumelzo_61aed6f49b26
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pilar_alegria (ID 399370765) https://x.com/pilar_alegria
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-16T20:01:11.844Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2261
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T10:44:13.215Z to 2026-12-16T10:44:13.776Z, HTTP 200, SHA-256 666072aa6f372c5baa3bd29a8586bb2a5d4d72513a3b1dd792095b5f4df8da7e
+Page 2: 2026-12-16T10:44:13.781Z to 2026-12-16T10:44:14.183Z, HTTP 200, SHA-256 470fb4cca4b7eecf0b179949359f88f16e8aca55e35fe9893104145ebc2885d2
+Page 3: 2026-12-16T10:44:14.188Z to 2026-12-16T10:44:14.454Z, HTTP 200, SHA-256 66a145ef32499ba770f8bbd237e60c3e22c0f1a3bb6bcacffc1ae4e1ada375ae
+Private snapshot SHA-256 (uncompressed): 86687ed21ca13b6f9883015e89b86382d38e0ed5f87a0aec1bb7fc2baed02527
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2260
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T20:01:10.746Z to 2026-12-16T20:01:11.138Z, HTTP 200, SHA-256 666072aa6f372c5baa3bd29a8586bb2a5d4d72513a3b1dd792095b5f4df8da7e
+Page 2: 2026-12-16T20:01:11.143Z to 2026-12-16T20:01:11.572Z, HTTP 200, SHA-256 470fb4cca4b7eecf0b179949359f88f16e8aca55e35fe9893104145ebc2885d2
+Page 3: 2026-12-16T20:01:11.576Z to 2026-12-16T20:01:11.844Z, HTTP 200, SHA-256 02090a4f41f5e32808bcd21f8cdb22aa573a8a33446b22ba25f8975f0895fa70
+Private snapshot SHA-256 (uncompressed): b7417da814d57a1a5a321afc34afd134cb542cfbb406b5438fe5b0002b437729
