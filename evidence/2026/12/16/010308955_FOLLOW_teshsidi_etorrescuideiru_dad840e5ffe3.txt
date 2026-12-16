@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 010308955_FOLLOW_teshsidi_etorrescuideiru_dad840e5ffe3
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @etorrescuideiru (ID 154391771) https://x.com/etorrescuideiru
+X account fields (JSON extract): {"id":"154391771","name":"Estefanía Torres","username":"etorrescuideiru"}
+Observed at (UTC): 2026-12-16T01:03:08.955Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2911
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T22:15:21.472Z to 2026-12-15T22:15:21.941Z, HTTP 200, SHA-256 8478c1d73c492db7d2557068a5f2bd3e25889901ed8118f8552da0ff07f4802a
+Page 2: 2026-12-15T22:15:21.945Z to 2026-12-15T22:15:22.321Z, HTTP 200, SHA-256 03cc2afcb844dc8f2e7ccd07567b5478b890d045790760a4f9f727201b98b5a6
+Page 3: 2026-12-15T22:15:22.327Z to 2026-12-15T22:15:22.704Z, HTTP 200, SHA-256 f96faa04e01d9ba2498ed70ad24f2321b0af3f22a2c6e10043970e434a1ed3bd
+Private snapshot SHA-256 (uncompressed): 6f951e28def817658d4ea7ca28eece70468327459aa9dc78e57be55dd3e8e3e4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2912
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T01:03:07.716Z to 2026-12-16T01:03:08.171Z, HTTP 200, SHA-256 f10047784b04a770e4d43f54a7e22f1a2f3c19256ac46e2ca4f4467caf928cd1
+Page 2: 2026-12-16T01:03:08.176Z to 2026-12-16T01:03:08.584Z, HTTP 200, SHA-256 d7cee40eaee823a5352c04cfba2d92441efa2f30397320cb034c680b1fc0e858
+Page 3: 2026-12-16T01:03:08.590Z to 2026-12-16T01:03:08.955Z, HTTP 200, SHA-256 274de6d3d65504fb35bd89ae0620b0a330b7981e5c8237be599cc25b93e0d8e3
+Private snapshot SHA-256 (uncompressed): 79d37f2c8b33a6362a985bf5d0d846b08be0fe0d846c15066e020e7b894bd822
