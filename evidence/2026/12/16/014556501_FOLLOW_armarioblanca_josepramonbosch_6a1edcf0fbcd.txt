@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 014556501_FOLLOW_armarioblanca_josepramonbosch_6a1edcf0fbcd
+Change: FOLLOW (inferred from account IDs)
+Source: @armarioblanca (ID 1422888332372107267) https://x.com/armarioblanca
+Target: @josepramonbosch (ID 2455508138) https://x.com/josepramonbosch
+X account fields (JSON extract): {"id":"2455508138","name":"Mon Bosch i Codina 🇪🇺","username":"josepramonbosch"}
+Observed at (UTC): 2026-12-16T01:45:56.501Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 506
+GET https://api.twitter.com/2/users/1422888332372107267/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T14:11:12.099Z to 2026-12-15T14:11:12.457Z, HTTP 200, SHA-256 e90ccd0aa9dd81cf100e8d5fcd7b8d7a6b423369861d4f0d81cec1b8af2f55e3
+Private snapshot SHA-256 (uncompressed): 1d94c8b5a54d484372813e77aa8bec4e544f28ab7343b8df0ba5fe7dac3cb25d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 507
+GET https://api.twitter.com/2/users/1422888332372107267/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T01:45:56.203Z to 2026-12-16T01:45:56.501Z, HTTP 200, SHA-256 c299260728a0dc9dcca467799a9db0a5f870aaaec9a796aaa574885fca13c35c
+Private snapshot SHA-256 (uncompressed): 8ae700f7473452a71b23821a2b09eeebd932a9bdee0214947baeea95d9c240d2
