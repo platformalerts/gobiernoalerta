@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192024619_UNFOLLOW_jorgebuxade_LaMadreDeSatan_7c5ad8328d76.txt
+Original SHA-256: 16256b62a9cdeeed2579d58fa2a155822aa3d536426a1020735fc5d79639fffe
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @LaMadreDeSatan (ID 1400034025671204865)
+Original observation (UTC): 2026-12-16T19:20:24.619Z
+Verified at (UTC): 2026-12-16T19:50:31.169Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T19:20:25.036Z
+Profile response SHA-256: 6eb56b43906692ffdfb5f6dc7336f079ad9f71bc11f988adc42c66152feafe82
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6304
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-16T19:50:27.847Z to 2026-12-16T19:50:28.412Z, HTTP 200, SHA-256 8892db53b8787678cda94925931271627609b230ff167e784dd58ddf17ba3c2e
+Page 2: 2026-12-16T19:50:28.416Z to 2026-12-16T19:50:28.793Z, HTTP 200, SHA-256 3839e893dee59c131c1f113e7b7099be539b808fd6270083ffe46ceb6be4fd60
+Page 3: 2026-12-16T19:50:28.802Z to 2026-12-16T19:50:29.197Z, HTTP 200, SHA-256 2e1158078ee5275f39c44f49759f4e49c2d3fd2c80ca70bb40ba2b526ef7db74
+Page 4: 2026-12-16T19:50:29.209Z to 2026-12-16T19:50:29.747Z, HTTP 200, SHA-256 22577b8bc52f0fb77b513bb150c577949a6f9b14e2ea438181e42056373060a0
+Page 5: 2026-12-16T19:50:29.755Z to 2026-12-16T19:50:30.535Z, HTTP 200, SHA-256 64ab8f9deebd22e2834583a32884e9e8d9672dccd1ff128ebf525951c33b9b95
+Page 6: 2026-12-16T19:50:30.543Z to 2026-12-16T19:50:30.900Z, HTTP 200, SHA-256 76a195b36a09723dfaeec354c44b1744162e4aaceefb4f911c6f8756f32752f5
+Page 7: 2026-12-16T19:50:30.906Z to 2026-12-16T19:50:31.169Z, HTTP 200, SHA-256 bdffc53f72aed8db1923e3dde5fe1b06bb653de45b80a48211462395c171d1bb
+Private snapshot SHA-256 (uncompressed): a51300dd7c056efe10b5f23b03ae981de013419859a1b83280f621b2dee01ca4
