@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195609954_UNFOLLOW_mavichina_SSumelzo_9fc0bfa3d9d4.txt
+Original SHA-256: 2c7006553edaa50081d83440715eda756b7698f9eeb08cfc02ab08f55815058c
+Change: UNFOLLOW @mavichina (ID 121173499) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T19:56:09.954Z
+Verified at (UTC): 2026-12-16T20:26:21.846Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T19:56:16.657Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4121
+GET https://api.twitter.com/2/users/121173499/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T20:26:19.849Z to 2026-12-16T20:26:20.241Z, HTTP 200, SHA-256 406c58a124f0949a33d23d424b6b38f6b3920e3804203b1f1a54e3aa7ca69fd4
+Page 2: 2026-12-16T20:26:20.244Z to 2026-12-16T20:26:20.673Z, HTTP 200, SHA-256 64026c70a571261949a373c1cc94219a13117894c74b89e2ae202e0d5fdc0cbb
+Page 3: 2026-12-16T20:26:20.679Z to 2026-12-16T20:26:21.208Z, HTTP 200, SHA-256 9bdaa396bdc53f4dba7569782d3d6795dd4a3deac64732a3eae22a8b494dd428
+Page 4: 2026-12-16T20:26:21.212Z to 2026-12-16T20:26:21.560Z, HTTP 200, SHA-256 2449d027a39e2c894bac2c19924c24cb41d246046656703ea5d675b75addd7a6
+Page 5: 2026-12-16T20:26:21.564Z to 2026-12-16T20:26:21.846Z, HTTP 200, SHA-256 f3505b25e02fd6e3a6c5761460c9f31fe867932c48d8cda18b6a98e5d333f361
+Private snapshot SHA-256 (uncompressed): 65c0bea1fdbd83ffc1dabc0eef197bfd4ef0610bd46e002ac3c79fce8babe7ce
