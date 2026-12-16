@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174203876_FOLLOW_aemet_esp_fran40tf_8ff11b843af0.txt
+Original SHA-256: 3ee65740c7233b814b53c907cf17c1fa6858d800e7582f18f2034f08760b5fd8
+Change: FOLLOW @aemet_esp (ID 1060403089) -> @fran40tf (ID 229588148)
+Original observation (UTC): 2026-12-16T17:42:03.876Z
+Verified at (UTC): 2026-12-16T18:12:10.181Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T17:42:11.909Z
+Profile response SHA-256: c439868ac2497988626f58c23afba8a6d425db7dc1c2be70ea07c6e898df8ef3
+Latest visible post (UTC): 2026-11-08T19:13:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 621
+GET https://api.twitter.com/2/users/1060403089/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:12:09.862Z to 2026-12-16T18:12:10.181Z, HTTP 200, SHA-256 044652c8d319d627ad51ac530bd28d25a362835e133c9d6d1a9d489305d1db85
+Private snapshot SHA-256 (uncompressed): 07e59649968be833f373f1dbb7265c6756e25c95b20777d4549cb1a8db901eba
