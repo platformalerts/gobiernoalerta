@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230810544_FOLLOW_isabelperezmoi1_piopiotwit_bca9b89fc21a.txt
+Original SHA-256: ea17554b2d62972693f5938ddd32a87e25c1cb1c6d9800234114b9adaad00697
+Change: FOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @piopiotwit (ID 2171209092)
+Original observation (UTC): 2026-12-16T23:08:10.544Z
+Verified at (UTC): 2026-12-16T23:38:29.003Z
+Elapsed seconds: 1819
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T23:08:19.206Z
+Profile response SHA-256: 8e4b02b1e1d91c74f5d944504a74d770cd85d84d6f0ef4ddb23f6e21f649df6b
+Latest visible post (UTC): 2026-12-16T17:16:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4995
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T23:38:18.838Z to 2026-12-16T23:38:20.560Z, HTTP 200, SHA-256 58198dd28729227d73b7993b11c06652d70825aed1a3b2cabb402889d76f2fde
+Page 2: 2026-12-16T23:38:20.564Z to 2026-12-16T23:38:22.134Z, HTTP 200, SHA-256 5e549f1a69837758cf2b9e8c1a6315bc02058275d01d8387bd7d761369aa07d4
+Page 3: 2026-12-16T23:38:22.144Z to 2026-12-16T23:38:24.229Z, HTTP 200, SHA-256 339a2dc5e542ee8085b12cf24a05342514c5fdd8fd8fad2bcf0e8fdb15ccd26e
+Page 4: 2026-12-16T23:38:24.234Z to 2026-12-16T23:38:27.287Z, HTTP 200, SHA-256 353ed3dc0c4b74d7d354f79353e26e31a218f16c98a90102b16bd809ce11dafa
+Page 5: 2026-12-16T23:38:27.297Z to 2026-12-16T23:38:29.003Z, HTTP 200, SHA-256 42bf1e8beed6d1628e4222cd085b786e131768c95f21d12793f366e9e791c7cb
+Private snapshot SHA-256 (uncompressed): 84d0c3d99214545c0113a7b4971594cbf7974943f05ba43452cae97098650b26
