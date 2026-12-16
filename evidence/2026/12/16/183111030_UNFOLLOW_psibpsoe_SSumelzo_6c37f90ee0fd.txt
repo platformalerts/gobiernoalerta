@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 183111030_UNFOLLOW_psibpsoe_SSumelzo_6c37f90ee0fd
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @psibpsoe (ID 36335926) https://x.com/psibpsoe
+Target: @SSumelzo (ID unknown) https://x.com/SSumelzo
+Observed at (UTC): 2026-12-16T18:31:11.030Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1543
+Legacy username list only. File modification time (UTC): 2026-12-15T09:09:26Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): fb8b00a9ffdac8e0af0c95a51f0461806b0a3a94aef03e9c417e77e86036ec2f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1542
+GET https://api.twitter.com/2/users/36335926/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:31:10.167Z to 2026-12-16T18:31:10.733Z, HTTP 200, SHA-256 9819cbefeba6a9954a87de02dc1b4af5bd96033f8bd049c9b155362656806da4
+Page 2: 2026-12-16T18:31:10.736Z to 2026-12-16T18:31:11.030Z, HTTP 200, SHA-256 174dcd31f2557b9e53bfdf8740d7b9c521ce403f96cb59b5d22eb9221ae4baa2
+Private snapshot SHA-256 (uncompressed): 3a16966e7213ef3466043ceae80806177b9989f374a15e4f241f7eb149374c8e
