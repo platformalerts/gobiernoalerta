@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114529033_FOLLOW_avtorresp_Veronicasanztv_29bc66fb0cb1.txt
+Original SHA-256: e3429375926026d209e2615adac19622763c7c7bd52d4a09902018f60c1c2550
+Change: FOLLOW @avtorresp (ID 484049273) -> @Veronicasanztv (ID 122934142)
+Original observation (UTC): 2026-12-16T11:45:29.033Z
+Verified at (UTC): 2026-12-16T12:15:32.718Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T11:45:38.235Z
+Profile response SHA-256: 3bb87dd92e04c0d059a634c2d43d601608ca5b0bb9018fd6241c71c04e453749
+Latest visible post (UTC): 2026-12-16T08:49:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1709
+GET https://api.twitter.com/2/users/484049273/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T12:15:31.846Z to 2026-12-16T12:15:32.313Z, HTTP 200, SHA-256 1d65eb03b07c120882b808f600ae0ede69b4337fb8a9b38789c8ce187a784acb
+Page 2: 2026-12-16T12:15:32.315Z to 2026-12-16T12:15:32.718Z, HTTP 200, SHA-256 4e182528d3e0467d2859ed1b7501d751546d6bbb5c3a174b388fcfc435a611d8
+Private snapshot SHA-256 (uncompressed): b9d5bfdda7ee172e14286a5045f5ed05140774b4ab4105c770818241ba0eba7f
