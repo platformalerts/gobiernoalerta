@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180017510_UNFOLLOW_patxilopez_SSumelzo_aa870f69ad33.txt
+Original SHA-256: f127146fffec839a68f36c99ee310da2da63d58558d7144280cfce397d655058
+Change: UNFOLLOW @patxilopez (ID 16084460) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T18:00:17.510Z
+Verified at (UTC): 2026-12-16T18:30:19.075Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T18:00:23.341Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2632
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T18:30:17.849Z to 2026-12-16T18:30:18.219Z, HTTP 200, SHA-256 b88fdcab5e7eb4be489cc220b510d153f3872bbc7a9558fc751a999813b9b0b4
+Page 2: 2026-12-16T18:30:18.220Z to 2026-12-16T18:30:18.704Z, HTTP 200, SHA-256 9775ab511920705b1df5c8c0c70ccfc88dc2170e47c668264e3dc5a715e23d5b
+Page 3: 2026-12-16T18:30:18.709Z to 2026-12-16T18:30:19.075Z, HTTP 200, SHA-256 7cb61d2e5c59e997fbe4f372c9881513836bc2dbc25a8346eab2315e5af36bf9
+Private snapshot SHA-256 (uncompressed): 320212edcd1a04625d6a60e41cf9d99e9aded96db5780d1fac9d8ace3e60aea0
