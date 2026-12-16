@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181015170_UNFOLLOW_psoemadridayto_SSumelzo_57bd3422dcf2.txt
+Original SHA-256: 5d54122989d2195e5df837f1ffae7b119e792eefdcb5f07359177dd09e28f4e8
+Change: UNFOLLOW @psoemadridayto (ID 2270608334) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T18:10:15.170Z
+Verified at (UTC): 2026-12-16T18:40:21.599Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T18:10:22.373Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1694
+GET https://api.twitter.com/2/users/2270608334/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:40:20.838Z to 2026-12-16T18:40:21.234Z, HTTP 200, SHA-256 bbab862a92730566d7cbd60cc0115593612fa283ef387ceccfcab58b5a3136c2
+Page 2: 2026-12-16T18:40:21.237Z to 2026-12-16T18:40:21.599Z, HTTP 200, SHA-256 8cdf1eddafe5ba3c1f74aa2329533df8f617c4adf204ef97a954396939b3656a
+Private snapshot SHA-256 (uncompressed): 30dc115b6269b2b785c7255e3891ba29e245d27ed7a38aa13600c7ebdec33038
