@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171712398_UNFOLLOW_gpssenado_SSumelzo_06157f9bfbed.txt
+Original SHA-256: 66b3f90c27b37a82794ca7535608dc2b4e37b2d683ea34b5800b3bd6cd2c1401
+Change: UNFOLLOW @gpssenado (ID 20690104) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T17:17:12.398Z
+Verified at (UTC): 2026-12-16T17:47:16.555Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T17:17:16.264Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1133
+GET https://api.twitter.com/2/users/20690104/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:47:15.841Z to 2026-12-16T17:47:16.276Z, HTTP 200, SHA-256 4bb67aa687de67b761f274ea790d518a6df6a9fd00a45d46d57edcfb1e70ffc0
+Page 2: 2026-12-16T17:47:16.278Z to 2026-12-16T17:47:16.555Z, HTTP 200, SHA-256 d3cd9d48265a2759eed48d1137e04ab729d4113d3cc74397f969e5b965031a4a
+Private snapshot SHA-256 (uncompressed): 7b09bcd603dcf7d8ff22b677dfaead8bee2b341c8797d7d35bd85144d1c4b82b
