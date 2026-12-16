@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 014252873_UNFOLLOW_izquierdaunida_juliancallejo_f4a10bca25fe
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @izquierdaunida (ID 14824411) https://x.com/izquierdaunida
+Target: @juliancallejo (ID unknown) https://x.com/juliancallejo
+Observed at (UTC): 2026-12-16T01:42:52.873Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 10654
+Legacy username list only. File modification time (UTC): 2026-12-15T00:17:33Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): c36b006e345c6848701a17ab619d158e7eb9307ad1c37762be9e9c083014e2ac
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 10653
+GET https://api.twitter.com/2/users/14824411/following?max_results=1000
+Pages: 11 (no further token)
+Page 1: 2026-12-16T01:42:48.349Z to 2026-12-16T01:42:48.749Z, HTTP 200, SHA-256 b6184ca175cf917cf4558450bed098afbc66807445df4a3e204996731b041642
+Page 2: 2026-12-16T01:42:48.753Z to 2026-12-16T01:42:49.117Z, HTTP 200, SHA-256 2211f984b66fcc51d4e6f93c44d8e51d7e714f72d109264f89f0b4bfcadbef3c
+Page 3: 2026-12-16T01:42:49.123Z to 2026-12-16T01:42:49.536Z, HTTP 200, SHA-256 0d648cebba507a5b4a1b913ea7c7349528d5f8ebb92e59ec9fe1c88a0e8f1a41
+Page 4: 2026-12-16T01:42:49.541Z to 2026-12-16T01:42:49.960Z, HTTP 200, SHA-256 c92bbb74f2d68e601cc120c0ef3ba5548cead1ecc720fba97974f890d8b0ce53
+Page 5: 2026-12-16T01:42:49.965Z to 2026-12-16T01:42:50.412Z, HTTP 200, SHA-256 bc8daed87fce3db636c9305a076d00cf95027c50e9c9027a010d6afc827805f8
+Page 6: 2026-12-16T01:42:50.416Z to 2026-12-16T01:42:50.855Z, HTTP 200, SHA-256 6955adc0cec08a711e5f0aded7d3e0147d92639a013c3f72d24bdbe58140ff8f
+Page 7: 2026-12-16T01:42:50.860Z to 2026-12-16T01:42:51.374Z, HTTP 200, SHA-256 22d86d1976472f2f63e7fd6176564e44bd67070846d41ce323a1577fa7447ad9
+Page 8: 2026-12-16T01:42:51.377Z to 2026-12-16T01:42:51.786Z, HTTP 200, SHA-256 ebc0a63837e78b8d426fb35b7048b00506cc1d54cd0c4c66f358dc2619bae8c9
+Page 9: 2026-12-16T01:42:51.792Z to 2026-12-16T01:42:52.162Z, HTTP 200, SHA-256 5230736fa8453be80ee11e2ae05ffe913013c9e7e6d128771a9c3b59afd05952
+Page 10: 2026-12-16T01:42:52.165Z to 2026-12-16T01:42:52.541Z, HTTP 200, SHA-256 573b224bfee856a34014370115bac96cddd69b81785020556da980df05f74c04
+Page 11: 2026-12-16T01:42:52.545Z to 2026-12-16T01:42:52.873Z, HTTP 200, SHA-256 9456217a5d9fcffb0ef22b396ca83015dd071e5207370b9b928093a5f0ecbf05
+Private snapshot SHA-256 (uncompressed): 5a3a0300f7a3d745dab6ed511c4d1c56a83ee3d345bbafec4f2878343714d2a2
