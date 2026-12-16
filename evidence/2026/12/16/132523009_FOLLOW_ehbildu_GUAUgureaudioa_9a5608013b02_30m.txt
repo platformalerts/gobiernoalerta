@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132523009_FOLLOW_ehbildu_GUAUgureaudioa_9a5608013b02.txt
+Original SHA-256: 2a1d66a68fe6dbf0ff36747154eefbf9486fce6b17ddfd3d080b3f7f418267a4
+Change: FOLLOW @ehbildu (ID 601887686) -> @GUAUgureaudioa (ID 1384511512564310023)
+Original observation (UTC): 2026-12-16T13:25:23.009Z
+Verified at (UTC): 2026-12-16T13:55:26.681Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T13:25:25.229Z
+Profile response SHA-256: 64e53876ef100dd081cf2d82236ea2cc4aa33a5de4ced00ca38d420978e369f6
+Latest visible post (UTC): 2026-12-16T11:30:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1407
+GET https://api.twitter.com/2/users/601887686/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T13:55:25.854Z to 2026-12-16T13:55:26.346Z, HTTP 200, SHA-256 bc14ed6b026524a2d1577dee73a96c702bcbef59325994634fc8eca7e5618b2e
+Page 2: 2026-12-16T13:55:26.349Z to 2026-12-16T13:55:26.681Z, HTTP 200, SHA-256 2bc527a1b6b545694f6039561d86033b9179778c08ed8c3e572291ca10a65098
+Private snapshot SHA-256 (uncompressed): 259509318db59cc481104fd63ddaf648baff8a2dc9c5c7663d8a233decd81455
