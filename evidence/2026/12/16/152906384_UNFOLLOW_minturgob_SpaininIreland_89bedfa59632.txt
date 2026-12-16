@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 152906384_UNFOLLOW_minturgob_SpaininIreland_89bedfa59632
+Change: UNFOLLOW (inferred from account IDs)
+Source: @minturgob (ID 148375390) https://x.com/minturgob
+Target: @SpaininIreland (ID 2362493821) https://x.com/SpaininIreland
+X account fields (JSON extract): {"id":"2362493821","name":"Spain in Ireland","username":"SpaininIreland"}
+Observed at (UTC): 2026-12-16T15:29:06.384Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1661
+GET https://api.twitter.com/2/users/148375390/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T19:10:12.108Z to 2026-12-15T19:10:12.479Z, HTTP 200, SHA-256 d0a0da6e35d4f2af9efca58aed523b1b7dde9285e81c06e094512e50a44cc125
+Page 2: 2026-12-15T19:10:12.484Z to 2026-12-15T19:10:12.864Z, HTTP 200, SHA-256 e67db4f027ea1e7b9e1b46e3dc631d128390abe06199009ae6df4b480c34fca6
+Private snapshot SHA-256 (uncompressed): 8cbb76a8e146d9323f3e1bba8ba2bbe4984c4fd377e7540145cae8e4297e9777
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1660
+GET https://api.twitter.com/2/users/148375390/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T15:29:05.518Z to 2026-12-16T15:29:06.019Z, HTTP 200, SHA-256 d0a0da6e35d4f2af9efca58aed523b1b7dde9285e81c06e094512e50a44cc125
+Page 2: 2026-12-16T15:29:06.022Z to 2026-12-16T15:29:06.384Z, HTTP 200, SHA-256 e025c47d1d841d76aaf0b448a8ec4a2420b6a623142dc6c1b8202e6a1bb76db0
+Private snapshot SHA-256 (uncompressed): c9b4149992eb52a053b72df8beb009dbe31f7b0a8b5534c3139e48b28f784b1e
