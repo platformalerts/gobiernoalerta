@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224021888_UNFOLLOW_milagrostolon_SSumelzo_1d55f86f8c07.txt
+Original SHA-256: d2d9fd488ee310965439e53ede5d9981d9ea9510956801a68ad89b9125c50d7e
+Change: UNFOLLOW @milagrostolon (ID 542031363) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T22:40:21.888Z
+Verified at (UTC): 2026-12-16T23:10:28.466Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T22:40:23.025Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1200
+GET https://api.twitter.com/2/users/542031363/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T23:10:27.853Z to 2026-12-16T23:10:28.213Z, HTTP 200, SHA-256 aadf47ce8e6454cc1816ec7caf28bc6346061a6be5dff3514fc43112c515fe57
+Page 2: 2026-12-16T23:10:28.216Z to 2026-12-16T23:10:28.466Z, HTTP 200, SHA-256 7f0a3868536ebd711897ae1115444ff437f0f2e8e2de19b804e4f60719bbebd4
+Private snapshot SHA-256 (uncompressed): 11a3c058e0ecea088dd07a3b46c9e3ed56cd943def3116482bd1ef09ee359d31
