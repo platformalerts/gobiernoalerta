@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141521000_UNFOLLOW_monica_garcia_g_ATUspain_56df25e10ed9.txt
+Original SHA-256: 1a74f0ef0d8a381bcae379595b6b242df00d091e49b8c4df6b705c670f6ef8ae
+Change: UNFOLLOW @monica_garcia_g (ID 561857372) -> @ATUspain (ID 636126399)
+Original observation (UTC): 2026-12-16T14:15:21.000Z
+Verified at (UTC): 2026-12-16T14:45:26.169Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T14:15:31.058Z
+Profile response SHA-256: 72f1c0da957717d31461e018d83b3c3c551c440cab0e72b117195cdc58f51fbc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3244
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T14:45:24.707Z to 2026-12-16T14:45:25.055Z, HTTP 200, SHA-256 f6323c6b0d9a7e859b662ef4737e062cf02c2a2a739032e0b3656f99cae1834d
+Page 2: 2026-12-16T14:45:25.058Z to 2026-12-16T14:45:25.431Z, HTTP 200, SHA-256 808de928a6a763054608600c955f9b96bd818677cd603c4183f3d60494ae4cc3
+Page 3: 2026-12-16T14:45:25.437Z to 2026-12-16T14:45:25.896Z, HTTP 200, SHA-256 c056ec3ed89a4770ef006da87cc53594bbeb7411a3852edc7d58eb98a72a52c8
+Page 4: 2026-12-16T14:45:25.900Z to 2026-12-16T14:45:26.169Z, HTTP 200, SHA-256 dde731169d74cd415f4556030c9a1b008101acb0fb9bf6c432865a2da3ed3432
+Private snapshot SHA-256 (uncompressed): d6a9c4b2018420cc9516cf53921492c4e2f04800b1990f89ad6777044175c148
