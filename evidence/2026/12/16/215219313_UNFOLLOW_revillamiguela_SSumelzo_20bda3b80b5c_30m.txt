@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215219313_UNFOLLOW_revillamiguela_SSumelzo_20bda3b80b5c.txt
+Original SHA-256: 529657c9abfa12cd2b75addc55333f244d1c53c5f2686bc4cacf48af87618aa0
+Change: UNFOLLOW @revillamiguela (ID 516405086) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T21:52:19.313Z
+Verified at (UTC): 2026-12-16T22:22:20.296Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T21:52:21.029Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 588
+GET https://api.twitter.com/2/users/516405086/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:22:19.876Z to 2026-12-16T22:22:20.296Z, HTTP 200, SHA-256 a4a992247bdeb8f14c77a375f6bf9e339627693a1ab17dbd36914d048d299c8c
+Private snapshot SHA-256 (uncompressed): 34178892096085fe5205b315cf1ac231dc6f8a3c91d8fe17f22c41c36996dbb1
