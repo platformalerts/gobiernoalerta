@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205212354_FOLLOW_victorcaminovlc_danielgalvalizi_33bd4602363e.txt
+Original SHA-256: 38c00331fceb2ddd6951a6abce54753a04a88d0edf2cf0656cff121407f334ae
+Change: FOLLOW @victorcaminovlc (ID 295284777) -> @danielgalvalizi (ID 159979641)
+Original observation (UTC): 2026-12-16T20:52:12.354Z
+Verified at (UTC): 2026-12-16T21:22:21.600Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:52:14.067Z
+Profile response SHA-256: 1bc33a7455b08165851f87888d7ca4369304ff08b8775f257e236e3e9548ec97
+Latest visible post (UTC): 2026-12-16T18:20:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3616
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T21:22:19.858Z to 2026-12-16T21:22:20.430Z, HTTP 200, SHA-256 87f856d74a0f0f4f69798b27a1865254c67e3669cd50661a5178dcdf9a6e0699
+Page 2: 2026-12-16T21:22:20.432Z to 2026-12-16T21:22:20.797Z, HTTP 200, SHA-256 68e2eac928e42f6b17e9e3c53197c510ac8ccc4ee52dbdfc9b0570f2093d5461
+Page 3: 2026-12-16T21:22:20.801Z to 2026-12-16T21:22:21.249Z, HTTP 200, SHA-256 5007ade5dc8137c3ec892e182ae83965e185d3acd441f658b40922af5c7e883b
+Page 4: 2026-12-16T21:22:21.254Z to 2026-12-16T21:22:21.600Z, HTTP 200, SHA-256 47d0d4b1345187deb90e0584ae84af4d2657d7a4062088bb0710440927ad362a
+Private snapshot SHA-256 (uncompressed): 1ae185dc72a081a7a335d74aa509602af1ad128ca0ccdd5e454c2a63ba10a704
