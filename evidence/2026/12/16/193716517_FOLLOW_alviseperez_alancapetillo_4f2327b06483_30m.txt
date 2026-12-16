@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193716517_FOLLOW_alviseperez_alancapetillo_4f2327b06483.txt
+Original SHA-256: 47d4a3b6fea46a930504fc0af321cd7fbb4b101e40982f3b59602510b7488d56
+Change: FOLLOW @alviseperez (ID 1807776840083447808) -> @alancapetillo (ID 94275160)
+Original observation (UTC): 2026-12-16T19:37:16.517Z
+Verified at (UTC): 2026-12-16T20:07:18.224Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T19:37:22.098Z
+Profile response SHA-256: 5d8fa2d900cba4dda0a5147def9d6166026d0d2e4e67f600a64f5f14d2cc2648
+Latest visible post (UTC): 2026-12-16T19:35:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 250
+GET https://api.twitter.com/2/users/1807776840083447808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T20:07:17.947Z to 2026-12-16T20:07:18.224Z, HTTP 200, SHA-256 44dfe23cd01e34cf7a2416bc21da3c3e447a440b945893ddb7d93c3be37b0703
+Private snapshot SHA-256 (uncompressed): 1269b3f8926a68cd49ba3c877dfb05f6611630db4a9127f91e9ebe0a9f58c835
