@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 103727900_UNFOLLOW_sumar_carlosemeceta_bdc927c5d2be
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sumar (ID 1535297915412955137) https://x.com/sumar
+Target: @carlosemeceta (ID 2936946441) https://x.com/carlosemeceta
+X account fields (JSON extract): {"id":"2936946441","name":"Carlos Mora Zafra 💚","username":"carlosemeceta"}
+Observed at (UTC): 2026-12-16T10:37:27.900Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 321
+GET https://api.twitter.com/2/users/1535297915412955137/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T02:40:15.450Z to 2026-12-16T02:40:15.731Z, HTTP 200, SHA-256 a867817aeb60ed067cd628c7a110f8f2670c06238f0a8b0e5167a377022729dc
+Private snapshot SHA-256 (uncompressed): 6236dd44b52da0cdbecf6ada25f35aedfbb8f3a2f1a4d72e08b91abad96719ec
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 320
+GET https://api.twitter.com/2/users/1535297915412955137/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T10:37:27.641Z to 2026-12-16T10:37:27.900Z, HTTP 200, SHA-256 42b9a1ee045be44db0a769103fb954e3b78219aa4bb0edeaf1ded2ab47c9e22f
+Private snapshot SHA-256 (uncompressed): f9596060679dcf6ae82da5ae86f1a8f7cacec645bccfd244e9f3f5dc19a2d0fb
