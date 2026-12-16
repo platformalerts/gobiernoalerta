@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171606121_UNFOLLOW_mguardiolam_Bartolomlascas1_185b7a9f0b50.txt
+Original SHA-256: 27b941f0a7ce179899f2d64c0a361d826b135ba5b5ca566ddf4d05bf65d2b4e8
+Change: UNFOLLOW @mguardiolam (ID 1490631187232178177) -> @Bartolomlascas1 (ID unknown)
+Original observation (UTC): 2026-12-16T17:16:06.121Z
+Verified at (UTC): 2026-12-16T17:46:12.103Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T17:16:12.057Z
+Profile response SHA-256: 29f0638529d7e567bb824111d3c32598811a3e91c529a930caada11ca954e8cd
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3255
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T17:46:10.538Z to 2026-12-16T17:46:11.037Z, HTTP 200, SHA-256 9a9b118fc3396d275b8046d64f11254efaebec7251a2f08364f5cb16d68209f5
+Page 2: 2026-12-16T17:46:11.040Z to 2026-12-16T17:46:11.431Z, HTTP 200, SHA-256 ff140c8fbc662c7ba079a0363b8e1893431391604476fd960af3e2e81225ee0a
+Page 3: 2026-12-16T17:46:11.437Z to 2026-12-16T17:46:11.816Z, HTTP 200, SHA-256 1488a544cbad22436bbd5204e5549f342b0a243f127f8a861b032cc8af88f638
+Page 4: 2026-12-16T17:46:11.819Z to 2026-12-16T17:46:12.103Z, HTTP 200, SHA-256 16beddb14ac369128a9bfc8a5c088ea48c4866f0110b99afbefb3ee9f34a2c29
+Private snapshot SHA-256 (uncompressed): c96da473b553f28b34e0a8b3a2a860d91dfb13b9375731a5ba7aebf09b980299
