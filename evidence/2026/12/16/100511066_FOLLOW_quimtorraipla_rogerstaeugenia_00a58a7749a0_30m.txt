@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100511066_FOLLOW_quimtorraipla_rogerstaeugenia_00a58a7749a0.txt
+Original SHA-256: c74e6b5b802fe9612191aa34356e883b3d39cb268f3feae8651b4e4ef708a78e
+Change: FOLLOW @quimtorraipla (ID 4703390322) -> @rogerstaeugenia (ID 117115868)
+Original observation (UTC): 2026-12-16T10:05:11.066Z
+Verified at (UTC): 2026-12-16T10:35:13.652Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T10:05:12.369Z
+Profile response SHA-256: 5270dd0c41e816f32b0325eea29e91f6ebf33243051bb12ec9aa459875040098
+Latest visible post (UTC): 2026-12-15T23:21:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1533
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T10:35:12.853Z to 2026-12-16T10:35:13.319Z, HTTP 200, SHA-256 b67c17ed76370f40c74d054f6b9e896f4f4dce86610b6347db6c45c96d5b129b
+Page 2: 2026-12-16T10:35:13.322Z to 2026-12-16T10:35:13.652Z, HTTP 200, SHA-256 61f38a8f933c5dca105866bbeee2c4816d860207c1ce8d276250521642a69ad8
+Private snapshot SHA-256 (uncompressed): 50758ee9deb3a60d9789c269658f207916d43e38a6a633ed75a95654d4d369fd
