@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 170918539_UNFOLLOW_jmalbares_SSumelzo_a4834f8dd7d6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jmalbares (ID 1126761835519139840) https://x.com/jmalbares
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-16T17:09:18.539Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 297
+GET https://api.twitter.com/2/users/1126761835519139840/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T09:13:16.623Z to 2026-12-16T09:13:16.922Z, HTTP 200, SHA-256 6449753b45c595094d97a676ba5445577a46e5d125af51e7121de2050963fe2c
+Private snapshot SHA-256 (uncompressed): 1b48b70b848cacd952e5feed64daf282923646aa70dd8c3e082ef7efb2f144c4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 296
+GET https://api.twitter.com/2/users/1126761835519139840/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T17:09:18.156Z to 2026-12-16T17:09:18.539Z, HTTP 200, SHA-256 47767c061d2ddc75b708deaf53b85a641a309af264a5e23a8b747e39722b2830
+Private snapshot SHA-256 (uncompressed): 89250418486c4154f12e3374af05d60a26bede1c2cd44a5ccea88f3e4e65ee5b
