@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185305666_UNFOLLOW_jse_org_SSumelzo_a834ff35700d.txt
+Original SHA-256: 061138b01bcb48c0b1c59d02fe2c148e249ae757c415a8350d1d2b0e17b99a85
+Change: UNFOLLOW @jse_org (ID 93033748) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T18:53:05.666Z
+Verified at (UTC): 2026-12-16T19:23:07.418Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T18:53:07.296Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2653
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T19:23:06.356Z to 2026-12-16T19:23:06.711Z, HTTP 200, SHA-256 d12ef879f150fda3029b5dad08a4638abcb29e73b30c33ed10680c0b03485d79
+Page 2: 2026-12-16T19:23:06.714Z to 2026-12-16T19:23:07.076Z, HTTP 200, SHA-256 8134a73caa7a6e24313ce8a91c1996dbab825e2ac1b2deedf9262062c3e222d1
+Page 3: 2026-12-16T19:23:07.084Z to 2026-12-16T19:23:07.418Z, HTTP 200, SHA-256 8bff283ae85bf6e8e508f43cbf623deb3b3793afe8e19e6b1c1ffe1143ee9a05
+Private snapshot SHA-256 (uncompressed): 19a4a80f3a31dee9ef676d534c1b2c8e0de9464ec5ad0cde42c194ec7ef9cc63
