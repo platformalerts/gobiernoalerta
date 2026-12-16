@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113212346_UNFOLLOW_regiondemurcia_SpaininIreland_afce4f1324c7.txt
+Original SHA-256: 4ad0b07f710af6a046c6281009562fb59429454e939246804a9f9c7ad5b5a63a
+Change: UNFOLLOW @regiondemurcia (ID 99904689) -> @SpaininIreland (ID 2362493821)
+Original observation (UTC): 2026-12-16T11:32:12.346Z
+Verified at (UTC): 2026-12-16T12:02:14.486Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T11:32:21.564Z
+Profile response SHA-256: 90034f3e43bda030265d8ecc9793950c6ead29c77d9852d388d082b3958acd0d
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1263
+GET https://api.twitter.com/2/users/99904689/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T12:02:13.844Z to 2026-12-16T12:02:14.240Z, HTTP 200, SHA-256 7e2502a8d7527386588d2dd7df564ca6d896ef9397c9e43bd6717372dbbd48c8
+Page 2: 2026-12-16T12:02:14.243Z to 2026-12-16T12:02:14.486Z, HTTP 200, SHA-256 234cc066459c19b78d134ff39115c9313b3a7d2284d35d44c10218dbf5f8f553
+Private snapshot SHA-256 (uncompressed): 7a7f496b4b75ed6f3a6c74080eaaa355bf466689c0934dc88247e05c6729c097
