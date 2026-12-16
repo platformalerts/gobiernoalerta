@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184809574_UNFOLLOW_simancasrafael_SSumelzo_8a9f20bcd1ba.txt
+Original SHA-256: 68d5b91b03e198cb34096e6ebe3ebb37a6b97836221e407e64763357d3bf9c3d
+Change: UNFOLLOW @simancasrafael (ID 402219133) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T18:48:09.574Z
+Verified at (UTC): 2026-12-16T19:18:16.025Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T18:48:16.044Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2422
+GET https://api.twitter.com/2/users/402219133/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T19:18:14.850Z to 2026-12-16T19:18:15.256Z, HTTP 200, SHA-256 dc0d9511e77227af2607d05eacc383b0d94c738cf2f0d16b30ea42f23f8b1939
+Page 2: 2026-12-16T19:18:15.260Z to 2026-12-16T19:18:15.759Z, HTTP 200, SHA-256 52d309f96a6f375bf2be4830d7c2dcaa0108081b3bc4e3a51aee78472dee2795
+Page 3: 2026-12-16T19:18:15.765Z to 2026-12-16T19:18:16.025Z, HTTP 200, SHA-256 7584eceba5e9de54976486b47e0e165d3b695b427ba54a9c8eddb1d3089a284d
+Private snapshot SHA-256 (uncompressed): 27ad6733951c9c65cab52cd4a60fd862a910fa6a24190846acb92dedbda1ba95
