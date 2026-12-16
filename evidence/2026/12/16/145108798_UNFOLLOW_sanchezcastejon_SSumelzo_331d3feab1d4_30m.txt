@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145108798_UNFOLLOW_sanchezcastejon_SSumelzo_331d3feab1d4.txt
+Original SHA-256: 97f391839c7c05d331f043da616b406a6aa720468b7091e11da26e97cc329b15
+Change: UNFOLLOW @sanchezcastejon (ID 68740712) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T14:51:08.798Z
+Verified at (UTC): 2026-12-16T15:21:11.911Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T14:51:10.376Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5616
+GET https://api.twitter.com/2/users/68740712/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-16T15:21:08.848Z to 2026-12-16T15:21:09.349Z, HTTP 200, SHA-256 afac18bd9f1eef882fdbee3c30938f7732da41ffa92f6400c3dc143aa3f038b4
+Page 2: 2026-12-16T15:21:09.354Z to 2026-12-16T15:21:09.971Z, HTTP 200, SHA-256 9c61e0b2ce55377dd2d06fcfaf5d8466f83969332da185f0d2f88b4553fef356
+Page 3: 2026-12-16T15:21:09.976Z to 2026-12-16T15:21:10.578Z, HTTP 200, SHA-256 e9e03d3f2b1fe164dd373f1120a3de3f1f8cf5ee81ba658e8e33d7d082cac254
+Page 4: 2026-12-16T15:21:10.581Z to 2026-12-16T15:21:11.051Z, HTTP 200, SHA-256 b18db353701452ad46087bcc6dec05154d341e76ced47fc2f854f9689637b0a6
+Page 5: 2026-12-16T15:21:11.056Z to 2026-12-16T15:21:11.478Z, HTTP 200, SHA-256 4114695272326d29a83fe0181f5af1aa5957f3fa0709a02323bf1d29caf1c5c2
+Page 6: 2026-12-16T15:21:11.483Z to 2026-12-16T15:21:11.911Z, HTTP 200, SHA-256 707fa1c4a94c50893fc17ab305a79f9bb8ae176768c666b825ee82a1cf553345
+Private snapshot SHA-256 (uncompressed): a78f0c51f1c9e2535eed3e68bdebb62f1efa5b52075e702740d729691374bfc9
