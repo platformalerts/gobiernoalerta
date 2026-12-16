@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163622358_UNFOLLOW_raquelsjimenez_SSumelzo_4a9632885487.txt
+Original SHA-256: 87ac2b27fa04eba09da5efd5572293a45a77fa3f176bf86a53610a30c5f45842
+Change: UNFOLLOW @raquelsjimenez (ID 376658822) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T16:36:22.358Z
+Verified at (UTC): 2026-12-16T17:06:27.932Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T16:36:31.358Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1673
+GET https://api.twitter.com/2/users/376658822/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:06:26.952Z to 2026-12-16T17:06:27.416Z, HTTP 200, SHA-256 3cd7decc5dce77014fb83c914a047e09db78a2d2d419a72b263f8ca43b477811
+Page 2: 2026-12-16T17:06:27.419Z to 2026-12-16T17:06:27.932Z, HTTP 200, SHA-256 bc17727127ae14f49938a3c5953f43d3a3b66fc97f165e357c4f3636020e852c
+Private snapshot SHA-256 (uncompressed): eb76f9683fdadba3e2e4a1992eeb3d3cd19d6c4f2b25dc63aceb91c1e2b89700
