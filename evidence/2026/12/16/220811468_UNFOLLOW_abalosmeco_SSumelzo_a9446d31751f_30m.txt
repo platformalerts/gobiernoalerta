@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220811468_UNFOLLOW_abalosmeco_SSumelzo_a9446d31751f.txt
+Original SHA-256: 53f7c8aa67d3f7d994c106d229da6af4bb8bc8f45d7de250a386b9880c411da7
+Change: UNFOLLOW @abalosmeco (ID 202372417) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T22:08:11.468Z
+Verified at (UTC): 2026-12-16T22:38:13.762Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T22:08:17.028Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1998
+GET https://api.twitter.com/2/users/202372417/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T22:38:12.852Z to 2026-12-16T22:38:13.397Z, HTTP 200, SHA-256 67e63cd6a4f34714ba2ca28a7e32fface6a65fb2917c34c654d1ddd70004364a
+Page 2: 2026-12-16T22:38:13.401Z to 2026-12-16T22:38:13.762Z, HTTP 200, SHA-256 642207aeba2d366e729aee14d76d2d6aa6117504baf6e29f278b51376be8a5ec
+Private snapshot SHA-256 (uncompressed): a4c0d475863d0ea5a41955b4cf45654fcbf26a43760c11da811c532cd5a87a53
