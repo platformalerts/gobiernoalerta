@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142513023_UNFOLLOW_isabelrguez_SSumelzo_2c9a64da6973.txt
+Original SHA-256: 25d00c8ef1329a63ca42af4ce34bba628e25e055315ea28ba0591b0d58af3dd9
+Change: UNFOLLOW @isabelrguez (ID 140862366) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T14:25:13.023Z
+Verified at (UTC): 2026-12-16T14:55:22.426Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T14:25:14.129Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2036
+GET https://api.twitter.com/2/users/140862366/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T14:55:21.256Z to 2026-12-16T14:55:21.766Z, HTTP 200, SHA-256 2bdd135f0046b94531545e935ef001ea495848d93c56563a770b8d2a4e293ae0
+Page 2: 2026-12-16T14:55:21.769Z to 2026-12-16T14:55:22.198Z, HTTP 200, SHA-256 b3bb65fc4c3d4db728e4ab319a90a8a1c708c126ddaa18f509e39d10562a5432
+Page 3: 2026-12-16T14:55:22.202Z to 2026-12-16T14:55:22.426Z, HTTP 200, SHA-256 355a2210c724f7b206a122005d9f87670e560fd85fff67cc843e8e1e96e38d40
+Private snapshot SHA-256 (uncompressed): 4b603164fdfa3d5b5c518c4bb913dce62e32a3606913b7e0eee8e9364b3989d6
