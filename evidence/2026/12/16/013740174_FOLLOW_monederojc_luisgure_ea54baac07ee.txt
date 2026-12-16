@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 013740174_FOLLOW_monederojc_luisgure_ea54baac07ee
+Change: FOLLOW (inferred from account IDs)
+Source: @monederojc (ID 108670198) https://x.com/monederojc
+Target: @luisgure (ID 11863492) https://x.com/luisgure
+X account fields (JSON extract): {"id":"11863492","name":"luisgure","username":"luisgure"}
+Observed at (UTC): 2026-12-16T01:37:40.174Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T18:31:11.756Z to 2026-12-15T18:31:12.198Z, HTTP 200, SHA-256 5b9d36ab2d53adb6a3435dbf42e8ed5b2e0fbb4c3ec40623569fe178c0455994
+Page 2: 2026-12-15T18:31:12.203Z to 2026-12-15T18:31:12.629Z, HTTP 200, SHA-256 c9396c5c3968d95c00c34959890c1d58d5c385987ead050358fb06ae5f48c115
+Private snapshot SHA-256 (uncompressed): b8744343cf39100cc8bd8aa9f680a67f3db566825a32612df3992a7c6fa433bf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1726
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T01:37:39.401Z to 2026-12-16T01:37:39.843Z, HTTP 200, SHA-256 897d3c4b60830d941db9e1756f695a15a0ea4ce1e6f516651f5c1e11a48816d5
+Page 2: 2026-12-16T01:37:39.847Z to 2026-12-16T01:37:40.174Z, HTTP 200, SHA-256 587f0172ac35b886e9dc2e760a28641f5a68775a2abad8849490996f46fc0b47
+Private snapshot SHA-256 (uncompressed): 944759facea6b4544a3bb88ad250d7cefc888108cb3de191b03ad40c6336ceae
