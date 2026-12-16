@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193716517_FOLLOW_alviseperez_alancapetillo_4f2327b06483
+Change: FOLLOW (inferred from account IDs)
+Source: @alviseperez (ID 1807776840083447808) https://x.com/alviseperez
+Target: @alancapetillo (ID 94275160) https://x.com/alancapetillo
+X account fields (JSON extract): {"id":"94275160","name":"Alan D. Capetillo","username":"alancapetillo"}
+Observed at (UTC): 2026-12-16T19:37:16.517Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 249
+GET https://api.twitter.com/2/users/1807776840083447808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T12:49:19.606Z to 2026-12-16T12:49:19.899Z, HTTP 200, SHA-256 84280207cfe93801fd8c74f8530bd624a56f94c5daada6e1834d12d0b25892b6
+Private snapshot SHA-256 (uncompressed): eef40fa2371475d92a12fdc583863123b2ecb8aab4713c41df298dd2b1f32629
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 250
+GET https://api.twitter.com/2/users/1807776840083447808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:37:16.200Z to 2026-12-16T19:37:16.517Z, HTTP 200, SHA-256 44dfe23cd01e34cf7a2416bc21da3c3e447a440b945893ddb7d93c3be37b0703
+Private snapshot SHA-256 (uncompressed): c30477d78c09d86c5eb7afdda762ba40e553efda1bb6ce54787b29919a244f65
