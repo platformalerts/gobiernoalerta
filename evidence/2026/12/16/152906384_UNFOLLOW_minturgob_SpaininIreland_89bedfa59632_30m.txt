@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152906384_UNFOLLOW_minturgob_SpaininIreland_89bedfa59632.txt
+Original SHA-256: cc97a47ec6e4ed115697cb29b3b88caee0682f61da4c472f7a4cfe2a0f73b468
+Change: UNFOLLOW @minturgob (ID 148375390) -> @SpaininIreland (ID 2362493821)
+Original observation (UTC): 2026-12-16T15:29:06.384Z
+Verified at (UTC): 2026-12-16T15:59:11.829Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T15:29:11.041Z
+Profile response SHA-256: 90034f3e43bda030265d8ecc9793950c6ead29c77d9852d388d082b3958acd0d
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1660
+GET https://api.twitter.com/2/users/148375390/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T15:59:10.848Z to 2026-12-16T15:59:11.466Z, HTTP 200, SHA-256 d0a0da6e35d4f2af9efca58aed523b1b7dde9285e81c06e094512e50a44cc125
+Page 2: 2026-12-16T15:59:11.469Z to 2026-12-16T15:59:11.829Z, HTTP 200, SHA-256 e025c47d1d841d76aaf0b448a8ec4a2420b6a623142dc6c1b8202e6a1bb76db0
+Private snapshot SHA-256 (uncompressed): b994f86bfb24bd22e244bcc3dd7e6e1e8fc58170d7692fa339b505b8667f6e6a
