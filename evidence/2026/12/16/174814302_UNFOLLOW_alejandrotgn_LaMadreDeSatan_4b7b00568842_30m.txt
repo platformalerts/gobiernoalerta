@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174814302_UNFOLLOW_alejandrotgn_LaMadreDeSatan_4b7b00568842.txt
+Original SHA-256: 5fc9d7033fba5972c9b64f7094b41b9354d6bf5c15536fc8cb0270c8d04c779f
+Change: UNFOLLOW @alejandrotgn (ID 241043904) -> @LaMadreDeSatan (ID 1400034025671204865)
+Original observation (UTC): 2026-12-16T17:48:14.302Z
+Verified at (UTC): 2026-12-16T18:18:19.195Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T17:48:22.848Z
+Profile response SHA-256: 6eb56b43906692ffdfb5f6dc7336f079ad9f71bc11f988adc42c66152feafe82
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7085
+GET https://api.twitter.com/2/users/241043904/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-16T18:18:15.962Z to 2026-12-16T18:18:16.405Z, HTTP 200, SHA-256 b65cbf6beaae6407f13f87829b6c5baf710071364c69110692a00dc775ccfc9b
+Page 2: 2026-12-16T18:18:16.408Z to 2026-12-16T18:18:16.790Z, HTTP 200, SHA-256 f78c88b276ca7c9f596893c63b36f31c368ab2a8ca1f62b8abf9858cefcbf43f
+Page 3: 2026-12-16T18:18:16.798Z to 2026-12-16T18:18:17.368Z, HTTP 200, SHA-256 7e8bf16aaf8dd152e2ac6782852ff53b8a2d5645ec606cbaf7510c460a71adf1
+Page 4: 2026-12-16T18:18:17.375Z to 2026-12-16T18:18:17.806Z, HTTP 200, SHA-256 89f47b741631d57033227df036bea833318dc5cb51aa7eef99cd31285c5f24dc
+Page 5: 2026-12-16T18:18:17.814Z to 2026-12-16T18:18:18.180Z, HTTP 200, SHA-256 78fdfd5d279c9879c369312f11ce1f415e52ba18621dbae25b47e509972e0f9c
+Page 6: 2026-12-16T18:18:18.183Z to 2026-12-16T18:18:18.539Z, HTTP 200, SHA-256 4a52719b065ed931562d3522ed49a190c693399f0d0184940155e124a87307af
+Page 7: 2026-12-16T18:18:18.545Z to 2026-12-16T18:18:18.954Z, HTTP 200, SHA-256 6787411c4d21e4a91bc3eb2b3b4af01497fda62a2e3452f2b72d4a25a548ac6b
+Page 8: 2026-12-16T18:18:18.958Z to 2026-12-16T18:18:19.195Z, HTTP 200, SHA-256 fe731b77918c93c7ddef94968ff734307f93ede07c6f9395a97fa5dc314d2d00
+Private snapshot SHA-256 (uncompressed): 78d1381abc816c56a201e88ab1634b287ed2cbc3467c7ee700c2d57af2c2e4a1
