@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200911475_UNFOLLOW_dianamorantr_SSumelzo_1d19248b7bb6.txt
+Original SHA-256: 3459efa90afdc5ea67b62f4bc5776e30dc6d3c01a63bcfa9c42b52cbab1e92e4
+Change: UNFOLLOW @dianamorantr (ID 358127129) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T20:09:11.475Z
+Verified at (UTC): 2026-12-16T20:39:21.017Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T20:09:17.823Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2712
+GET https://api.twitter.com/2/users/358127129/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T20:39:19.952Z to 2026-12-16T20:39:20.323Z, HTTP 200, SHA-256 5d375c8bd1891e828c0be4fabb64a73579f1608f0f88b0d78ad6a9028c115c9a
+Page 2: 2026-12-16T20:39:20.327Z to 2026-12-16T20:39:20.689Z, HTTP 200, SHA-256 c42843cb31268f9b0694cdc2f858100227b278392c223d231afffdf14cd8abcf
+Page 3: 2026-12-16T20:39:20.695Z to 2026-12-16T20:39:21.017Z, HTTP 200, SHA-256 d7c0dfdf23d46e39d5186ad7da17509e466b953635810071ce5325a18ccb2ff6
+Private snapshot SHA-256 (uncompressed): 32f1c787fac87d3e8aab28e3f406e2a5abb007a25aa17c13527334cc3da6647f
