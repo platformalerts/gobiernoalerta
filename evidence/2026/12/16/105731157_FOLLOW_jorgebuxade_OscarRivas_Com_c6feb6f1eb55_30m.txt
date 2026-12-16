@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105731157_FOLLOW_jorgebuxade_OscarRivas_Com_c6feb6f1eb55.txt
+Original SHA-256: bf7f9a0bb7070c0a17d06f4f54f3e42d1f77b8d5ce5c7becad9c1e87362f12fe
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @OscarRivas_Com (ID 773928703374000130)
+Original observation (UTC): 2026-12-16T10:57:31.157Z
+Verified at (UTC): 2026-12-16T11:27:40.699Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T10:57:35.703Z
+Profile response SHA-256: 2e27e4cba0f311b0bb4938e61d862991649a448edb0aa7e3f8bc9e4603028768
+Latest visible post (UTC): 2026-12-16T09:43:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6305
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-16T11:27:37.851Z to 2026-12-16T11:27:38.453Z, HTTP 200, SHA-256 8892db53b8787678cda94925931271627609b230ff167e784dd58ddf17ba3c2e
+Page 2: 2026-12-16T11:27:38.457Z to 2026-12-16T11:27:38.833Z, HTTP 200, SHA-256 b8a8e105b3033aadf4af40236770df65ab2395e90848bc4a6e7896ec765ddcdf
+Page 3: 2026-12-16T11:27:38.845Z to 2026-12-16T11:27:39.264Z, HTTP 200, SHA-256 18dfef23ea99e510121399afb1d635e7566d9de8c20c1df6bc156f5af633b895
+Page 4: 2026-12-16T11:27:39.273Z to 2026-12-16T11:27:39.648Z, HTTP 200, SHA-256 16cb9a9320f29415f492d5206e9cff8a1c165a9f4e8d24bf3928ccfbc937add6
+Page 5: 2026-12-16T11:27:39.658Z to 2026-12-16T11:27:40.053Z, HTTP 200, SHA-256 3ea6938cf3090d0b037ed65a384e07ddf56ecba958f711b71b1210d5481197b7
+Page 6: 2026-12-16T11:27:40.059Z to 2026-12-16T11:27:40.424Z, HTTP 200, SHA-256 99413cd3db9409a46de833e9987c5167fc4372488ce870706608b30ad4786be7
+Page 7: 2026-12-16T11:27:40.430Z to 2026-12-16T11:27:40.699Z, HTTP 200, SHA-256 50bf26507252e624665fd5f8f88b5f0083752769c7fa998ca222ea1ce73fa8da
+Private snapshot SHA-256 (uncompressed): bd5836d690bda3e77425ce24257984688de67c97b9b5b21a06560db85730234a
