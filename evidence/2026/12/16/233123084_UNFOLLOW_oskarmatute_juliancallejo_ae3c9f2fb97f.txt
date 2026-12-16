@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 233123084_UNFOLLOW_oskarmatute_juliancallejo_ae3c9f2fb97f
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @oskarmatute (ID 27675374) https://x.com/oskarmatute
+Target: @juliancallejo (ID unknown) https://x.com/juliancallejo
+Observed at (UTC): 2026-12-16T23:31:23.084Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4118
+Legacy username list only. File modification time (UTC): 2026-12-15T04:26:10Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 08df903d49a75636d3d148c6236a8a220115d565ac559bc8eb44020ef6cb13b1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4117
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T23:31:21.230Z to 2026-12-16T23:31:21.643Z, HTTP 200, SHA-256 4a49e228cf202e5222c2f66fd13a14ff5f7f0233889b2f007aa8855cd84224f5
+Page 2: 2026-12-16T23:31:21.647Z to 2026-12-16T23:31:22.004Z, HTTP 200, SHA-256 42db7dc37dc6db20c87b547e950270c9755e6f4c52e2db5353ff6d74ed84de51
+Page 3: 2026-12-16T23:31:22.008Z to 2026-12-16T23:31:22.417Z, HTTP 200, SHA-256 e3b02ba4a9d40420951ee0da3a44dbc262ece183cd41c9b37412ed64b9b5f418
+Page 4: 2026-12-16T23:31:22.421Z to 2026-12-16T23:31:22.817Z, HTTP 200, SHA-256 84f5af12e9de82982e75769dccb73ccf2a422e582e77baa23e2eca4f657bbf86
+Page 5: 2026-12-16T23:31:22.821Z to 2026-12-16T23:31:23.084Z, HTTP 200, SHA-256 daf3f67c9bdbe03f464eb95afcc5cf3ef47edf8259005cedc31093f8d4d53be4
+Private snapshot SHA-256 (uncompressed): cc58c6f4bd9934d11f0260b0a369758c8564a0cc3fcba83d29c3a21094535a00
