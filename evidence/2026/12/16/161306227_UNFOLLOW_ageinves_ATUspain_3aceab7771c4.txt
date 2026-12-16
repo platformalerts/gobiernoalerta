@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 161306227_UNFOLLOW_ageinves_ATUspain_3aceab7771c4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ageinves (ID 192981712) https://x.com/ageinves
+Target: @ATUspain (ID 636126399) https://x.com/ATUspain
+X account fields (JSON extract): {"id":"636126399","name":"TRANSPARENCIAUNIV","username":"ATUspain"}
+Observed at (UTC): 2026-12-16T16:13:06.227Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1106
+GET https://api.twitter.com/2/users/192981712/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T18:01:17.154Z to 2026-12-15T18:01:17.680Z, HTTP 200, SHA-256 cd0208be71dea7912e126569da1e41229dc3d7f8d16f7510224edae9564c30b6
+Page 2: 2026-12-15T18:01:17.685Z to 2026-12-15T18:01:17.970Z, HTTP 200, SHA-256 1d61a63e59972146a3672892a1724e4e4033af4477c894ffd7065b1cb56b334b
+Private snapshot SHA-256 (uncompressed): 8d82a558b510e3b245a50801fe50e42758db84064596d5ecabb8f38f5176d70a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1105
+GET https://api.twitter.com/2/users/192981712/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T16:13:05.593Z to 2026-12-16T16:13:05.938Z, HTTP 200, SHA-256 7d341461000ca52a885e987b3efe8de60fdc405592830ca70df5a9e3dcab29c7
+Page 2: 2026-12-16T16:13:05.940Z to 2026-12-16T16:13:06.227Z, HTTP 200, SHA-256 f3f387821eb84fb498bef332312bbe1f4ee43909c60184cf5d074b413c9d93eb
+Private snapshot SHA-256 (uncompressed): 77223661c43103c482207bfe20797c32a2f0058a48672f1b3eba652ba5e79a71
