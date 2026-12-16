@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160824367_UNFOLLOW_rebeca_torro_SSumelzo_f59000024b64.txt
+Original SHA-256: 90aefde35c20d9908d138d6505a4e2df00bf2ea7a5a5167e55778deb1cb738b3
+Change: UNFOLLOW @rebeca_torro (ID 98963212) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T16:08:24.367Z
+Verified at (UTC): 2026-12-16T16:38:29.976Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T16:08:28.247Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4734
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T16:38:27.700Z to 2026-12-16T16:38:28.180Z, HTTP 200, SHA-256 17aad2a4f5411f23431fee17128b25d4999c09b85e3f82b46d812c5b524c65d0
+Page 2: 2026-12-16T16:38:28.184Z to 2026-12-16T16:38:28.626Z, HTTP 200, SHA-256 9eaee119f295662b6646bfb51b4a2c52189c78db39f146aa437b74fa4bf2a9fc
+Page 3: 2026-12-16T16:38:28.632Z to 2026-12-16T16:38:29.116Z, HTTP 200, SHA-256 63c7565006b33f34b7d8a45c5607f222f2e4de7824627ec1fcea48a021214011
+Page 4: 2026-12-16T16:38:29.121Z to 2026-12-16T16:38:29.529Z, HTTP 200, SHA-256 e4537dcd83f0073ce03468edc174baeb89d5fd9b996c440365c163e8c6cb49b6
+Page 5: 2026-12-16T16:38:29.533Z to 2026-12-16T16:38:29.976Z, HTTP 200, SHA-256 c334c77f48cc6114ecc5856332912e20741154184192f492261cd995ef43c193
+Private snapshot SHA-256 (uncompressed): f935df8fca9d54d994b1dd872eeb8c20406e3292eadbec61efadfb9578630730
