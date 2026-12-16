@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215219313_UNFOLLOW_revillamiguela_SSumelzo_20bda3b80b5c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @revillamiguela (ID 516405086) https://x.com/revillamiguela
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-16T21:52:19.313Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 589
+GET https://api.twitter.com/2/users/516405086/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T09:57:13.606Z to 2026-12-16T09:57:13.911Z, HTTP 200, SHA-256 446456ac7ba81a39b2baa2a73bbea6fc00521d766c2cd70c24b81eaf3820db01
+Private snapshot SHA-256 (uncompressed): 3d4a4b3007c8412451376e237708614b41b26fa47f8dbdfae4e66bc52862a89a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 588
+GET https://api.twitter.com/2/users/516405086/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:52:19.010Z to 2026-12-16T21:52:19.313Z, HTTP 200, SHA-256 a4a992247bdeb8f14c77a375f6bf9e339627693a1ab17dbd36914d048d299c8c
+Private snapshot SHA-256 (uncompressed): 3e87c905e67e653d3af57a81f57d88922c549edeea34b1d59ba82b703ea0b57d
