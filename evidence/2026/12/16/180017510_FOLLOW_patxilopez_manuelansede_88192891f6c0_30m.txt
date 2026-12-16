@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180017510_FOLLOW_patxilopez_manuelansede_88192891f6c0.txt
+Original SHA-256: 579ea1f0066f423edd720dde186f50e6735ed4b0adb4b1b2e939a844c1c7c8a7
+Change: FOLLOW @patxilopez (ID 16084460) -> @manuelansede (ID 96642355)
+Original observation (UTC): 2026-12-16T18:00:17.510Z
+Verified at (UTC): 2026-12-16T18:30:19.075Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:00:23.117Z
+Profile response SHA-256: 7873c6ed754ba618341e72ba895a31302420b4bc5d3139dd29e24498c0fa833b
+Latest visible post (UTC): 2026-12-16T16:33:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2632
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T18:30:17.849Z to 2026-12-16T18:30:18.219Z, HTTP 200, SHA-256 b88fdcab5e7eb4be489cc220b510d153f3872bbc7a9558fc751a999813b9b0b4
+Page 2: 2026-12-16T18:30:18.220Z to 2026-12-16T18:30:18.704Z, HTTP 200, SHA-256 9775ab511920705b1df5c8c0c70ccfc88dc2170e47c668264e3dc5a715e23d5b
+Page 3: 2026-12-16T18:30:18.709Z to 2026-12-16T18:30:19.075Z, HTTP 200, SHA-256 7cb61d2e5c59e997fbe4f372c9881513836bc2dbc25a8346eab2315e5af36bf9
+Private snapshot SHA-256 (uncompressed): 320212edcd1a04625d6a60e41cf9d99e9aded96db5780d1fac9d8ace3e60aea0
