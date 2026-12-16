@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192211993_UNFOLLOW_teruelexiste__SSumelzo_13b0542dc09f.txt
+Original SHA-256: 1fe02db45527644fa4238d2a9a8008a643a37668d4c03f81b2eb55e9c019e49e
+Change: UNFOLLOW @teruelexiste_ (ID 988813578588258304) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T19:22:11.993Z
+Verified at (UTC): 2026-12-16T19:52:19.543Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T19:22:13.044Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1402
+GET https://api.twitter.com/2/users/988813578588258304/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T19:52:18.851Z to 2026-12-16T19:52:19.250Z, HTTP 200, SHA-256 7b7c69f50de2750652467f5ec520a907ba2287db9fb15ab24dc1167e091a4a18
+Page 2: 2026-12-16T19:52:19.253Z to 2026-12-16T19:52:19.543Z, HTTP 200, SHA-256 c03e2b04f8cb489f9ecc8a4c7bc09f52f1512f43c3b7cc05375277a3c6fdac27
+Private snapshot SHA-256 (uncompressed): f90136a2c9f7ae47dcbc53128477920b1886cb65531a84dd0d461e758a07ef92
