@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 085618230_UNFOLLOW_paradores_SpaininIreland_a2b5f191a2a5
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @paradores (ID 156424934) https://x.com/paradores
+Target: @SpaininIreland (ID unknown) https://x.com/SpaininIreland
+Observed at (UTC): 2026-12-17T08:56:18.230Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 453
+Legacy username list only. File modification time (UTC): 2026-12-14T19:02:16Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 262cb9feadb05feacd73d49fc877773ddb4cf1f83b426f30aa39ece03a206654
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 452
+GET https://api.twitter.com/2/users/156424934/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T08:56:17.853Z to 2026-12-17T08:56:18.230Z, HTTP 200, SHA-256 4a441b96d724e3f5275b00036b2769197e5e7a02b29c64a3ca879b8158d12475
+Private snapshot SHA-256 (uncompressed): 51416c728b2283f9407c34d5cfbf8372366fa9c97c6efcd7632d82e4e81756aa
