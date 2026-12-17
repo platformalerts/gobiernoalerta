@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 133814583_FOLLOW_jc_girauta_cualoril_719bd0c2de2c
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @cualoril (ID 410306811) https://x.com/cualoril
+X account fields (JSON extract): {"id":"410306811","name":"IL CL 🇪🇸🇪🇸🇪🇸","username":"cualoril"}
+Observed at (UTC): 2026-12-17T13:38:14.583Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 912
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T06:34:25.305Z to 2026-12-17T06:34:25.734Z, HTTP 200, SHA-256 fb7878a8492595a5a7478dbbd52386866c4004ad9146c4a121ffec8ffa63f84e
+Private snapshot SHA-256 (uncompressed): 6d54d07ac766693587880c6fd2cc912230d1266f12d6bbbd966b4c818130c052
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 912
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T13:38:14.100Z to 2026-12-17T13:38:14.583Z, HTTP 200, SHA-256 225b90bb42cc7c987aa655d044c0d879e892d6b4d8425536a8f73b46fc4f3a64
+Private snapshot SHA-256 (uncompressed): 58c298a571ef7ca1827c9afd6da3bb30f650d9f4851f97d76b7402e912fd90f5
