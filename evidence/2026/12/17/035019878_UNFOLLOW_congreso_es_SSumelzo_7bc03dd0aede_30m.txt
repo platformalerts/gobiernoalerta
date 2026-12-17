@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035019878_UNFOLLOW_congreso_es_SSumelzo_7bc03dd0aede.txt
+Original SHA-256: 3001cccc5db9d6d107e81122b0ebe3b5d9184b78cd5c1ddd9bc6f590bcfd4afa
+Change: UNFOLLOW @congreso_es (ID 44091448) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-17T03:50:19.878Z
+Verified at (UTC): 2026-12-17T04:20:22.864Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T03:50:26.651Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1296
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T04:20:21.860Z to 2026-12-17T04:20:22.578Z, HTTP 200, SHA-256 b0cbe7fc8d7e174e9357b78c822462d114aa540679408a6d6035596141087db7
+Page 2: 2026-12-17T04:20:22.583Z to 2026-12-17T04:20:22.864Z, HTTP 200, SHA-256 b26aca271a826f38407f72d6704f69d5d22741592ee0bf63ea2d44183a50ae83
+Private snapshot SHA-256 (uncompressed): 58e5f79c1d74d2a22bacc7ba99a2b8a6be8bb9ef1790e7898b0f29eb8e3ff112
