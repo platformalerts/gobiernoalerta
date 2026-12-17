@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 192608999_UNFOLLOW_revillamiguela_TwitterLatAm_5d8bc31170da
+Change: UNFOLLOW (inferred from account IDs)
+Source: @revillamiguela (ID 516405086) https://x.com/revillamiguela
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T19:26:08.999Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 588
+GET https://api.twitter.com/2/users/516405086/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:42:24.939Z to 2026-12-17T18:42:25.278Z, HTTP 200, SHA-256 a4a992247bdeb8f14c77a375f6bf9e339627693a1ab17dbd36914d048d299c8c
+Private snapshot SHA-256 (uncompressed): 9a8ee76c85cfd94377349a2d8ef54beaf3b27eabbda2f3c29fd0e64627e1ca69
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 587
+GET https://api.twitter.com/2/users/516405086/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:26:08.632Z to 2026-12-17T19:26:08.999Z, HTTP 200, SHA-256 ce7b1aafb54f67f52a6d1c7aa82870a48662f5225ed6f01a227bb613f6fd9439
+Private snapshot SHA-256 (uncompressed): 52c1860db2446d19d26ef7b019eae46991a345a951acc1890c49bb7e1aa6074e
