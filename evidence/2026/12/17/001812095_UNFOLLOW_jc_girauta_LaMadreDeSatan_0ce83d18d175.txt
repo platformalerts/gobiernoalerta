@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 001812095_UNFOLLOW_jc_girauta_LaMadreDeSatan_0ce83d18d175
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @LaMadreDeSatan (ID 1400034025671204865) https://x.com/LaMadreDeSatan
+X account fields (JSON extract): {"id":"1400034025671204865","name":"La Madre de Satán","username":"LaMadreDeSatan"}
+Observed at (UTC): 2026-12-17T00:18:12.095Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 914
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T10:36:25.439Z to 2026-12-16T10:36:25.964Z, HTTP 200, SHA-256 a68cad5ace875793a06807ac67251d11a0778134d9267be2feaf274dc7c70ce8
+Private snapshot SHA-256 (uncompressed): 215425a14cf70443ddcb1af512ef53817002a5d4de055efa6d84e0523b8850a2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 913
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T00:18:11.746Z to 2026-12-17T00:18:12.095Z, HTTP 200, SHA-256 f5375f6a5ad1b79d446ee49ab640419f8ee518604de2ed710da4894a945a4da0
+Private snapshot SHA-256 (uncompressed): 56c86e12987ad94d94787c4b67394cd7acaf25e851d5c9376f4751062edcf9cc
