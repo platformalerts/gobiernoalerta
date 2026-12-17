@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060651680_FOLLOW_albiol_xg_LFusterM_888565a1c2c6.txt
+Original SHA-256: 1315e172704be19252abb2834dd434532ff4cfaabf30615fe4b9bc90fbd1a8b0
+Change: FOLLOW @albiol_xg (ID 243153735) -> @LFusterM (ID 283682141)
+Original observation (UTC): 2026-12-17T06:06:51.680Z
+Verified at (UTC): 2026-12-17T06:36:57.685Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T06:06:58.574Z
+Profile response SHA-256: 8cd1d0423edf1fcbd2d7b95415954ae0d0625d0414088b39170fd7fd3d20f49b
+Latest visible post (UTC): 2026-12-16T21:33:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1522
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:36:56.851Z to 2026-12-17T06:36:57.324Z, HTTP 200, SHA-256 8301b7fc4fddd75bac2133b0a72f94b8e526165a3704aa784b0805aa4d2db332
+Page 2: 2026-12-17T06:36:57.327Z to 2026-12-17T06:36:57.685Z, HTTP 200, SHA-256 b8d0f53fc5f26291c16dd13dbbec35b7e448756810adf9a2b767cdb5a19a1e0c
+Private snapshot SHA-256 (uncompressed): 9968062bfd84ca3c7c96b1d1330ce1dff55a664118a598cd12fb73ab10da0011
