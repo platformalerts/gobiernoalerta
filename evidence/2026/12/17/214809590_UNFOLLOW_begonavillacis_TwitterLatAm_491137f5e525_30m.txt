@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214809590_UNFOLLOW_begonavillacis_TwitterLatAm_491137f5e525.txt
+Original SHA-256: 9f0d718a65f0bb2585c13a48da8fc0afbb98ea6bbc5241a4ceb3737590909c3e
+Change: UNFOLLOW @begonavillacis (ID 2765834914) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T21:48:09.590Z
+Verified at (UTC): 2026-12-17T22:18:14.292Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T21:48:11.561Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2007
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T22:18:13.091Z to 2026-12-17T22:18:13.507Z, HTTP 200, SHA-256 c49f2903d99d766522caedecb93c97b1d549f9d1079af025f93c9cf453605987
+Page 2: 2026-12-17T22:18:13.510Z to 2026-12-17T22:18:14.020Z, HTTP 200, SHA-256 0e9f2c75a4b2b6446a0bc209e2698773cb7f86f31e4b52c9d5d0694d2a197f77
+Page 3: 2026-12-17T22:18:14.026Z to 2026-12-17T22:18:14.292Z, HTTP 200, SHA-256 bb0a1840c86efe2e6f1b0e4e0e59521e1a8869ecd406d1d8ff298c69c5cea9c6
+Private snapshot SHA-256 (uncompressed): 3fd1ed959ff504ecffbb692d6b8ec3484b3c1d3062045b4dcfc8625318660bf8
