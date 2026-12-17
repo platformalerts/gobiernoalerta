@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 221606392_UNFOLLOW_interiorgob_XComms_0b30a82339f1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @interiorgob (ID 231000704) https://x.com/interiorgob
+Target: @XComms (ID 234489024) https://x.com/XComms
+X account fields (JSON extract): {"id":"234489024","name":"Twitter Comms","username":"XComms"}
+Observed at (UTC): 2026-12-17T22:16:06.392Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3325
+GET https://api.twitter.com/2/users/231000704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T13:23:06.137Z to 2026-12-17T13:23:06.665Z, HTTP 200, SHA-256 3643ce5779e24f2cf105d24ae138c1bb67e13120010da2aa472309d2285592e9
+Page 2: 2026-12-17T13:23:06.670Z to 2026-12-17T13:23:07.028Z, HTTP 200, SHA-256 9e34a6548509d391e6ab37de7e9e2479d9f8f24dab96149b48a3613a8b685489
+Page 3: 2026-12-17T13:23:07.031Z to 2026-12-17T13:23:07.439Z, HTTP 200, SHA-256 f4201275710f0fc96c9dee08dce8278bdd998147c6d6cb7a921e16f22760ee9a
+Page 4: 2026-12-17T13:23:07.443Z to 2026-12-17T13:23:07.702Z, HTTP 200, SHA-256 90aaf97483ba833590b6855375bbcd5a2fded6bc983ea6798ec0a69df8c472e4
+Private snapshot SHA-256 (uncompressed): 059310f15903d3cecf6625137db394df33488ce8bb5972c1b00368ee027537b5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3323
+GET https://api.twitter.com/2/users/231000704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T22:16:04.738Z to 2026-12-17T22:16:05.156Z, HTTP 200, SHA-256 3643ce5779e24f2cf105d24ae138c1bb67e13120010da2aa472309d2285592e9
+Page 2: 2026-12-17T22:16:05.159Z to 2026-12-17T22:16:05.660Z, HTTP 200, SHA-256 9e34a6548509d391e6ab37de7e9e2479d9f8f24dab96149b48a3613a8b685489
+Page 3: 2026-12-17T22:16:05.663Z to 2026-12-17T22:16:06.037Z, HTTP 200, SHA-256 f026490abd874de47555a26d2f309413b67d0965ef82b7ccfcd50183eda608e5
+Page 4: 2026-12-17T22:16:06.039Z to 2026-12-17T22:16:06.392Z, HTTP 200, SHA-256 c38d739b072cc9cd1689e7d4c86337725ad949a9c6c75a394c04aaec959d4d2d
+Private snapshot SHA-256 (uncompressed): b535c47ed35787f5450650f7625b8af32df6f26c436b74ac851f5164ce9b9263
