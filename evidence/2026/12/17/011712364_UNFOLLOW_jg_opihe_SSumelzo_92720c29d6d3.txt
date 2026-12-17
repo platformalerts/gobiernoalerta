@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 011712364_UNFOLLOW_jg_opihe_SSumelzo_92720c29d6d3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jg_opihe (ID 985537280) https://x.com/jg_opihe
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-17T01:17:12.364Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1530
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T15:21:06.665Z to 2026-12-15T15:21:07.348Z, HTTP 200, SHA-256 1f61ffa0cf6d1393f8df97c8ab98d6719df0408ed43c9673fccf90fd4f3e762b
+Page 2: 2026-12-15T15:21:07.353Z to 2026-12-15T15:21:07.654Z, HTTP 200, SHA-256 df4e50a577c4b4993f33202a99ee5493b53c97ddc486372b6472cd94a7a9e821
+Private snapshot SHA-256 (uncompressed): 9625f64a0d0df3963f20dc3aa7647080a18351e004f61d799092e16afe656d4a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1530
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:17:11.709Z to 2026-12-17T01:17:12.038Z, HTTP 200, SHA-256 7583153266486a29a4ff5e8d91b5ac1ed4243f2029355c399730b54b2d8bb5d2
+Page 2: 2026-12-17T01:17:12.043Z to 2026-12-17T01:17:12.364Z, HTTP 200, SHA-256 df4e50a577c4b4993f33202a99ee5493b53c97ddc486372b6472cd94a7a9e821
+Private snapshot SHA-256 (uncompressed): e86d02df5336823bed41b7159c3711d4cd3cf933755e90f4acebff8634a8d77b
