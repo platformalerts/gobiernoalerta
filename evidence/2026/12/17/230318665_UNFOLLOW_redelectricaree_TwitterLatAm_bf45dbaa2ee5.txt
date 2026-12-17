@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 230318665_UNFOLLOW_redelectricaree_TwitterLatAm_bf45dbaa2ee5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @redelectricaree (ID 90877970) https://x.com/redelectricaree
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T23:03:18.665Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1129
+GET https://api.twitter.com/2/users/90877970/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:26:16.034Z to 2026-12-16T17:26:16.519Z, HTTP 200, SHA-256 f8cf2035c001ec5875f87c33ba890c3fa246cff022d6d43e6be8b506483c0bf3
+Page 2: 2026-12-16T17:26:16.523Z to 2026-12-16T17:26:16.785Z, HTTP 200, SHA-256 8bea6e0d90fef72453b2838f5463d2a2a2b9a767a21f0a22ff0595aaedc81cbb
+Private snapshot SHA-256 (uncompressed): d2448a955ba42c36b1d8106c93eb62e1adb3b8aee73bd238fe62b23ef3ad67aa
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1128
+GET https://api.twitter.com/2/users/90877970/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T23:03:17.976Z to 2026-12-17T23:03:18.367Z, HTTP 200, SHA-256 54f49bd7167ecc741c7b16a9e25abb89e8766ce92699c8612e7610c2ba2c923f
+Page 2: 2026-12-17T23:03:18.372Z to 2026-12-17T23:03:18.665Z, HTTP 200, SHA-256 c6d36b2ab7b9b83e650cd513bdf39f7f64ed33d70bf29968f9a6dbaaeceeabb9
+Private snapshot SHA-256 (uncompressed): 0afe49948d40d21de6c192110d92194b7ca03926e8f6594a327a28a1f0d8527b
