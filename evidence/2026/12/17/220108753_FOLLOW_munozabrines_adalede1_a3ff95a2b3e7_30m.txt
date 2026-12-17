@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220108753_FOLLOW_munozabrines_adalede1_a3ff95a2b3e7.txt
+Original SHA-256: a5051a9ed5c9b4156dceaf2f2caa94893de6a07805765369ff928642862c324f
+Change: FOLLOW @munozabrines (ID 1521793974008168448) -> @adalede1 (ID 793950614237671425)
+Original observation (UTC): 2026-12-17T22:01:08.753Z
+Verified at (UTC): 2026-12-17T22:31:12.151Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:01:16.386Z
+Profile response SHA-256: 3afda89089354c86988ca97f3a9a3a44059af9547e9a8b3adac4f7a8507ed1f3
+Latest visible post (UTC): 2026-12-17T16:31:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 645
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:31:11.848Z to 2026-12-17T22:31:12.151Z, HTTP 200, SHA-256 e95f0c256133dd585d0cee898df40c73a030c3bb03e5f15fe2d176c793071f24
+Private snapshot SHA-256 (uncompressed): 4d85f14501f81001175467a69750397f836d82c34c38b89acf294b3a5e15da06
