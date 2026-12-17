@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 072004281_FOLLOW_estermunoz85_LFusterM_499b02c33595
+Change: FOLLOW (inferred from account IDs)
+Source: @estermunoz85 (ID 96952331) https://x.com/estermunoz85
+Target: @LFusterM (ID 283682141) https://x.com/LFusterM
+X account fields (JSON extract): {"id":"283682141","name":"Lourdes Fuster","username":"LFusterM"}
+Observed at (UTC): 2026-12-17T07:20:04.281Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2895
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T20:51:07.142Z to 2026-12-16T20:51:07.536Z, HTTP 200, SHA-256 11c299749a7a11302c75b60f35777605d7de914c3eab7768294d02f7c7f8d91a
+Page 2: 2026-12-16T20:51:07.541Z to 2026-12-16T20:51:07.945Z, HTTP 200, SHA-256 1cebc24298ef21205eb5375d92d7bdb282c1d712970eee39d2b2eb4f984098fc
+Page 3: 2026-12-16T20:51:07.951Z to 2026-12-16T20:51:08.280Z, HTTP 200, SHA-256 75f07afdbc33d5e009beb4c3995802e752b9f0d2480ad64e5e6b539300e8c095
+Private snapshot SHA-256 (uncompressed): 028545bfcbcdd1ddda16726223581e6790e5db3582f240df7a4df854194986f1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2896
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T07:20:03.091Z to 2026-12-17T07:20:03.488Z, HTTP 200, SHA-256 7291acdd0f70d9b5b47bccebbd87ae1d18e926c10a521b2497d1057200091ab9
+Page 2: 2026-12-17T07:20:03.492Z to 2026-12-17T07:20:03.891Z, HTTP 200, SHA-256 cfa7b167a0d806588a24bd9e5dc0a5119588cbf87d9bb9affef2e448eaac2b6d
+Page 3: 2026-12-17T07:20:03.896Z to 2026-12-17T07:20:04.281Z, HTTP 200, SHA-256 6f6adaf9a02b0f436b4c9bb95edd7f1d6a578a6a9c3cde6dcb38f7f1eda3cb1a
+Private snapshot SHA-256 (uncompressed): 6946bac60ae89845e7612b0b86a95ce7dfedb63fdcbb004df74c8971827554a8
