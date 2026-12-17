@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072004281_FOLLOW_estermunoz85_LFusterM_499b02c33595.txt
+Original SHA-256: dc2b67fb158c8ba2c5a9335b63b353e5418f50b4ebac841e7621e1037ded99c6
+Change: FOLLOW @estermunoz85 (ID 96952331) -> @LFusterM (ID 283682141)
+Original observation (UTC): 2026-12-17T07:20:04.281Z
+Verified at (UTC): 2026-12-17T07:50:12.177Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T07:20:06.084Z
+Profile response SHA-256: 8cd1d0423edf1fcbd2d7b95415954ae0d0625d0414088b39170fd7fd3d20f49b
+Latest visible post (UTC): 2026-12-16T21:33:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2896
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T07:50:10.810Z to 2026-12-17T07:50:11.373Z, HTTP 200, SHA-256 7291acdd0f70d9b5b47bccebbd87ae1d18e926c10a521b2497d1057200091ab9
+Page 2: 2026-12-17T07:50:11.375Z to 2026-12-17T07:50:11.779Z, HTTP 200, SHA-256 cfa7b167a0d806588a24bd9e5dc0a5119588cbf87d9bb9affef2e448eaac2b6d
+Page 3: 2026-12-17T07:50:11.786Z to 2026-12-17T07:50:12.177Z, HTTP 200, SHA-256 6f6adaf9a02b0f436b4c9bb95edd7f1d6a578a6a9c3cde6dcb38f7f1eda3cb1a
+Private snapshot SHA-256 (uncompressed): aa7d9ecd0ebd46e97f68f749a34a1e1669f24de6422f09cfc88454c97391d76a
