@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031905871_FOLLOW_juan_ggallardo_Brydonebrere_1f752cfc714c.txt
+Original SHA-256: dd1c4e7fae0034d0ded777b8ae1d12f6f5c50701a6a1ccf042361aa588ed0e05
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @Brydonebrere (ID 1279363493918113794)
+Original observation (UTC): 2026-12-17T03:19:05.871Z
+Verified at (UTC): 2026-12-17T03:49:12.397Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T03:19:08.555Z
+Profile response SHA-256: 3a693bf48552391ba14a5a667c58e1af898d06e6831e0892e45c42556825d1c6
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T03:49:10.873Z to 2026-12-17T03:49:11.245Z, HTTP 200, SHA-256 299519016bef27b8ceacf698a9d648bbcf17249fbcfadd3544b6bbd4e97db764
+Page 2: 2026-12-17T03:49:11.248Z to 2026-12-17T03:49:11.665Z, HTTP 200, SHA-256 75c1786b354f8c21b7c9feb97bc6ce25e5107186dc80fe4ae1456c0e0ab8c326
+Page 3: 2026-12-17T03:49:11.672Z to 2026-12-17T03:49:12.059Z, HTTP 200, SHA-256 6ee704b6d2cb5b9ca5649cd100568b6a35ad9f2c30ee5316b3a45a3e9739e60b
+Page 4: 2026-12-17T03:49:12.064Z to 2026-12-17T03:49:12.397Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): b573b3cd1631d63dd228aee2f9c7a682f281bc8574c965c29d32c2a7ec178023
