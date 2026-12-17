@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111219694_FOLLOW_spainnato_NATOMNBLatvia_962406e16d40.txt
+Original SHA-256: addc4aa8586143e57fe302cd6f24626cead462d0c2d054b72f084bcc3ca8aa2c
+Change: FOLLOW @spainnato (ID 930075185121808384) -> @NATOMNBLatvia (ID 1037258363661414400)
+Original observation (UTC): 2026-12-17T11:12:19.694Z
+Verified at (UTC): 2026-12-17T11:42:21.199Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T11:12:20.063Z
+Profile response SHA-256: 6b1045a0fa92e765846995d078e760f5e46c0a18359e9877ee6d95a37454c06b
+Latest visible post (UTC): 2026-11-20T14:39:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 933
+GET https://api.twitter.com/2/users/930075185121808384/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:42:20.845Z to 2026-12-17T11:42:21.199Z, HTTP 200, SHA-256 e460c5ebf494af77f55af2e9b191878e4a3abb6f8dbf18b84de8cf0af279755c
+Private snapshot SHA-256 (uncompressed): d6c32d092d63152c17b0ea850353b003be2ca13512fb55a744b1a93ae023b5f5
