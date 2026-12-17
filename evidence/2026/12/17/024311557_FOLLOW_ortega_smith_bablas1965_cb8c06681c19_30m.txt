@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024311557_FOLLOW_ortega_smith_bablas1965_cb8c06681c19.txt
+Original SHA-256: 4124ebf4d781c9c6077d4dd5e2792254104cbc5618ea5a495dbc763224d3b76d
+Change: FOLLOW @ortega_smith (ID 1118941682) -> @bablas1965 (ID 2727344285)
+Original observation (UTC): 2026-12-17T02:43:11.557Z
+Verified at (UTC): 2026-12-17T03:13:14.269Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T02:43:17.848Z
+Profile response SHA-256: a7bde4471adfc0c9827dd96f6f3a659a37fdcabe3fc60d0a23675e8f6c0f010b
+Latest visible post (UTC): 2026-12-15T15:59:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 719
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T03:13:13.956Z to 2026-12-17T03:13:14.269Z, HTTP 200, SHA-256 567c16893a692748d34c1d9ab36dc24900c99f816eb1a97592465b631b246bc3
+Private snapshot SHA-256 (uncompressed): a053b9f1399dc3de1a9bd3269f91ee11e96ddb0a788a76d5d5c5343cd38b7189
