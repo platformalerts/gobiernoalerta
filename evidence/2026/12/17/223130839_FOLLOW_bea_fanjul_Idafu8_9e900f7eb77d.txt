@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 223130839_FOLLOW_bea_fanjul_Idafu8_9e900f7eb77d
+Change: FOLLOW (inferred from account IDs)
+Source: @bea_fanjul (ID 320145391) https://x.com/bea_fanjul
+Target: @Idafu8 (ID 383129434) https://x.com/Idafu8
+X account fields (JSON extract): {"id":"383129434","name":"I.","username":"Idafu8"}
+Observed at (UTC): 2026-12-17T22:31:30.839Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1969
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T16:59:17.991Z to 2026-12-16T16:59:18.407Z, HTTP 200, SHA-256 e186bc1adcf1d94ab9e085e352de1c51e6e6c29c8bc7024ac27d4884abb74bde
+Page 2: 2026-12-16T16:59:18.413Z to 2026-12-16T16:59:18.831Z, HTTP 200, SHA-256 39d8c8deb7ea94e26e4eb5b2e215c511697fe1bee6e2cb1451fd3aca616848f3
+Private snapshot SHA-256 (uncompressed): 25cecaa9e2dfcc6ef544a41ec5fdd5913b49ce6fa64c597c5a2c5bea99943c77
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1969
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:31:29.929Z to 2026-12-17T22:31:30.343Z, HTTP 200, SHA-256 b47bbc5ac84fea10966d058f9d652f25192d58f68bc91c6a5fb2e01133193e07
+Page 2: 2026-12-17T22:31:30.347Z to 2026-12-17T22:31:30.839Z, HTTP 200, SHA-256 554ce73f072aba94bde34a65c639e4334000150f4b5bd1fa6fcf291fffadb355
+Private snapshot SHA-256 (uncompressed): c63a222a45e14818dc3dbb5d80b46de673e48c42a4507a1bf73b5250761f3a0f
