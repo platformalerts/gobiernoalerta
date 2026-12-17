@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 192910895_UNFOLLOW_bne_biblioteca_TwitterMoments_674aedd676ca
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bne_biblioteca (ID 351699614) https://x.com/bne_biblioteca
+Target: @TwitterMoments (ID 3260518932) https://x.com/TwitterMoments
+X account fields (JSON extract): {"id":"3260518932","name":"Twitter Moments","username":"TwitterMoments"}
+Observed at (UTC): 2026-12-17T19:29:10.895Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 777
+GET https://api.twitter.com/2/users/351699614/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T07:43:10.960Z to 2026-12-17T07:43:11.416Z, HTTP 200, SHA-256 f3c6c82412210ecc8c1580f6b0bb6aec5c761fc4ccdf8c4429803d1a7393bc30
+Private snapshot SHA-256 (uncompressed): b6408bdb361a5c01afc3e3a5f3392c3264841407c58943806d69cc5938c0b4d7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 776
+GET https://api.twitter.com/2/users/351699614/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:29:10.521Z to 2026-12-17T19:29:10.895Z, HTTP 200, SHA-256 c765ea295968f1cf88893eb0b615e1c7e8154dd27268b5656a0db415b35eced7
+Private snapshot SHA-256 (uncompressed): 9b3d0a7de63d3363d4c40767011a1c14e1388e3aeda2400303fa08a20b4a331d
