@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142911786_FOLLOW__mireiaborras_cualoril_e0d8f0d5702a.txt
+Original SHA-256: a3c93df33f08c945e44b47b6053f96afcdb0f9a542f0b10a4c1bf7c0958953d4
+Change: FOLLOW @_mireiaborras (ID 2348453556) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-17T14:29:11.786Z
+Verified at (UTC): 2026-12-17T14:59:16.461Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T14:29:13.139Z
+Profile response SHA-256: a04610488c80e1d11e633e81aaa7acf3d56e6f5f46ecf516e9050263aec61e3f
+Latest visible post (UTC): 2026-10-18T06:00:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1062
+GET https://api.twitter.com/2/users/2348453556/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T14:59:15.425Z to 2026-12-17T14:59:16.197Z, HTTP 200, SHA-256 e65e5b0ecc429079aa67a78f6a85ff906ddd614d4a0de3f770277362296ae556
+Page 2: 2026-12-17T14:59:16.201Z to 2026-12-17T14:59:16.461Z, HTTP 200, SHA-256 f48a9238d413e959992f9bbc73998b079cca76097fa7112fe24cd5380098842f
+Private snapshot SHA-256 (uncompressed): b39b3672baff999097a48473e0ddf00a2dd7edc6c7a775196d6414ee4180ed9d
