@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024311557_UNFOLLOW_ortega_smith_TORO_CT7_e5e9210cf7b2.txt
+Original SHA-256: 87faf4e14af4da2903e0629b579e1906f9a3d9ec81c579ce8ec580166438e15a
+Change: UNFOLLOW @ortega_smith (ID 1118941682) -> @TORO_CT7 (ID unknown)
+Original observation (UTC): 2026-12-17T02:43:11.557Z
+Verified at (UTC): 2026-12-17T03:13:14.269Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T02:43:19.476Z
+Profile response SHA-256: e923f0cd09ccee56830311790a5178afdd0267b1a631979db721c78e0dc66d9f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 719
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T03:13:13.956Z to 2026-12-17T03:13:14.269Z, HTTP 200, SHA-256 567c16893a692748d34c1d9ab36dc24900c99f816eb1a97592465b631b246bc3
+Private snapshot SHA-256 (uncompressed): a053b9f1399dc3de1a9bd3269f91ee11e96ddb0a788a76d5d5c5343cd38b7189
