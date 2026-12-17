@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185805717_FOLLOW_quimtorraipla_flyandrone_d9c258527298.txt
+Original SHA-256: 32b4e4ee4e6dc6272159bcb4fec2edcae3af69db806ed085f776eefc82d2d04f
+Change: FOLLOW @quimtorraipla (ID 4703390322) -> @flyandrone (ID 207036588)
+Original observation (UTC): 2026-12-17T18:58:05.717Z
+Verified at (UTC): 2026-12-17T19:28:15.619Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T18:58:07.358Z
+Profile response SHA-256: 4c96a878b6cc5688f697a9eca8073fb8c9aa5c34e15269c6540b43acdd168407
+Latest visible post (UTC): 2026-12-17T18:55:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1535
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:28:14.853Z to 2026-12-17T19:28:15.262Z, HTTP 200, SHA-256 c94079e2fe50094fc549278815141ca6b2fca0946f0a6df6a8192dd639698b67
+Page 2: 2026-12-17T19:28:15.265Z to 2026-12-17T19:28:15.619Z, HTTP 200, SHA-256 82a91738ae896b1e7a49eba78c011b1730af567dd09a8eb86bcba89c9727d47e
+Private snapshot SHA-256 (uncompressed): f6f93e2c0268b48e133444f1f11305c160b5403e18262dc606a74aa794a35dd7
