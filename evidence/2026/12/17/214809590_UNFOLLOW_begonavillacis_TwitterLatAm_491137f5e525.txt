@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 214809590_UNFOLLOW_begonavillacis_TwitterLatAm_491137f5e525
+Change: UNFOLLOW (inferred from account IDs)
+Source: @begonavillacis (ID 2765834914) https://x.com/begonavillacis
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T21:48:09.590Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2008
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:26:33.666Z to 2026-12-17T18:26:34.192Z, HTTP 200, SHA-256 c49f2903d99d766522caedecb93c97b1d549f9d1079af025f93c9cf453605987
+Page 2: 2026-12-17T18:26:34.195Z to 2026-12-17T18:26:34.608Z, HTTP 200, SHA-256 902c682438b9c4f40086c0c88d33e5ff68902e08134e3b9409edde1eee102259
+Page 3: 2026-12-17T18:26:34.611Z to 2026-12-17T18:26:34.848Z, HTTP 200, SHA-256 f45548ab5f4b043c5321980f46bf18a89df087fdb2bc2a589e5e1b59749869f4
+Private snapshot SHA-256 (uncompressed): d39bd5c71de03c52cd2e0645c425b39b5197ca2d4f8662e8903796572246c0e7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2007
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T21:48:08.538Z to 2026-12-17T21:48:08.891Z, HTTP 200, SHA-256 c49f2903d99d766522caedecb93c97b1d549f9d1079af025f93c9cf453605987
+Page 2: 2026-12-17T21:48:08.895Z to 2026-12-17T21:48:09.363Z, HTTP 200, SHA-256 0e9f2c75a4b2b6446a0bc209e2698773cb7f86f31e4b52c9d5d0694d2a197f77
+Page 3: 2026-12-17T21:48:09.368Z to 2026-12-17T21:48:09.590Z, HTTP 200, SHA-256 bb0a1840c86efe2e6f1b0e4e0e59521e1a8869ecd406d1d8ff298c69c5cea9c6
+Private snapshot SHA-256 (uncompressed): b16366f92c0daee3d1b314879dc30d1b53787f89ca6666ccda6a7ceeaa864622
