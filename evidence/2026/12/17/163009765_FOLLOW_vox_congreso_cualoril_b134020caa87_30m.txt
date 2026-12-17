@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163009765_FOLLOW_vox_congreso_cualoril_b134020caa87.txt
+Original SHA-256: 818f526b6fbdd9cf4f0d09c1afe000a5fae2b0a953c011688332b0c04d3fdb3f
+Change: FOLLOW @vox_congreso (ID 1136236737326395393) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-17T16:30:09.765Z
+Verified at (UTC): 2026-12-17T17:00:11.109Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T16:30:13.145Z
+Profile response SHA-256: 7faf3d51e345aebad245e862aac8613999eab92cc72e7a156228549600cb1ee8
+Latest visible post (UTC): 2026-12-17T15:28:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 131
+GET https://api.twitter.com/2/users/1136236737326395393/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:00:10.854Z to 2026-12-17T17:00:11.109Z, HTTP 200, SHA-256 0a06fca7a41e3ef7cf9fd5e761be150c1092bc7b41fdb5fe2129d8feabec757b
+Private snapshot SHA-256 (uncompressed): bd8c72e7a3cd839b9a2c5ed9f932606f9526f00e5a202dc95221d03f2d48ea00
