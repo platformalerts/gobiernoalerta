@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031015585_UNFOLLOW_csiccat__mario_boss_2536b941b3d7.txt
+Original SHA-256: 67157c6944e627312bf6e48a59c6b0b81c5bdd64c9cd24c15f5ce415a78863fc
+Change: UNFOLLOW @csiccat (ID 474887690) -> @_mario_boss (ID unknown)
+Original observation (UTC): 2026-12-17T03:10:15.585Z
+Verified at (UTC): 2026-12-17T03:40:21.625Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T03:10:20.606Z
+Profile response SHA-256: e92ba165f94d25994c3ab1af3043258a13c520eb241be0898685024370feb7dc
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1752
+GET https://api.twitter.com/2/users/474887690/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T03:40:20.853Z to 2026-12-17T03:40:21.206Z, HTTP 200, SHA-256 140ec4d6fa5a9d02c152f9a1c6d6c42e5fb02ba1b3d4d099b2922270c4f9aedd
+Page 2: 2026-12-17T03:40:21.208Z to 2026-12-17T03:40:21.625Z, HTTP 200, SHA-256 f9e7d57642c3db6adf7b05d9b8b73d751c4792b6d1d55c2fd7567a8ebcdb99c1
+Private snapshot SHA-256 (uncompressed): c5e854724587b166ba111a5f6f4130ddfa82add69c4a84b129dfbd4a5d0e35c8
