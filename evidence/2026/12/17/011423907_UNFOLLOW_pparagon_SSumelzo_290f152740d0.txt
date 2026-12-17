@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 011423907_UNFOLLOW_pparagon_SSumelzo_290f152740d0
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @pparagon (ID 17618056) https://x.com/pparagon
+Target: @SSumelzo (ID unknown) https://x.com/SSumelzo
+Observed at (UTC): 2026-12-17T01:14:23.907Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1256
+Legacy username list only. File modification time (UTC): 2026-12-15T05:20:49Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): d6501f2d726da993eed1f86b24bfa6eb40be6978476f9c2bd31b255446097312
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1255
+GET https://api.twitter.com/2/users/17618056/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:14:23.305Z to 2026-12-17T01:14:23.631Z, HTTP 200, SHA-256 4f66a5bed609d6d61ab1e7b4b4d41de719ac773514ae6126421ef03f7cb4a769
+Page 2: 2026-12-17T01:14:23.634Z to 2026-12-17T01:14:23.907Z, HTTP 200, SHA-256 dd05911f6f240c4311ccc588383a5bc1d857c24060f8e6fa0bf0f749174c1ff8
+Private snapshot SHA-256 (uncompressed): 297cd7dd39611c54ad032869aad05a966e9c60fd4d85edecfdbe09a7c90e1d54
