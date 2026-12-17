@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203813675_UNFOLLOW_spainun_UN_MgmtStrategy_ec14bb83781b.txt
+Original SHA-256: bec2fca2635bc8cce0b17944c6341002eefc8bb11b23d9acb73bfc743d710579
+Change: UNFOLLOW @spainun (ID 209226513) -> @UN_MgmtStrategy (ID 1179847863687421952)
+Original observation (UTC): 2026-12-17T20:38:13.675Z
+Verified at (UTC): 2026-12-17T21:08:15.735Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:38:26.312Z
+Profile response SHA-256: bc0c62973a60697d7ef195a83b39886e25ca1e75fe22714acb504608a4bf95b3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1473
+GET https://api.twitter.com/2/users/209226513/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:08:14.857Z to 2026-12-17T21:08:15.408Z, HTTP 200, SHA-256 db92114fafb95cb766f4db4f416868ecca1f2a57d50039ac58dc1ce119f1715e
+Page 2: 2026-12-17T21:08:15.412Z to 2026-12-17T21:08:15.735Z, HTTP 200, SHA-256 a4fc2f77d42668e254d52091583697c060442b7b9859aae725bbf8a08c33edb0
+Private snapshot SHA-256 (uncompressed): 7f065122a0836baafb4482159d2cd1637b8ba19188a1a909663fc6c02b532d5f
