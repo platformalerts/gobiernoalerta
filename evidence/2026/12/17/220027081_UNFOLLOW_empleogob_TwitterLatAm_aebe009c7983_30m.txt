@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220027081_UNFOLLOW_empleogob_TwitterLatAm_aebe009c7983.txt
+Original SHA-256: 1613a756722e5f9f8c724986d420b871b84530b3a5340c39a71ca2459d181e3d
+Change: UNFOLLOW @empleogob (ID 217352125) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T22:00:27.081Z
+Verified at (UTC): 2026-12-17T22:30:28.769Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T22:00:33.297Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1168
+GET https://api.twitter.com/2/users/217352125/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:30:27.863Z to 2026-12-17T22:30:28.495Z, HTTP 200, SHA-256 2bc8ed825703af7253f1c3e5021e5627635d1428ec7cd0dafa3e02de1a0e8ac7
+Page 2: 2026-12-17T22:30:28.497Z to 2026-12-17T22:30:28.769Z, HTTP 200, SHA-256 6420b2f36c45f220aa04ecf35547cb10d87b60a565c5a44a81d16b10b4c3d3de
+Private snapshot SHA-256 (uncompressed): 975797d0ca3a7595bae1de21816c94bd8c5b6608f250a1a5a6b5605351791edd
