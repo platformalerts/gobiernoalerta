@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173824510_FOLLOW_quimtorraipla_PiotrSalva1385_19f8bc51a087.txt
+Original SHA-256: a64418b3afd5bdda3728eca7063ef17c2692d30bc5c26cefdc3e4269652ec127
+Change: FOLLOW @quimtorraipla (ID 4703390322) -> @PiotrSalva1385 (ID 1897224408814772224)
+Original observation (UTC): 2026-12-17T17:38:24.510Z
+Verified at (UTC): 2026-12-17T18:08:31.577Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T17:38:30.061Z
+Profile response SHA-256: 46885212d28a45f3712252dad1143259ea23c6f00193586e72693c9b9a545c81
+Latest visible post (UTC): 2026-12-17T11:50:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1535
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T18:08:30.856Z to 2026-12-17T18:08:31.211Z, HTTP 200, SHA-256 c94079e2fe50094fc549278815141ca6b2fca0946f0a6df6a8192dd639698b67
+Page 2: 2026-12-17T18:08:31.217Z to 2026-12-17T18:08:31.577Z, HTTP 200, SHA-256 82a91738ae896b1e7a49eba78c011b1730af567dd09a8eb86bcba89c9727d47e
+Private snapshot SHA-256 (uncompressed): d6a416111bc2f9083676d54d57595552eb588845d424e740e117e26d79a1fa07
