@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 162309664_FOLLOW_catalunyaac_Marc_Illa_AC_b4c138a78a1a
+Change: FOLLOW (inferred from account IDs)
+Source: @catalunyaac (ID 1242495397056204803) https://x.com/catalunyaac
+Target: @Marc_Illa_AC (ID 2133160191256399872) https://x.com/Marc_Illa_AC
+X account fields (JSON extract): {"id":"2133160191256399872","name":"Marc Illa | AC","username":"Marc_Illa_AC"}
+Observed at (UTC): 2026-12-17T16:23:09.664Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 335
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:12:21.369Z to 2026-12-17T09:12:21.652Z, HTTP 200, SHA-256 4204b96b4394bdce426fa3e8bb424f1567c7e660c6c1cdb8b450a79ca94dbcb3
+Private snapshot SHA-256 (uncompressed): c3af6c5a867b007d23f0e457237c5371bb53f646822d0155ab09e79adf6562b7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 336
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:23:09.400Z to 2026-12-17T16:23:09.664Z, HTTP 200, SHA-256 c2e671052c53bd9cb00523b080287c51a572698b6f0f552d2d1b75c1af21432d
+Private snapshot SHA-256 (uncompressed): a82eb266baede4d148a8ffe1a8f64aac10fbc85f7351dfb21344596f26fe5879
