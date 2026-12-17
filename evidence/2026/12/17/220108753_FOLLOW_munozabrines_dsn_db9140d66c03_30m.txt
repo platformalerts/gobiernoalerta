@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220108753_FOLLOW_munozabrines_dsn_db9140d66c03.txt
+Original SHA-256: c99a6d6911c36883aaf20ead8ed78e7776affefce7fcf96004f04d6df825aa87
+Change: FOLLOW @munozabrines (ID 1521793974008168448) -> @dsn (ID 4877755774)
+Original observation (UTC): 2026-12-17T22:01:08.753Z
+Verified at (UTC): 2026-12-17T22:31:12.151Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:01:16.664Z
+Profile response SHA-256: d0c88a12a601e743e44af1e64ff431aad3981c1920a0f292d4de92a08329000b
+Latest visible post (UTC): 2026-12-01T10:46:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 645
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:31:11.848Z to 2026-12-17T22:31:12.151Z, HTTP 200, SHA-256 e95f0c256133dd585d0cee898df40c73a030c3bb03e5f15fe2d176c793071f24
+Private snapshot SHA-256 (uncompressed): 4d85f14501f81001175467a69750397f836d82c34c38b89acf294b3a5e15da06
