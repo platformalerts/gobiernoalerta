@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 192328426_FOLLOW_dianamorantr_esther_4_10_442b4a9359ce
+Change: FOLLOW (inferred from account IDs)
+Source: @dianamorantr (ID 358127129) https://x.com/dianamorantr
+Target: @esther_4_10 (ID 1154795671) https://x.com/esther_4_10
+X account fields (JSON extract): {"id":"1154795671","name":"Esther","username":"esther_4_10"}
+Observed at (UTC): 2026-12-17T19:23:28.426Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2711
+GET https://api.twitter.com/2/users/358127129/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T14:54:13.952Z to 2026-12-17T14:54:14.365Z, HTTP 200, SHA-256 2a2684883f50ab5b2efa8222fb8969bca1c462c2f8b23883dea7e75345bfc4dc
+Page 2: 2026-12-17T14:54:14.368Z to 2026-12-17T14:54:14.741Z, HTTP 200, SHA-256 1f61cf11372a08d7b4d8bbf1205c84b2475e6ccddc6b9393cb7b2a02d367d9e9
+Page 3: 2026-12-17T14:54:14.744Z to 2026-12-17T14:54:15.151Z, HTTP 200, SHA-256 f92193f6d14c2655b186239a958bc3097691fd561ba416f81f573bf2b0bec770
+Private snapshot SHA-256 (uncompressed): 33b8b8e801a4b7e4efe3f0d9859072d1d025f662ed69e906be9f5d6477c2df8f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2712
+GET https://api.twitter.com/2/users/358127129/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T19:23:27.336Z to 2026-12-17T19:23:27.707Z, HTTP 200, SHA-256 5d375c8bd1891e828c0be4fabb64a73579f1608f0f88b0d78ad6a9028c115c9a
+Page 2: 2026-12-17T19:23:27.710Z to 2026-12-17T19:23:28.083Z, HTTP 200, SHA-256 c42843cb31268f9b0694cdc2f858100227b278392c223d231afffdf14cd8abcf
+Page 3: 2026-12-17T19:23:28.085Z to 2026-12-17T19:23:28.426Z, HTTP 200, SHA-256 1a01681e9e74e21ca4b94cabd34c7599f9d156c8062a228f9c22e267d34899f2
+Private snapshot SHA-256 (uncompressed): eac258d8a3ea5a6329a74a9a770a6b88214afc7aeae21e212e114b7ac9436a41
