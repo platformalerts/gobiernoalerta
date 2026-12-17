@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 235926899_UNFOLLOW_bea_fanjul_elivigil__b9ef5a541219
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bea_fanjul (ID 320145391) https://x.com/bea_fanjul
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-17T23:59:26.899Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1969
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:31:29.929Z to 2026-12-17T22:31:30.343Z, HTTP 200, SHA-256 b47bbc5ac84fea10966d058f9d652f25192d58f68bc91c6a5fb2e01133193e07
+Page 2: 2026-12-17T22:31:30.347Z to 2026-12-17T22:31:30.839Z, HTTP 200, SHA-256 554ce73f072aba94bde34a65c639e4334000150f4b5bd1fa6fcf291fffadb355
+Private snapshot SHA-256 (uncompressed): c63a222a45e14818dc3dbb5d80b46de673e48c42a4507a1bf73b5250761f3a0f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1968
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T23:59:26.158Z to 2026-12-17T23:59:26.518Z, HTTP 200, SHA-256 7dbf9f1877ed710b5eefbc56a94559b39f1c6d70b10c6ff0879460a44b28805c
+Page 2: 2026-12-17T23:59:26.522Z to 2026-12-17T23:59:26.899Z, HTTP 200, SHA-256 742ed3b4084abb4b08f4698dd4c052423d88d06d5c22a152e7c3603f11bf1a6a
+Private snapshot SHA-256 (uncompressed): 702cd274ffe4fa5b579c18db14d1841ac6a9fb22fc4573b9d6db6978b577bde9
