@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 211730056_UNFOLLOW_europarl_es_TwitterLatAm_778e430936d9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @europarl_es (ID 36626651) https://x.com/europarl_es
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T21:17:30.056Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3449
+GET https://api.twitter.com/2/users/36626651/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T15:12:22.400Z to 2026-12-17T15:12:22.865Z, HTTP 200, SHA-256 7a655254484f19143571f2fb507837101b5bfa44054244d5d7147d2a095715b5
+Page 2: 2026-12-17T15:12:22.876Z to 2026-12-17T15:12:23.265Z, HTTP 200, SHA-256 6ea9445c31acaaf275fd95c620ba8ae52a927e2e25d826666438bad94b361c08
+Page 3: 2026-12-17T15:12:23.267Z to 2026-12-17T15:12:23.668Z, HTTP 200, SHA-256 e92be752534e68fdb1bf7e2a94bccc3a264390180b343d857afaccc30ac6abc7
+Page 4: 2026-12-17T15:12:23.671Z to 2026-12-17T15:12:24.008Z, HTTP 200, SHA-256 db5770cf837bf1549e684c13e08152d91822fa0187bceb36d9a2653325d11c2f
+Private snapshot SHA-256 (uncompressed): e4ee105e8172e0416173caf8d0f5ca42169b21a0c0fa964d31f2b92d4e054f00
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3448
+GET https://api.twitter.com/2/users/36626651/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T21:17:28.264Z to 2026-12-17T21:17:28.956Z, HTTP 200, SHA-256 7a655254484f19143571f2fb507837101b5bfa44054244d5d7147d2a095715b5
+Page 2: 2026-12-17T21:17:28.957Z to 2026-12-17T21:17:29.373Z, HTTP 200, SHA-256 6ea9445c31acaaf275fd95c620ba8ae52a927e2e25d826666438bad94b361c08
+Page 3: 2026-12-17T21:17:29.378Z to 2026-12-17T21:17:29.717Z, HTTP 200, SHA-256 e92be752534e68fdb1bf7e2a94bccc3a264390180b343d857afaccc30ac6abc7
+Page 4: 2026-12-17T21:17:29.721Z to 2026-12-17T21:17:30.056Z, HTTP 200, SHA-256 b23b53cff5c3c360b1f68f56790a6b19a97b0628363aab34fa7947f6ddea02c7
+Private snapshot SHA-256 (uncompressed): 6db38d98cb6a368522391f38cb0f7a75813d63efc2bd41bd72f0a83773b746d4
