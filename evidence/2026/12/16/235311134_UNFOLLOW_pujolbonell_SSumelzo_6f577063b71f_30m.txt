@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235311134_UNFOLLOW_pujolbonell_SSumelzo_6f577063b71f.txt
+Original SHA-256: cb6e2a7ce0bbea74b9cd74d3e1a214d294e9e62a9ee428382c00bca6ea25c9de
+Change: UNFOLLOW @pujolbonell (ID 769612830563790848) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-16T23:53:11.134Z
+Verified at (UTC): 2026-12-17T00:23:20.568Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T23:53:14.147Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1877
+GET https://api.twitter.com/2/users/769612830563790848/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:23:19.850Z to 2026-12-17T00:23:20.191Z, HTTP 200, SHA-256 ba588b7a0cda6a1d8279066bcac3d9c5d0957e385816d8ee21c7c2ae9aa0cf29
+Page 2: 2026-12-17T00:23:20.194Z to 2026-12-17T00:23:20.568Z, HTTP 200, SHA-256 90ab3146538989237eae0391172f26e3fda3258e537ec7527e74b80c04335e7d
+Private snapshot SHA-256 (uncompressed): 5572f097896bfd211f24520e22d015f94b746d6b787edce63c5fcf91634a0878
