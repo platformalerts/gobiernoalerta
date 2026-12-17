@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 202724891_UNFOLLOW_bcn_ajuntament_FEngrunes_e81d45c71750
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bcn_ajuntament (ID 423369901) https://x.com/bcn_ajuntament
+Target: @FEngrunes (ID 3309317739) https://x.com/FEngrunes
+X account fields (JSON extract): {"id":"3309317739","name":"Engrunes","username":"FEngrunes"}
+Observed at (UTC): 2026-12-17T20:27:24.891Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2301
+GET https://api.twitter.com/2/users/423369901/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T01:41:02.854Z to 2026-12-17T01:41:03.231Z, HTTP 200, SHA-256 871f0b9d3a6fd16f7c31266b441eec533fcff1a4d64e4c69f4cc67b371f08825
+Page 2: 2026-12-17T01:41:03.236Z to 2026-12-17T01:41:03.573Z, HTTP 200, SHA-256 c5b45504fb14967c717a4870ef2b0676552a107c61ed1378466ac3fb8a7f2d6e
+Page 3: 2026-12-17T01:41:03.575Z to 2026-12-17T01:41:03.849Z, HTTP 200, SHA-256 9cae088112ddcb165b8d26717a2df2f2a60173494b8d12b9c26af00562df7532
+Private snapshot SHA-256 (uncompressed): 3910882fbb235983141c3ca71910cd87d34d39a556f91916ad324f6ea481e410
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2300
+GET https://api.twitter.com/2/users/423369901/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T20:27:23.727Z to 2026-12-17T20:27:24.180Z, HTTP 200, SHA-256 67782e26c67c3172faca70eaae9e8613f8770ce1dbfb849bcfd29ce787bd7969
+Page 2: 2026-12-17T20:27:24.185Z to 2026-12-17T20:27:24.607Z, HTTP 200, SHA-256 f2f0ece2a1533d2d4de9c2a7c5d624eff46f73d326f1ca2426270d024d376013
+Page 3: 2026-12-17T20:27:24.612Z to 2026-12-17T20:27:24.891Z, HTTP 200, SHA-256 10a07254c850cd02a0d0c6f49820a9e4fa877841e3d3af17db7ac6debd41992c
+Private snapshot SHA-256 (uncompressed): 9ab502a1eef6e59cccea4ba54f024565c534d4ab12189a1e6097454e95fb75b6
