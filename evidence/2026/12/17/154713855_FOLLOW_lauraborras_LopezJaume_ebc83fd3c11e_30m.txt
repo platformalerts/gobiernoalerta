@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154713855_FOLLOW_lauraborras_LopezJaume_ebc83fd3c11e.txt
+Original SHA-256: 8dc86d520f7586e690ce34b453b973b4b8d8081e5794afa25e5fc0323e62b331
+Change: FOLLOW @lauraborras (ID 19002571) -> @LopezJaume (ID 567540905)
+Original observation (UTC): 2026-12-17T15:47:13.855Z
+Verified at (UTC): 2026-12-17T16:17:23.550Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T15:47:21.832Z
+Profile response SHA-256: a90bd5e95f5d31c0e69330fda266ead5cc22f1caf4c66216f7e54b44d7be779c
+Latest visible post (UTC): 2026-12-16T15:19:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1715
+GET https://api.twitter.com/2/users/19002571/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:17:22.842Z to 2026-12-17T16:17:23.179Z, HTTP 200, SHA-256 2dc714186247246f145c50294bc806c84237e22792a72d0aee06518dd5e96ff3
+Page 2: 2026-12-17T16:17:23.181Z to 2026-12-17T16:17:23.550Z, HTTP 200, SHA-256 394b51d992690203dbee23c5ef32808dcf84103e9a810d0c3dc987582b79438e
+Private snapshot SHA-256 (uncompressed): 89e711dcdfefed48f7a790bc6487e9c6f2a5984b75dc4c34c880ff3dd44752b4
