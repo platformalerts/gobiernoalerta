@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 181207986_FOLLOW_emadmde_NATOMNBLatvia_84a0de46aeae
+Change: FOLLOW (inferred from account IDs)
+Source: @emadmde (ID 2330514919) https://x.com/emadmde
+Target: @NATOMNBLatvia (ID 1037258363661414400) https://x.com/NATOMNBLatvia
+X account fields (JSON extract): {"id":"1037258363661414400","name":"NATO Multinational Brigade Latvia","username":"NATOMNBLatvia"}
+Observed at (UTC): 2026-12-17T18:12:07.986Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 337
+GET https://api.twitter.com/2/users/2330514919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T04:51:59.199Z to 2026-12-17T04:51:59.505Z, HTTP 200, SHA-256 e0117aace766c0f73aedea34cc68e5177635f254c9c9af57e96083afa71c9d97
+Private snapshot SHA-256 (uncompressed): 0528c8c995bf86897d3a03ce6c4fabb92625da27d69d1b995c4be98fd491e4a7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 338
+GET https://api.twitter.com/2/users/2330514919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:12:07.699Z to 2026-12-17T18:12:07.986Z, HTTP 200, SHA-256 5f5392183a904241d7ce17aaf8fd4aa9609525a44af3a158d72b96826048bc38
+Private snapshot SHA-256 (uncompressed): 1e83c89203293d8349f108139e76ed785e948d65b5d59a421f59b1ac93d511be
