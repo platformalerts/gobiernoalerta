@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 113827782_FOLLOW_monasterior_NATOMNBLatvia_46dbf8b06af8
+Change: FOLLOW (inferred from account IDs)
+Source: @monasterior (ID 2216589010) https://x.com/monasterior
+Target: @NATOMNBLatvia (ID 1037258363661414400) https://x.com/NATOMNBLatvia
+X account fields (JSON extract): {"id":"1037258363661414400","name":"NATO Multinational Brigade Latvia","username":"NATOMNBLatvia"}
+Observed at (UTC): 2026-12-17T11:38:27.782Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2123
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T21:34:16.160Z to 2026-12-16T21:34:16.610Z, HTTP 200, SHA-256 5f1c165b41742d69e58bd3e602dfad95432c9e4b0059231f39e491c0b0277929
+Page 2: 2026-12-16T21:34:16.615Z to 2026-12-16T21:34:16.970Z, HTTP 200, SHA-256 59fd762709f1aa877ea3170082d593e4c3850b684d5f881b69c63005c3b55064
+Page 3: 2026-12-16T21:34:16.973Z to 2026-12-16T21:34:17.254Z, HTTP 200, SHA-256 2600d528d950a323c8f7d5db7a942b626e2cc93377a6206e0a8feef925865a0e
+Private snapshot SHA-256 (uncompressed): a23856ccb3953d0f1eee361ba8bd0c528f4308081a7c9f93d96257d0da3e4dd0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2124
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T11:38:26.463Z to 2026-12-17T11:38:26.937Z, HTTP 200, SHA-256 437b12f4e4b95b317ad4ec04438c328dff507b818d924e1dfe8fd80a00e7930b
+Page 2: 2026-12-17T11:38:26.941Z to 2026-12-17T11:38:27.529Z, HTTP 200, SHA-256 2f9c43913e56cba1652d30af85295a1e90a125153a41983bdaee2457a031c439
+Page 3: 2026-12-17T11:38:27.533Z to 2026-12-17T11:38:27.782Z, HTTP 200, SHA-256 131f5ddd9fb174aa4fc9837da5db3591c11caf921c167ca8def9f0a8b73eeeef
+Private snapshot SHA-256 (uncompressed): fec2ab0c0176791616028837d3afe588eca2e06a89e6e9235b34298fe128fe46
