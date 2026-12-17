@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184322210_UNFOLLOW_cristinavalido_GussCaliani_8612d0dbc0ac.txt
+Original SHA-256: 507c468cf831ea3a26fcc7d82aca20223dab0d2b066c631087ecc50986f7665a
+Change: UNFOLLOW @cristinavalido (ID 141594768) -> @GussCaliani (ID 258809394)
+Original observation (UTC): 2026-12-17T18:43:22.210Z
+Verified at (UTC): 2026-12-17T19:13:27.715Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T18:43:31.887Z
+Profile response SHA-256: 84a177c83be7fd7e2c88eac64bffcfcf3130ade0b081e1daa86e18591a35e601
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1834
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:13:26.981Z to 2026-12-17T19:13:27.345Z, HTTP 200, SHA-256 4ca59c6f3f4ce59c8624275ceb0cd97667a493145a8bb2a5561029a6070f285d
+Page 2: 2026-12-17T19:13:27.347Z to 2026-12-17T19:13:27.715Z, HTTP 200, SHA-256 60c85df49a5154d3541ca15815884f2b39abd185d401b5f9afb83351390e69fc
+Private snapshot SHA-256 (uncompressed): e4dd7f8c2c45e3755274a2bfa1e4d26fa16e9b88b90a4dae3785dd34d294f06e
