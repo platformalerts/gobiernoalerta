@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220108753_FOLLOW_munozabrines_NATO_5f2295a671cb.txt
+Original SHA-256: b4501512c22a7c183845ec32f7240c801d446b734719ae4b76109db976bb9f7a
+Change: FOLLOW @munozabrines (ID 1521793974008168448) -> @NATO (ID 83795099)
+Original observation (UTC): 2026-12-17T22:01:08.753Z
+Verified at (UTC): 2026-12-17T22:31:12.151Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:01:15.757Z
+Profile response SHA-256: ac4b59dcf69c80049dfdeec7d001006c8cfc4dcea6fdaae239471c71f6564db5
+Latest visible post (UTC): 2026-12-17T14:24:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 645
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:31:11.848Z to 2026-12-17T22:31:12.151Z, HTTP 200, SHA-256 e95f0c256133dd585d0cee898df40c73a030c3bb03e5f15fe2d176c793071f24
+Private snapshot SHA-256 (uncompressed): 4d85f14501f81001175467a69750397f836d82c34c38b89acf294b3a5e15da06
