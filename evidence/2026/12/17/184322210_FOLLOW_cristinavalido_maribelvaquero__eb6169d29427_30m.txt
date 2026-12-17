@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184322210_FOLLOW_cristinavalido_maribelvaquero__eb6169d29427.txt
+Original SHA-256: 9c7608b7bf32d1c8ca9eedfcb703ce9376f8bdc773979ae74170892da1011193
+Change: FOLLOW @cristinavalido (ID 141594768) -> @maribelvaquero_ (ID 842751276861575170)
+Original observation (UTC): 2026-12-17T18:43:22.210Z
+Verified at (UTC): 2026-12-17T19:13:27.715Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T18:43:31.567Z
+Profile response SHA-256: a7ebdc9fae9a24a932ccc27229bb6cad17d52789f7854f5b69d6878981659ea0
+Latest visible post (UTC): 2026-12-14T10:33:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1834
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:13:26.981Z to 2026-12-17T19:13:27.345Z, HTTP 200, SHA-256 4ca59c6f3f4ce59c8624275ceb0cd97667a493145a8bb2a5561029a6070f285d
+Page 2: 2026-12-17T19:13:27.347Z to 2026-12-17T19:13:27.715Z, HTTP 200, SHA-256 60c85df49a5154d3541ca15815884f2b39abd185d401b5f9afb83351390e69fc
+Private snapshot SHA-256 (uncompressed): e4dd7f8c2c45e3755274a2bfa1e4d26fa16e9b88b90a4dae3785dd34d294f06e
