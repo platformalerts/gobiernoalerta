@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 212529358_UNFOLLOW_serranoalfonso_TwitterLatAm_306442349a8f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @serranoalfonso (ID 239072447) https://x.com/serranoalfonso
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T21:25:29.358Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1354
+GET https://api.twitter.com/2/users/239072447/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T09:11:16.481Z to 2026-12-17T09:11:17.011Z, HTTP 200, SHA-256 732eec3b41857e0779ff4d418ccd9803c128a0a0edfab4f1c7fa746bf499e221
+Page 2: 2026-12-17T09:11:17.018Z to 2026-12-17T09:11:17.298Z, HTTP 200, SHA-256 45460ce0d54e82d8412633adbaa141f0d77510c05d5fd683ecc35f7a972d6d3d
+Private snapshot SHA-256 (uncompressed): 21fa9a16890efcf25f0fa8d0d0105974951a956754f887650a04f33576e5925b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1353
+GET https://api.twitter.com/2/users/239072447/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:25:28.717Z to 2026-12-17T21:25:29.064Z, HTTP 200, SHA-256 732eec3b41857e0779ff4d418ccd9803c128a0a0edfab4f1c7fa746bf499e221
+Page 2: 2026-12-17T21:25:29.068Z to 2026-12-17T21:25:29.358Z, HTTP 200, SHA-256 0461f273e1965228734426a8deb4b7c73ad1f0bb091df354198e1094fc67ba0b
+Private snapshot SHA-256 (uncompressed): 60e57a52fda5add13e2a767cbf908ded3d26dbe59221a665268b450626696dda
