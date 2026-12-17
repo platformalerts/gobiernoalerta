@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 063425734_UNFOLLOW_jc_girauta_marcelgascon_c9a72cc8b0e3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @marcelgascon (ID 1922165791056670720) https://x.com/marcelgascon
+X account fields (JSON extract): {"id":"1922165791056670720","name":"Marcel Gascón Barberá","username":"marcelgascon"}
+Observed at (UTC): 2026-12-17T06:34:25.734Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 913
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T00:18:11.746Z to 2026-12-17T00:18:12.095Z, HTTP 200, SHA-256 f5375f6a5ad1b79d446ee49ab640419f8ee518604de2ed710da4894a945a4da0
+Private snapshot SHA-256 (uncompressed): 56c86e12987ad94d94787c4b67394cd7acaf25e851d5c9376f4751062edcf9cc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 912
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T06:34:25.305Z to 2026-12-17T06:34:25.734Z, HTTP 200, SHA-256 fb7878a8492595a5a7478dbbd52386866c4004ad9146c4a121ffec8ffa63f84e
+Private snapshot SHA-256 (uncompressed): 6d54d07ac766693587880c6fd2cc912230d1266f12d6bbbd966b4c818130c052
