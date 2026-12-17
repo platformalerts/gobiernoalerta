@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090107354_FOLLOW_luisplanas_manuelansede_388cb098ffc1.txt
+Original SHA-256: f005dcfc3ed65a72b40cb0920d49f870a49978f013a8cb66156cc3a45aae3afc
+Change: FOLLOW @luisplanas (ID 1559212609) -> @manuelansede (ID 96642355)
+Original observation (UTC): 2026-12-17T09:01:07.354Z
+Verified at (UTC): 2026-12-17T09:31:14.268Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T09:01:16.048Z
+Profile response SHA-256: 1d36e55ef356f395b1948fe5107b6a7aaefc7448c038be3b0a33fa8a8b738478
+Latest visible post (UTC): 2026-12-16T19:39:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 866
+GET https://api.twitter.com/2/users/1559212609/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:31:13.857Z to 2026-12-17T09:31:14.268Z, HTTP 200, SHA-256 38c812cbc45f8c5dfff59e1ad01552844959eea6c4dcd124bb03d68726e6dbd1
+Private snapshot SHA-256 (uncompressed): e3a576ee09fa8eb5f86714fb9132dc654e81598d5867c63bfb7c91159cc8bfec
