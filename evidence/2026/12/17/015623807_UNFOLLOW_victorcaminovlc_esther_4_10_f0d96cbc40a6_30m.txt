@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015623807_UNFOLLOW_victorcaminovlc_esther_4_10_f0d96cbc40a6.txt
+Original SHA-256: 2d3da0923bca9cc12fdc18951dd4e9097080531dac82b0a3321a647ed745585c
+Change: UNFOLLOW @victorcaminovlc (ID 295284777) -> @esther_4_10 (ID 1154795671)
+Original observation (UTC): 2026-12-17T01:56:23.807Z
+Verified at (UTC): 2026-12-17T02:26:33.517Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:56:31.089Z
+Profile response SHA-256: 645fdd4dbf267359144d646a66c2680e116c2d1a0cd596627d632bc4193c2a6e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3615
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T02:26:31.846Z to 2026-12-17T02:26:32.150Z, HTTP 200, SHA-256 87f856d74a0f0f4f69798b27a1865254c67e3669cd50661a5178dcdf9a6e0699
+Page 2: 2026-12-17T02:26:32.153Z to 2026-12-17T02:26:32.725Z, HTTP 200, SHA-256 68e2eac928e42f6b17e9e3c53197c510ac8ccc4ee52dbdfc9b0570f2093d5461
+Page 3: 2026-12-17T02:26:32.731Z to 2026-12-17T02:26:33.171Z, HTTP 200, SHA-256 48516845ccc22153c5dc4b219efe2b0d7d7b736179b3104667871fada70328a7
+Page 4: 2026-12-17T02:26:33.175Z to 2026-12-17T02:26:33.517Z, HTTP 200, SHA-256 756518378c97db2f2fcd4ad0f2083d9158b69011c292447fcb7e0a17e5c4b0a8
+Private snapshot SHA-256 (uncompressed): 82c984c49d7c7311ae21ee80b57b980e6a90612da762cb97ee8050391a227730
