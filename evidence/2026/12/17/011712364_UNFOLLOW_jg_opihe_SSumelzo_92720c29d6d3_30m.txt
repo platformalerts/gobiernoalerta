@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011712364_UNFOLLOW_jg_opihe_SSumelzo_92720c29d6d3.txt
+Original SHA-256: 4ef15179efa7a112ca5461eb41b1339af51524957aaa758e442af64c9d002786
+Change: UNFOLLOW @jg_opihe (ID 985537280) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-17T01:17:12.364Z
+Verified at (UTC): 2026-12-17T01:47:15.481Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T01:17:15.922Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1530
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:47:14.860Z to 2026-12-17T01:47:15.206Z, HTTP 200, SHA-256 7583153266486a29a4ff5e8d91b5ac1ed4243f2029355c399730b54b2d8bb5d2
+Page 2: 2026-12-17T01:47:15.208Z to 2026-12-17T01:47:15.481Z, HTTP 200, SHA-256 df4e50a577c4b4993f33202a99ee5493b53c97ddc486372b6472cd94a7a9e821
+Private snapshot SHA-256 (uncompressed): 92965772ea829fd740178167511b99201fe7557494c201e8fbc60260902785ed
