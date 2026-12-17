@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175821917_FOLLOW_andaluciajunta_Demofarm_A_e40112148651.txt
+Original SHA-256: 1446350d080bde00df726892857089203881b514fdf18d8e69ab016dc28ab2e1
+Change: FOLLOW @andaluciajunta (ID 384257137) -> @Demofarm_A (ID 1607621534721478656)
+Original observation (UTC): 2026-12-17T17:58:21.917Z
+Verified at (UTC): 2026-12-17T18:28:33.383Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T17:58:26.103Z
+Profile response SHA-256: e463fcb7efcc5ac8b9e771f4339f42f6383d0aab716ac5cda7603acd3813ee65
+Latest visible post (UTC): 2026-12-16T09:00:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3683
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T18:28:31.869Z to 2026-12-17T18:28:32.234Z, HTTP 200, SHA-256 87c6893c0f5da4c8ab376d38359794c4e0dfeffa0c1606fce3dc1e7b81cd8ef3
+Page 2: 2026-12-17T18:28:32.235Z to 2026-12-17T18:28:32.645Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-17T18:28:32.650Z to 2026-12-17T18:28:33.002Z, HTTP 200, SHA-256 7d6b646b2b4168d42e22338317478faabf1cda9e708d57f12b17bd331c39f494
+Page 4: 2026-12-17T18:28:33.005Z to 2026-12-17T18:28:33.383Z, HTTP 200, SHA-256 efaf36179478d76a5fec70d809210491bf79a75de6ca93fe45f5f51cae92589b
+Private snapshot SHA-256 (uncompressed): c47b71546d35db9c6d1e0449a3c70124a01a872dde0df290ee9f788d7f7a5df9
