@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211313130_UNFOLLOW_vicente_mompo__LayahHeiIpern3_54c074d74a4e.txt
+Original SHA-256: 8acab09a0c6bfd9583cbf3974c190b12f30987c405fa9b36acb1eecc75d01931
+Change: UNFOLLOW @vicente_mompo_ (ID 1977848810) -> @LayahHeiIpern3 (ID 278835118)
+Original observation (UTC): 2026-12-17T21:13:13.130Z
+Verified at (UTC): 2026-12-17T21:43:15.645Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T21:13:17.421Z
+Profile response SHA-256: 65c5e64c3c82a989956b31dc8cd949087ad3a958a2bca25a369d103a1ff603f8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1746
+GET https://api.twitter.com/2/users/1977848810/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:43:14.860Z to 2026-12-17T21:43:15.271Z, HTTP 200, SHA-256 f2e3a01f66ada14a1e7351564a425bbda3afc9d482c04648aeaa37aefda1e81f
+Page 2: 2026-12-17T21:43:15.274Z to 2026-12-17T21:43:15.645Z, HTTP 200, SHA-256 365d5c57680fa7873a6a4ae27a510394088bd511c715917fb443c03c7dea1e8d
+Private snapshot SHA-256 (uncompressed): b4b8b20db146b51f3e789543909f18b96ab75380dcd9e4ed15b515c8fa925fc2
