@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063425734_UNFOLLOW_jc_girauta_marcelgascon_c9a72cc8b0e3.txt
+Original SHA-256: afd28df49b67737fe7132dba4a3eaba62f94dfdabd13ed5f89619f21c8c96a37
+Change: UNFOLLOW @jc_girauta (ID 1833826504737738752) -> @marcelgascon (ID 1922165791056670720)
+Original observation (UTC): 2026-12-17T06:34:25.734Z
+Verified at (UTC): 2026-12-17T07:04:32.945Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T06:34:26.266Z
+Profile response SHA-256: 0c33d4208920371e57db02cbd45b75c314127805859c2f144a67e92417d15b9f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 912
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T07:04:32.588Z to 2026-12-17T07:04:32.945Z, HTTP 200, SHA-256 fb7878a8492595a5a7478dbbd52386866c4004ad9146c4a121ffec8ffa63f84e
+Private snapshot SHA-256 (uncompressed): 8a7a731ffe6097a83763a8873fb6a9ecfe12a52566151b95976dafb366f47820
