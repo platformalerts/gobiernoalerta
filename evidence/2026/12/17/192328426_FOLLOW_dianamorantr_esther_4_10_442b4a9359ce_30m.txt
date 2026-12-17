@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192328426_FOLLOW_dianamorantr_esther_4_10_442b4a9359ce.txt
+Original SHA-256: a5ee4af4d49d554e2eb141eba37940f0636e2dda6ca16bd575964e53ae73dd16
+Change: FOLLOW @dianamorantr (ID 358127129) -> @esther_4_10 (ID 1154795671)
+Original observation (UTC): 2026-12-17T19:23:28.426Z
+Verified at (UTC): 2026-12-17T19:53:31.993Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:23:38.062Z
+Profile response SHA-256: 46cafd5eab95c02b0967c19ead29e31cb403ee8cc2d91080ee7bf97d0afe72c7
+Latest visible post (UTC): 2026-12-09T19:50:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2712
+GET https://api.twitter.com/2/users/358127129/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T19:53:30.844Z to 2026-12-17T19:53:31.206Z, HTTP 200, SHA-256 5d375c8bd1891e828c0be4fabb64a73579f1608f0f88b0d78ad6a9028c115c9a
+Page 2: 2026-12-17T19:53:31.208Z to 2026-12-17T19:53:31.651Z, HTTP 200, SHA-256 c42843cb31268f9b0694cdc2f858100227b278392c223d231afffdf14cd8abcf
+Page 3: 2026-12-17T19:53:31.656Z to 2026-12-17T19:53:31.993Z, HTTP 200, SHA-256 1a01681e9e74e21ca4b94cabd34c7599f9d156c8062a228f9c22e267d34899f2
+Private snapshot SHA-256 (uncompressed): 95a59aa973a31d6e0b3e0fe79b582bef4f5c54e893795383e045a2ee35393d79
