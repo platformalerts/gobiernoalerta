@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012222098_UNFOLLOW_eva_granados_SSumelzo_3022069ced23.txt
+Original SHA-256: 1dcbf67cdc52181d737a92dd08481a0b090d4df70dc736baf04b2598418be6c7
+Change: UNFOLLOW @eva_granados (ID 210607838) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-17T01:22:22.098Z
+Verified at (UTC): 2026-12-17T01:52:33.331Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T01:22:33.275Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5800
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T01:52:30.866Z to 2026-12-17T01:52:31.224Z, HTTP 200, SHA-256 8fb7917b4bf8b249c4281cb0bb9481aa72007b51ac4863dc0d2cc48456a3c518
+Page 2: 2026-12-17T01:52:31.227Z to 2026-12-17T01:52:31.621Z, HTTP 200, SHA-256 d97d4203a04e379763ca2c8e1819d58c015a1c98454ed4f1aafd9bb224069dbb
+Page 3: 2026-12-17T01:52:31.627Z to 2026-12-17T01:52:32.027Z, HTTP 200, SHA-256 963846fae76cea2ea60663fcbfe4c992f451e058aa46669533bc0e27585ede2b
+Page 4: 2026-12-17T01:52:32.030Z to 2026-12-17T01:52:32.501Z, HTTP 200, SHA-256 fcd885569b1f2ef94b2535f5b19a72d16bea9e34b19e9a5a32333400b37267a2
+Page 5: 2026-12-17T01:52:32.504Z to 2026-12-17T01:52:33.011Z, HTTP 200, SHA-256 77ba787f4b676b05bf7a35681d9c3e39e8dfce8f05a30fdc4166efc9f44a2b13
+Page 6: 2026-12-17T01:52:33.019Z to 2026-12-17T01:52:33.331Z, HTTP 200, SHA-256 af2bae651d81c9363d00c3c05269c45b33817ab2d3f7290236c1baafaa5d1682
+Private snapshot SHA-256 (uncompressed): c07884303836a48a0400737da69beb40fa4f02eadda8e4272cb9ff04090a75fc
