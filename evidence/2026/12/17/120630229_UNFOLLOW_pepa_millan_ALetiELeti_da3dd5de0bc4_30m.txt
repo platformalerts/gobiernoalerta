@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120630229_UNFOLLOW_pepa_millan_ALetiELeti_da3dd5de0bc4.txt
+Original SHA-256: bf9084e82d700f659f81e22a90f2de0bfe57fe48ff0059d5b24efcca1e76241a
+Change: UNFOLLOW @pepa_millan (ID 1103432653536149504) -> @ALetiELeti (ID 1848444415368368129)
+Original observation (UTC): 2026-12-17T12:06:30.229Z
+Verified at (UTC): 2026-12-17T12:36:37.499Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T12:06:40.496Z
+Profile response SHA-256: 1ba737e9bbc678a560bdd63c856dacdb12c7393f291a025264d3da85584bd4ac
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1124
+GET https://api.twitter.com/2/users/1103432653536149504/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T12:36:36.848Z to 2026-12-17T12:36:37.254Z, HTTP 200, SHA-256 ea959087dc029c8fb74c0df79edc3d7acf717d3e19f2a18aea3164371a259541
+Page 2: 2026-12-17T12:36:37.256Z to 2026-12-17T12:36:37.499Z, HTTP 200, SHA-256 c508b5c763c1d5a55d01397caa30646c3c41a69e64a5d2790e478f2d40d087e2
+Private snapshot SHA-256 (uncompressed): 2449587d96680b0e933136482bcfb29f97c7af61ed0200deec722b97b825f54b
