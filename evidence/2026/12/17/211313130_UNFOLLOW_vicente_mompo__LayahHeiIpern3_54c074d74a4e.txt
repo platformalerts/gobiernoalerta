@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 211313130_UNFOLLOW_vicente_mompo__LayahHeiIpern3_54c074d74a4e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @vicente_mompo_ (ID 1977848810) https://x.com/vicente_mompo_
+Target: @LayahHeiIpern3 (ID 278835118) https://x.com/LayahHeiIpern3
+X account fields (JSON extract): {"id":"278835118","name":"Layah Heilpern","username":"LayahHeiIpern3"}
+Observed at (UTC): 2026-12-17T21:13:13.130Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1747
+GET https://api.twitter.com/2/users/1977848810/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T11:14:34.189Z to 2026-12-17T11:14:34.674Z, HTTP 200, SHA-256 aead2e45930726a0f06bc82f3f8d5171fe7e0ba13fd7738b577b8f5ec792a626
+Page 2: 2026-12-17T11:14:34.678Z to 2026-12-17T11:14:35.171Z, HTTP 200, SHA-256 5bcc9b2e8584605b17a982669ff192878b191fc8dc50989cff12bf20a09e938d
+Private snapshot SHA-256 (uncompressed): f4aa30eae333877e7e6d96604cb62281f2a353985fe0a02f620e37d25dc099f8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1746
+GET https://api.twitter.com/2/users/1977848810/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:13:09.840Z to 2026-12-17T21:13:11.539Z, HTTP 200, SHA-256 f2e3a01f66ada14a1e7351564a425bbda3afc9d482c04648aeaa37aefda1e81f
+Page 2: 2026-12-17T21:13:11.542Z to 2026-12-17T21:13:13.130Z, HTTP 200, SHA-256 365d5c57680fa7873a6a4ae27a510394088bd511c715917fb443c03c7dea1e8d
+Private snapshot SHA-256 (uncompressed): a4e6e56c164e439f5e617da1c8452a76d7f0ddc646080906dfc21d55de39335d
