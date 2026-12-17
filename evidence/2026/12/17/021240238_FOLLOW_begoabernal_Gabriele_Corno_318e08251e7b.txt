@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 021240238_FOLLOW_begoabernal_Gabriele_Corno_318e08251e7b
+Change: FOLLOW (inferred from account IDs)
+Source: @begoabernal (ID 921361376) https://x.com/begoabernal
+Target: @Gabriele_Corno (ID 374752807) https://x.com/Gabriele_Corno
+X account fields (JSON extract): {"id":"374752807","name":"Gabriele Corno","username":"Gabriele_Corno"}
+Observed at (UTC): 2026-12-17T02:12:40.238Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1230
+GET https://api.twitter.com/2/users/921361376/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:56:12.309Z to 2026-12-16T18:56:12.741Z, HTTP 200, SHA-256 2edf9bb16ed8059740175d7f054795637bfcec3c22cec308e9c9d2df2d7c21e5
+Page 2: 2026-12-16T18:56:12.745Z to 2026-12-16T18:56:13.045Z, HTTP 200, SHA-256 c87f188c531e40e83dd1d6c82e7e07ddc74baf9cf072fbf5c23cf79d144a8ba1
+Private snapshot SHA-256 (uncompressed): 469f600940f3724205119df88e3c008465ed4574df0c99d5e37666731edf56f1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1231
+GET https://api.twitter.com/2/users/921361376/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T02:12:39.590Z to 2026-12-17T02:12:39.972Z, HTTP 200, SHA-256 d5be6cbdd1d31f11cb97410c7fc0f3dbadd367b6748477620bcf49516d5a9ba0
+Page 2: 2026-12-17T02:12:39.976Z to 2026-12-17T02:12:40.238Z, HTTP 200, SHA-256 12ddb8d11de3415a94f054ea1f995ac289d6410547a02f360018afe62ac8d989
+Private snapshot SHA-256 (uncompressed): b9132c223296b8a16b0e2c86cb7d9a7d0fb6d1d7ddd04ae1a17a30e6e99f89a2
