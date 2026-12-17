@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 024311557_UNFOLLOW_ortega_smith_Natalia_GarDiez_43b2cb21512f
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @ortega_smith (ID 1118941682) https://x.com/ortega_smith
+Target: @Natalia_GarDiez (ID unknown) https://x.com/Natalia_GarDiez
+Observed at (UTC): 2026-12-17T02:43:11.557Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 723
+Legacy username list only. File modification time (UTC): 2026-12-13T14:41:22Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 63be17d85e6b7d2c7da226548ad8bc165684865cba000921eeb98b1388287569
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 719
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T02:43:11.240Z to 2026-12-17T02:43:11.557Z, HTTP 200, SHA-256 567c16893a692748d34c1d9ab36dc24900c99f816eb1a97592465b631b246bc3
+Private snapshot SHA-256 (uncompressed): 73c659cdd522a5e8722ee1c0e912f39be0dfb9b80fdb6afc6d44108d9b032ffa
