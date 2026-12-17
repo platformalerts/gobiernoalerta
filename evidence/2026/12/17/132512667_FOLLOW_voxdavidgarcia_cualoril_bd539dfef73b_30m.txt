@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132512667_FOLLOW_voxdavidgarcia_cualoril_bd539dfef73b.txt
+Original SHA-256: 6242e36e50be10a354ea51fb26b249618761017e067b42c5c1d95fc30ab45478
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-17T13:25:12.667Z
+Verified at (UTC): 2026-12-17T13:55:24.224Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T13:25:18.062Z
+Profile response SHA-256: a04610488c80e1d11e633e81aaa7acf3d56e6f5f46ecf516e9050263aec61e3f
+Latest visible post (UTC): 2026-10-18T06:00:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2866
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T13:55:22.848Z to 2026-12-17T13:55:23.408Z, HTTP 200, SHA-256 a7caa63002c0063b08e41b6d8898972702bb7f6ca23a42eed2d8b96e272c5f06
+Page 2: 2026-12-17T13:55:23.410Z to 2026-12-17T13:55:23.833Z, HTTP 200, SHA-256 327170b7886630c6da2a73c32a47f15ef85faf5549f89a740ce150cec5505234
+Page 3: 2026-12-17T13:55:23.842Z to 2026-12-17T13:55:24.224Z, HTTP 200, SHA-256 65585ebb7f29740866694077dddca2bc180709de45cb64beb6e07bd3073cdf5d
+Private snapshot SHA-256 (uncompressed): 74a636445133217134f77d4a9ac0784aa4896bbba64ad757ab65fdafed0bf6a6
