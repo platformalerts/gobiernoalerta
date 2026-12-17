@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 114505155_FOLLOW_csicdivulga_EsterLzaro1_0cc19c3f25f4
+Change: FOLLOW (inferred from account IDs)
+Source: @csicdivulga (ID 304316780) https://x.com/csicdivulga
+Target: @EsterLzaro1 (ID 1046459087813316613) https://x.com/EsterLzaro1
+X account fields (JSON extract): {"id":"1046459087813316613","name":"Ester Lázaro","username":"EsterLzaro1"}
+Observed at (UTC): 2026-12-17T11:45:05.155Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1648
+GET https://api.twitter.com/2/users/304316780/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T13:58:20.020Z to 2026-12-16T13:58:20.427Z, HTTP 200, SHA-256 1ce0153144e12e92a6c95361619c8fb9405b3ff8fd2ad0ad89c40a72437f6f61
+Page 2: 2026-12-16T13:58:20.429Z to 2026-12-16T13:58:20.781Z, HTTP 200, SHA-256 972ec6b910d76879d8eef0ee5d05b621dbebe950d25412c4001c8bd827c531ba
+Private snapshot SHA-256 (uncompressed): ec8774a4fcfd3136e13fbec0de35ff35cf2fcb98158257d20623140e6215bb2d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1649
+GET https://api.twitter.com/2/users/304316780/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T11:45:04.376Z to 2026-12-17T11:45:04.809Z, HTTP 200, SHA-256 386f2ecf217c7932967c2398e1bcdc38bbb0610fc020e96c117b4146d9c5e837
+Page 2: 2026-12-17T11:45:04.814Z to 2026-12-17T11:45:05.155Z, HTTP 200, SHA-256 829f64b2da44eada4d6c5c46215122d939e433922a7fe56447bc9cbd4d86c6f3
+Private snapshot SHA-256 (uncompressed): f36af9ee230771da1e34af103335271f86449884213be3efe0e7e3c85dd3ae83
