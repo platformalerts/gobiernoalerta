@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114505155_FOLLOW_csicdivulga_EsterLzaro1_0cc19c3f25f4.txt
+Original SHA-256: 6a4fa4d366722d28509eeddabca351090429cc2f24cdf7a566a64f36f5cf284c
+Change: FOLLOW @csicdivulga (ID 304316780) -> @EsterLzaro1 (ID 1046459087813316613)
+Original observation (UTC): 2026-12-17T11:45:05.155Z
+Verified at (UTC): 2026-12-17T12:15:15.550Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T11:45:11.961Z
+Profile response SHA-256: 2c645cc5b6baa82438c6188fe3211fb6aecb3e4199bad324d21e20099a5355d1
+Latest visible post (UTC): 2026-11-30T21:03:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1649
+GET https://api.twitter.com/2/users/304316780/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T12:15:14.845Z to 2026-12-17T12:15:15.252Z, HTTP 200, SHA-256 386f2ecf217c7932967c2398e1bcdc38bbb0610fc020e96c117b4146d9c5e837
+Page 2: 2026-12-17T12:15:15.257Z to 2026-12-17T12:15:15.550Z, HTTP 200, SHA-256 829f64b2da44eada4d6c5c46215122d939e433922a7fe56447bc9cbd4d86c6f3
+Private snapshot SHA-256 (uncompressed): 555c535f1f2b480601673dbbf8d27ae65cf337f1c773c4c11966ffd4a5eca77c
