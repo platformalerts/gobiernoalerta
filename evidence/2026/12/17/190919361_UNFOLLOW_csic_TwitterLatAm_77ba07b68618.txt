@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 190919361_UNFOLLOW_csic_TwitterLatAm_77ba07b68618
+Change: UNFOLLOW (inferred from account IDs)
+Source: @csic (ID 191143493) https://x.com/csic
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T19:09:19.361Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2258
+GET https://api.twitter.com/2/users/191143493/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T07:05:09.306Z to 2026-12-17T07:05:09.737Z, HTTP 200, SHA-256 35ab90e6de807336e20192db60dd11bf51dfc4b1aff06a29178db699559db124
+Page 2: 2026-12-17T07:05:09.742Z to 2026-12-17T07:05:10.163Z, HTTP 200, SHA-256 33c15d9ebdd2ce3d0230e7c47fa32f756351f36a197da9a9801592a59e134b11
+Page 3: 2026-12-17T07:05:10.169Z to 2026-12-17T07:05:10.510Z, HTTP 200, SHA-256 49b535c0912e5393e221e2801020181f54ef5de974eca0591f8e301a6256f81e
+Private snapshot SHA-256 (uncompressed): 258e26cefdd6a2eccffc249dc82f271b9b39d812cd235f409aaeece747ee324c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2258
+GET https://api.twitter.com/2/users/191143493/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T19:09:18.266Z to 2026-12-17T19:09:18.637Z, HTTP 200, SHA-256 35ab90e6de807336e20192db60dd11bf51dfc4b1aff06a29178db699559db124
+Page 2: 2026-12-17T19:09:18.642Z to 2026-12-17T19:09:19.063Z, HTTP 200, SHA-256 fd511a011891afa193a2a9537b47f20111afca67de54c832af6995400e9f1729
+Page 3: 2026-12-17T19:09:19.069Z to 2026-12-17T19:09:19.361Z, HTTP 200, SHA-256 33f57cb8c2ece1e9a91743701a8105be201834d153040e2487f61ccc66d42a34
+Private snapshot SHA-256 (uncompressed): 41bed856beda9cd5160d02b9a6476fc8d0baafe1917471a404e33990bd06565c
