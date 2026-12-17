@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190613316_UNFOLLOW_umegob_riisc_7_fa7bdd1369d7.txt
+Original SHA-256: 30b8b4c6264487b1d2a8f7708942b22307de2cf0451d6318788fe9678c4e0eca
+Change: UNFOLLOW @umegob (ID 501617939) -> @riisc_7 (ID 3367283464)
+Original observation (UTC): 2026-12-17T19:06:13.316Z
+Verified at (UTC): 2026-12-17T19:36:24.204Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T19:06:15.087Z
+Profile response SHA-256: e2fd5ceaeeffe0fc3b07561eb7a586e9f121c6c34a75260ea3a06a4337aa5514
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 618
+GET https://api.twitter.com/2/users/501617939/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:36:23.866Z to 2026-12-17T19:36:24.204Z, HTTP 200, SHA-256 32db1747289de3c8d8430f4045115cd22058496c5373d090282b43c90aad3143
+Private snapshot SHA-256 (uncompressed): 84f82840ef5cf6308d8f4b5641031a12d838092df450a7ed7ee594f95af3f76c
