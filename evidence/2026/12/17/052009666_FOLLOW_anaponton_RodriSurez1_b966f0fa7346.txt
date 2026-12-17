@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 052009666_FOLLOW_anaponton_RodriSurez1_b966f0fa7346
+Change: FOLLOW (inferred from account IDs)
+Source: @anaponton (ID 83093494) https://x.com/anaponton
+Target: @RodriSurez1 (ID 913872707527245824) https://x.com/RodriSurez1
+X account fields (JSON extract): {"id":"913872707527245824","name":"Rodri Suárez","username":"RodriSurez1"}
+Observed at (UTC): 2026-12-17T05:20:09.666Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2378
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T17:12:13.554Z to 2026-12-16T17:12:13.914Z, HTTP 200, SHA-256 9f0030e3a7d82740b19863592f047f1521fc2734491e44c6ac9615d197977b06
+Page 2: 2026-12-16T17:12:13.918Z to 2026-12-16T17:12:14.301Z, HTTP 200, SHA-256 e77f06b606c5ec30e7aec71a7591d1685107cd3e804ae6982fcf637d07de6641
+Page 3: 2026-12-16T17:12:14.311Z to 2026-12-16T17:12:14.606Z, HTTP 200, SHA-256 1cc767b22cbca940c0d11470f5bec174cc4f1e283b454c255763ad9becf0a147
+Private snapshot SHA-256 (uncompressed): 0229b1ff15ea987d039ce6793ff9b0d341afac6050b5ca2843186e2333da61af
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2379
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T05:20:08.587Z to 2026-12-17T05:20:08.993Z, HTTP 200, SHA-256 d8724006b00b45612ff4ab3e4a1ef384b8d5ddd91593f57ee42bb89046921230
+Page 2: 2026-12-17T05:20:09.002Z to 2026-12-17T05:20:09.376Z, HTTP 200, SHA-256 e035b2d618cf5de3b76bcaea501183fa13e4e69f0498357036e7abfff00a664d
+Page 3: 2026-12-17T05:20:09.380Z to 2026-12-17T05:20:09.666Z, HTTP 200, SHA-256 29c546e11e3c3b35c016938191ef3e81148c47e5a576310ab4ace67cec58d13a
+Private snapshot SHA-256 (uncompressed): 35f1b0cac88a3aec0a9b68cd62af32aea4b9a7b573cde687aa9c60b82fbb7c84
