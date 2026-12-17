@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144318299_UNFOLLOW_cortsval_VaersaGva_00a46e67602b.txt
+Original SHA-256: a9d2b4c88efceb38670e46b5fec3d0f3e8388447fdf88e2060612c6f7caf9ead
+Change: UNFOLLOW @cortsval (ID 370658603) -> @VaersaGva (ID 4126584687)
+Original observation (UTC): 2026-12-17T14:43:18.299Z
+Verified at (UTC): 2026-12-17T15:13:26.864Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T14:43:22.314Z
+Profile response SHA-256: a161f3d348d3f0217123f42064c403de2efd7bdb1578014731701ffffb60b0ca
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4115
+GET https://api.twitter.com/2/users/370658603/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T15:13:24.852Z to 2026-12-17T15:13:25.277Z, HTTP 200, SHA-256 963edbd0d5ae34bdd1d0252c7a09215389dd665559ece3e0d9776ccd3e7d89bc
+Page 2: 2026-12-17T15:13:25.280Z to 2026-12-17T15:13:25.629Z, HTTP 200, SHA-256 0890d3babc116f7eae9f1b6999e6185b69961647afcb5e998400871b7060ae47
+Page 3: 2026-12-17T15:13:25.634Z to 2026-12-17T15:13:26.091Z, HTTP 200, SHA-256 1c41bc903da1ff1f107d31fbeeb4fad3c994256a4c50e83572eadfb6f497864f
+Page 4: 2026-12-17T15:13:26.098Z to 2026-12-17T15:13:26.579Z, HTTP 200, SHA-256 52f32547d1dff745a2775b4a3e813e51136080be430beb0ea9a2c79a85eae193
+Page 5: 2026-12-17T15:13:26.582Z to 2026-12-17T15:13:26.864Z, HTTP 200, SHA-256 994d03c413f19fc22ebc87c40d05dcfa66b0fa68273cb2a6e66cd4c8e5a1298d
+Private snapshot SHA-256 (uncompressed): fb142d255622300951a238db1a433dd0d6c10ff20fb325ac2c0254dcf9c273b8
