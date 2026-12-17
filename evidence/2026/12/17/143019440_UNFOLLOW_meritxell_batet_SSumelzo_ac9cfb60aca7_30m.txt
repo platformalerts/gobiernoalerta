@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143019440_UNFOLLOW_meritxell_batet_SSumelzo_ac9cfb60aca7.txt
+Original SHA-256: 05b6e3a3fec842fc0eeae1240273368ec45abf5dfa15c9ddb91f446cd79425bb
+Change: UNFOLLOW @meritxell_batet (ID 725700028392689664) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-17T14:30:19.440Z
+Verified at (UTC): 2026-12-17T15:00:23.027Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T14:30:28.172Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2065
+GET https://api.twitter.com/2/users/725700028392689664/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T15:00:21.855Z to 2026-12-17T15:00:22.305Z, HTTP 200, SHA-256 ebf3da27b88bd9d1add421988d157088dd687e553c5b966dcdeb9a9dd2aac07a
+Page 2: 2026-12-17T15:00:22.309Z to 2026-12-17T15:00:22.753Z, HTTP 200, SHA-256 a83f7bff02e78b1460a116efc392863115cb7b38a990d268740df1a7761d0886
+Page 3: 2026-12-17T15:00:22.757Z to 2026-12-17T15:00:23.027Z, HTTP 200, SHA-256 1269d16605bb63c338ab88695a68b83acbaf7fc315b527e5e4e82cb239fb4cda
+Private snapshot SHA-256 (uncompressed): 80d706019250a3051c7aafb5dae7301cea17977d823300dae8e05bdb57e15cce
