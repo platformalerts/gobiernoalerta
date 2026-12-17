@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120525102_UNFOLLOW_hermanntertsch_marcelgascon_4fbc5c29ab37.txt
+Original SHA-256: 2d65fe8134aeb9ae0f26189449b20d7eae6871185a851d08902a84351ede7cb1
+Change: UNFOLLOW @hermanntertsch (ID 257332880) -> @marcelgascon (ID 1922165791056670720)
+Original observation (UTC): 2026-12-17T12:05:25.102Z
+Verified at (UTC): 2026-12-17T12:35:32.816Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T12:05:35.293Z
+Profile response SHA-256: 0c33d4208920371e57db02cbd45b75c314127805859c2f144a67e92417d15b9f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4788
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T12:35:30.610Z to 2026-12-17T12:35:31.214Z, HTTP 200, SHA-256 42de0ecd47b84797be6d6075bfdcff8fcc149c4c6e34fa49a338d4beb62bd8c8
+Page 2: 2026-12-17T12:35:31.216Z to 2026-12-17T12:35:31.708Z, HTTP 200, SHA-256 13892426fcdc35708d070c08f4641777b48405dec2821a9f7ae6eed0acdcee47
+Page 3: 2026-12-17T12:35:31.712Z to 2026-12-17T12:35:32.063Z, HTTP 200, SHA-256 cabc67c7542c82fbc4de991cc7632e13093a957af3820ad42b68dee16e9f5ab5
+Page 4: 2026-12-17T12:35:32.066Z to 2026-12-17T12:35:32.433Z, HTTP 200, SHA-256 6572c00f8b5d06aa8c2a6f02efe888d93f1246d09dac3241a43dcfc76526a517
+Page 5: 2026-12-17T12:35:32.437Z to 2026-12-17T12:35:32.816Z, HTTP 200, SHA-256 28f6b687a3abc8a495e8db7fc47431adfaed1b6fb3acba6f231183faae7b6a36
+Private snapshot SHA-256 (uncompressed): 58447f72266cc1b113bf71b2f052b97ab569f4cfe90a03c8f4919890e7c0ac5f
