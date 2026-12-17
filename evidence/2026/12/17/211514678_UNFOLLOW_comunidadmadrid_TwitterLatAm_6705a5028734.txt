@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 211514678_UNFOLLOW_comunidadmadrid_TwitterLatAm_6705a5028734
+Change: UNFOLLOW (inferred from account IDs)
+Source: @comunidadmadrid (ID 122353251) https://x.com/comunidadmadrid
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T21:15:14.678Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 759
+GET https://api.twitter.com/2/users/122353251/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:48:45.339Z to 2026-12-17T18:48:45.699Z, HTTP 200, SHA-256 e5eed8cd20507a1b4e1ba235a3d68ea2d53bf0a19a3eb483ec665f11451a61a8
+Private snapshot SHA-256 (uncompressed): c81389cd6cabd7cb99e2b5d8a217e80a9e6710c94488e0a60b3fb0bffc576dc1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 758
+GET https://api.twitter.com/2/users/122353251/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:15:14.258Z to 2026-12-17T21:15:14.678Z, HTTP 200, SHA-256 b0307f29146d36703ec92a3214aa481ca4ca94d4f4ccefeba9a46265916aa071
+Private snapshot SHA-256 (uncompressed): 43304e50fb929294c795e2ce910b30fb4611cd8e3fccaacfb699ff7fca11cc81
