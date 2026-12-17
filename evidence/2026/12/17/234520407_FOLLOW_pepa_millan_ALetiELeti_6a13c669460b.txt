@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 234520407_FOLLOW_pepa_millan_ALetiELeti_6a13c669460b
+Change: FOLLOW (inferred from account IDs)
+Source: @pepa_millan (ID 1103432653536149504) https://x.com/pepa_millan
+Target: @ALetiELeti (ID 1848444415368368129) https://x.com/ALetiELeti
+X account fields (JSON extract): {"id":"1848444415368368129","name":"🇵🇱 𝑴𝒂𝒕𝒌𝒂 𝑷𝒐𝒍𝒌𝒂\/𝑬𝒔𝒑𝒂𝒏̃𝒂🇪🇸","username":"ALetiELeti"}
+Observed at (UTC): 2026-12-17T23:45:20.407Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1124
+GET https://api.twitter.com/2/users/1103432653536149504/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:13:18.122Z to 2026-12-17T16:13:18.486Z, HTTP 200, SHA-256 ea959087dc029c8fb74c0df79edc3d7acf717d3e19f2a18aea3164371a259541
+Page 2: 2026-12-17T16:13:18.490Z to 2026-12-17T16:13:18.754Z, HTTP 200, SHA-256 c508b5c763c1d5a55d01397caa30646c3c41a69e64a5d2790e478f2d40d087e2
+Private snapshot SHA-256 (uncompressed): b0a07b7ab713f63917aa39663d1ce1883723158f1a522f5f8fa0ab369d5cffb0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1125
+GET https://api.twitter.com/2/users/1103432653536149504/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T23:45:19.659Z to 2026-12-17T23:45:20.141Z, HTTP 200, SHA-256 120e9235340b4c798076f7c2c62e0c1a7dedc0240d590d56af77fa1ef4e8805e
+Page 2: 2026-12-17T23:45:20.146Z to 2026-12-17T23:45:20.407Z, HTTP 200, SHA-256 40ecead2227ae26ccd3cb25d92be3fae86ec7b0246c78c090b0106d7e458f918
+Private snapshot SHA-256 (uncompressed): 44fd4d0454b7a45ed656b342cba3b655dc0d713b0afa4d97ce59e73a18327568
