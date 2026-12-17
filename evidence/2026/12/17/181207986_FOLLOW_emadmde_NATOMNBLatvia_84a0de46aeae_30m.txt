@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181207986_FOLLOW_emadmde_NATOMNBLatvia_84a0de46aeae.txt
+Original SHA-256: aaee98bad40b9039f4a99056550a881c0651dc1de66e55c4f192db25b65f532e
+Change: FOLLOW @emadmde (ID 2330514919) -> @NATOMNBLatvia (ID 1037258363661414400)
+Original observation (UTC): 2026-12-17T18:12:07.986Z
+Verified at (UTC): 2026-12-17T18:42:17.066Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T18:12:10.103Z
+Profile response SHA-256: 6b1045a0fa92e765846995d078e760f5e46c0a18359e9877ee6d95a37454c06b
+Latest visible post (UTC): 2026-11-20T14:39:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 338
+GET https://api.twitter.com/2/users/2330514919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:42:16.790Z to 2026-12-17T18:42:17.066Z, HTTP 200, SHA-256 5f5392183a904241d7ce17aaf8fd4aa9609525a44af3a158d72b96826048bc38
+Private snapshot SHA-256 (uncompressed): 575ae85161381fcbf724a7424ce1cabb03a30d098a15c06b94d39f84ba32895f
