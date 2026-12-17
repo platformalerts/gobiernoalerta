@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052009666_FOLLOW_anaponton_RodriSurez1_b966f0fa7346.txt
+Original SHA-256: 695c64e00a5bb6b687574124019bb7d2fbfc4a98b3a0382b0464ad1176c9eda4
+Change: FOLLOW @anaponton (ID 83093494) -> @RodriSurez1 (ID 913872707527245824)
+Original observation (UTC): 2026-12-17T05:20:09.666Z
+Verified at (UTC): 2026-12-17T05:50:13.933Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:20:13.828Z
+Profile response SHA-256: 2c7b32e67349d88849f25d9d5f1e1dcd4ba76df6cf2141a9aad6495c735897bc
+Latest visible post (UTC): 2026-12-16T21:09:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2379
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T05:50:12.845Z to 2026-12-17T05:50:13.262Z, HTTP 200, SHA-256 d8724006b00b45612ff4ab3e4a1ef384b8d5ddd91593f57ee42bb89046921230
+Page 2: 2026-12-17T05:50:13.264Z to 2026-12-17T05:50:13.678Z, HTTP 200, SHA-256 e035b2d618cf5de3b76bcaea501183fa13e4e69f0498357036e7abfff00a664d
+Page 3: 2026-12-17T05:50:13.683Z to 2026-12-17T05:50:13.933Z, HTTP 200, SHA-256 29c546e11e3c3b35c016938191ef3e81148c47e5a576310ab4ace67cec58d13a
+Private snapshot SHA-256 (uncompressed): c908eca1d06d84a7e2e078f9ed18d7dde75cbc6f86fe5767d31c85fd89d8808a
