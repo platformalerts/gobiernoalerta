@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092511730_FOLLOW_jmrdezuribes_PabloCamPiq_b9241d9f619b.txt
+Original SHA-256: 07c99b3ecca66111b83c6d0bcf053c6bc1fb56732485b4adcf0b17dbb95817e4
+Change: FOLLOW @jmrdezuribes (ID 480581884) -> @PabloCamPiq (ID 2679135387)
+Original observation (UTC): 2026-12-17T09:25:11.730Z
+Verified at (UTC): 2026-12-17T09:55:24.492Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T09:25:14.456Z
+Profile response SHA-256: b8385dd52c5698b20d66a0fd33f6028884603438dd3abc62ce8d9af1c3e5957f
+Latest visible post (UTC): 2026-12-17T06:58:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6124
+GET https://api.twitter.com/2/users/480581884/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-17T09:55:21.970Z to 2026-12-17T09:55:22.321Z, HTTP 200, SHA-256 b9039f74487b1a8b3ad3c7c6432de3922858526ab605c6f3bb20c32f4f3a07f6
+Page 2: 2026-12-17T09:55:22.325Z to 2026-12-17T09:55:22.742Z, HTTP 200, SHA-256 dffbd36cbd1684eda2f66c73b59a7f1681c9714a49f25eeeca3df315f19abce9
+Page 3: 2026-12-17T09:55:22.744Z to 2026-12-17T09:55:23.151Z, HTTP 200, SHA-256 03b0b054710248ad80ff6db7b1d852b6150914de383c4a8ebb239caa40aa06f0
+Page 4: 2026-12-17T09:55:23.157Z to 2026-12-17T09:55:23.513Z, HTTP 200, SHA-256 4c21448abd22b0c89dc207780b80b8e8e73cd58bc9e04edac1d0c9d7c232b5c4
+Page 5: 2026-12-17T09:55:23.516Z to 2026-12-17T09:55:23.865Z, HTTP 200, SHA-256 94786abea403c6966dac4685933a2095f4c79c6177a0f7d4bd0963d49ec981eb
+Page 6: 2026-12-17T09:55:23.868Z to 2026-12-17T09:55:24.228Z, HTTP 200, SHA-256 62b1174518a099ecd2dd0324f8226b0c335b9fbe6015755c4ae1edcacbac394d
+Page 7: 2026-12-17T09:55:24.232Z to 2026-12-17T09:55:24.492Z, HTTP 200, SHA-256 95ecbe975054dfc0737b6854ac4ffca31f2a50f3f991f7ff76eec12a50cdedd5
+Private snapshot SHA-256 (uncompressed): ea47cffd4222d91733031590be320c742acaba97bfda6106054ef19ac0b40e76
