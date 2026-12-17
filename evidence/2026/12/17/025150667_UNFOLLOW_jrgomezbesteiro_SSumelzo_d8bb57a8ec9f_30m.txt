@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025150667_UNFOLLOW_jrgomezbesteiro_SSumelzo_d8bb57a8ec9f.txt
+Original SHA-256: 9571e83b89cd10c7db40de4375e95ae5deee115849f82b45c8c9aaa7a99ace1b
+Change: UNFOLLOW @jrgomezbesteiro (ID 388247359) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-17T02:51:50.667Z
+Verified at (UTC): 2026-12-17T03:21:54.002Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T02:52:00.022Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1472
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T03:21:53.146Z to 2026-12-17T03:21:53.568Z, HTTP 200, SHA-256 6f9ffde937e7f1f4f70f2488f92a84b0b0004297f99ef5ed2412d90257c73d45
+Page 2: 2026-12-17T03:21:53.571Z to 2026-12-17T03:21:54.002Z, HTTP 200, SHA-256 315d4c52f57926396516b55862690ebe85b2bcb894dfe9ebbac2a1716938fa97
+Private snapshot SHA-256 (uncompressed): ce4578413d9bfdaaebfd3552e35732b314e7b370756be9369b048213c58ca913
