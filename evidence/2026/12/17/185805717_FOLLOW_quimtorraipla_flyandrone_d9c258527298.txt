@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 185805717_FOLLOW_quimtorraipla_flyandrone_d9c258527298
+Change: FOLLOW (inferred from account IDs)
+Source: @quimtorraipla (ID 4703390322) https://x.com/quimtorraipla
+Target: @flyandrone (ID 207036588) https://x.com/flyandrone
+X account fields (JSON extract): {"id":"207036588","name":"Joan FP","username":"flyandrone"}
+Observed at (UTC): 2026-12-17T18:58:05.717Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1534
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:38:23.845Z to 2026-12-17T17:38:24.227Z, HTTP 200, SHA-256 c51bc2f29d02b19269af765a418378161ba6fa78399f4196afeab9d9e69febae
+Page 2: 2026-12-17T17:38:24.229Z to 2026-12-17T17:38:24.510Z, HTTP 200, SHA-256 9e8639c5edd7bb388a2d3ad7e70ec8218f3dba4e04639468ddfc5200570e4782
+Private snapshot SHA-256 (uncompressed): d5e83c95d8b54b420e0b569062073de6c00cd6d604d8c12d46f862424a5910a3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1535
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T18:58:04.785Z to 2026-12-17T18:58:05.318Z, HTTP 200, SHA-256 c94079e2fe50094fc549278815141ca6b2fca0946f0a6df6a8192dd639698b67
+Page 2: 2026-12-17T18:58:05.323Z to 2026-12-17T18:58:05.717Z, HTTP 200, SHA-256 82a91738ae896b1e7a49eba78c011b1730af567dd09a8eb86bcba89c9727d47e
+Private snapshot SHA-256 (uncompressed): c38241dd464d928323fe486680d2211a9602f3bdeaa51884d40adcd71d5ba25e
