@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 060651680_FOLLOW_albiol_xg_LFusterM_888565a1c2c6
+Change: FOLLOW (inferred from account IDs)
+Source: @albiol_xg (ID 243153735) https://x.com/albiol_xg
+Target: @LFusterM (ID 283682141) https://x.com/LFusterM
+X account fields (JSON extract): {"id":"283682141","name":"Lourdes Fuster","username":"LFusterM"}
+Observed at (UTC): 2026-12-17T06:06:51.680Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1521
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T15:51:05.740Z to 2026-12-16T15:51:06.282Z, HTTP 200, SHA-256 272beb34ad9ad1aaf9884be8427687bfcab1f028f3879e0f906429ccdfed40d9
+Page 2: 2026-12-16T15:51:06.288Z to 2026-12-16T15:51:06.679Z, HTTP 200, SHA-256 96531d2f014f22427ebd04b1ca711edce25030fa493c9305758338668db1921b
+Private snapshot SHA-256 (uncompressed): ff65ba6a914311d1882e81cbc2f5cf1f54b94707b999b4a817513eb0c755b189
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1522
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:06:51.015Z to 2026-12-17T06:06:51.394Z, HTTP 200, SHA-256 8301b7fc4fddd75bac2133b0a72f94b8e526165a3704aa784b0805aa4d2db332
+Page 2: 2026-12-17T06:06:51.398Z to 2026-12-17T06:06:51.680Z, HTTP 200, SHA-256 b8d0f53fc5f26291c16dd13dbbec35b7e448756810adf9a2b767cdb5a19a1e0c
+Private snapshot SHA-256 (uncompressed): eb0d077a7d80b8e8368a92eba9559f7a6af09d76c78b033b213439f765027f32
