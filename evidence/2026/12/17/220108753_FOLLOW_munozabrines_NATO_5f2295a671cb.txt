@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 220108753_FOLLOW_munozabrines_NATO_5f2295a671cb
+Change: FOLLOW (inferred from account IDs)
+Source: @munozabrines (ID 1521793974008168448) https://x.com/munozabrines
+Target: @NATO (ID 83795099) https://x.com/NATO
+X account fields (JSON extract): {"id":"83795099","name":"NATO","username":"NATO"}
+Observed at (UTC): 2026-12-17T22:01:08.753Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 642
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:50:19.195Z to 2026-12-17T11:50:19.521Z, HTTP 200, SHA-256 6a3fe366343ab0a69c9ad302bb7929c7339d0606c1b9ae53b8b61472d056cb12
+Private snapshot SHA-256 (uncompressed): 4d7e2bbc6ec3d45f640d0c21c13bbc8275c2f7262aea29f31b76485f83b5e277
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 645
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:01:08.386Z to 2026-12-17T22:01:08.753Z, HTTP 200, SHA-256 e95f0c256133dd585d0cee898df40c73a030c3bb03e5f15fe2d176c793071f24
+Private snapshot SHA-256 (uncompressed): 5b316c10042a2f5b28a32dc88a4a76d419856761dabcec5bc00edd153bdaa2a2
