@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223130839_FOLLOW_bea_fanjul_Idafu8_9e900f7eb77d.txt
+Original SHA-256: 8bb8b30bcc4049de4337db051461568c8433bec96c94b9b8e6b7225550ce2120
+Change: FOLLOW @bea_fanjul (ID 320145391) -> @Idafu8 (ID 383129434)
+Original observation (UTC): 2026-12-17T22:31:30.839Z
+Verified at (UTC): 2026-12-17T23:01:39.595Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:31:33.074Z
+Profile response SHA-256: 8eb3735e1dc64632207f65b8b33275a552d5b0b24c1a113c92b6db1ded9ee793
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1969
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T23:01:38.839Z to 2026-12-17T23:01:39.225Z, HTTP 200, SHA-256 b47bbc5ac84fea10966d058f9d652f25192d58f68bc91c6a5fb2e01133193e07
+Page 2: 2026-12-17T23:01:39.227Z to 2026-12-17T23:01:39.595Z, HTTP 200, SHA-256 554ce73f072aba94bde34a65c639e4334000150f4b5bd1fa6fcf291fffadb355
+Private snapshot SHA-256 (uncompressed): 77f1d893248e05b1592093bc7b6d45be96b7608123349541b36b747213307148
