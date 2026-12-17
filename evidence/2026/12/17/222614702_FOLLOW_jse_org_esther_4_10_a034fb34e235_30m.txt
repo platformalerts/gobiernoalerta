@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222614702_FOLLOW_jse_org_esther_4_10_a034fb34e235.txt
+Original SHA-256: df93ccfaf34fd4039feb77d5c9d4287b51d05e3d5836d97a778d46069851f5f0
+Change: FOLLOW @jse_org (ID 93033748) -> @esther_4_10 (ID 1154795671)
+Original observation (UTC): 2026-12-17T22:26:14.702Z
+Verified at (UTC): 2026-12-17T22:56:20.989Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:26:22.052Z
+Profile response SHA-256: 46cafd5eab95c02b0967c19ead29e31cb403ee8cc2d91080ee7bf97d0afe72c7
+Latest visible post (UTC): 2026-12-09T19:50:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2653
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T22:56:19.868Z to 2026-12-17T22:56:20.242Z, HTTP 200, SHA-256 642f3c5a3194249a21d781e96fc55bba4ea2925b268ddd03955ec535d1a2cc63
+Page 2: 2026-12-17T22:56:20.245Z to 2026-12-17T22:56:20.633Z, HTTP 200, SHA-256 8134a73caa7a6e24313ce8a91c1996dbab825e2ac1b2deedf9262062c3e222d1
+Page 3: 2026-12-17T22:56:20.638Z to 2026-12-17T22:56:20.989Z, HTTP 200, SHA-256 8bff283ae85bf6e8e508f43cbf623deb3b3793afe8e19e6b1c1ffe1143ee9a05
+Private snapshot SHA-256 (uncompressed): de845ccea92829254f4ed7b500844e72b73cb216eec4b46eeafa53eecb24d0b5
