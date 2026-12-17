@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202724891_UNFOLLOW_bcn_ajuntament_FEngrunes_e81d45c71750.txt
+Original SHA-256: 132c341290fce6fe2bebb57bbf2cd21e8b31a39d6a082822d8df3e86c90c76dc
+Change: UNFOLLOW @bcn_ajuntament (ID 423369901) -> @FEngrunes (ID 3309317739)
+Original observation (UTC): 2026-12-17T20:27:24.891Z
+Verified at (UTC): 2026-12-17T20:57:34.819Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:27:36.069Z
+Profile response SHA-256: 6bb0edbc87c4f79a398e5f96a68f11b442cec0c8f308b3d1e3725c26441abe14
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2300
+GET https://api.twitter.com/2/users/423369901/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T20:57:33.591Z to 2026-12-17T20:57:33.996Z, HTTP 200, SHA-256 67782e26c67c3172faca70eaae9e8613f8770ce1dbfb849bcfd29ce787bd7969
+Page 2: 2026-12-17T20:57:33.998Z to 2026-12-17T20:57:34.521Z, HTTP 200, SHA-256 f2f0ece2a1533d2d4de9c2a7c5d624eff46f73d326f1ca2426270d024d376013
+Page 3: 2026-12-17T20:57:34.526Z to 2026-12-17T20:57:34.819Z, HTTP 200, SHA-256 10a07254c850cd02a0d0c6f49820a9e4fa877841e3d3af17db7ac6debd41992c
+Private snapshot SHA-256 (uncompressed): 7c7830185674ca310ea596e32f74a374843afc8cc09a879f5bc8c8e0894d0d8c
