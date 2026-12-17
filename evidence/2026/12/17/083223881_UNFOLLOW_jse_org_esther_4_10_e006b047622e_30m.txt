@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083223881_UNFOLLOW_jse_org_esther_4_10_e006b047622e.txt
+Original SHA-256: 8ffde1820f806f0d72757f229285e9b59175c775a292a9cf4c87d48755bef244
+Change: UNFOLLOW @jse_org (ID 93033748) -> @esther_4_10 (ID 1154795671)
+Original observation (UTC): 2026-12-17T08:32:23.881Z
+Verified at (UTC): 2026-12-17T09:02:32.472Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T08:32:26.073Z
+Profile response SHA-256: 645fdd4dbf267359144d646a66c2680e116c2d1a0cd596627d632bc4193c2a6e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2652
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T09:02:31.273Z to 2026-12-17T09:02:31.815Z, HTTP 200, SHA-256 a780570f375cbf379ed3966eef926f8ee8dc84297a221285dff9b62db5b9198e
+Page 2: 2026-12-17T09:02:31.817Z to 2026-12-17T09:02:32.182Z, HTTP 200, SHA-256 47d8880d102d7521a4a06ebb3c66e40641bd78977b38e1d9f3aea915bb45a8b7
+Page 3: 2026-12-17T09:02:32.186Z to 2026-12-17T09:02:32.472Z, HTTP 200, SHA-256 5e2aef28ce1c5848c37f7cd956b4425c95b1853a4baa682d51079ede508700c9
+Private snapshot SHA-256 (uncompressed): 4146c18e25b0484ca1a35fbc347d5d35d64142a6a7707ef36941122972c0572a
