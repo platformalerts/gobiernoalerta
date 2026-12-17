@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 113508939_UNFOLLOW_generalitat_VaersaGva_58b2b9fc508d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @generalitat (ID 160831087) https://x.com/generalitat
+Target: @VaersaGva (ID 4126584687) https://x.com/VaersaGva
+X account fields (JSON extract): {"id":"4126584687","name":"Vaersa","username":"VaersaGva"}
+Observed at (UTC): 2026-12-17T11:35:08.939Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 145
+GET https://api.twitter.com/2/users/160831087/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T10:35:12.598Z to 2026-12-17T10:35:12.872Z, HTTP 200, SHA-256 61f82a3df47ad6384b93da2b9e2daf20ad2a9cb3c92171ee3c4ed41096642d80
+Private snapshot SHA-256 (uncompressed): 51867eab2171cff78f51f1cee8d77a3234a56682d354a8762cc7c94bb566b690
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 144
+GET https://api.twitter.com/2/users/160831087/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:35:08.606Z to 2026-12-17T11:35:08.939Z, HTTP 200, SHA-256 c83c00f8c02120d8837ce94dbc860d5a988c305b636d03412aee7021174c50c2
+Private snapshot SHA-256 (uncompressed): c0555a2c28c76513088ef140ebe37d248329981ea15eae32f86ffdd032d8c9fd
