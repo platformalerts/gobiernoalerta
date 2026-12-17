@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 025150667_UNFOLLOW_jrgomezbesteiro_SSumelzo_d8bb57a8ec9f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jrgomezbesteiro (ID 388247359) https://x.com/jrgomezbesteiro
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-17T02:51:50.667Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1473
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T13:43:06.473Z to 2026-12-15T13:43:06.832Z, HTTP 200, SHA-256 34a985ffd780a8ae429b007ccfeac00a6320e1442eecbba071bdf3bdaf67b627
+Page 2: 2026-12-15T13:43:06.837Z to 2026-12-15T13:43:07.177Z, HTTP 200, SHA-256 33f63f5d8297663ba97d2821f2bb156f8c86f825fadbb5c0beaae08a7d01258c
+Private snapshot SHA-256 (uncompressed): a32d0c3db253e9541c3e75b22d94e9b9adcf75aea51be23e920eb9605e6a6234
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1472
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T02:51:49.893Z to 2026-12-17T02:51:50.393Z, HTTP 200, SHA-256 6f9ffde937e7f1f4f70f2488f92a84b0b0004297f99ef5ed2412d90257c73d45
+Page 2: 2026-12-17T02:51:50.397Z to 2026-12-17T02:51:50.667Z, HTTP 200, SHA-256 315d4c52f57926396516b55862690ebe85b2bcb894dfe9ebbac2a1716938fa97
+Private snapshot SHA-256 (uncompressed): bf2ae06fdd3a4f415249a751893332c209133b899709baebfbb66a61d434cac3
