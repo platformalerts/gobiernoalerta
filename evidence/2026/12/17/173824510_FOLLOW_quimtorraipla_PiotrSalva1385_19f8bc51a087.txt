@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 173824510_FOLLOW_quimtorraipla_PiotrSalva1385_19f8bc51a087
+Change: FOLLOW (inferred from account IDs)
+Source: @quimtorraipla (ID 4703390322) https://x.com/quimtorraipla
+Target: @PiotrSalva1385 (ID 1897224408814772224) https://x.com/PiotrSalva1385
+X account fields (JSON extract): {"id":"1897224408814772224","name":"piotr Salvatge ( Josep )🏴🏴‍☠️","username":"PiotrSalva1385"}
+Observed at (UTC): 2026-12-17T17:38:24.510Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1533
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:18:10.358Z to 2026-12-17T06:18:10.828Z, HTTP 200, SHA-256 7bc14d006ad7ef0c3d688b65a8a513b8e44556fc796d4a43778dd1f7dcdcc1e8
+Page 2: 2026-12-17T06:18:10.833Z to 2026-12-17T06:18:11.150Z, HTTP 200, SHA-256 61f38a8f933c5dca105866bbeee2c4816d860207c1ce8d276250521642a69ad8
+Private snapshot SHA-256 (uncompressed): fc3986fc083ffdbfdb1354bfb4277f9245b516fc116d62d85434e2f80817207a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1534
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:38:23.845Z to 2026-12-17T17:38:24.227Z, HTTP 200, SHA-256 c51bc2f29d02b19269af765a418378161ba6fa78399f4196afeab9d9e69febae
+Page 2: 2026-12-17T17:38:24.229Z to 2026-12-17T17:38:24.510Z, HTTP 200, SHA-256 9e8639c5edd7bb388a2d3ad7e70ec8218f3dba4e04639468ddfc5200570e4782
+Private snapshot SHA-256 (uncompressed): d5e83c95d8b54b420e0b569062073de6c00cd6d604d8c12d46f862424a5910a3
