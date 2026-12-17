@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160546942_UNFOLLOW_salvadorilla_SSumelzo_564a0a2928ac.txt
+Original SHA-256: f17439c7d9a5b0bb6ad81f05d563d0ec8a8b9511b7640df1cfe16858e0572831
+Change: UNFOLLOW @salvadorilla (ID 233240412) -> @SSumelzo (ID unknown)
+Original observation (UTC): 2026-12-17T16:05:46.942Z
+Verified at (UTC): 2026-12-17T16:35:56.234Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T16:05:50.458Z
+Profile response SHA-256: 468e4d898407997e24c09a02cb7523c1369f75781f54a87478ddb2c3a13b1ced
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 656
+GET https://api.twitter.com/2/users/233240412/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:35:55.848Z to 2026-12-17T16:35:56.234Z, HTTP 200, SHA-256 9cc722dea8a296ab37fae60e0d4106f6636e8ce3a99edd4efbb2047c4d151a51
+Private snapshot SHA-256 (uncompressed): 52ca0adf32744e0e25d23ac020a6943ee48144a326183f7b0598f5ed991a5e04
