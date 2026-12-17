@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011423907_UNFOLLOW_pparagon_SSumelzo_290f152740d0.txt
+Original SHA-256: 4598d42b5a6b10c62c188748563113c3b812595a6652b76c49fa6de0a6d34e3c
+Change: UNFOLLOW @pparagon (ID 17618056) -> @SSumelzo (ID unknown)
+Original observation (UTC): 2026-12-17T01:14:23.907Z
+Verified at (UTC): 2026-12-17T01:44:31.485Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T01:14:30.019Z
+Profile response SHA-256: 468e4d898407997e24c09a02cb7523c1369f75781f54a87478ddb2c3a13b1ced
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1255
+GET https://api.twitter.com/2/users/17618056/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:44:30.850Z to 2026-12-17T01:44:31.225Z, HTTP 200, SHA-256 4f66a5bed609d6d61ab1e7b4b4d41de719ac773514ae6126421ef03f7cb4a769
+Page 2: 2026-12-17T01:44:31.227Z to 2026-12-17T01:44:31.485Z, HTTP 200, SHA-256 dd05911f6f240c4311ccc588383a5bc1d857c24060f8e6fa0bf0f749174c1ff8
+Private snapshot SHA-256 (uncompressed): ba3bb79ffa540a4140a13d8c3933505f676489011debced4005b99eb309a27b5
