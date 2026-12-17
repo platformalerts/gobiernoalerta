@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 031905871_FOLLOW_juan_ggallardo_Brydonebrere_1f752cfc714c
+Change: FOLLOW (inferred from account IDs)
+Source: @juan_ggallardo (ID 207116400) https://x.com/juan_ggallardo
+Target: @Brydonebrere (ID 1279363493918113794) https://x.com/Brydonebrere
+X account fields (JSON extract): {"id":"1279363493918113794","name":"CEO de Larus michahellis","username":"Brydonebrere"}
+Observed at (UTC): 2026-12-17T03:19:05.871Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T11:14:16.727Z to 2026-12-16T11:14:17.208Z, HTTP 200, SHA-256 04e578e61a3bee1be16ff63f9875f0f99ad8eaff775a3b49dc08c198f6ddbb45
+Page 2: 2026-12-16T11:14:17.214Z to 2026-12-16T11:14:17.664Z, HTTP 200, SHA-256 5aefcc56e427a174432a38d20b61c8904e1d4ed3577814c43b031776bd9fae65
+Page 3: 2026-12-16T11:14:17.675Z to 2026-12-16T11:14:18.038Z, HTTP 200, SHA-256 e9f81056c850a3665aa2d4552d56d84479c5d532366c1ea8cfc4966b1d606336
+Page 4: 2026-12-16T11:14:18.044Z to 2026-12-16T11:14:18.322Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): 44616f812eb982f12c50be8f5cfd49531da1c07c2ce4e6a71d9e16a1d67d8fd2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T03:19:04.288Z to 2026-12-17T03:19:04.706Z, HTTP 200, SHA-256 299519016bef27b8ceacf698a9d648bbcf17249fbcfadd3544b6bbd4e97db764
+Page 2: 2026-12-17T03:19:04.710Z to 2026-12-17T03:19:05.201Z, HTTP 200, SHA-256 75c1786b354f8c21b7c9feb97bc6ce25e5107186dc80fe4ae1456c0e0ab8c326
+Page 3: 2026-12-17T03:19:05.205Z to 2026-12-17T03:19:05.587Z, HTTP 200, SHA-256 6ee704b6d2cb5b9ca5649cd100568b6a35ad9f2c30ee5316b3a45a3e9739e60b
+Page 4: 2026-12-17T03:19:05.592Z to 2026-12-17T03:19:05.871Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): e496fcb5b45737071a8cee2eba5e702fec4c7bc83ca5bb8edcc56cd353f21022
