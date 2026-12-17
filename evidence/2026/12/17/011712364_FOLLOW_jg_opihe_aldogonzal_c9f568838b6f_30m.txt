@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011712364_FOLLOW_jg_opihe_aldogonzal_c9f568838b6f.txt
+Original SHA-256: db4a92e5f5ee621ee5a0beb2a37d4c0c653e78983af1510c11b686527240d732
+Change: FOLLOW @jg_opihe (ID 985537280) -> @aldogonzal (ID 106912150)
+Original observation (UTC): 2026-12-17T01:17:12.364Z
+Verified at (UTC): 2026-12-17T01:47:15.481Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:17:15.729Z
+Profile response SHA-256: 993792dafe4ac04cf4f44151c3ad8cab09c275f7a41ad7abb6de1ff0372a2263
+Latest visible post (UTC): 2026-12-17T00:17:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1530
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:47:14.860Z to 2026-12-17T01:47:15.206Z, HTTP 200, SHA-256 7583153266486a29a4ff5e8d91b5ac1ed4243f2029355c399730b54b2d8bb5d2
+Page 2: 2026-12-17T01:47:15.208Z to 2026-12-17T01:47:15.481Z, HTTP 200, SHA-256 df4e50a577c4b4993f33202a99ee5493b53c97ddc486372b6472cd94a7a9e821
+Private snapshot SHA-256 (uncompressed): 92965772ea829fd740178167511b99201fe7557494c201e8fbc60260902785ed
