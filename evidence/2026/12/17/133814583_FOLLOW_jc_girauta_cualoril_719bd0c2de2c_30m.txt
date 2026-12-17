@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133814583_FOLLOW_jc_girauta_cualoril_719bd0c2de2c.txt
+Original SHA-256: 515370cc2ff8fd47958223e672abf367cd6836f9d0ed085fa1dcb31788051d25
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-17T13:38:14.583Z
+Verified at (UTC): 2026-12-17T14:08:23.232Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T13:38:20.454Z
+Profile response SHA-256: a04610488c80e1d11e633e81aaa7acf3d56e6f5f46ecf516e9050263aec61e3f
+Latest visible post (UTC): 2026-10-18T06:00:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 912
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:08:22.862Z to 2026-12-17T14:08:23.232Z, HTTP 200, SHA-256 225b90bb42cc7c987aa655d044c0d879e892d6b4d8425536a8f73b46fc4f3a64
+Private snapshot SHA-256 (uncompressed): 5d8c129868c704fe39a54d5120eb61e5d7ad17fca489ab37e5e4dc525d93181e
