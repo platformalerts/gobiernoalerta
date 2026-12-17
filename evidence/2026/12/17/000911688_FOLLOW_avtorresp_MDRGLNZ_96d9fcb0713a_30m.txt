@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000911688_FOLLOW_avtorresp_MDRGLNZ_96d9fcb0713a.txt
+Original SHA-256: 2fe665c4bf7bcaede1107f988e7c4eda9f176d5e6fc556d700b77e042dd2f575
+Change: FOLLOW @avtorresp (ID 484049273) -> @MDRGLNZ (ID 1848836301988253696)
+Original observation (UTC): 2026-12-17T00:09:11.688Z
+Verified at (UTC): 2026-12-17T00:39:22.613Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:09:15.020Z
+Profile response SHA-256: 17835953de00660490b55a26785cff0f63d510394103de16fe34bbd84c6568e4
+Latest visible post (UTC): 2026-12-16T13:27:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1709
+GET https://api.twitter.com/2/users/484049273/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:39:21.864Z to 2026-12-17T00:39:22.216Z, HTTP 200, SHA-256 a9e15e062bad3ddb02b75e54f22e7eefae5d722081127b550d32dfb0fa788d44
+Page 2: 2026-12-17T00:39:22.219Z to 2026-12-17T00:39:22.613Z, HTTP 200, SHA-256 4e182528d3e0467d2859ed1b7501d751546d6bbb5c3a174b388fcfc435a611d8
+Private snapshot SHA-256 (uncompressed): 3d568fafd2541aed1d35f858cfaa198cf2bdaecddaceb04742790587f1e3c168
