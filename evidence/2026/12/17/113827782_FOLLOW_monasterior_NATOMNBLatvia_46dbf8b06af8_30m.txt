@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113827782_FOLLOW_monasterior_NATOMNBLatvia_46dbf8b06af8.txt
+Original SHA-256: 597e930510ee51207475dea4f794eee7544cc086da89abf71f3684c8fe41f191
+Change: FOLLOW @monasterior (ID 2216589010) -> @NATOMNBLatvia (ID 1037258363661414400)
+Original observation (UTC): 2026-12-17T11:38:27.782Z
+Verified at (UTC): 2026-12-17T12:08:28.904Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T11:38:34.360Z
+Profile response SHA-256: 6b1045a0fa92e765846995d078e760f5e46c0a18359e9877ee6d95a37454c06b
+Latest visible post (UTC): 2026-11-20T14:39:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2124
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T12:08:27.851Z to 2026-12-17T12:08:28.264Z, HTTP 200, SHA-256 437b12f4e4b95b317ad4ec04438c328dff507b818d924e1dfe8fd80a00e7930b
+Page 2: 2026-12-17T12:08:28.269Z to 2026-12-17T12:08:28.645Z, HTTP 200, SHA-256 2f9c43913e56cba1652d30af85295a1e90a125153a41983bdaee2457a031c439
+Page 3: 2026-12-17T12:08:28.650Z to 2026-12-17T12:08:28.904Z, HTTP 200, SHA-256 131f5ddd9fb174aa4fc9837da5db3591c11caf921c167ca8def9f0a8b73eeeef
+Private snapshot SHA-256 (uncompressed): bbace8dd5f568766e230f0a274587f1b6bb3b66de292149fa00a18613cc29c31
