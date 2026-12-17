@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184606044_UNFOLLOW_juan_ggallardo_CarlaVall_37fa8b39e9a6.txt
+Original SHA-256: 17e2aefc58126e9ea6703cc9481201f202bf37049aa2365c68ae7db899544049
+Change: UNFOLLOW @juan_ggallardo (ID 207116400) -> @CarlaVall (ID 154614482)
+Original observation (UTC): 2026-12-17T18:46:06.044Z
+Verified at (UTC): 2026-12-17T19:16:14.560Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T18:46:15.940Z
+Profile response SHA-256: c28e9618693eff18ab8644e6f1c655408c4e8185291789bc7dc7b206b323fe74
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T19:16:12.864Z to 2026-12-17T19:16:13.301Z, HTTP 200, SHA-256 a309eaca3f02229368e7462f791938904dc57d7eff783ebf5448f37bb3cd675c
+Page 2: 2026-12-17T19:16:13.304Z to 2026-12-17T19:16:13.705Z, HTTP 200, SHA-256 8d08d142e51e16283afc14327113fbd572ca410891b4f5745bf949059c9f3c3b
+Page 3: 2026-12-17T19:16:13.708Z to 2026-12-17T19:16:14.243Z, HTTP 200, SHA-256 9306c4097108e560491cf3b4cf5719fd6542cb6ea2639ac4558ba6e6513bc74e
+Page 4: 2026-12-17T19:16:14.246Z to 2026-12-17T19:16:14.560Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): 120a5ab5e75f7d7d84e5ffde5f80aaab8ed18e768fd5185f56a03845ab9e8bfd
