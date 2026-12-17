@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135214427_UNFOLLOW_begonavillacis_SSumelzo_5786f6f1b7c4.txt
+Original SHA-256: b818ab2f8884f6fc85f3a9d9fc71a3d6b354777e490a4360b0d1b80bee6765cc
+Change: UNFOLLOW @begonavillacis (ID 2765834914) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-17T13:52:14.427Z
+Verified at (UTC): 2026-12-17T14:22:21.078Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T13:52:17.396Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2008
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T14:22:19.964Z to 2026-12-17T14:22:20.411Z, HTTP 200, SHA-256 c49f2903d99d766522caedecb93c97b1d549f9d1079af025f93c9cf453605987
+Page 2: 2026-12-17T14:22:20.415Z to 2026-12-17T14:22:20.857Z, HTTP 200, SHA-256 902c682438b9c4f40086c0c88d33e5ff68902e08134e3b9409edde1eee102259
+Page 3: 2026-12-17T14:22:20.860Z to 2026-12-17T14:22:21.078Z, HTTP 200, SHA-256 f45548ab5f4b043c5321980f46bf18a89df087fdb2bc2a589e5e1b59749869f4
+Private snapshot SHA-256 (uncompressed): 42b08a90ca6982fabf5f27881d72cfb5c38b9c07ef020b236825bd7871dae8b4
