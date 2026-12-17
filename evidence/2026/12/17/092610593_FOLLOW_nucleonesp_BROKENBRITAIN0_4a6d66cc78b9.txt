@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 092610593_FOLLOW_nucleonesp_BROKENBRITAIN0_4a6d66cc78b9
+Change: FOLLOW (inferred from account IDs)
+Source: @nucleonesp (ID 1567928927225618433) https://x.com/nucleonesp
+Target: @BROKENBRITAIN0 (ID 1516232567556657156) https://x.com/BROKENBRITAIN0
+X account fields (JSON extract): {"id":"1516232567556657156","name":"BRITAIN IS BROKEN 🇬🇧","username":"BROKENBRITAIN0"}
+Observed at (UTC): 2026-12-17T09:26:10.593Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 206
+GET https://api.twitter.com/2/users/1567928927225618433/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T06:45:05.453Z to 2026-12-17T06:45:05.776Z, HTTP 200, SHA-256 2835e5362b684970a6cf62b11d0a93175e8b32d3a383e19e397468f7523804c5
+Private snapshot SHA-256 (uncompressed): 2606a5e7e1f697a0deee7d6173df3ec27a7f3fdd91aae10cdc8b367ce1705e44
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 207
+GET https://api.twitter.com/2/users/1567928927225618433/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:26:10.333Z to 2026-12-17T09:26:10.593Z, HTTP 200, SHA-256 771af8c369a703d8aeeed08a3a0809f1f1ce7a4ac032e4fa2dfc16941b4abebf
+Private snapshot SHA-256 (uncompressed): 1ce2c766b5bd05d58cd8d6e6672021a3f7278687ac4b012f7e37d2b6e38048bf
