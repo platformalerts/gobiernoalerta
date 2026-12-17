@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142410776_FOLLOW_cantabriaes_tgonzalezsanz_4c20326b4f71.txt
+Original SHA-256: 1ebe16c24bd9eec7b8400e901602c51fd3ee2a1296b37d8a1d61f19c492a45f7
+Change: FOLLOW @cantabriaes (ID 19126207) -> @tgonzalezsanz (ID 1203323482098024457)
+Original observation (UTC): 2026-12-17T14:24:10.776Z
+Verified at (UTC): 2026-12-17T14:54:17.298Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T14:24:18.428Z
+Profile response SHA-256: d7cd431bf2639ed6999981045053f76d2aca5435e755eb397a9c01b059a7ee60
+Latest visible post (UTC): 2026-07-09T10:33:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 191
+GET https://api.twitter.com/2/users/19126207/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:54:16.893Z to 2026-12-17T14:54:17.298Z, HTTP 200, SHA-256 c5fd33ac82f1042145956cf1087308d4625be3acd8ae63f3df65a63c06e3ba19
+Private snapshot SHA-256 (uncompressed): a22d808d5eece5fecc06bc3c46877ca5bd61d96bcedf66893db6d57a0139b47b
