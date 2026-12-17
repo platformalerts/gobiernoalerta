@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190919361_UNFOLLOW_csic_TwitterLatAm_77ba07b68618.txt
+Original SHA-256: d718e1942f8db936488299dbb146593a8758c24d52f4b2d0f0653c08c6215648
+Change: UNFOLLOW @csic (ID 191143493) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T19:09:19.361Z
+Verified at (UTC): 2026-12-17T19:39:28.953Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T19:09:21.274Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2258
+GET https://api.twitter.com/2/users/191143493/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T19:39:27.863Z to 2026-12-17T19:39:28.264Z, HTTP 200, SHA-256 35ab90e6de807336e20192db60dd11bf51dfc4b1aff06a29178db699559db124
+Page 2: 2026-12-17T19:39:28.267Z to 2026-12-17T19:39:28.659Z, HTTP 200, SHA-256 fd511a011891afa193a2a9537b47f20111afca67de54c832af6995400e9f1729
+Page 3: 2026-12-17T19:39:28.668Z to 2026-12-17T19:39:28.953Z, HTTP 200, SHA-256 33f57cb8c2ece1e9a91743701a8105be201834d153040e2487f61ccc66d42a34
+Private snapshot SHA-256 (uncompressed): 7e863ba9c60ae7cdcdd58fe859b8074e3d4f051cd264c56799053e6baba95653
