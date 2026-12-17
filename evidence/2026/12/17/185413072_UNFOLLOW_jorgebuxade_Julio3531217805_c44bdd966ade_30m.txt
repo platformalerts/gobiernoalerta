@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185413072_UNFOLLOW_jorgebuxade_Julio3531217805_c44bdd966ade.txt
+Original SHA-256: 9b4acb69a623d626331c9a2c94cbde7d3ceeac8a7e3943a76da6b631a7c6c1d6
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @Julio3531217805 (ID 1794057576893530112)
+Original observation (UTC): 2026-12-17T18:54:13.072Z
+Verified at (UTC): 2026-12-17T19:24:23.891Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T18:54:15.175Z
+Profile response SHA-256: 0b7e435cc1f2be4965943f879f5eac01015dac04520c2a2462898b6456fe2976
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6305
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-17T19:24:20.948Z to 2026-12-17T19:24:21.314Z, HTTP 200, SHA-256 482613d60462a3d7747d9874cc0b6819a5ed92d371dbafd8e95be7029b13d450
+Page 2: 2026-12-17T19:24:21.317Z to 2026-12-17T19:24:21.897Z, HTTP 200, SHA-256 11326bd5e8985980e56d652c3798a31911b960d1aee312924012cfd6b0b19c54
+Page 3: 2026-12-17T19:24:21.906Z to 2026-12-17T19:24:22.299Z, HTTP 200, SHA-256 3fc3f5314572cba6962c92fd230960e64fa38676ef850ec2478055bd1296aa13
+Page 4: 2026-12-17T19:24:22.308Z to 2026-12-17T19:24:22.700Z, HTTP 200, SHA-256 ad170bcc0eee210068c99a290be58eb6122d33c5dec964e0f3c91393d3476932
+Page 5: 2026-12-17T19:24:22.710Z to 2026-12-17T19:24:23.152Z, HTTP 200, SHA-256 d18be1b8445453751ffca5300784980f40120de9919751059cd9a986ff7b86ab
+Page 6: 2026-12-17T19:24:23.160Z to 2026-12-17T19:24:23.596Z, HTTP 200, SHA-256 e2292b99b8fd73816c5d40fdea494b7c61ec744e79df82cdfe571f1a21309699
+Page 7: 2026-12-17T19:24:23.603Z to 2026-12-17T19:24:23.891Z, HTTP 200, SHA-256 50bf26507252e624665fd5f8f88b5f0083752769c7fa998ca222ea1ce73fa8da
+Private snapshot SHA-256 (uncompressed): 47e3c18acbda63112ee7b70dbfc8a561777abc38a2514d194056f35c53fa5f2d
