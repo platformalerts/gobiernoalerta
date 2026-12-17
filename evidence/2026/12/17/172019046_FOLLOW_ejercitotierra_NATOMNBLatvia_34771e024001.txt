@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 172019046_FOLLOW_ejercitotierra_NATOMNBLatvia_34771e024001
+Change: FOLLOW (inferred from account IDs)
+Source: @ejercitotierra (ID 501591041) https://x.com/ejercitotierra
+Target: @NATOMNBLatvia (ID 1037258363661414400) https://x.com/NATOMNBLatvia
+X account fields (JSON extract): {"id":"1037258363661414400","name":"NATO Multinational Brigade Latvia","username":"NATOMNBLatvia"}
+Observed at (UTC): 2026-12-17T17:20:19.046Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 381
+GET https://api.twitter.com/2/users/501591041/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T00:51:35.220Z to 2026-12-17T00:51:35.518Z, HTTP 200, SHA-256 55e7b1ee809fac17dee7334f9ceab25d13bb9c630a17ec1c0ea8b7f0b7b5ceea
+Private snapshot SHA-256 (uncompressed): 098627ccdf86f49783b1da28c9f4c05b1a1b3361b1fadcf7150b2c177a4d33d1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 382
+GET https://api.twitter.com/2/users/501591041/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:20:18.665Z to 2026-12-17T17:20:19.046Z, HTTP 200, SHA-256 e587850b74d13a0cbb0ee2d28fb9a3cb9847a8928c28cc602afd1862ffc8b0b4
+Private snapshot SHA-256 (uncompressed): 03035ac11963772c04c1289422a5a999bd24eb855ff36d042a3657c6fa0f5289
