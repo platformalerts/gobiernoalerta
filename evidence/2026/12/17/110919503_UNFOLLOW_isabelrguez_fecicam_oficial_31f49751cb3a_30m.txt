@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110919503_UNFOLLOW_isabelrguez_fecicam_oficial_31f49751cb3a.txt
+Original SHA-256: 412e222ab28e558e46e993ec53894fe17c8816cec06fd0bd2f74ddbe06fb744c
+Change: UNFOLLOW @isabelrguez (ID 140862366) -> @fecicam_oficial (ID 305617338)
+Original observation (UTC): 2026-12-17T11:09:19.503Z
+Verified at (UTC): 2026-12-17T11:39:28.807Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T11:09:22.092Z
+Profile response SHA-256: ded7889f9239884d8c5ad11d5784fce24ce2a61a8d46f0c195a505f90ad2ed8d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2035
+GET https://api.twitter.com/2/users/140862366/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T11:39:27.845Z to 2026-12-17T11:39:28.198Z, HTTP 200, SHA-256 2bdd135f0046b94531545e935ef001ea495848d93c56563a770b8d2a4e293ae0
+Page 2: 2026-12-17T11:39:28.200Z to 2026-12-17T11:39:28.539Z, HTTP 200, SHA-256 a3707fd82f203a65555b3d6c025fc3b70ff31bd53daef6ebfc077e05a7c52b6d
+Page 3: 2026-12-17T11:39:28.544Z to 2026-12-17T11:39:28.807Z, HTTP 200, SHA-256 6894a41a0c642759de81c002efda6999cbfff8559745bc7d0731f8212264b920
+Private snapshot SHA-256 (uncompressed): 0b8fbf161ea4b29982243f2587216623f27fa3029f3fb3f9207dc93b7435e6e1
