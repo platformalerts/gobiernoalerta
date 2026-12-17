@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 184322210_UNFOLLOW_cristinavalido_GussCaliani_8612d0dbc0ac
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cristinavalido (ID 141594768) https://x.com/cristinavalido
+Target: @GussCaliani (ID 258809394) https://x.com/GussCaliani
+X account fields (JSON extract): {"id":"258809394","name":"Guss Caliani","username":"GussCaliani"}
+Observed at (UTC): 2026-12-17T18:43:22.210Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1835
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T05:09:28.597Z to 2026-12-17T05:09:28.952Z, HTTP 200, SHA-256 1f42c6bba91e16d12ab386e9e666c44ba097d5837a2c13534e87658773fb72ab
+Page 2: 2026-12-17T05:09:28.957Z to 2026-12-17T05:09:29.280Z, HTTP 200, SHA-256 bb77f247430d44ddda621ef859273483904dd070be347f5fb462ef4e644374e4
+Private snapshot SHA-256 (uncompressed): fdb5792445d1095cacc5018ef01185b5268ec5fc16a784a8c8939720e9a8ec73
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1835
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T18:43:21.328Z to 2026-12-17T18:43:21.866Z, HTTP 200, SHA-256 4ca59c6f3f4ce59c8624275ceb0cd97667a493145a8bb2a5561029a6070f285d
+Page 2: 2026-12-17T18:43:21.870Z to 2026-12-17T18:43:22.210Z, HTTP 200, SHA-256 20889a350579beb7d41461adefd61275b1b0ce4fa66a791b1f0f72e4d0d126d2
+Private snapshot SHA-256 (uncompressed): 739f37b4c6491ef5ecf6c04c4d7293770c9b8759957cef85710aa091f424c12b
