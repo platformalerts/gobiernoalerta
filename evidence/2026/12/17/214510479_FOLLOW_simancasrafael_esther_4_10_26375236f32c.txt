@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 214510479_FOLLOW_simancasrafael_esther_4_10_26375236f32c
+Change: FOLLOW (inferred from account IDs)
+Source: @simancasrafael (ID 402219133) https://x.com/simancasrafael
+Target: @esther_4_10 (ID 1154795671) https://x.com/esther_4_10
+X account fields (JSON extract): {"id":"1154795671","name":"Esther","username":"esther_4_10"}
+Observed at (UTC): 2026-12-17T21:45:10.479Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2421
+GET https://api.twitter.com/2/users/402219133/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T07:54:07.265Z to 2026-12-17T07:54:07.692Z, HTTP 200, SHA-256 02978f2b636ea336616a2d2c8e7f727ab9369c3fe8fef85f5db20401a6273c97
+Page 2: 2026-12-17T07:54:07.698Z to 2026-12-17T07:54:08.062Z, HTTP 200, SHA-256 4de6892bfb864e1b585f7a2c7f15a08d0cd60965decccc339e87758a6d385421
+Page 3: 2026-12-17T07:54:08.071Z to 2026-12-17T07:54:08.410Z, HTTP 200, SHA-256 d702281c53e11f15bd0aef9ad7223760bb31affea60575c8c78391958902ef1c
+Private snapshot SHA-256 (uncompressed): 9d04fe8ec7ef697168cbd66070aca1f75cc324e68b0c280de50092c722ac039d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2422
+GET https://api.twitter.com/2/users/402219133/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T21:45:09.140Z to 2026-12-17T21:45:09.678Z, HTTP 200, SHA-256 dc0d9511e77227af2607d05eacc383b0d94c738cf2f0d16b30ea42f23f8b1939
+Page 2: 2026-12-17T21:45:09.682Z to 2026-12-17T21:45:10.160Z, HTTP 200, SHA-256 52d309f96a6f375bf2be4830d7c2dcaa0108081b3bc4e3a51aee78472dee2795
+Page 3: 2026-12-17T21:45:10.165Z to 2026-12-17T21:45:10.479Z, HTTP 200, SHA-256 7584eceba5e9de54976486b47e0e165d3b695b427ba54a9c8eddb1d3089a284d
+Private snapshot SHA-256 (uncompressed): 79f34c131f736d689a85c715d833c139cee1ad182719734877590dd0c5c1c708
