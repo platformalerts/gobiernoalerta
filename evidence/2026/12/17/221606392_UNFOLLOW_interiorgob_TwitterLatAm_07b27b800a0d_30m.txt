@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221606392_UNFOLLOW_interiorgob_TwitterLatAm_07b27b800a0d.txt
+Original SHA-256: a0ce3de8b79484f8182f31d5b555883b3b6e2fb13bee29c1db38257441e49884
+Change: UNFOLLOW @interiorgob (ID 231000704) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T22:16:06.392Z
+Verified at (UTC): 2026-12-17T22:46:11.012Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T22:16:13.217Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3323
+GET https://api.twitter.com/2/users/231000704/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T22:46:09.272Z to 2026-12-17T22:46:09.796Z, HTTP 200, SHA-256 3643ce5779e24f2cf105d24ae138c1bb67e13120010da2aa472309d2285592e9
+Page 2: 2026-12-17T22:46:09.798Z to 2026-12-17T22:46:10.256Z, HTTP 200, SHA-256 9e34a6548509d391e6ab37de7e9e2479d9f8f24dab96149b48a3613a8b685489
+Page 3: 2026-12-17T22:46:10.261Z to 2026-12-17T22:46:10.703Z, HTTP 200, SHA-256 f026490abd874de47555a26d2f309413b67d0965ef82b7ccfcd50183eda608e5
+Page 4: 2026-12-17T22:46:10.707Z to 2026-12-17T22:46:11.012Z, HTTP 200, SHA-256 c38d739b072cc9cd1689e7d4c86337725ad949a9c6c75a394c04aaec959d4d2d
+Private snapshot SHA-256 (uncompressed): 508c3dd66b517f66932e33358b42ba14fa17188c5f63d8457d2592001c739ce7
