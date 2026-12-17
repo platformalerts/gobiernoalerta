@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 234310438_UNFOLLOW_puertosestado_TwitterLatAm_74b289633f84
+Change: UNFOLLOW (inferred from account IDs)
+Source: @puertosestado (ID 1095843602) https://x.com/puertosestado
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T23:43:10.438Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2989
+GET https://api.twitter.com/2/users/1095843602/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T06:11:19.202Z to 2026-12-17T06:11:19.644Z, HTTP 200, SHA-256 e832c09fd79dd43dd317269b09b76c2f39621a63b3f2fc631d1872e2c732dedc
+Page 2: 2026-12-17T06:11:19.646Z to 2026-12-17T06:11:20.030Z, HTTP 200, SHA-256 db3a3d5659e462606852335bb555f608578630406519887229b5c3427e78bc61
+Page 3: 2026-12-17T06:11:20.032Z to 2026-12-17T06:11:20.375Z, HTTP 200, SHA-256 4d458672771c208012e2e77b788b6e4949cc55262e41cdda19c25daed6e84a1c
+Private snapshot SHA-256 (uncompressed): 397388a346a54775e21d119832e4e794947a0b8e66ea09a9f4ae0d256f3fcf2b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2988
+GET https://api.twitter.com/2/users/1095843602/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T23:43:09.228Z to 2026-12-17T23:43:09.696Z, HTTP 200, SHA-256 e832c09fd79dd43dd317269b09b76c2f39621a63b3f2fc631d1872e2c732dedc
+Page 2: 2026-12-17T23:43:09.701Z to 2026-12-17T23:43:10.061Z, HTTP 200, SHA-256 db3a3d5659e462606852335bb555f608578630406519887229b5c3427e78bc61
+Page 3: 2026-12-17T23:43:10.065Z to 2026-12-17T23:43:10.438Z, HTTP 200, SHA-256 ec6862c2732aceae95831d8e7a1a431bc013ccb21483fd7396f550e4901ee321
+Private snapshot SHA-256 (uncompressed): ab63752292c09d62313dadb110c36a762aed5e638a229be45670d7b6237c2ec9
