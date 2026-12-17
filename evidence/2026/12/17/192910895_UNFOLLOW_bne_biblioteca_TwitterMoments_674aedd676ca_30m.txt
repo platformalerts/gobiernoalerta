@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192910895_UNFOLLOW_bne_biblioteca_TwitterMoments_674aedd676ca.txt
+Original SHA-256: 4e5302f21ec740bdce2d217e7a47466b812dc1ac62496f9cc4b37ba637310004
+Change: UNFOLLOW @bne_biblioteca (ID 351699614) -> @TwitterMoments (ID 3260518932)
+Original observation (UTC): 2026-12-17T19:29:10.895Z
+Verified at (UTC): 2026-12-17T19:59:20.184Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T19:29:19.162Z
+Profile response SHA-256: f539a1180b21caa376d8a48f3baa8dc5ee6c682c0f1420d41245df47856e46f9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 776
+GET https://api.twitter.com/2/users/351699614/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:59:19.843Z to 2026-12-17T19:59:20.184Z, HTTP 200, SHA-256 c765ea295968f1cf88893eb0b615e1c7e8154dd27268b5656a0db415b35eced7
+Private snapshot SHA-256 (uncompressed): 80a0f507b3f32c617762ef7cd3eda871195564d4ac7135d581dd3bd81f1c29a3
