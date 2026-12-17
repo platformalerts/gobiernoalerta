@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 185217316_FOLLOW_nestorrego_JavierHRguez_0c736fce2796
+Change: FOLLOW (inferred from account IDs)
+Source: @nestorrego (ID 435720619) https://x.com/nestorrego
+Target: @JavierHRguez (ID 922103422677118976) https://x.com/JavierHRguez
+X account fields (JSON extract): {"id":"922103422677118976","name":"Javier H. Rodríguez","username":"JavierHRguez"}
+Observed at (UTC): 2026-12-17T18:52:17.316Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3235
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T11:41:06.165Z to 2026-12-17T11:41:06.524Z, HTTP 200, SHA-256 9748502657d68b522423a609b379d2d109db5cb88a913c85384faa10185869b5
+Page 2: 2026-12-17T11:41:06.530Z to 2026-12-17T11:41:07.119Z, HTTP 200, SHA-256 4cc3cc4d1a5dbb4dd2672d90f3daabcb265e14e949e2837d246a6eeabef62383
+Page 3: 2026-12-17T11:41:07.130Z to 2026-12-17T11:41:07.509Z, HTTP 200, SHA-256 888638c22b2c2a390ca6a78406f3371e6ca393edbf3b33b19b309ce183e7de51
+Page 4: 2026-12-17T11:41:07.517Z to 2026-12-17T11:41:07.789Z, HTTP 200, SHA-256 12f4b9e5dd74a7502193c6370d08af4bd07c4652fbbd5586afc759538ccab5ee
+Private snapshot SHA-256 (uncompressed): 244b7f18ccfff7247b59a09729aa46383d1ba2d8b5b1feec76f48f02f65f892a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3236
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T18:52:15.753Z to 2026-12-17T18:52:16.203Z, HTTP 200, SHA-256 8f8a8feeabac6c83bb2fde1c451cc44623be8454f0ea7a2b8c910611826f4a6d
+Page 2: 2026-12-17T18:52:16.206Z to 2026-12-17T18:52:16.655Z, HTTP 200, SHA-256 851237e84a732df50b0757d6159c5461ce7113d3efecdbc8bffdf8793f388972
+Page 3: 2026-12-17T18:52:16.663Z to 2026-12-17T18:52:17.042Z, HTTP 200, SHA-256 d89df687f469cfda833402a293f4bb8fca9c34961a4d4bd5719805474b5b9030
+Page 4: 2026-12-17T18:52:17.045Z to 2026-12-17T18:52:17.316Z, HTTP 200, SHA-256 f42c864cc4e11dfc9c6dae70c0443760ee013754005a6732fc12dd0cd043ed8e
+Private snapshot SHA-256 (uncompressed): 4ae031c156e521496fd00ab0e2deaa3315bfc915a6084375fc5dc4ccc0c53f60
