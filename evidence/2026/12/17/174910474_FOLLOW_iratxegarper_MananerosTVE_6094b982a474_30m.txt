@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174910474_FOLLOW_iratxegarper_MananerosTVE_6094b982a474.txt
+Original SHA-256: fc06b6a6558ce3daa9dd90e75755a27edec00d45961c0867e9ca9713e3fc7a03
+Change: FOLLOW @iratxegarper (ID 900231078) -> @MananerosTVE (ID 1567109556072861696)
+Original observation (UTC): 2026-12-17T17:49:10.474Z
+Verified at (UTC): 2026-12-17T18:19:12.476Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T17:49:18.360Z
+Profile response SHA-256: a011682523a2d537dd8916d7e8d235cbb1f8c8e2c534d42a0e0cb982dfe5c358
+Latest visible post (UTC): 2026-12-17T13:22:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3452
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T18:19:10.869Z to 2026-12-17T18:19:11.274Z, HTTP 200, SHA-256 f3164040e9baf5de1a32ce6101be454bcc3e3bd39851acdc65f074e43d51061b
+Page 2: 2026-12-17T18:19:11.276Z to 2026-12-17T18:19:11.768Z, HTTP 200, SHA-256 e265707681c68de5ecbbb9adbff30b7d7cd5352efc37f36ccc387f42a630834a
+Page 3: 2026-12-17T18:19:11.771Z to 2026-12-17T18:19:12.187Z, HTTP 200, SHA-256 a6325b366e7ab44e748f700ab6f4876a7ffd228192c57a8c83a99e0e3e036dfb
+Page 4: 2026-12-17T18:19:12.190Z to 2026-12-17T18:19:12.476Z, HTTP 200, SHA-256 1b9957be47b78a1a0908eb3527bc05cec5b70d8f8ae416fa7f54752e67fa7e74
+Private snapshot SHA-256 (uncompressed): 0a4cb4bd422e2c8208449013611ca83f05ac96b464a292363696697f6d075196
