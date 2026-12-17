@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 154713855_FOLLOW_lauraborras_LopezJaume_ebc83fd3c11e
+Change: FOLLOW (inferred from account IDs)
+Source: @lauraborras (ID 19002571) https://x.com/lauraborras
+Target: @LopezJaume (ID 567540905) https://x.com/LopezJaume
+X account fields (JSON extract): {"id":"567540905","name":"Jaume López","username":"LopezJaume"}
+Observed at (UTC): 2026-12-17T15:47:13.855Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1714
+GET https://api.twitter.com/2/users/19002571/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T09:01:07.981Z to 2026-12-16T09:01:08.510Z, HTTP 200, SHA-256 c9c6592253925e2525e44c31e44193cb04fb683837e3683dd0ddac33dd2fac93
+Page 2: 2026-12-16T09:01:08.513Z to 2026-12-16T09:01:08.839Z, HTTP 200, SHA-256 7f978ce575487166d8015fe2bbb2affe973fcf1db9e99802223260ca47da7c75
+Private snapshot SHA-256 (uncompressed): 8c839ce4bfd99ddd94937798fd404fcfcc5ec4669a0f908453ec78fb6a880f54
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1715
+GET https://api.twitter.com/2/users/19002571/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T15:47:12.887Z to 2026-12-17T15:47:13.406Z, HTTP 200, SHA-256 2dc714186247246f145c50294bc806c84237e22792a72d0aee06518dd5e96ff3
+Page 2: 2026-12-17T15:47:13.412Z to 2026-12-17T15:47:13.855Z, HTTP 200, SHA-256 394b51d992690203dbee23c5ef32808dcf84103e9a810d0c3dc987582b79438e
+Private snapshot SHA-256 (uncompressed): 321867c84f76a20e3bf696314b95d5ce7ed175c6b5d52a25487ed9dd4ef7bf63
