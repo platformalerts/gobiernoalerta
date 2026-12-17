@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 182623473_UNFOLLOW_fernandoderosa4_Yolanbisbal_14ebf8636896
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fernandoderosa4 (ID 1034480870) https://x.com/fernandoderosa4
+Target: @Yolanbisbal (ID 228462530) https://x.com/Yolanbisbal
+X account fields (JSON extract): {"id":"228462530","name":"Yolanda garcia","username":"Yolanbisbal"}
+Observed at (UTC): 2026-12-17T18:26:23.473Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2054
+GET https://api.twitter.com/2/users/1034480870/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T03:05:30.907Z to 2026-12-17T03:05:31.516Z, HTTP 200, SHA-256 2f139bf37949c5f5363ca98949a55b6bcb18f23008e74c2fb122a72032f80040
+Page 2: 2026-12-17T03:05:31.520Z to 2026-12-17T03:05:32.043Z, HTTP 200, SHA-256 20abf82b435b91fd7deda3a2bd9d7e3cd59d981a401c971d51b80d9ff0244293
+Page 3: 2026-12-17T03:05:32.049Z to 2026-12-17T03:05:32.309Z, HTTP 200, SHA-256 ce60d8fdb044f9797555c99297f5bb61f5f88a62ca4ca9345b4185a41359b879
+Private snapshot SHA-256 (uncompressed): 147c2a1465553858aa19bee4d12636157b24ec3ee49ad00fdc6fe8d50a50aadf
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2053
+GET https://api.twitter.com/2/users/1034480870/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:26:22.260Z to 2026-12-17T18:26:22.781Z, HTTP 200, SHA-256 2f139bf37949c5f5363ca98949a55b6bcb18f23008e74c2fb122a72032f80040
+Page 2: 2026-12-17T18:26:22.783Z to 2026-12-17T18:26:23.202Z, HTTP 200, SHA-256 adc5fa099401b14a09d88c139a317c2a981d2bd6a31db89a59f12b7d8dd1bb16
+Page 3: 2026-12-17T18:26:23.210Z to 2026-12-17T18:26:23.473Z, HTTP 200, SHA-256 8d07a55fbfd8e9c23512002902be42be2d36d6bd4332568c1bdd0954c7ae24dc
+Private snapshot SHA-256 (uncompressed): a63a71c9e77cb386d0ebf46629943c1baffce2831c840054abce4785b236c7d2
