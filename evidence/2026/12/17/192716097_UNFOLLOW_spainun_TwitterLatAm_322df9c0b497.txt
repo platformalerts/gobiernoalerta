@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 192716097_UNFOLLOW_spainun_TwitterLatAm_322df9c0b497
+Change: UNFOLLOW (inferred from account IDs)
+Source: @spainun (ID 209226513) https://x.com/spainun
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T19:27:16.097Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1475
+GET https://api.twitter.com/2/users/209226513/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:10:20.573Z to 2026-12-17T17:10:21.000Z, HTTP 200, SHA-256 be0d51ccb2c32086d97cd69ffc1faac148a7bb3e191a066d25b7159965e26586
+Page 2: 2026-12-17T17:10:21.005Z to 2026-12-17T17:10:21.366Z, HTTP 200, SHA-256 98a7ebc28f5ea69bdcf7e97ad81ab15fee5a0051b48f70a6057114e48ad07b49
+Private snapshot SHA-256 (uncompressed): 4b1eb40c972c575a94f33a861788de2fb7eb517cb2f433ef73793b69d4e23d8a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1474
+GET https://api.twitter.com/2/users/209226513/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:27:15.421Z to 2026-12-17T19:27:15.808Z, HTTP 200, SHA-256 be0d51ccb2c32086d97cd69ffc1faac148a7bb3e191a066d25b7159965e26586
+Page 2: 2026-12-17T19:27:15.812Z to 2026-12-17T19:27:16.097Z, HTTP 200, SHA-256 d4e9fdb78aaf05c0f3a8cd9dcc5cee853785fb821570153361f87e209553dd26
+Private snapshot SHA-256 (uncompressed): 934d8a006863033245d8471891f1c29c101dba1fec6019ef38cd985aa9c1a164
