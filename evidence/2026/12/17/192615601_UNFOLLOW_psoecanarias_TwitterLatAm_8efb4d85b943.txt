@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 192615601_UNFOLLOW_psoecanarias_TwitterLatAm_8efb4d85b943
+Change: UNFOLLOW (inferred from account IDs)
+Source: @psoecanarias (ID 153351659) https://x.com/psoecanarias
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T19:26:15.601Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2898
+GET https://api.twitter.com/2/users/153351659/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:22:23.487Z to 2026-12-17T18:22:23.899Z, HTTP 200, SHA-256 06ad9a290298d51a99278d59907a2accace7c65ae6b3fbda8b953058405c27f7
+Page 2: 2026-12-17T18:22:23.903Z to 2026-12-17T18:22:24.305Z, HTTP 200, SHA-256 43e089be1a77014aeeaf7237a2e1da029ea04dd2404eadf439fd909b844921e6
+Page 3: 2026-12-17T18:22:24.307Z to 2026-12-17T18:22:24.768Z, HTTP 200, SHA-256 ff4eb1adb355b9052806b7e720586077c48470b436fa1692da22777f379a48d3
+Private snapshot SHA-256 (uncompressed): 20690efbfdf68b3663661bdfe5cd92d2be6265c567c3b4a4b936482e8e3f30f5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2897
+GET https://api.twitter.com/2/users/153351659/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T19:26:14.085Z to 2026-12-17T19:26:14.522Z, HTTP 200, SHA-256 06ad9a290298d51a99278d59907a2accace7c65ae6b3fbda8b953058405c27f7
+Page 2: 2026-12-17T19:26:14.524Z to 2026-12-17T19:26:14.897Z, HTTP 200, SHA-256 43e089be1a77014aeeaf7237a2e1da029ea04dd2404eadf439fd909b844921e6
+Page 3: 2026-12-17T19:26:14.901Z to 2026-12-17T19:26:15.601Z, HTTP 200, SHA-256 335fb7b967cf2dc96e3acda79dd6778c269614a917b9ae8169c9e2ddceedfe69
+Private snapshot SHA-256 (uncompressed): 6707c9e4cd9b55e58ee86cd0379d91bffcef4cf9f3af0cf5a85a3d4822397500
