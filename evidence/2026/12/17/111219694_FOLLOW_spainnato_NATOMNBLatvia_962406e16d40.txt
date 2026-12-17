@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 111219694_FOLLOW_spainnato_NATOMNBLatvia_962406e16d40
+Change: FOLLOW (inferred from account IDs)
+Source: @spainnato (ID 930075185121808384) https://x.com/spainnato
+Target: @NATOMNBLatvia (ID 1037258363661414400) https://x.com/NATOMNBLatvia
+X account fields (JSON extract): {"id":"1037258363661414400","name":"NATO Multinational Brigade Latvia","username":"NATOMNBLatvia"}
+Observed at (UTC): 2026-12-17T11:12:19.694Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 933
+GET https://api.twitter.com/2/users/930075185121808384/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T07:41:07.373Z to 2026-12-17T07:41:07.885Z, HTTP 200, SHA-256 6de89f67e350e940a9e432444a00baefacf815da8864ddea4a3987668344e089
+Private snapshot SHA-256 (uncompressed): 6269edc0c4c1c3fbdcb0f13cb227522ca96eddec2b1e2dbc5dab25c020736c4b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 933
+GET https://api.twitter.com/2/users/930075185121808384/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:12:19.230Z to 2026-12-17T11:12:19.694Z, HTTP 200, SHA-256 e460c5ebf494af77f55af2e9b191878e4a3abb6f8dbf18b84de8cf0af279755c
+Private snapshot SHA-256 (uncompressed): bd8496d25550fbc70a8e2916cff8f4eb738585e70674ae25936250daa20e77ea
