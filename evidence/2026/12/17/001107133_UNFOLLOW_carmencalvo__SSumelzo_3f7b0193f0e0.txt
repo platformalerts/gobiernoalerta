@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 001107133_UNFOLLOW_carmencalvo__SSumelzo_3f7b0193f0e0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @carmencalvo_ (ID 933309177623121921) https://x.com/carmencalvo_
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-17T00:11:07.133Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 116
+GET https://api.twitter.com/2/users/933309177623121921/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T17:43:10.086Z to 2026-12-15T17:43:10.360Z, HTTP 200, SHA-256 4dc193b8dad9ab031f90368f354618e626f5a4d3071fc159652fbdc7673a0ad1
+Private snapshot SHA-256 (uncompressed): ec6eae01b32fa9aa31fefa8caf704c1f818362b634552ecc2f516ed121cd2230
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 115
+GET https://api.twitter.com/2/users/933309177623121921/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T00:11:06.904Z to 2026-12-17T00:11:07.133Z, HTTP 200, SHA-256 3c869ec3be113664cbf6d3e2db4286b71e89532cc6884bbccd93c49436a615f0
+Private snapshot SHA-256 (uncompressed): 33b983f0604c8d4a693928c018e6b440b1a92cfc8820111310c5aa424350779d
