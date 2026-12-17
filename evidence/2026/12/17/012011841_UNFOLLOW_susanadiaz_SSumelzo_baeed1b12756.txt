@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012011841_UNFOLLOW_susanadiaz_SSumelzo_baeed1b12756
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @susanadiaz (ID 911000017) https://x.com/susanadiaz
+Target: @SSumelzo (ID unknown) https://x.com/SSumelzo
+Observed at (UTC): 2026-12-17T01:20:11.841Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2192
+Legacy username list only. File modification time (UTC): 2026-12-15T10:37:26Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): dcb5c759a4c20095695fc263615861c368296db820ad274e2b2e3e575921a6dd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2192
+GET https://api.twitter.com/2/users/911000017/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T01:20:10.772Z to 2026-12-17T01:20:11.128Z, HTTP 200, SHA-256 a1e3213a655f7f6f177e12a0e31bbb15ec08b6d37acdfe5cfd8e0eaeeb05f856
+Page 2: 2026-12-17T01:20:11.133Z to 2026-12-17T01:20:11.568Z, HTTP 200, SHA-256 00010cc2ba2d9af8ee32213693c938bbae0d958fabe76699da84d705b06eb56f
+Page 3: 2026-12-17T01:20:11.573Z to 2026-12-17T01:20:11.841Z, HTTP 200, SHA-256 0d9bf9b8eb83fc11f7c01b60347d634d4d83186be5b161f909233ac49d70ae49
+Private snapshot SHA-256 (uncompressed): 73ebf82a4a3c3ce8b72d84d95a26e1cc0accde4a5aa6c65b0ed36225117280ea
