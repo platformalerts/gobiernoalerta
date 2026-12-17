@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 090107354_FOLLOW_luisplanas_manuelansede_388cb098ffc1
+Change: FOLLOW (inferred from account IDs)
+Source: @luisplanas (ID 1559212609) https://x.com/luisplanas
+Target: @manuelansede (ID 96642355) https://x.com/manuelansede
+X account fields (JSON extract): {"id":"96642355","name":"Manuel Ansede","username":"manuelansede"}
+Observed at (UTC): 2026-12-17T09:01:07.354Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 865
+GET https://api.twitter.com/2/users/1559212609/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T07:44:39.754Z to 2026-12-16T07:44:40.080Z, HTTP 200, SHA-256 747ea89445c23e511878ef6cd07c56df3b2aabc01ae42b93649f5489b95bd95a
+Private snapshot SHA-256 (uncompressed): 34f061e8fd55159c97234f874febf27f81e99d038e174cc72a53f5bf5d182b28
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 866
+GET https://api.twitter.com/2/users/1559212609/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:01:06.971Z to 2026-12-17T09:01:07.354Z, HTTP 200, SHA-256 38c812cbc45f8c5dfff59e1ad01552844959eea6c4dcd124bb03d68726e6dbd1
+Private snapshot SHA-256 (uncompressed): 3601c4e4908f78649e63a9d98b8ebe22568ea608a9397ab38ca2578ed8e16054
