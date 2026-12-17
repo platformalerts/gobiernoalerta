@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051216634_UNFOLLOW_gonzalezpons_Unneurocx_77178dcfb519.txt
+Original SHA-256: 2eb35a526cbbb0172ca21e7aec13da9e2ec3796436ee9d725c162b4a7819c987
+Change: UNFOLLOW @gonzalezpons (ID 106231214) -> @Unneurocx (ID 3326881803)
+Original observation (UTC): 2026-12-17T05:12:16.634Z
+Verified at (UTC): 2026-12-17T05:42:27.358Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T05:12:22.971Z
+Profile response SHA-256: 17f98352b4014eedbc5c49261d477de6a3058759f0558485b79fe669caf29083
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5526
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T05:42:24.862Z to 2026-12-17T05:42:25.212Z, HTTP 200, SHA-256 db81b1b253580dfd1b70f424a3d30a7dd6c4b24015c72c72f2cfdb2124bc1cfb
+Page 2: 2026-12-17T05:42:25.214Z to 2026-12-17T05:42:25.585Z, HTTP 200, SHA-256 28b076b3f32fea182877e9733743b64fb2d7729c18044025d489cd96f47e232b
+Page 3: 2026-12-17T05:42:25.591Z to 2026-12-17T05:42:25.961Z, HTTP 200, SHA-256 995ec07877ca4486df89e6565a48fa7fbc7c9968d4c75fef1e73a2670fdefbb9
+Page 4: 2026-12-17T05:42:25.966Z to 2026-12-17T05:42:26.604Z, HTTP 200, SHA-256 e190c6e9ae749f3392118bc59e511c9591fc74d6f0e6a99c71f1bf0ffd7dbb43
+Page 5: 2026-12-17T05:42:26.608Z to 2026-12-17T05:42:27.081Z, HTTP 200, SHA-256 d2adb0f08617821ce339c49dceaeffd55494f16c44f0177655c75a6e999fc4e4
+Page 6: 2026-12-17T05:42:27.085Z to 2026-12-17T05:42:27.358Z, HTTP 200, SHA-256 82f33b89e583b5391ef6719bdd2a1d07f9a50765e5b5e695b9364db4839f2077
+Private snapshot SHA-256 (uncompressed): 05748a3288f0d1a4efe8dedef9acaebcd93802ffb77e5fa388e37f0e06f1ed4e
