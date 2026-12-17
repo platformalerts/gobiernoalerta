@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132222642_FOLLOW_cepcgob_DoloresMasBadia_24e48f246de4.txt
+Original SHA-256: 7dac3acffec9afe0b82c94d36d3a0e81bd4a3368109fca768c7bfb3a804635e6
+Change: FOLLOW @cepcgob (ID 538513844) -> @DoloresMasBadia (ID 2305202641)
+Original observation (UTC): 2026-12-17T13:22:22.642Z
+Verified at (UTC): 2026-12-17T13:52:28.938Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-17T13:22:26.069Z
+Profile response SHA-256: 3b90c379f038db568ef7e78932d19387530759036e4c9009ffdea152f1f11128
+Latest visible post (UTC): 2019-01-29T15:52:03Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1757
+GET https://api.twitter.com/2/users/538513844/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T13:52:28.074Z to 2026-12-17T13:52:28.618Z, HTTP 200, SHA-256 a61e3a88304df03fdc9fdeec7c5ccc0d6fa5fb91acee85da28c4dd1c6225d2ab
+Page 2: 2026-12-17T13:52:28.621Z to 2026-12-17T13:52:28.938Z, HTTP 200, SHA-256 ec764f4f5e65fc02f89dbb3c07ddf7c3b734a69f0e8bf03715996a78d53a64c6
+Private snapshot SHA-256 (uncompressed): f60fbb0370f31920fa85d4412861b91b67768e66a2f8ac66e89506e8499a5719
