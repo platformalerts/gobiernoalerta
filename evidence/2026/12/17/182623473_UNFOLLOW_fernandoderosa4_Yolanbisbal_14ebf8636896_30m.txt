@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182623473_UNFOLLOW_fernandoderosa4_Yolanbisbal_14ebf8636896.txt
+Original SHA-256: c993d69cf3724c1d2c4678d884153ebee9dee36f3150662976d2452d54489fdc
+Change: UNFOLLOW @fernandoderosa4 (ID 1034480870) -> @Yolanbisbal (ID 228462530)
+Original observation (UTC): 2026-12-17T18:26:23.473Z
+Verified at (UTC): 2026-12-17T18:56:31.648Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T18:26:34.359Z
+Profile response SHA-256: 54ffede85effec68f724c0a019fa0a1aceaecfbdc8902d5024dd0f07d6a203b2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2053
+GET https://api.twitter.com/2/users/1034480870/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:56:30.599Z to 2026-12-17T18:56:31.063Z, HTTP 200, SHA-256 2f139bf37949c5f5363ca98949a55b6bcb18f23008e74c2fb122a72032f80040
+Page 2: 2026-12-17T18:56:31.066Z to 2026-12-17T18:56:31.413Z, HTTP 200, SHA-256 adc5fa099401b14a09d88c139a317c2a981d2bd6a31db89a59f12b7d8dd1bb16
+Page 3: 2026-12-17T18:56:31.415Z to 2026-12-17T18:56:31.648Z, HTTP 200, SHA-256 8d07a55fbfd8e9c23512002902be42be2d36d6bd4332568c1bdd0954c7ae24dc
+Private snapshot SHA-256 (uncompressed): 4132de5b823af6a7d62d293b905379acbb733e93905f54219d61b3e5d9541cc0
