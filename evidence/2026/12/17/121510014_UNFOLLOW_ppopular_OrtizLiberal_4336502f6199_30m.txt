@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121510014_UNFOLLOW_ppopular_OrtizLiberal_4336502f6199.txt
+Original SHA-256: b4ed6d6665033f6232d4fb67fee2e13e2e2b42066505477d07192f5ae161dd59
+Change: UNFOLLOW @ppopular (ID 20509689) -> @OrtizLiberal (ID 149211936)
+Original observation (UTC): 2026-12-17T12:15:10.014Z
+Verified at (UTC): 2026-12-17T12:45:22.647Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T12:15:16.142Z
+Profile response SHA-256: 6e6ced37baf7c551a564a1de53203753df0a77021bd6af9018904f09686ccd91
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5241
+GET https://api.twitter.com/2/users/20509689/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T12:45:20.099Z to 2026-12-17T12:45:20.531Z, HTTP 200, SHA-256 00840d23d31813ba7bb27df1ca55149cba5937a6756f37c34f1a8c65ea6258b5
+Page 2: 2026-12-17T12:45:20.533Z to 2026-12-17T12:45:20.917Z, HTTP 200, SHA-256 d53c66a84934bfa758a270c90b692d2b392117b64fc4ea854033590d6a581a14
+Page 3: 2026-12-17T12:45:20.923Z to 2026-12-17T12:45:21.340Z, HTTP 200, SHA-256 c3000acbb466707e6d9f10baf7b2b2f230c7d050e9c3ba1d080212eab8c1614e
+Page 4: 2026-12-17T12:45:21.344Z to 2026-12-17T12:45:21.934Z, HTTP 200, SHA-256 10f183e54383b62098a0738cde48d1553b7ed99a1837fd7604145ab0946344e3
+Page 5: 2026-12-17T12:45:21.938Z to 2026-12-17T12:45:22.341Z, HTTP 200, SHA-256 7d28ae77961b69e058fcea6ced553c6266a134d6871931ed1e7e9ccaf307df30
+Page 6: 2026-12-17T12:45:22.346Z to 2026-12-17T12:45:22.647Z, HTTP 200, SHA-256 26ff6b50fbdd606049981755c508c9b851e9314b94f28f87377855235617ef63
+Private snapshot SHA-256 (uncompressed): d28343c07ece8ff3490deeda6a9135450aeb848f6512fd3bb630c740cfdd9856
