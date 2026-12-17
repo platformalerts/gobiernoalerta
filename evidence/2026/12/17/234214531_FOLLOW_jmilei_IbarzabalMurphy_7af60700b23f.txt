@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 234214531_FOLLOW_jmilei_IbarzabalMurphy_7af60700b23f
+Change: FOLLOW (inferred from account IDs)
+Source: @jmilei (ID 4020276615) https://x.com/jmilei
+Target: @IbarzabalMurphy (ID 2107838751632224256) https://x.com/IbarzabalMurphy
+X account fields (JSON extract): {"id":"2107838751632224256","name":"María Ibarzabal Murphy","username":"IbarzabalMurphy"}
+Observed at (UTC): 2026-12-17T23:42:14.531Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1451
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T18:56:23.149Z to 2026-12-16T18:56:23.631Z, HTTP 200, SHA-256 fc09af6dcb29969cbcb4ca61fd936721f4e42df80d38f2d1fdc34f00cd26e7be
+Page 2: 2026-12-16T18:56:23.633Z to 2026-12-16T18:56:23.967Z, HTTP 200, SHA-256 a3597d9cf0acd8ea1a166344c09ffd8949a73b4aaa5265078bc5fdfe9ea85102
+Private snapshot SHA-256 (uncompressed): ea176dbe1710886bccea87644618da70d95c3b1e073171301d7144af1c950275
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1452
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T23:42:13.781Z to 2026-12-17T23:42:14.224Z, HTTP 200, SHA-256 e7e0762a22c6bf81ffab934cf77782d9a8d140f827cf39fbcc325a56c93e3198
+Page 2: 2026-12-17T23:42:14.231Z to 2026-12-17T23:42:14.531Z, HTTP 200, SHA-256 7e4c9bc65a677b110a4811657f93da435b01cdd2b59b1e62f8fdbc56897bcd1f
+Private snapshot SHA-256 (uncompressed): 12da232a482ef3885d4d2ded298c3f28f9d67b9e767c93f59658c2e82a2999a3
