@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132806447_UNFOLLOW_santi_abascal_OrtizLiberal_8bc4c8ce0c88.txt
+Original SHA-256: 245d53ce9f53becd57fa09a246935687c0d8520bdb310a2f18b61aff35d323dc
+Change: UNFOLLOW @santi_abascal (ID 260788584) -> @OrtizLiberal (ID 149211936)
+Original observation (UTC): 2026-12-17T13:28:06.447Z
+Verified at (UTC): 2026-12-17T13:58:17.531Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T13:28:16.774Z
+Profile response SHA-256: 6e6ced37baf7c551a564a1de53203753df0a77021bd6af9018904f09686ccd91
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4448
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T13:58:15.070Z to 2026-12-17T13:58:15.541Z, HTTP 200, SHA-256 51625485383770eb70e02df8d409fe66005da79b0c8211c8c91e0bd9914d883a
+Page 2: 2026-12-17T13:58:15.544Z to 2026-12-17T13:58:16.406Z, HTTP 200, SHA-256 3f04fe0f5fa97aeecc4b2832cea0266a808d79c7d449082572eabe99d01ff5db
+Page 3: 2026-12-17T13:58:16.413Z to 2026-12-17T13:58:16.820Z, HTTP 200, SHA-256 ec8df5ad9f4c191e06eff261f7306dcf1b56db4765b12d535b86659b4d7ded58
+Page 4: 2026-12-17T13:58:16.824Z to 2026-12-17T13:58:17.220Z, HTTP 200, SHA-256 daa94d32ffb3cc66cbaf5cba0bb7706ecc8c2b775f096106f7d097f90732687f
+Page 5: 2026-12-17T13:58:17.223Z to 2026-12-17T13:58:17.531Z, HTTP 200, SHA-256 34853a99a3c6395a33fd62c83cb7277b531548542844963737c17880306b75b7
+Private snapshot SHA-256 (uncompressed): 1a305447993ed7f76e946f9ea6e47a943892e203cd23329f58e406514e6be4bb
