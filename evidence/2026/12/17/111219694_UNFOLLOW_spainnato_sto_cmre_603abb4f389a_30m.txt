@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111219694_UNFOLLOW_spainnato_sto_cmre_603abb4f389a.txt
+Original SHA-256: 5778ec3f7a861d9506080ecd74997e1a3ea76e360773b280ca68f70b20671b2d
+Change: UNFOLLOW @spainnato (ID 930075185121808384) -> @sto_cmre (ID 1129785025216614400)
+Original observation (UTC): 2026-12-17T11:12:19.694Z
+Verified at (UTC): 2026-12-17T11:42:21.199Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T11:12:20.342Z
+Profile response SHA-256: ad121852ddbfea33d5c3f96caa19e9e1f2b569319cea3ad2756dbeb96ce1c3ad
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 933
+GET https://api.twitter.com/2/users/930075185121808384/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:42:20.845Z to 2026-12-17T11:42:21.199Z, HTTP 200, SHA-256 e460c5ebf494af77f55af2e9b191878e4a3abb6f8dbf18b84de8cf0af279755c
+Private snapshot SHA-256 (uncompressed): d6c32d092d63152c17b0ea850353b003be2ca13512fb55a744b1a93ae023b5f5
