@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 190613316_UNFOLLOW_umegob_riisc_7_fa7bdd1369d7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @umegob (ID 501617939) https://x.com/umegob
+Target: @riisc_7 (ID 3367283464) https://x.com/riisc_7
+X account fields (JSON extract): {"id":"3367283464","name":"7e RIISC","username":"riisc_7"}
+Observed at (UTC): 2026-12-17T19:06:13.316Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 619
+GET https://api.twitter.com/2/users/501617939/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T10:12:06.444Z to 2026-12-17T10:12:06.927Z, HTTP 200, SHA-256 bb77284d5418341dcbdad64530673e3be3d3fd908f82039e6a7df3dc9ee896eb
+Private snapshot SHA-256 (uncompressed): 773f44329aa1b19667a0759f369b64be70c732466887aac33253bda913e694e0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 618
+GET https://api.twitter.com/2/users/501617939/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:06:12.913Z to 2026-12-17T19:06:13.316Z, HTTP 200, SHA-256 32db1747289de3c8d8430f4045115cd22058496c5373d090282b43c90aad3143
+Private snapshot SHA-256 (uncompressed): ca9d5ade5d31ad481bf2056a8a6c3801806afa6212e6432f549891802d1d7fbb
