@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214510479_FOLLOW_simancasrafael_esther_4_10_26375236f32c.txt
+Original SHA-256: 05c5e8ff817eb0ca66901a21aab3db9cb72d25d6db0558719d619f1f8a1cda0f
+Change: FOLLOW @simancasrafael (ID 402219133) -> @esther_4_10 (ID 1154795671)
+Original observation (UTC): 2026-12-17T21:45:10.479Z
+Verified at (UTC): 2026-12-17T22:15:19.022Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T21:45:16.700Z
+Profile response SHA-256: 46cafd5eab95c02b0967c19ead29e31cb403ee8cc2d91080ee7bf97d0afe72c7
+Latest visible post (UTC): 2026-12-09T19:50:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2422
+GET https://api.twitter.com/2/users/402219133/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T22:15:17.842Z to 2026-12-17T22:15:18.216Z, HTTP 200, SHA-256 dc0d9511e77227af2607d05eacc383b0d94c738cf2f0d16b30ea42f23f8b1939
+Page 2: 2026-12-17T22:15:18.219Z to 2026-12-17T22:15:18.677Z, HTTP 200, SHA-256 52d309f96a6f375bf2be4830d7c2dcaa0108081b3bc4e3a51aee78472dee2795
+Page 3: 2026-12-17T22:15:18.684Z to 2026-12-17T22:15:19.022Z, HTTP 200, SHA-256 7584eceba5e9de54976486b47e0e165d3b695b427ba54a9c8eddb1d3089a284d
+Private snapshot SHA-256 (uncompressed): c12a135bbb490b1e501bcc326b5d9b38a68ac85be928308c45cfd207b4dbca29
