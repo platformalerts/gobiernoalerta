@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 122518936_FOLLOW_victorcaminovlc_Irene_Dorta_11b8e18049c7
+Change: FOLLOW (inferred from account IDs)
+Source: @victorcaminovlc (ID 295284777) https://x.com/victorcaminovlc
+Target: @Irene_Dorta (ID 322003135) https://x.com/Irene_Dorta
+X account fields (JSON extract): {"id":"322003135","name":"Irene Dorta Hermoso","username":"Irene_Dorta"}
+Observed at (UTC): 2026-12-17T12:25:18.936Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3615
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T01:56:22.264Z to 2026-12-17T01:56:22.718Z, HTTP 200, SHA-256 87f856d74a0f0f4f69798b27a1865254c67e3669cd50661a5178dcdf9a6e0699
+Page 2: 2026-12-17T01:56:22.723Z to 2026-12-17T01:56:23.085Z, HTTP 200, SHA-256 68e2eac928e42f6b17e9e3c53197c510ac8ccc4ee52dbdfc9b0570f2093d5461
+Page 3: 2026-12-17T01:56:23.088Z to 2026-12-17T01:56:23.463Z, HTTP 200, SHA-256 48516845ccc22153c5dc4b219efe2b0d7d7b736179b3104667871fada70328a7
+Page 4: 2026-12-17T01:56:23.471Z to 2026-12-17T01:56:23.807Z, HTTP 200, SHA-256 756518378c97db2f2fcd4ad0f2083d9158b69011c292447fcb7e0a17e5c4b0a8
+Private snapshot SHA-256 (uncompressed): c3a55b4a3fd61fca91196e90ab1708c5863003e9118eb27c6ad689a8d7ee5c45
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3616
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T12:25:17.167Z to 2026-12-17T12:25:17.587Z, HTTP 200, SHA-256 b4cfdbc4e953de4655e22ba91e3a53dc06527798fe18b287210067abf96fd753
+Page 2: 2026-12-17T12:25:17.592Z to 2026-12-17T12:25:18.128Z, HTTP 200, SHA-256 61e8784670179ad877b638f592e70f907d337c52637cabc13f1f7f9ed8c22ed6
+Page 3: 2026-12-17T12:25:18.134Z to 2026-12-17T12:25:18.506Z, HTTP 200, SHA-256 d3fd469f141938d5da920a8fb4f4240602bee022c6d231f43b012fe67eaea032
+Page 4: 2026-12-17T12:25:18.511Z to 2026-12-17T12:25:18.936Z, HTTP 200, SHA-256 de8cf744289dea36d2ba4a570bac0b921dda03712ed90a4fc33cc928c9eab4c5
+Private snapshot SHA-256 (uncompressed): 6c50804d565372bc6592898f67512f263c4dd8cd78e345cdb380367df6746e86
