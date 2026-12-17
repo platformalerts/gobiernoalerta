@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113508939_UNFOLLOW_generalitat_VaersaGva_58b2b9fc508d.txt
+Original SHA-256: f856a1ccb2ac511099dcb8596ff937b7d941b6c44d42b9d55442f2d83c4fe47f
+Change: UNFOLLOW @generalitat (ID 160831087) -> @VaersaGva (ID 4126584687)
+Original observation (UTC): 2026-12-17T11:35:08.939Z
+Verified at (UTC): 2026-12-17T12:05:14.632Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T11:35:11.307Z
+Profile response SHA-256: a161f3d348d3f0217123f42064c403de2efd7bdb1578014731701ffffb60b0ca
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 144
+GET https://api.twitter.com/2/users/160831087/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T12:05:14.373Z to 2026-12-17T12:05:14.632Z, HTTP 200, SHA-256 c83c00f8c02120d8837ce94dbc860d5a988c305b636d03412aee7021174c50c2
+Private snapshot SHA-256 (uncompressed): a8969a1e010c9860e0c3737a82a330c396ef3b7cd97b744a6450f5e3334ab6e5
