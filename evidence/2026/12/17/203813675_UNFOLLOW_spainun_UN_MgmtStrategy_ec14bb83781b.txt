@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 203813675_UNFOLLOW_spainun_UN_MgmtStrategy_ec14bb83781b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @spainun (ID 209226513) https://x.com/spainun
+Target: @UN_MgmtStrategy (ID 1179847863687421952) https://x.com/UN_MgmtStrategy
+X account fields (JSON extract): {"id":"1179847863687421952","name":"UN Management Strategy, Policy & Compliance","username":"UN_MgmtStrategy"}
+Observed at (UTC): 2026-12-17T20:38:13.675Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1474
+GET https://api.twitter.com/2/users/209226513/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:27:15.421Z to 2026-12-17T19:27:15.808Z, HTTP 200, SHA-256 be0d51ccb2c32086d97cd69ffc1faac148a7bb3e191a066d25b7159965e26586
+Page 2: 2026-12-17T19:27:15.812Z to 2026-12-17T19:27:16.097Z, HTTP 200, SHA-256 d4e9fdb78aaf05c0f3a8cd9dcc5cee853785fb821570153361f87e209553dd26
+Private snapshot SHA-256 (uncompressed): 934d8a006863033245d8471891f1c29c101dba1fec6019ef38cd985aa9c1a164
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1473
+GET https://api.twitter.com/2/users/209226513/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:38:12.978Z to 2026-12-17T20:38:13.355Z, HTTP 200, SHA-256 db92114fafb95cb766f4db4f416868ecca1f2a57d50039ac58dc1ce119f1715e
+Page 2: 2026-12-17T20:38:13.360Z to 2026-12-17T20:38:13.675Z, HTTP 200, SHA-256 a4fc2f77d42668e254d52091583697c060442b7b9859aae725bbf8a08c33edb0
+Private snapshot SHA-256 (uncompressed): fa9dfcefac5d1e718da4f514c38b252388714d3eea13e1837f56abe40c2a8e68
