@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 190411191_UNFOLLOW_compromis_VaersaGva_b61fc1c1a82b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @compromis (ID 148867925) https://x.com/compromis
+Target: @VaersaGva (ID 4126584687) https://x.com/VaersaGva
+X account fields (JSON extract): {"id":"4126584687","name":"Vaersa","username":"VaersaGva"}
+Observed at (UTC): 2026-12-17T19:04:11.191Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4668
+GET https://api.twitter.com/2/users/148867925/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T08:14:36.710Z to 2026-12-17T08:14:37.086Z, HTTP 200, SHA-256 398c5d8f55429462ff00fcdf7858c1434bb83f7b7372f086b0158b2ab772e2e4
+Page 2: 2026-12-17T08:14:37.094Z to 2026-12-17T08:14:37.457Z, HTTP 200, SHA-256 4b866519db14444b7dca9a961dc6ec843b141bba9dfff0712354958b8aedcd2a
+Page 3: 2026-12-17T08:14:37.459Z to 2026-12-17T08:14:37.848Z, HTTP 200, SHA-256 523b1c8d3746652792053c1f12974005014394a9fe896b68526f07d966179541
+Page 4: 2026-12-17T08:14:37.853Z to 2026-12-17T08:14:38.276Z, HTTP 200, SHA-256 2e10482219a607ea1ccf6cbe9e7230fbc3613b978ae75ebe7de379af3f87dc09
+Page 5: 2026-12-17T08:14:38.279Z to 2026-12-17T08:14:38.610Z, HTTP 200, SHA-256 e36af73cd411d3b4b48878f7455ef09cf011847fa6c80ac0f90b50250aea2894
+Private snapshot SHA-256 (uncompressed): e5fabf1ff3cc3da6e6bed93c9d1f30fbb201d6b3eaaae038486d0c65d0cbdd14
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4667
+GET https://api.twitter.com/2/users/148867925/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T19:04:08.959Z to 2026-12-17T19:04:09.447Z, HTTP 200, SHA-256 398c5d8f55429462ff00fcdf7858c1434bb83f7b7372f086b0158b2ab772e2e4
+Page 2: 2026-12-17T19:04:09.451Z to 2026-12-17T19:04:10.008Z, HTTP 200, SHA-256 f25c9d249265b8e4f1f9facf6030e2f4712c06ed5e570a6bab0a2bceb3436cb4
+Page 3: 2026-12-17T19:04:10.012Z to 2026-12-17T19:04:10.439Z, HTTP 200, SHA-256 2874dbb34079d851cbe9625a7309439861cf0d97c6feaf0345fbc20bdd20d1c3
+Page 4: 2026-12-17T19:04:10.442Z to 2026-12-17T19:04:10.824Z, HTTP 200, SHA-256 746efa3a482ec6940ed25bab05fe7f5f564c3d74bf4c5ad5cfd0f49d7f8f75b9
+Page 5: 2026-12-17T19:04:10.828Z to 2026-12-17T19:04:11.191Z, HTTP 200, SHA-256 9b5de8e5b20e62941b32c6b70b4b02b9fc2481fdf19e83f70220bdd5d88829dd
+Private snapshot SHA-256 (uncompressed): 25f131745a231955fe25018d5d2c12557e33aa77ec3d805ed657c14b4d938642
