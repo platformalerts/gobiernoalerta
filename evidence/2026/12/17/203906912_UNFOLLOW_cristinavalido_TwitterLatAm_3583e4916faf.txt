@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 203906912_UNFOLLOW_cristinavalido_TwitterLatAm_3583e4916faf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cristinavalido (ID 141594768) https://x.com/cristinavalido
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T20:39:06.912Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1835
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T18:43:21.328Z to 2026-12-17T18:43:21.866Z, HTTP 200, SHA-256 4ca59c6f3f4ce59c8624275ceb0cd97667a493145a8bb2a5561029a6070f285d
+Page 2: 2026-12-17T18:43:21.870Z to 2026-12-17T18:43:22.210Z, HTTP 200, SHA-256 20889a350579beb7d41461adefd61275b1b0ce4fa66a791b1f0f72e4d0d126d2
+Private snapshot SHA-256 (uncompressed): 739f37b4c6491ef5ecf6c04c4d7293770c9b8759957cef85710aa091f424c12b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1834
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:39:06.112Z to 2026-12-17T20:39:06.544Z, HTTP 200, SHA-256 4ca59c6f3f4ce59c8624275ceb0cd97667a493145a8bb2a5561029a6070f285d
+Page 2: 2026-12-17T20:39:06.549Z to 2026-12-17T20:39:06.912Z, HTTP 200, SHA-256 60c85df49a5154d3541ca15815884f2b39abd185d401b5f9afb83351390e69fc
+Private snapshot SHA-256 (uncompressed): a5f45bb6ab06656c49a54b32b37d22ab645086f21cc51fcf514653d51e4e2ed6
