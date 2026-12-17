@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133814583_UNFOLLOW_jc_girauta_OrtizLiberal_50ff322fea87.txt
+Original SHA-256: 4496c8519acdaa857df204f98c49570fc1936dedb2aa2496d1536fe7ec940ea2
+Change: UNFOLLOW @jc_girauta (ID 1833826504737738752) -> @OrtizLiberal (ID 149211936)
+Original observation (UTC): 2026-12-17T13:38:14.583Z
+Verified at (UTC): 2026-12-17T14:08:23.232Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T13:38:20.749Z
+Profile response SHA-256: 6e6ced37baf7c551a564a1de53203753df0a77021bd6af9018904f09686ccd91
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 912
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:08:22.862Z to 2026-12-17T14:08:23.232Z, HTTP 200, SHA-256 225b90bb42cc7c987aa655d044c0d879e892d6b4d8425536a8f73b46fc4f3a64
+Private snapshot SHA-256 (uncompressed): 5d8c129868c704fe39a54d5120eb61e5d7ad17fca489ab37e5e4dc525d93181e
