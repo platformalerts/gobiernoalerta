@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 135214427_FOLLOW_begonavillacis_InstitutOstrom_095ba445a485
+Change: FOLLOW (inferred from account IDs)
+Source: @begonavillacis (ID 2765834914) https://x.com/begonavillacis
+Target: @InstitutOstrom (ID 773260258483572736) https://x.com/InstitutOstrom
+X account fields (JSON extract): {"id":"773260258483572736","name":"Institut Ostrom","username":"InstitutOstrom"}
+Observed at (UTC): 2026-12-17T13:52:14.427Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2008
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T10:38:23.711Z to 2026-12-16T10:38:24.224Z, HTTP 200, SHA-256 07cecaaf0e5fcc25239503e19b87964c3cf206969192dc054523555aa61ee236
+Page 2: 2026-12-16T10:38:24.229Z to 2026-12-16T10:38:24.593Z, HTTP 200, SHA-256 902c682438b9c4f40086c0c88d33e5ff68902e08134e3b9409edde1eee102259
+Page 3: 2026-12-16T10:38:24.598Z to 2026-12-16T10:38:24.812Z, HTTP 200, SHA-256 f45548ab5f4b043c5321980f46bf18a89df087fdb2bc2a589e5e1b59749869f4
+Private snapshot SHA-256 (uncompressed): c3edb27f502addbff12c45092f6b94be45a119c43cf5e7cd8a97e43ad1576d62
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2008
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T13:52:13.146Z to 2026-12-17T13:52:13.566Z, HTTP 200, SHA-256 c49f2903d99d766522caedecb93c97b1d549f9d1079af025f93c9cf453605987
+Page 2: 2026-12-17T13:52:13.570Z to 2026-12-17T13:52:14.214Z, HTTP 200, SHA-256 902c682438b9c4f40086c0c88d33e5ff68902e08134e3b9409edde1eee102259
+Page 3: 2026-12-17T13:52:14.216Z to 2026-12-17T13:52:14.427Z, HTTP 200, SHA-256 f45548ab5f4b043c5321980f46bf18a89df087fdb2bc2a589e5e1b59749869f4
+Private snapshot SHA-256 (uncompressed): 58c4d16778f29a5eb8d39b83f25bd79fd8221003b96376a3e1f56330f40053e9
