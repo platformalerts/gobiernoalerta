@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192608999_UNFOLLOW_revillamiguela_TwitterLatAm_5d8bc31170da.txt
+Original SHA-256: 8f8dc062a947e243903207bc3024d0b6a762e01e5d6016e6e4c4a66a27ea95f8
+Change: UNFOLLOW @revillamiguela (ID 516405086) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T19:26:08.999Z
+Verified at (UTC): 2026-12-17T19:56:15.208Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T19:26:13.421Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 587
+GET https://api.twitter.com/2/users/516405086/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:56:14.863Z to 2026-12-17T19:56:15.208Z, HTTP 200, SHA-256 ce7b1aafb54f67f52a6d1c7aa82870a48662f5225ed6f01a227bb613f6fd9439
+Private snapshot SHA-256 (uncompressed): 2fb46e090f63718a01f090d96a7e1f54f8921c1da0f469bccf4f785451273637
