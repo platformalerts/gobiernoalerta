@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122518936_FOLLOW_victorcaminovlc_Irene_Dorta_11b8e18049c7.txt
+Original SHA-256: a49dfad550fdb9567e1bf4706ea1c98a103e241c693316896aec9e851fea3ce8
+Change: FOLLOW @victorcaminovlc (ID 295284777) -> @Irene_Dorta (ID 322003135)
+Original observation (UTC): 2026-12-17T12:25:18.936Z
+Verified at (UTC): 2026-12-17T12:55:31.467Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T12:25:24.295Z
+Profile response SHA-256: 4a2dbd364baadc42f59202c2fafd8933fc907ba1ba6263b514de4df64b56410d
+Latest visible post (UTC): 2026-12-17T09:20:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3616
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T12:55:29.840Z to 2026-12-17T12:55:30.271Z, HTTP 200, SHA-256 b4cfdbc4e953de4655e22ba91e3a53dc06527798fe18b287210067abf96fd753
+Page 2: 2026-12-17T12:55:30.273Z to 2026-12-17T12:55:30.751Z, HTTP 200, SHA-256 61e8784670179ad877b638f592e70f907d337c52637cabc13f1f7f9ed8c22ed6
+Page 3: 2026-12-17T12:55:30.757Z to 2026-12-17T12:55:31.199Z, HTTP 200, SHA-256 d3fd469f141938d5da920a8fb4f4240602bee022c6d231f43b012fe67eaea032
+Page 4: 2026-12-17T12:55:31.201Z to 2026-12-17T12:55:31.467Z, HTTP 200, SHA-256 de8cf744289dea36d2ba4a570bac0b921dda03712ed90a4fc33cc928c9eab4c5
+Private snapshot SHA-256 (uncompressed): f0163a5090a6e2f2f60a0910c4c55d9690d1b78a062011ddd5903d07f4d19026
