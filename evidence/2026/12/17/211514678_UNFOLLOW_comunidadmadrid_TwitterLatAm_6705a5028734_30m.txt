@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211514678_UNFOLLOW_comunidadmadrid_TwitterLatAm_6705a5028734.txt
+Original SHA-256: 3dac93cef3ce862c0ee9b18058ca0260495b68e87acd812ebdbe824034536834
+Change: UNFOLLOW @comunidadmadrid (ID 122353251) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T21:15:14.678Z
+Verified at (UTC): 2026-12-17T21:45:16.445Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T21:15:16.099Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 758
+GET https://api.twitter.com/2/users/122353251/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:45:16.116Z to 2026-12-17T21:45:16.445Z, HTTP 200, SHA-256 b0307f29146d36703ec92a3214aa481ca4ca94d4f4ccefeba9a46265916aa071
+Private snapshot SHA-256 (uncompressed): 69ec8a51437fcecd642d0091c5705b156bf22f0605d455120f1fa9aef21bb709
