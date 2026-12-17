@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 083223881_UNFOLLOW_jse_org_esther_4_10_e006b047622e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jse_org (ID 93033748) https://x.com/jse_org
+Target: @esther_4_10 (ID 1154795671) https://x.com/esther_4_10
+X account fields (JSON extract): {"id":"1154795671","name":"Esther","username":"esther_4_10"}
+Observed at (UTC): 2026-12-17T08:32:23.881Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2653
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T20:13:10.803Z to 2026-12-16T20:13:11.239Z, HTTP 200, SHA-256 d12ef879f150fda3029b5dad08a4638abcb29e73b30c33ed10680c0b03485d79
+Page 2: 2026-12-16T20:13:11.243Z to 2026-12-16T20:13:11.629Z, HTTP 200, SHA-256 8134a73caa7a6e24313ce8a91c1996dbab825e2ac1b2deedf9262062c3e222d1
+Page 3: 2026-12-16T20:13:11.634Z to 2026-12-16T20:13:12.101Z, HTTP 200, SHA-256 8bff283ae85bf6e8e508f43cbf623deb3b3793afe8e19e6b1c1ffe1143ee9a05
+Private snapshot SHA-256 (uncompressed): 331e1d0afbddef7dbe01b8049c1d0187992f866d234eb27a0bf7636fbdc86a49
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2652
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T08:32:22.646Z to 2026-12-17T08:32:23.050Z, HTTP 200, SHA-256 a780570f375cbf379ed3966eef926f8ee8dc84297a221285dff9b62db5b9198e
+Page 2: 2026-12-17T08:32:23.054Z to 2026-12-17T08:32:23.423Z, HTTP 200, SHA-256 47d8880d102d7521a4a06ebb3c66e40641bd78977b38e1d9f3aea915bb45a8b7
+Page 3: 2026-12-17T08:32:23.429Z to 2026-12-17T08:32:23.881Z, HTTP 200, SHA-256 5e2aef28ce1c5848c37f7cd956b4425c95b1853a4baa682d51079ede508700c9
+Private snapshot SHA-256 (uncompressed): 1b595a25c17a77d26d3c21d059959475e543b5316a6d09b02217a5bb54aea69e
