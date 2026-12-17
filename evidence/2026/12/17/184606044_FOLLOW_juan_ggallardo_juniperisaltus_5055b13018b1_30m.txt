@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184606044_FOLLOW_juan_ggallardo_juniperisaltus_5055b13018b1.txt
+Original SHA-256: effa688af32b166d13074751b42e8993ff88f84584325132628f3be500e8750f
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @juniperisaltus (ID 1494430248687083529)
+Original observation (UTC): 2026-12-17T18:46:06.044Z
+Verified at (UTC): 2026-12-17T19:16:14.560Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T18:46:15.511Z
+Profile response SHA-256: dd3975b5fe2e825bd520f542cbac79e6e3e99cadf4494145e2c4e62f34c93d94
+Latest visible post (UTC): 2026-12-17T16:03:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T19:16:12.864Z to 2026-12-17T19:16:13.301Z, HTTP 200, SHA-256 a309eaca3f02229368e7462f791938904dc57d7eff783ebf5448f37bb3cd675c
+Page 2: 2026-12-17T19:16:13.304Z to 2026-12-17T19:16:13.705Z, HTTP 200, SHA-256 8d08d142e51e16283afc14327113fbd572ca410891b4f5745bf949059c9f3c3b
+Page 3: 2026-12-17T19:16:13.708Z to 2026-12-17T19:16:14.243Z, HTTP 200, SHA-256 9306c4097108e560491cf3b4cf5719fd6542cb6ea2639ac4558ba6e6513bc74e
+Page 4: 2026-12-17T19:16:14.246Z to 2026-12-17T19:16:14.560Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): 120a5ab5e75f7d7d84e5ffde5f80aaab8ed18e768fd5185f56a03845ab9e8bfd
