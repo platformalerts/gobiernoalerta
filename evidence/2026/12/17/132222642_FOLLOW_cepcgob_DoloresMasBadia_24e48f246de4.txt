@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 132222642_FOLLOW_cepcgob_DoloresMasBadia_24e48f246de4
+Change: FOLLOW (inferred from account IDs)
+Source: @cepcgob (ID 538513844) https://x.com/cepcgob
+Target: @DoloresMasBadia (ID 2305202641) https://x.com/DoloresMasBadia
+X account fields (JSON extract): {"id":"2305202641","name":"Mª Dolores Mas Badía","username":"DoloresMasBadia"}
+Observed at (UTC): 2026-12-17T13:22:22.642Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1756
+GET https://api.twitter.com/2/users/538513844/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T09:50:10.077Z to 2026-12-17T09:50:10.472Z, HTTP 200, SHA-256 aedc7c977d602c9130ec632e269fe2fec12245fac6054e248882311f38fd934f
+Page 2: 2026-12-17T09:50:10.475Z to 2026-12-17T09:50:10.827Z, HTTP 200, SHA-256 11ae3e67b637e73144b40634059b09d6d9551df20a9d60d92fe081bfa3e4290a
+Private snapshot SHA-256 (uncompressed): 968193d248e5a688380373afa772a2889aa650a8981e2ab403bca6391f756235
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1757
+GET https://api.twitter.com/2/users/538513844/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T13:22:21.869Z to 2026-12-17T13:22:22.272Z, HTTP 200, SHA-256 a61e3a88304df03fdc9fdeec7c5ccc0d6fa5fb91acee85da28c4dd1c6225d2ab
+Page 2: 2026-12-17T13:22:22.276Z to 2026-12-17T13:22:22.642Z, HTTP 200, SHA-256 ec764f4f5e65fc02f89dbb3c07ddf7c3b734a69f0e8bf03715996a78d53a64c6
+Private snapshot SHA-256 (uncompressed): 9006afc41b9b8da75e3570279f301dd5d47b6c5861b0616d4d260fffee27693c
