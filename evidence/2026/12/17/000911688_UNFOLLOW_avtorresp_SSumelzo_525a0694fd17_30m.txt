@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000911688_UNFOLLOW_avtorresp_SSumelzo_525a0694fd17.txt
+Original SHA-256: 939b7d0fb33d981fe0326a03262771f2210fed4be803108d711adfb4b6b52f32
+Change: UNFOLLOW @avtorresp (ID 484049273) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-17T00:09:11.688Z
+Verified at (UTC): 2026-12-17T00:39:22.613Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T00:09:15.255Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1709
+GET https://api.twitter.com/2/users/484049273/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:39:21.864Z to 2026-12-17T00:39:22.216Z, HTTP 200, SHA-256 a9e15e062bad3ddb02b75e54f22e7eefae5d722081127b550d32dfb0fa788d44
+Page 2: 2026-12-17T00:39:22.219Z to 2026-12-17T00:39:22.613Z, HTTP 200, SHA-256 4e182528d3e0467d2859ed1b7501d751546d6bbb5c3a174b388fcfc435a611d8
+Private snapshot SHA-256 (uncompressed): 3d568fafd2541aed1d35f858cfaa198cf2bdaecddaceb04742790587f1e3c168
