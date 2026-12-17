@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084924314_FOLLOW_eva_granados_BarcelonaJudia_6fc038c7c728.txt
+Original SHA-256: a7a13c5ba7552d78c33d628efc5fa800b6dfec3270e15f1ca8859cb93003a59c
+Change: FOLLOW @eva_granados (ID 210607838) -> @BarcelonaJudia (ID 1629758684891889666)
+Original observation (UTC): 2026-12-17T08:49:24.314Z
+Verified at (UTC): 2026-12-17T09:19:29.601Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T08:49:34.112Z
+Profile response SHA-256: 36c7019b784aa309b67bee3bd14c79ec1451935eaf54c18e88da1573bc6792ee
+Latest visible post (UTC): 2026-12-16T14:01:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5801
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T09:19:26.854Z to 2026-12-17T09:19:27.389Z, HTTP 200, SHA-256 f9471f1ae7c9ec92befa9bd1938ad42bcb9580b3a9606269d23f708aa7a81515
+Page 2: 2026-12-17T09:19:27.391Z to 2026-12-17T09:19:27.767Z, HTTP 200, SHA-256 290cdd0f18d5705a1ccc6cfc71d0bcefe15daecc73e59e9244803ec259684f6f
+Page 3: 2026-12-17T09:19:27.771Z to 2026-12-17T09:19:28.316Z, HTTP 200, SHA-256 6f7b30f22fc83d6b957bafcaec93ffeb67e4a140696e827727824571bd452da5
+Page 4: 2026-12-17T09:19:28.321Z to 2026-12-17T09:19:28.725Z, HTTP 200, SHA-256 bfc701a148c620a72d4de7287ef0debb77e3180491265176352a2dc1d3685516
+Page 5: 2026-12-17T09:19:28.727Z to 2026-12-17T09:19:29.249Z, HTTP 200, SHA-256 8758287dacb6a5ecf8808946c0c582f099b87405f3b70bda6bf0895b53e574b8
+Page 6: 2026-12-17T09:19:29.252Z to 2026-12-17T09:19:29.601Z, HTTP 200, SHA-256 3bb2bda1b9d3f2e7d98371df40ad62e80ce6b73d8d7b484b0bbda912fdfb2afa
+Private snapshot SHA-256 (uncompressed): e6f3f4acdc75fd42a60d5dc6d7046fa365c212057029d2768869590a086fe33c
