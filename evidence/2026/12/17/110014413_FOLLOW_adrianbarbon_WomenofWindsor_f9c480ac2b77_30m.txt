@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110014413_FOLLOW_adrianbarbon_WomenofWindsor_f9c480ac2b77.txt
+Original SHA-256: 49693317c4ce4aeb2e76da2774306bdf0a012c387dbf886c5498f4092e2a53f8
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @WomenofWindsor (ID 1121871751804276737)
+Original observation (UTC): 2026-12-17T11:00:14.413Z
+Verified at (UTC): 2026-12-17T11:30:17.575Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T11:00:24.064Z
+Profile response SHA-256: c46b386a7aefa9c2c7c08b2b2a895513097e1b7a753edc89f94ecd9b8e632ace
+Latest visible post (UTC): 2026-12-16T21:40:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5133
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T11:30:14.960Z to 2026-12-17T11:30:15.490Z, HTTP 200, SHA-256 db26443813621027008f5d7c534d3f27b670a2d9bfa3921f05aefd177ff78c7e
+Page 2: 2026-12-17T11:30:15.493Z to 2026-12-17T11:30:15.851Z, HTTP 200, SHA-256 8370a26404f21486385d2a53259bc37c7d578dbb5eb02ab7fc4c2f5c543d3107
+Page 3: 2026-12-17T11:30:15.858Z to 2026-12-17T11:30:16.354Z, HTTP 200, SHA-256 84595a75fb353e831422ea8711201d1385eb5c1a2d3830cfd6a474c44f1950d0
+Page 4: 2026-12-17T11:30:16.360Z to 2026-12-17T11:30:16.899Z, HTTP 200, SHA-256 d75d513bb8940f07345894be699f60709e1e3a841e52416bd1ff79e2b593b0b8
+Page 5: 2026-12-17T11:30:16.904Z to 2026-12-17T11:30:17.298Z, HTTP 200, SHA-256 86af8a6bae54306f2aeb4fb7119dcd962e54617cd6a0d24b0ff3c4017305e4e4
+Page 6: 2026-12-17T11:30:17.302Z to 2026-12-17T11:30:17.575Z, HTTP 200, SHA-256 6848d211db995c9059877b23ce09fdeb0a92b9758dcb27f218dde2210cb1f64e
+Private snapshot SHA-256 (uncompressed): 590f36dd0c6eef4668a9dc0ca253e92a6b62542e82c8f4ecf3c7786a01c68056
