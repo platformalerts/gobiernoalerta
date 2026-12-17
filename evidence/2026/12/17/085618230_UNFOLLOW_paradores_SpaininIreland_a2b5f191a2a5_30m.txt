@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085618230_UNFOLLOW_paradores_SpaininIreland_a2b5f191a2a5.txt
+Original SHA-256: 8964d99de8ec65a172c1bcef89303f520161ef3b2c63775db979c457fc3ff50c
+Change: UNFOLLOW @paradores (ID 156424934) -> @SpaininIreland (ID unknown)
+Original observation (UTC): 2026-12-17T08:56:18.230Z
+Verified at (UTC): 2026-12-17T09:26:21.205Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T08:56:25.035Z
+Profile response SHA-256: fcb186e8a98bd098132403e491bb28fc789406bd32edd089a001bff37dd730a1
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 452
+GET https://api.twitter.com/2/users/156424934/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:26:20.843Z to 2026-12-17T09:26:21.205Z, HTTP 200, SHA-256 4a441b96d724e3f5275b00036b2769197e5e7a02b29c64a3ca879b8158d12475
+Private snapshot SHA-256 (uncompressed): 401e29300594aac1224b58b1d737719fbda7b79aeecdd9e18bbbbd5db093ecf2
