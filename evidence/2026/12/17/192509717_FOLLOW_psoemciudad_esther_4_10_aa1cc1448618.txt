@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 192509717_FOLLOW_psoemciudad_esther_4_10_aa1cc1448618
+Change: FOLLOW (inferred from account IDs)
+Source: @psoemciudad (ID 1471119488158425091) https://x.com/psoemciudad
+Target: @esther_4_10 (ID 1154795671) https://x.com/esther_4_10
+X account fields (JSON extract): {"id":"1154795671","name":"Esther","username":"esther_4_10"}
+Observed at (UTC): 2026-12-17T19:25:09.717Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1481
+GET https://api.twitter.com/2/users/1471119488158425091/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:05:05.620Z to 2026-12-17T17:05:06.254Z, HTTP 200, SHA-256 77e1fb92e7a91f2a3231e3ed4d451bbb0a6c3552719e372af171e87ad1546d3b
+Page 2: 2026-12-17T17:05:06.257Z to 2026-12-17T17:05:06.553Z, HTTP 200, SHA-256 8398918b02e164c14beb019f48edfe8471195c484acc081047223819dec51a00
+Private snapshot SHA-256 (uncompressed): 98742847fd68db640f4cc08e3793566b3e657fc4bd603aefdeed113b5d03b904
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1482
+GET https://api.twitter.com/2/users/1471119488158425091/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:25:08.843Z to 2026-12-17T19:25:09.418Z, HTTP 200, SHA-256 4cb487e46686c6b9f35b0658d227ff9a78556843385aff25a2472260643793b2
+Page 2: 2026-12-17T19:25:09.421Z to 2026-12-17T19:25:09.717Z, HTTP 200, SHA-256 5a4ebbe313d49fe4afb52180202337f8e4500b502994f58e561f6c484a89cf91
+Private snapshot SHA-256 (uncompressed): 515d3dbe9d4d0b8bb1c87e42e7e8c9d360df829bd539d50a89295501931b5554
