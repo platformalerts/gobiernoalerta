@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021240238_FOLLOW_begoabernal_Gabriele_Corno_318e08251e7b.txt
+Original SHA-256: 150f3d1e984669cfadc04ffefa5e3885538b7010e90362e5e6317738d4017f37
+Change: FOLLOW @begoabernal (ID 921361376) -> @Gabriele_Corno (ID 374752807)
+Original observation (UTC): 2026-12-17T02:12:40.238Z
+Verified at (UTC): 2026-12-17T02:42:44.448Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T02:12:48.770Z
+Profile response SHA-256: 616d09c1dd53b00e6388d9f9386e638c01a8fdfaf20897812099fffa384e9db3
+Latest visible post (UTC): 2026-12-16T22:40:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1231
+GET https://api.twitter.com/2/users/921361376/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T02:42:43.844Z to 2026-12-17T02:42:44.176Z, HTTP 200, SHA-256 d5be6cbdd1d31f11cb97410c7fc0f3dbadd367b6748477620bcf49516d5a9ba0
+Page 2: 2026-12-17T02:42:44.179Z to 2026-12-17T02:42:44.448Z, HTTP 200, SHA-256 12ddb8d11de3415a94f054ea1f995ac289d6410547a02f360018afe62ac8d989
+Private snapshot SHA-256 (uncompressed): 114b6aa5246b1078df40e101e4b8094b3b64a472138e346b58f7345790768196
