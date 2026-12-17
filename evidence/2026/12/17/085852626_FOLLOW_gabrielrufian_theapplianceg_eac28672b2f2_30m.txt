@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085852626_FOLLOW_gabrielrufian_theapplianceg_eac28672b2f2.txt
+Original SHA-256: f96ab9a6149c5f9080cc6e09cc8507d6e925dad386773ea3970293068f9268a1
+Change: FOLLOW @gabrielrufian (ID 2904896141) -> @theapplianceg (ID 2125942246205804544)
+Original observation (UTC): 2026-12-17T08:58:52.626Z
+Verified at (UTC): 2026-12-17T09:28:54.823Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T08:58:55.320Z
+Profile response SHA-256: d6d99ee3bd1f63bf38829bc700e8dfb3efed5f85196edf65036d3dbe3a0c0b95
+Latest visible post (UTC): 2026-12-17T03:43:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4882
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T09:28:52.852Z to 2026-12-17T09:28:53.237Z, HTTP 200, SHA-256 755c46a84d4fe8e6b3ea6838cf57722bad99ab4760d3f8c7e752eea7be0e3cba
+Page 2: 2026-12-17T09:28:53.240Z to 2026-12-17T09:28:53.631Z, HTTP 200, SHA-256 8bc1f5150af3f0b80c88f4f4daf3d166e5868dc4e0a5edb68f76675df93e54cd
+Page 3: 2026-12-17T09:28:53.636Z to 2026-12-17T09:28:54.002Z, HTTP 200, SHA-256 1d2c1cc4bd41ebb7e8fb5bba29ff5fc0deda710285b1a1f8cbc57a686338f8d5
+Page 4: 2026-12-17T09:28:54.004Z to 2026-12-17T09:28:54.491Z, HTTP 200, SHA-256 87b03bab396bc0d5617f30b72b7eb1ccf8f12766dc3b4b642237eea705f9f79d
+Page 5: 2026-12-17T09:28:54.493Z to 2026-12-17T09:28:54.823Z, HTTP 200, SHA-256 8d2f7a6c2c8b7693788096a8c272f97f372d03fe43000b80364fbff49a9ab610
+Private snapshot SHA-256 (uncompressed): 3f4dbf1f7a1730ede233098b853d1223efae19be476a5996e98d9519ba11e3a1
