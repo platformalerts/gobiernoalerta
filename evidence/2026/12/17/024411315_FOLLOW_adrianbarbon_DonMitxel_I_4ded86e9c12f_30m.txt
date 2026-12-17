@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024411315_FOLLOW_adrianbarbon_DonMitxel_I_4ded86e9c12f.txt
+Original SHA-256: 6acc6e34a3cd0d08e6496222e34974fe7281d930ba42f6f3d4a72f7a894d97b5
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @DonMitxel_I (ID 1308738495788257281)
+Original observation (UTC): 2026-12-17T02:44:11.315Z
+Verified at (UTC): 2026-12-17T03:14:21.302Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T02:44:16.627Z
+Profile response SHA-256: ecb628733b85d6e19d2260349d17ebdb336d922f9257f36060fa6418f03a551c
+Latest visible post (UTC): 2026-12-16T22:45:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5132
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T03:14:18.892Z to 2026-12-17T03:14:19.233Z, HTTP 200, SHA-256 f7b9d77f480850fd807b3423ccf3e6743ffe5d6dce6070feac8cd6743d09ebbc
+Page 2: 2026-12-17T03:14:19.236Z to 2026-12-17T03:14:19.690Z, HTTP 200, SHA-256 034129b1a3ab119dd21cbf3859d4ef9edc728137fec88980018603c72132297a
+Page 3: 2026-12-17T03:14:19.693Z to 2026-12-17T03:14:20.086Z, HTTP 200, SHA-256 81c5025aefa13e4a612f6c54c2636b7bedf4ba5c126d70b53155d4751c55a40a
+Page 4: 2026-12-17T03:14:20.089Z to 2026-12-17T03:14:20.587Z, HTTP 200, SHA-256 e335549d3b63e6a4953abbeb1dfa82a2f379b52bd023a74cca524f755fe60fc3
+Page 5: 2026-12-17T03:14:20.591Z to 2026-12-17T03:14:21.021Z, HTTP 200, SHA-256 18c3c5fc85ed984fac0dc73f18b6edc260d13a44d36e5193e6b68991e25f779e
+Page 6: 2026-12-17T03:14:21.024Z to 2026-12-17T03:14:21.302Z, HTTP 200, SHA-256 d2af2234d82b70497687c80c261fed3b3ecce6da5e4e6f105105b00b23c7b26b
+Private snapshot SHA-256 (uncompressed): 9b6b61c546ed8bdd404f51e854862e4a1fe5fe3b2bb3f9299e1ae1285fbc44c9
