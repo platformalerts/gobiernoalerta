@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120228570_FOLLOW_vox_es_cualoril_fbde5a16bda1.txt
+Original SHA-256: 7a4e14721c3d6e29040589f106c0c343d0fb4cdb5198591cfc11c6104a94616d
+Change: FOLLOW @vox_es (ID 2201623465) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-17T12:02:28.570Z
+Verified at (UTC): 2026-12-17T12:32:39.666Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T12:02:33.072Z
+Profile response SHA-256: a04610488c80e1d11e633e81aaa7acf3d56e6f5f46ecf516e9050263aec61e3f
+Latest visible post (UTC): 2026-10-18T06:00:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1916
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T12:32:38.874Z to 2026-12-17T12:32:39.247Z, HTTP 200, SHA-256 02b55863c26e3f032f748709c146d4696830ec706aaebf5e14a05fbf8cb1dbce
+Page 2: 2026-12-17T12:32:39.250Z to 2026-12-17T12:32:39.666Z, HTTP 200, SHA-256 f9b50ec9b96a38e737aad7505abd2ca1629cca425fa28c5eafde07970a32eb7a
+Private snapshot SHA-256 (uncompressed): e5e22fe7f269abcfae5bab24c6abe040ae873432e8644295cf6da91dceae0791
