@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 143019440_UNFOLLOW_meritxell_batet_SSumelzo_ac9cfb60aca7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @meritxell_batet (ID 725700028392689664) https://x.com/meritxell_batet
+Target: @SSumelzo (ID 520609496) https://x.com/SSumelzo
+X account fields (JSON extract): {"id":"520609496","name":"Susana Sumelzo Jordán","username":"SSumelzo"}
+Observed at (UTC): 2026-12-17T14:30:19.440Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2066
+GET https://api.twitter.com/2/users/725700028392689664/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T12:20:17.052Z to 2026-12-16T12:20:17.416Z, HTTP 200, SHA-256 ebf3da27b88bd9d1add421988d157088dd687e553c5b966dcdeb9a9dd2aac07a
+Page 2: 2026-12-16T12:20:17.423Z to 2026-12-16T12:20:17.923Z, HTTP 200, SHA-256 4a889e4c79d5b2420d42103e8dcc4eb162e9ee3f5319b42084bf85509068f0be
+Page 3: 2026-12-16T12:20:17.925Z to 2026-12-16T12:20:18.169Z, HTTP 200, SHA-256 461364c323a46b0ec03b8ba2c9ac3ad654cdf1ececace143b8e385ae998306f4
+Private snapshot SHA-256 (uncompressed): bb441957de75385712065f4d0cf24db3de4da5b8d4b9367f785f39c4da0c0385
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2065
+GET https://api.twitter.com/2/users/725700028392689664/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T14:30:18.316Z to 2026-12-17T14:30:18.699Z, HTTP 200, SHA-256 ebf3da27b88bd9d1add421988d157088dd687e553c5b966dcdeb9a9dd2aac07a
+Page 2: 2026-12-17T14:30:18.702Z to 2026-12-17T14:30:19.153Z, HTTP 200, SHA-256 a83f7bff02e78b1460a116efc392863115cb7b38a990d268740df1a7761d0886
+Page 3: 2026-12-17T14:30:19.155Z to 2026-12-17T14:30:19.440Z, HTTP 200, SHA-256 1269d16605bb63c338ab88695a68b83acbaf7fc315b527e5e4e82cb239fb4cda
+Private snapshot SHA-256 (uncompressed): e504473f4f11f205a7f632e0f28e009251067b691bedda4ab69929a414b5e04c
