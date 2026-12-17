@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190411191_UNFOLLOW_compromis_VaersaGva_b61fc1c1a82b.txt
+Original SHA-256: a565d115521bececdb091e03484490ecfb02e872e9e91df22ca30e82ec50b471
+Change: UNFOLLOW @compromis (ID 148867925) -> @VaersaGva (ID 4126584687)
+Original observation (UTC): 2026-12-17T19:04:11.191Z
+Verified at (UTC): 2026-12-17T19:34:23.892Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T19:04:16.052Z
+Profile response SHA-256: a161f3d348d3f0217123f42064c403de2efd7bdb1578014731701ffffb60b0ca
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4667
+GET https://api.twitter.com/2/users/148867925/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T19:34:21.855Z to 2026-12-17T19:34:22.201Z, HTTP 200, SHA-256 398c5d8f55429462ff00fcdf7858c1434bb83f7b7372f086b0158b2ab772e2e4
+Page 2: 2026-12-17T19:34:22.203Z to 2026-12-17T19:34:22.668Z, HTTP 200, SHA-256 f25c9d249265b8e4f1f9facf6030e2f4712c06ed5e570a6bab0a2bceb3436cb4
+Page 3: 2026-12-17T19:34:22.673Z to 2026-12-17T19:34:23.068Z, HTTP 200, SHA-256 2874dbb34079d851cbe9625a7309439861cf0d97c6feaf0345fbc20bdd20d1c3
+Page 4: 2026-12-17T19:34:23.075Z to 2026-12-17T19:34:23.548Z, HTTP 200, SHA-256 746efa3a482ec6940ed25bab05fe7f5f564c3d74bf4c5ad5cfd0f49d7f8f75b9
+Page 5: 2026-12-17T19:34:23.551Z to 2026-12-17T19:34:23.892Z, HTTP 200, SHA-256 9b5de8e5b20e62941b32c6b70b4b02b9fc2481fdf19e83f70220bdd5d88829dd
+Private snapshot SHA-256 (uncompressed): 2e776cdb36d9a7bd24fdcfd27234f0b2260f81cfce034adc5287776aa7549fbd
