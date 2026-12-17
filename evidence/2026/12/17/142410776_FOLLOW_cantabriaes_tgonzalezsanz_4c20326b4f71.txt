@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 142410776_FOLLOW_cantabriaes_tgonzalezsanz_4c20326b4f71
+Change: FOLLOW (inferred from account IDs)
+Source: @cantabriaes (ID 19126207) https://x.com/cantabriaes
+Target: @tgonzalezsanz (ID 1203323482098024457) https://x.com/tgonzalezsanz
+X account fields (JSON extract): {"id":"1203323482098024457","name":"Tamara González Sanz","username":"tgonzalezsanz"}
+Observed at (UTC): 2026-12-17T14:24:10.776Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 190
+GET https://api.twitter.com/2/users/19126207/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:07:17.733Z to 2026-12-17T11:07:18.024Z, HTTP 200, SHA-256 30d384070cff77cc728ab578d3018788dbdbdc18dc02d42d0890f3818f220d13
+Private snapshot SHA-256 (uncompressed): 3679042203212f2f6e2730cdde9464ee57927387387c18264bc013c232eac703
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 191
+GET https://api.twitter.com/2/users/19126207/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:24:10.527Z to 2026-12-17T14:24:10.776Z, HTTP 200, SHA-256 c5fd33ac82f1042145956cf1087308d4625be3acd8ae63f3df65a63c06e3ba19
+Private snapshot SHA-256 (uncompressed): 31094fc2fbca3d60f8161ca1a50b7715a6bc3c2af5c5f759d8dc12d2e93a4c2c
