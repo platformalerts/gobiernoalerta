@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 031015585_FOLLOW_csiccat_apod_32b72a3a3b80
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @csiccat (ID 474887690) https://x.com/csiccat
+Target: @apod (ID 8295072) https://x.com/apod
+X account fields (JSON extract): {"id":"8295072","name":"NASA Astronomy Picture of the Day","username":"apod"}
+Observed at (UTC): 2026-12-17T03:10:15.585Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1751
+Legacy username list only. File modification time (UTC): 2026-12-14T20:19:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 4ea4c01c69d253893524f8a4e89683bb0a32e5ca368163b8286dc8d00a04acd5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1752
+GET https://api.twitter.com/2/users/474887690/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T03:10:14.880Z to 2026-12-17T03:10:15.219Z, HTTP 200, SHA-256 140ec4d6fa5a9d02c152f9a1c6d6c42e5fb02ba1b3d4d099b2922270c4f9aedd
+Page 2: 2026-12-17T03:10:15.224Z to 2026-12-17T03:10:15.585Z, HTTP 200, SHA-256 f9e7d57642c3db6adf7b05d9b8b73d751c4792b6d1d55c2fd7567a8ebcdb99c1
+Private snapshot SHA-256 (uncompressed): 89c40f1c09f066cd700082f9c8d2dadfadddd505f6433c21aec6e0cc063ef776
