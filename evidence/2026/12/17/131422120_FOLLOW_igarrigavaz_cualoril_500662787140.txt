@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 131422120_FOLLOW_igarrigavaz_cualoril_500662787140
+Change: FOLLOW (inferred from account IDs)
+Source: @igarrigavaz (ID 2876878144) https://x.com/igarrigavaz
+Target: @cualoril (ID 410306811) https://x.com/cualoril
+X account fields (JSON extract): {"id":"410306811","name":"IL CL 🇪🇸🇪🇸🇪🇸","username":"cualoril"}
+Observed at (UTC): 2026-12-17T13:14:22.120Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2993
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T02:35:07.672Z to 2026-12-17T02:35:08.012Z, HTTP 200, SHA-256 19917cb9c163cdbfe31aa4c92a079c06ae3ad9fe0e4294e7ed3d46637504b9cf
+Page 2: 2026-12-17T02:35:08.018Z to 2026-12-17T02:35:08.399Z, HTTP 200, SHA-256 52795fb3dd756b80e66f53a178b05a42ea9dd12c03e1c70dc8d5d4d3390018b9
+Page 3: 2026-12-17T02:35:08.406Z to 2026-12-17T02:35:08.854Z, HTTP 200, SHA-256 14404115240da28888e38425fb2d2909a29806bd95bfb95b489d0bb40deb4d63
+Private snapshot SHA-256 (uncompressed): ad0f592b769fc55a25c61d5a5e226323b5b2d41730c41f9883c07417d99d5f50
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2994
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T13:14:20.785Z to 2026-12-17T13:14:21.275Z, HTTP 200, SHA-256 19917cb9c163cdbfe31aa4c92a079c06ae3ad9fe0e4294e7ed3d46637504b9cf
+Page 2: 2026-12-17T13:14:21.278Z to 2026-12-17T13:14:21.692Z, HTTP 200, SHA-256 6e7de2fb70ad3e28bcd079c03fe872a08a416b49d4e76a2f929c8578a51a17e6
+Page 3: 2026-12-17T13:14:21.696Z to 2026-12-17T13:14:22.120Z, HTTP 200, SHA-256 daa657878b0e8a9e6fabe5d82e662267bb0a94494a105b2e3a96430128a6fbed
+Private snapshot SHA-256 (uncompressed): 2d282c537090620e39b22dbcebe80483cbf7303915f32d3326c8081c0b996f84
