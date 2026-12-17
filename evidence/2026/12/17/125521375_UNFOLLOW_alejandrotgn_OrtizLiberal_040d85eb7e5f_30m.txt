@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125521375_UNFOLLOW_alejandrotgn_OrtizLiberal_040d85eb7e5f.txt
+Original SHA-256: b8852fdc023b2de4a85a7b1d9a98de94b672f73189f04ef6d30cbe464a6c7d0a
+Change: UNFOLLOW @alejandrotgn (ID 241043904) -> @OrtizLiberal (ID 149211936)
+Original observation (UTC): 2026-12-17T12:55:21.375Z
+Verified at (UTC): 2026-12-17T13:25:32.075Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T12:55:31.738Z
+Profile response SHA-256: 6e6ced37baf7c551a564a1de53203753df0a77021bd6af9018904f09686ccd91
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7084
+GET https://api.twitter.com/2/users/241043904/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-17T13:25:28.854Z to 2026-12-17T13:25:29.395Z, HTTP 200, SHA-256 b65cbf6beaae6407f13f87829b6c5baf710071364c69110692a00dc775ccfc9b
+Page 2: 2026-12-17T13:25:29.398Z to 2026-12-17T13:25:29.766Z, HTTP 200, SHA-256 f78c88b276ca7c9f596893c63b36f31c368ab2a8ca1f62b8abf9858cefcbf43f
+Page 3: 2026-12-17T13:25:29.772Z to 2026-12-17T13:25:30.147Z, HTTP 200, SHA-256 7e8bf16aaf8dd152e2ac6782852ff53b8a2d5645ec606cbaf7510c460a71adf1
+Page 4: 2026-12-17T13:25:30.151Z to 2026-12-17T13:25:30.570Z, HTTP 200, SHA-256 89f47b741631d57033227df036bea833318dc5cb51aa7eef99cd31285c5f24dc
+Page 5: 2026-12-17T13:25:30.578Z to 2026-12-17T13:25:30.950Z, HTTP 200, SHA-256 fdde6e70a0ee96a36be4a8ab6b2d1f2f7709163e411e66e4663c7d5457530d22
+Page 6: 2026-12-17T13:25:30.954Z to 2026-12-17T13:25:31.428Z, HTTP 200, SHA-256 8eb0ed815700c9f2926e69182415222913105ecb6f91ac6146d0a44602a2d459
+Page 7: 2026-12-17T13:25:31.435Z to 2026-12-17T13:25:31.843Z, HTTP 200, SHA-256 e97a57a5d10a6df87dbc9a72b09ac8f19eed7c1ef92a9491dc8bcafb1d6328ec
+Page 8: 2026-12-17T13:25:31.846Z to 2026-12-17T13:25:32.075Z, HTTP 200, SHA-256 b57de7d4da86ffd24b768f4fde543859b2c666bf7ecf87a376881a707eea7e3e
+Private snapshot SHA-256 (uncompressed): 32d0f7750951929f1b651b6da66d5528774cb6655a0d1622154eb8cafd372100
