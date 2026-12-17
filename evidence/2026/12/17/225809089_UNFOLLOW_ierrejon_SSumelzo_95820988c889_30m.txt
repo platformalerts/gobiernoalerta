@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225809089_UNFOLLOW_ierrejon_SSumelzo_95820988c889.txt
+Original SHA-256: b667a68c989d6f1e807829e3c8525f17b23e7f17be6b099a2b908d03165dd08f
+Change: UNFOLLOW @ierrejon (ID 482389606) -> @SSumelzo (ID 520609496)
+Original observation (UTC): 2026-12-17T22:58:09.089Z
+Verified at (UTC): 2026-12-17T23:28:15.038Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T22:58:20.798Z
+Profile response SHA-256: 97aad20e20cce8f27906a9a2590a8f08fd14ea2ee74de0c098181ff0f707a091
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5011
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T23:28:12.845Z to 2026-12-17T23:28:13.279Z, HTTP 200, SHA-256 d019c36e4480e824e9c1e8b3e97cd4d1ae679754e59abb79765bd5dc3962ad27
+Page 2: 2026-12-17T23:28:13.282Z to 2026-12-17T23:28:13.675Z, HTTP 200, SHA-256 50d8f6a510814e0a8f5003a88a2414820f46218ab037a4f4544cc108beb7b314
+Page 3: 2026-12-17T23:28:13.685Z to 2026-12-17T23:28:14.087Z, HTTP 200, SHA-256 c61bc4855dac808555b6ccbb2294310a18b0e19e28939532e2094523bfb911b7
+Page 4: 2026-12-17T23:28:14.092Z to 2026-12-17T23:28:14.452Z, HTTP 200, SHA-256 302d9aac9071b7ef047736f41e3b07c8b3b1e7eb01df6b1ff16f5bd5271b35b5
+Page 5: 2026-12-17T23:28:14.457Z to 2026-12-17T23:28:14.797Z, HTTP 200, SHA-256 77f1bb44c695297b18b1f77ff2dfcc045043904c63a2171e0b45c8514483c3d7
+Page 6: 2026-12-17T23:28:14.802Z to 2026-12-17T23:28:15.038Z, HTTP 200, SHA-256 2009b5e4f84ee86fdb387fe67b0fe6bc7ca177252a4f7f18e4f5cb91a6ac99e5
+Private snapshot SHA-256 (uncompressed): 271231fe198160682aa748f6be077456ded315cda74009147faa02e2aafbfc7e
