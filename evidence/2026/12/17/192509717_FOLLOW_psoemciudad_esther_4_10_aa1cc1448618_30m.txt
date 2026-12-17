@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192509717_FOLLOW_psoemciudad_esther_4_10_aa1cc1448618.txt
+Original SHA-256: b95f7d00017aef03250a08514a6dcfd97fb39d345f06a265f578afb955ebcbb2
+Change: FOLLOW @psoemciudad (ID 1471119488158425091) -> @esther_4_10 (ID 1154795671)
+Original observation (UTC): 2026-12-17T19:25:09.717Z
+Verified at (UTC): 2026-12-17T19:55:20.533Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:25:17.641Z
+Profile response SHA-256: 46cafd5eab95c02b0967c19ead29e31cb403ee8cc2d91080ee7bf97d0afe72c7
+Latest visible post (UTC): 2026-12-09T19:50:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1482
+GET https://api.twitter.com/2/users/1471119488158425091/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T19:55:19.847Z to 2026-12-17T19:55:20.232Z, HTTP 200, SHA-256 4cb487e46686c6b9f35b0658d227ff9a78556843385aff25a2472260643793b2
+Page 2: 2026-12-17T19:55:20.234Z to 2026-12-17T19:55:20.533Z, HTTP 200, SHA-256 5a4ebbe313d49fe4afb52180202337f8e4500b502994f58e561f6c484a89cf91
+Private snapshot SHA-256 (uncompressed): 24875dd2c279f8648713952970ca2460f1a87a8b996c3a03b59d22b940f2beb5
