@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211730056_UNFOLLOW_europarl_es_TwitterLatAm_778e430936d9.txt
+Original SHA-256: 1ee094b1e95f365a1eb501fb28ca0ae7b66806de35cc957715257822058a66a8
+Change: UNFOLLOW @europarl_es (ID 36626651) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T21:17:30.056Z
+Verified at (UTC): 2026-12-17T21:47:38.697Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T21:17:37.646Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3448
+GET https://api.twitter.com/2/users/36626651/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T21:47:37.129Z to 2026-12-17T21:47:37.564Z, HTTP 200, SHA-256 7a655254484f19143571f2fb507837101b5bfa44054244d5d7147d2a095715b5
+Page 2: 2026-12-17T21:47:37.566Z to 2026-12-17T21:47:37.960Z, HTTP 200, SHA-256 6ea9445c31acaaf275fd95c620ba8ae52a927e2e25d826666438bad94b361c08
+Page 3: 2026-12-17T21:47:37.962Z to 2026-12-17T21:47:38.384Z, HTTP 200, SHA-256 e92be752534e68fdb1bf7e2a94bccc3a264390180b343d857afaccc30ac6abc7
+Page 4: 2026-12-17T21:47:38.389Z to 2026-12-17T21:47:38.697Z, HTTP 200, SHA-256 b23b53cff5c3c360b1f68f56790a6b19a97b0628363aab34fa7947f6ddea02c7
+Private snapshot SHA-256 (uncompressed): 73833576dc1a3b966e7109cf47dd866e7091c948f5e78275ec07687f86e0a189
