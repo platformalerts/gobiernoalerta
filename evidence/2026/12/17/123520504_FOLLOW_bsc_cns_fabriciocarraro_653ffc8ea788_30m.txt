@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123520504_FOLLOW_bsc_cns_fabriciocarraro_653ffc8ea788.txt
+Original SHA-256: cabf501fd917d54376689f37a4e573aee03a5c2f778e93098be5ea82cd53b278
+Change: FOLLOW @bsc_cns (ID 303739857) -> @fabriciocarraro (ID 32525348)
+Original observation (UTC): 2026-12-17T12:35:20.504Z
+Verified at (UTC): 2026-12-17T13:05:27.754Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T12:35:33.168Z
+Profile response SHA-256: cccb3fcc3686eede441690a029a807b56ea41a345e72a6e6b076b587927d55ef
+Latest visible post (UTC): 2026-12-17T11:33:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1818
+GET https://api.twitter.com/2/users/303739857/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T13:05:26.852Z to 2026-12-17T13:05:27.287Z, HTTP 200, SHA-256 82d2aa9f6acddcf0cb36ede05f4b12e54b18cf9c8b87296a2f7a96e49577fd13
+Page 2: 2026-12-17T13:05:27.291Z to 2026-12-17T13:05:27.754Z, HTTP 200, SHA-256 acea338465a92a80e3d4cf1d4f92d0f5e4a153d0ae593dbd7c35a5fd1a4d6a4e
+Private snapshot SHA-256 (uncompressed): 47e1d2bcdae93a9d560e3bbeeb063acd24e0a892fa79668d33371f2e0f6fe63e
