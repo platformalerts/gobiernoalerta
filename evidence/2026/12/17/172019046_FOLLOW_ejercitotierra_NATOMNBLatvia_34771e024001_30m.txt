@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172019046_FOLLOW_ejercitotierra_NATOMNBLatvia_34771e024001.txt
+Original SHA-256: 68f9002bb77db83d4a815a0b2a0d87e2754a852248cc6d34981bae53d81ac09a
+Change: FOLLOW @ejercitotierra (ID 501591041) -> @NATOMNBLatvia (ID 1037258363661414400)
+Original observation (UTC): 2026-12-17T17:20:19.046Z
+Verified at (UTC): 2026-12-17T17:50:24.173Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T17:20:29.165Z
+Profile response SHA-256: 6b1045a0fa92e765846995d078e760f5e46c0a18359e9877ee6d95a37454c06b
+Latest visible post (UTC): 2026-11-20T14:39:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 382
+GET https://api.twitter.com/2/users/501591041/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:50:23.866Z to 2026-12-17T17:50:24.173Z, HTTP 200, SHA-256 e587850b74d13a0cbb0ee2d28fb9a3cb9847a8928c28cc602afd1862ffc8b0b4
+Private snapshot SHA-256 (uncompressed): 073bca654098c2fe6f41a15e07ba933c1f23dd1631d2fa41aef6dc006e3609fd
