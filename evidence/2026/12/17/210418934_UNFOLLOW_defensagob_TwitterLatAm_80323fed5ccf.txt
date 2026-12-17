@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 210418934_UNFOLLOW_defensagob_TwitterLatAm_80323fed5ccf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @defensagob (ID 274035504) https://x.com/defensagob
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-17T21:04:18.934Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 339
+GET https://api.twitter.com/2/users/274035504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:43:21.961Z to 2026-12-17T17:43:22.256Z, HTTP 200, SHA-256 81d982d63131790d47c6a9d0cb3fdaf807e4fbe83aefafa3549b06a2e69348c9
+Private snapshot SHA-256 (uncompressed): 71710daaac61a7256219903c9f50d922ce73b536687f2458e3aa6bd65c834494
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 338
+GET https://api.twitter.com/2/users/274035504/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:04:18.634Z to 2026-12-17T21:04:18.934Z, HTTP 200, SHA-256 f7bab3b64fe2abd1cec1f460d35f6c55bc9bfb4ff0d3047497c05463bef579a0
+Private snapshot SHA-256 (uncompressed): e29b508d3672158e4c13b21c0d93edd0878914d225a5959461c0496be9d51a87
