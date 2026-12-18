@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 182714094_FOLLOW_ivanedlm_JMarcosCatalan_de11effc91cd
+Change: FOLLOW (inferred from account IDs)
+Source: @ivanedlm (ID 48976307) https://x.com/ivanedlm
+Target: @JMarcosCatalan (ID 426425611) https://x.com/JMarcosCatalan
+X account fields (JSON extract): {"id":"426425611","name":"Jose Marcos Catalan","username":"JMarcosCatalan"}
+Observed at (UTC): 2026-12-18T18:27:14.094Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4329
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T12:37:17.830Z to 2026-12-18T12:37:18.198Z, HTTP 200, SHA-256 7ba7e87d895fbef290863c45aec86415d27f74b982d27ca9e755f1f050f0e0c7
+Page 2: 2026-12-18T12:37:18.202Z to 2026-12-18T12:37:18.560Z, HTTP 200, SHA-256 8c5b3583d3a51507aadd6813af63b6a48a0ee3b98204eb9c5c1dde62ccb55d81
+Page 3: 2026-12-18T12:37:18.567Z to 2026-12-18T12:37:18.967Z, HTTP 200, SHA-256 2dddfd72e75e843803dea08ef6f622eec0927685f153ca37799cea1325635b5b
+Page 4: 2026-12-18T12:37:18.972Z to 2026-12-18T12:37:19.314Z, HTTP 200, SHA-256 d619d8e089bda7a07917ca265ca6a09c90ac5e58e22a8e370515a7accf53d9ca
+Page 5: 2026-12-18T12:37:19.317Z to 2026-12-18T12:37:19.594Z, HTTP 200, SHA-256 556efaccab930bc7d17da26fea287a7de1f513335960671e41c887244101e6ba
+Private snapshot SHA-256 (uncompressed): 5a8f5d1f69bcddd0d31f7abc781062a0130c87191cf26728b0055e66550c4e4b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4329
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T18:27:12.066Z to 2026-12-18T18:27:12.431Z, HTTP 200, SHA-256 92ec21a425e0f728191b90f6acf021f1d2268087df6ff96c854acd93e767ac96
+Page 2: 2026-12-18T18:27:12.437Z to 2026-12-18T18:27:12.823Z, HTTP 200, SHA-256 2112aa200839294f385619cc2fc8e807d1a8cb21b8519acf4d8a5f4ef07ab0ad
+Page 3: 2026-12-18T18:27:12.830Z to 2026-12-18T18:27:13.360Z, HTTP 200, SHA-256 2dddfd72e75e843803dea08ef6f622eec0927685f153ca37799cea1325635b5b
+Page 4: 2026-12-18T18:27:13.365Z to 2026-12-18T18:27:13.766Z, HTTP 200, SHA-256 d619d8e089bda7a07917ca265ca6a09c90ac5e58e22a8e370515a7accf53d9ca
+Page 5: 2026-12-18T18:27:13.770Z to 2026-12-18T18:27:14.094Z, HTTP 200, SHA-256 556efaccab930bc7d17da26fea287a7de1f513335960671e41c887244101e6ba
+Private snapshot SHA-256 (uncompressed): 74db2aef2346f2a2c707e6865d269b275f44d4bfd2acb9323f0f0821698d8efe
