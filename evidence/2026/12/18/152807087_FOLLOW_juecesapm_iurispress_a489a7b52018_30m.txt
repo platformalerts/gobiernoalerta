@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152807087_FOLLOW_juecesapm_iurispress_a489a7b52018.txt
+Original SHA-256: e09732948ecb766c02a6f5b65d90309ddd905d15719942baa08c1b2c661e9367
+Change: FOLLOW @juecesapm (ID 2392695583) -> @iurispress (ID 1032202333738942464)
+Original observation (UTC): 2026-12-18T15:28:07.087Z
+Verified at (UTC): 2026-12-18T15:58:12.840Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T15:28:19.321Z
+Profile response SHA-256: 81b8d91e231e5abb845194b6cdaec90c15dfabf53cf525d8e33a4cfac3bf208b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4834
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T15:58:10.863Z to 2026-12-18T15:58:11.192Z, HTTP 200, SHA-256 d447567ec8b14f22bb832f9fb5e578e9f67d09ce1bfc9125bdccf7c68ea2ecaa
+Page 2: 2026-12-18T15:58:11.194Z to 2026-12-18T15:58:11.711Z, HTTP 200, SHA-256 8f675324bf96e39e54984ef7dc57542e0120d3913a681f833de63f53a69a702a
+Page 3: 2026-12-18T15:58:11.718Z to 2026-12-18T15:58:12.091Z, HTTP 200, SHA-256 5d98bfc93141d8596013af3abb25f66bfc2f713a95b3f61923b6f078d8fb33b0
+Page 4: 2026-12-18T15:58:12.096Z to 2026-12-18T15:58:12.511Z, HTTP 200, SHA-256 c1c882cce6c3055e2550f32d5f7def291bb5fb16a56e115997994438bac23d56
+Page 5: 2026-12-18T15:58:12.516Z to 2026-12-18T15:58:12.840Z, HTTP 200, SHA-256 ac50272fafb0b91afc695fa6803b4f269fe993c92f55604d3005de96f160c46b
+Private snapshot SHA-256 (uncompressed): 031f55446dcfda09b8692a6cafccf1ecf0d186009de901fb1b70d190aa4ffce5
