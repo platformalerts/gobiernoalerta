@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 210727136_UNFOLLOW_fondosue_esp_EU_MSP_Platform_cf24647f900c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fondosue_esp (ID 1423562291010838528) https://x.com/fondosue_esp
+Target: @EU_MSP_Platform (ID 719897073173323778) https://x.com/EU_MSP_Platform
+X account fields (JSON extract): {"id":"719897073173323778","name":"EU MSP Platform","username":"EU_MSP_Platform"}
+Observed at (UTC): 2026-12-18T21:07:27.136Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 341
+GET https://api.twitter.com/2/users/1423562291010838528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T00:44:06.658Z to 2026-12-18T00:44:07.001Z, HTTP 200, SHA-256 fbf4ca21e34a7ab0b319167b82344ffe7972ad34801576b7c892b5ff801ba56a
+Private snapshot SHA-256 (uncompressed): 94f3d09f90f4225d6205b589043b7c9e7e0d85c9f86a289379f949a13c3746b8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 340
+GET https://api.twitter.com/2/users/1423562291010838528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:07:26.847Z to 2026-12-18T21:07:27.136Z, HTTP 200, SHA-256 ee5c17b8317c3f6c03d8c94e660ff69d9c51008a3f0109962de3732c03dd80ce
+Private snapshot SHA-256 (uncompressed): e48bb69e6e7b10a2cf440c99eb8c8b9a69fa76fe8d3479c588802b8cff8fdd1a
