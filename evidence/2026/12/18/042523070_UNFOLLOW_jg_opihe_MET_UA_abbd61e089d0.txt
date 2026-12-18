@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 042523070_UNFOLLOW_jg_opihe_MET_UA_abbd61e089d0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jg_opihe (ID 985537280) https://x.com/jg_opihe
+Target: @MET_UA (ID 1093847015337967617) https://x.com/MET_UA
+X account fields (JSON extract): {"id":"1093847015337967617","name":"Máster en Tributación Universidad de Alicante","username":"MET_UA"}
+Observed at (UTC): 2026-12-18T04:25:23.070Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1530
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T09:32:09.874Z to 2026-12-17T09:32:10.295Z, HTTP 200, SHA-256 7583153266486a29a4ff5e8d91b5ac1ed4243f2029355c399730b54b2d8bb5d2
+Page 2: 2026-12-17T09:32:10.300Z to 2026-12-17T09:32:10.643Z, HTTP 200, SHA-256 df4e50a577c4b4993f33202a99ee5493b53c97ddc486372b6472cd94a7a9e821
+Private snapshot SHA-256 (uncompressed): cc8c356fa09f7baa04803baa80bf0533b992c9696792cfaf7ebe963f1bd226d7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1529
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:25:22.349Z to 2026-12-18T04:25:22.731Z, HTTP 200, SHA-256 aef620af0ae13cc8e53645b8186da3ce769ac45cb8d8d96bcfd8430985d60550
+Page 2: 2026-12-18T04:25:22.735Z to 2026-12-18T04:25:23.070Z, HTTP 200, SHA-256 29c71e458908b73067fb29ac5d50bc7d25dfd50f6a4da6efbf31198b6586c602
+Private snapshot SHA-256 (uncompressed): 6357125ed089322461479c047935423d478378fcdc07e2bb00e8e53c5d6a51eb
