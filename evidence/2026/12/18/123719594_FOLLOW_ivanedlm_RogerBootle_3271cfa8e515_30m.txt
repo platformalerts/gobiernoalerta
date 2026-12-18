@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123719594_FOLLOW_ivanedlm_RogerBootle_3271cfa8e515.txt
+Original SHA-256: b90d8f131aca257a31ea5ef06f9737a686f275e914652b7dbbcd9d9296833f80
+Change: FOLLOW @ivanedlm (ID 48976307) -> @RogerBootle (ID 3331168456)
+Original observation (UTC): 2026-12-18T12:37:19.594Z
+Verified at (UTC): 2026-12-18T13:07:30.176Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T12:37:28.055Z
+Profile response SHA-256: 841ad5d45ea0ed4f247799927aa5abd390e3cee4fc27d2df21b7b0dec4ec6be3
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4329
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T13:07:27.883Z to 2026-12-18T13:07:28.337Z, HTTP 200, SHA-256 7ba7e87d895fbef290863c45aec86415d27f74b982d27ca9e755f1f050f0e0c7
+Page 2: 2026-12-18T13:07:28.339Z to 2026-12-18T13:07:28.762Z, HTTP 200, SHA-256 8c5b3583d3a51507aadd6813af63b6a48a0ee3b98204eb9c5c1dde62ccb55d81
+Page 3: 2026-12-18T13:07:28.767Z to 2026-12-18T13:07:29.188Z, HTTP 200, SHA-256 2dddfd72e75e843803dea08ef6f622eec0927685f153ca37799cea1325635b5b
+Page 4: 2026-12-18T13:07:29.191Z to 2026-12-18T13:07:29.870Z, HTTP 200, SHA-256 d619d8e089bda7a07917ca265ca6a09c90ac5e58e22a8e370515a7accf53d9ca
+Page 5: 2026-12-18T13:07:29.874Z to 2026-12-18T13:07:30.176Z, HTTP 200, SHA-256 556efaccab930bc7d17da26fea287a7de1f513335960671e41c887244101e6ba
+Private snapshot SHA-256 (uncompressed): 4b5ff3f0e1d7a9d5e33b70f25f4098a97cad40ae8adb30e6e4ab87848b713561
