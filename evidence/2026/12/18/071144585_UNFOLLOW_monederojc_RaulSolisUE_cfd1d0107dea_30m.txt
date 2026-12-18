@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071144585_UNFOLLOW_monederojc_RaulSolisUE_cfd1d0107dea.txt
+Original SHA-256: 533ce248e9a7093b45f035db2499d349abdaffd830b2000fa113af1351e01f14
+Change: UNFOLLOW @monederojc (ID 108670198) -> @RaulSolisUE (ID 1608873720294117379)
+Original observation (UTC): 2026-12-18T07:11:44.585Z
+Verified at (UTC): 2026-12-18T07:41:52.544Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T07:11:54.185Z
+Profile response SHA-256: a9f4186931d956a034a1761952829f00d599fa5d2c0bfeea9468c443285f4e94
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1725
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T07:41:51.846Z to 2026-12-18T07:41:52.243Z, HTTP 200, SHA-256 f23527eeafe601a95aaa63b98ae1b0c2d8c54ebbd183ae7a6bba7efd428b9eea
+Page 2: 2026-12-18T07:41:52.246Z to 2026-12-18T07:41:52.544Z, HTTP 200, SHA-256 b1a109598a9057daa7ecc875bb353e43b937443c7f85cde92205cce5dea4d95f
+Private snapshot SHA-256 (uncompressed): 49c0ad47f87ca56dab1fd97e6fcb50637d9b805a693eb91f707ca0f2aad1e3c8
