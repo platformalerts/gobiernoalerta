@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 083321286_FOLLOW_paradores_SpaininIreland_8144ece8d127
+Change: FOLLOW (inferred from account IDs)
+Source: @paradores (ID 156424934) https://x.com/paradores
+Target: @SpaininIreland (ID 2362493821) https://x.com/SpaininIreland
+X account fields (JSON extract): {"id":"2362493821","name":"Spain in Ireland","username":"SpaininIreland"}
+Observed at (UTC): 2026-12-18T08:33:21.286Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 452
+GET https://api.twitter.com/2/users/156424934/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T08:56:17.853Z to 2026-12-17T08:56:18.230Z, HTTP 200, SHA-256 4a441b96d724e3f5275b00036b2769197e5e7a02b29c64a3ca879b8158d12475
+Private snapshot SHA-256 (uncompressed): 51416c728b2283f9407c34d5cfbf8372366fa9c97c6efcd7632d82e4e81756aa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 453
+GET https://api.twitter.com/2/users/156424934/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T08:33:20.936Z to 2026-12-18T08:33:21.286Z, HTTP 200, SHA-256 13c53977461a70b7236ea1d9581694948dc7f9e3db99b201217afa1e2d118bb0
+Private snapshot SHA-256 (uncompressed): 5a04318129e84968e1cfb3d8ec3c301e3c13ecab2133400a8e6d73860cb2a8a2
