@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155228404_UNFOLLOW_ionebelarra_TwitterLatAm_a6e11dd6e874.txt
+Original SHA-256: 8f307bea98fbd0ac154d3a13b1d17278443556ed2813c0daa6589028fcdcf3ce
+Change: UNFOLLOW @ionebelarra (ID 344739325) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-18T15:52:28.404Z
+Verified at (UTC): 2026-12-18T16:22:35.099Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T15:52:35.070Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2896
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T16:22:33.843Z to 2026-12-18T16:22:34.252Z, HTTP 200, SHA-256 d23bb0adad93c1b9c989562da7411055e3a1cc47733e91f7878ab20fd909c826
+Page 2: 2026-12-18T16:22:34.254Z to 2026-12-18T16:22:34.663Z, HTTP 200, SHA-256 5489719e7d8c223f9c45c4061ebcc2e7f246b60580d1838eedfb2bd9afbaaba8
+Page 3: 2026-12-18T16:22:34.669Z to 2026-12-18T16:22:35.099Z, HTTP 200, SHA-256 2d8d1c0702042593469e04802e010fac4a0da6872571bf76e7e0a065d6c86814
+Private snapshot SHA-256 (uncompressed): 3bf0c60f128764ecb87f0ceb7af02da18da6dc296cd333d2f62fd52d5bcca26b
