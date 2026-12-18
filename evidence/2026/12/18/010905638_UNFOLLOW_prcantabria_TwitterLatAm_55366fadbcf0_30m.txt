@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010905638_UNFOLLOW_prcantabria_TwitterLatAm_55366fadbcf0.txt
+Original SHA-256: dbc730710d90d65e49929420bdeae96044ba0bdca42977ed8a359b95fdd5f65a
+Change: UNFOLLOW @prcantabria (ID 90848443) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-18T01:09:05.638Z
+Verified at (UTC): 2026-12-18T01:39:09.247Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T01:09:10.180Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 946
+GET https://api.twitter.com/2/users/90848443/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:39:08.851Z to 2026-12-18T01:39:09.247Z, HTTP 200, SHA-256 917e2f3124dbd8e743ecdd16808b5e60c99fcc8d44198fed491303a8d9d40cf3
+Private snapshot SHA-256 (uncompressed): 528ddc094fdad9443e69c59b2ebad033807fd69738cc60f1e8ba5dba38fa55d9
