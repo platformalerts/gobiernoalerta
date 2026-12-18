@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090709523_FOLLOW_jc_girauta_b2mrl4_a91b08334c8e.txt
+Original SHA-256: 95ee782898f947c30ab99f38c6d1215deb6f1f43c15ffd6b504630f4d87bf3e6
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @b2mrl4 (ID 2131495379997020160)
+Original observation (UTC): 2026-12-18T09:07:09.523Z
+Verified at (UTC): 2026-12-18T09:37:17.192Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:07:16.421Z
+Profile response SHA-256: 843a4abea16ec89504e565cf423aa9d506e8444a2c26ef63d338a2417b1582b9
+Latest visible post (UTC): 2026-12-18T02:12:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 913
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T09:37:16.851Z to 2026-12-18T09:37:17.192Z, HTTP 200, SHA-256 e325143fa43b705b13d9cbbb2e257c82a88e33751fae5bb691e7e8c8ad060c0e
+Private snapshot SHA-256 (uncompressed): 1f9f54eb671070ad980dd06b1de28493db6657eb88d68bb263c48e70f1cf10fc
