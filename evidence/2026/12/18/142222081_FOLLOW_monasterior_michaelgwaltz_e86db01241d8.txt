@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 142222081_FOLLOW_monasterior_michaelgwaltz_e86db01241d8
+Change: FOLLOW (inferred from account IDs)
+Source: @monasterior (ID 2216589010) https://x.com/monasterior
+Target: @michaelgwaltz (ID 833673914) https://x.com/michaelgwaltz
+X account fields (JSON extract): {"id":"833673914","name":"Ambassador Mike Waltz","username":"michaelgwaltz"}
+Observed at (UTC): 2026-12-18T14:22:22.081Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2124
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T08:00:27.043Z to 2026-12-18T08:00:27.433Z, HTTP 200, SHA-256 437b12f4e4b95b317ad4ec04438c328dff507b818d924e1dfe8fd80a00e7930b
+Page 2: 2026-12-18T08:00:27.434Z to 2026-12-18T08:00:27.804Z, HTTP 200, SHA-256 2f9c43913e56cba1652d30af85295a1e90a125153a41983bdaee2457a031c439
+Page 3: 2026-12-18T08:00:27.809Z to 2026-12-18T08:00:28.069Z, HTTP 200, SHA-256 131f5ddd9fb174aa4fc9837da5db3591c11caf921c167ca8def9f0a8b73eeeef
+Private snapshot SHA-256 (uncompressed): 7a5a93f31f154ab33d5885c54eb1c36593b314305fd5504ed7ce2debbaf95581
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2125
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T14:22:20.979Z to 2026-12-18T14:22:21.349Z, HTTP 200, SHA-256 19cb4d92b4fb85fcc4c2099074a141615a2504f51abdc9b2eef922b61de53822
+Page 2: 2026-12-18T14:22:21.352Z to 2026-12-18T14:22:21.825Z, HTTP 200, SHA-256 c5238b5759d41144976afcbdee7ff223ea6aa22e28faed75ce328817182da97d
+Page 3: 2026-12-18T14:22:21.829Z to 2026-12-18T14:22:22.081Z, HTTP 200, SHA-256 cca8dff0facc663d4c2cdb09c878566c0654484fdb3f4b0100084e46cf5bdf79
+Private snapshot SHA-256 (uncompressed): ca082ef695de8e3c69db5aa434c43d1c84a88a7b4424932801165af987262184
