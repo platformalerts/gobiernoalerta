@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231221918_UNFOLLOW_mmcantalapiedra_elivigil__4392385eb0f1.txt
+Original SHA-256: d6ad64edee774d014e91c990ad77eb7196db63af12e2539941d1f779bcf1e57d
+Change: UNFOLLOW @mmcantalapiedra (ID 1202914915763269632) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-18T23:12:21.918Z
+Verified at (UTC): 2026-12-18T23:42:33.408Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T23:12:32.018Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2717
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T23:42:31.856Z to 2026-12-18T23:42:32.294Z, HTTP 200, SHA-256 a83995a1271254f8780a212c195f0bff83c5d1435487dc50284e05c7b3be0890
+Page 2: 2026-12-18T23:42:32.297Z to 2026-12-18T23:42:32.725Z, HTTP 200, SHA-256 24a422ece67636e7c3286f8658eaa9c9d0a7a42b77e00acebe713cc536edd13a
+Page 3: 2026-12-18T23:42:32.736Z to 2026-12-18T23:42:33.408Z, HTTP 200, SHA-256 ea0de3a429d032fa4859153443b793ac74ab8e49b713675ebed74b3ce6dc9793
+Private snapshot SHA-256 (uncompressed): db195a8edac3fca283a439007c299abdb04be44e695db8058d7f595770ec774b
