@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 133013364_UNFOLLOW_milagrostolon_FolkloreToleda1_3e14e604ea81
+Change: UNFOLLOW (inferred from account IDs)
+Source: @milagrostolon (ID 542031363) https://x.com/milagrostolon
+Target: @FolkloreToleda1 (ID 1005798493473165313) https://x.com/FolkloreToleda1
+X account fields (JSON extract): {"id":"1005798493473165313","name":"Folklore y mitología de la zona de Talavera","username":"FolkloreToleda1"}
+Observed at (UTC): 2026-12-18T13:30:13.364Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1200
+GET https://api.twitter.com/2/users/542031363/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T02:21:04.275Z to 2026-12-17T02:21:04.649Z, HTTP 200, SHA-256 aadf47ce8e6454cc1816ec7caf28bc6346061a6be5dff3514fc43112c515fe57
+Page 2: 2026-12-17T02:21:04.653Z to 2026-12-17T02:21:04.926Z, HTTP 200, SHA-256 7f0a3868536ebd711897ae1115444ff437f0f2e8e2de19b804e4f60719bbebd4
+Private snapshot SHA-256 (uncompressed): c6c95c4537081ad8e085d0b6db335b9b2cd3e616cf23106fcf9f488506715521
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1199
+GET https://api.twitter.com/2/users/542031363/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T13:30:12.546Z to 2026-12-18T13:30:13.103Z, HTTP 200, SHA-256 d3f8bf7479db6d6936deeed138e89c81a25578eb6f95ba0cce0974a4eff2c4ed
+Page 2: 2026-12-18T13:30:13.107Z to 2026-12-18T13:30:13.364Z, HTTP 200, SHA-256 43229c545c3e712ceb408f7d57a11eb3426ac41cee24dde0bcb6c3d761fad07b
+Private snapshot SHA-256 (uncompressed): 8dfc1cc1637f0a6c6e4cbf024e10cf29b5a14cb632ddf2466f1f6c7d1e2eeb05
