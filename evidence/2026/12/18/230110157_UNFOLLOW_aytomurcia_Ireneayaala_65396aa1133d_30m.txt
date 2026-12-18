@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230110157_UNFOLLOW_aytomurcia_Ireneayaala_65396aa1133d.txt
+Original SHA-256: eeafe2dc044858d58a16469e5103139872561d0bc5bb7a40ac076a38279be69b
+Change: UNFOLLOW @aytomurcia (ID 847087711) -> @Ireneayaala (ID 1472529011439976450)
+Original observation (UTC): 2026-12-18T23:01:10.157Z
+Verified at (UTC): 2026-12-18T23:31:16.177Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T23:01:21.143Z
+Profile response SHA-256: 47b8f1b13596c3a26b008171842c15efa32e9ad7d2eb57335eb4d600404cb56f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 386
+GET https://api.twitter.com/2/users/847087711/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:31:15.857Z to 2026-12-18T23:31:16.177Z, HTTP 200, SHA-256 d2cd17b11a2d873e17cda8135f1511ab2536b36654b0e85246f1c38ae8647615
+Private snapshot SHA-256 (uncompressed): a82ac29fbb6c64960213bd7d7c3de0cbd91b3238eeb3951ab1f7ad0cd9e61382
