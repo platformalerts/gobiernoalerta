@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144708764_UNFOLLOW_ajuntpalma_TwitterLatAm_19ed4f4ffbe9.txt
+Original SHA-256: 0f3d95e2f2c2c621314faf6554a32ad2be4248e7fd4fb2716a1c4a1f0e55ca98
+Change: UNFOLLOW @ajuntpalma (ID 94062495) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-18T14:47:08.764Z
+Verified at (UTC): 2026-12-18T15:17:09.711Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T14:47:17.394Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1161
+GET https://api.twitter.com/2/users/94062495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T15:17:08.862Z to 2026-12-18T15:17:09.434Z, HTTP 200, SHA-256 f546ffc699e512e3942e5c3384be7f826f5e5236408f71fdce34677c74c7f835
+Page 2: 2026-12-18T15:17:09.435Z to 2026-12-18T15:17:09.711Z, HTTP 200, SHA-256 fe72eb182f16903e87b3f74dec4b60d4155fc9144f2af7a96cfcafcbd2bcf73f
+Private snapshot SHA-256 (uncompressed): c2e41bb9ff94e277883961026938530c468844f6b25fe8e5dd1441753d26484c
