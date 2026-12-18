@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 152807087_FOLLOW_juecesapm_iurispress_a489a7b52018
+Change: FOLLOW (inferred from account IDs)
+Source: @juecesapm (ID 2392695583) https://x.com/juecesapm
+Target: @iurispress (ID 1032202333738942464) https://x.com/iurispress
+X account fields (JSON extract): {"id":"1032202333738942464","name":"Iurispress","username":"iurispress"}
+Observed at (UTC): 2026-12-18T15:28:07.087Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4833
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T22:09:19.698Z to 2026-12-17T22:09:20.160Z, HTTP 200, SHA-256 d447567ec8b14f22bb832f9fb5e578e9f67d09ce1bfc9125bdccf7c68ea2ecaa
+Page 2: 2026-12-17T22:09:20.165Z to 2026-12-17T22:09:20.592Z, HTTP 200, SHA-256 8f675324bf96e39e54984ef7dc57542e0120d3913a681f833de63f53a69a702a
+Page 3: 2026-12-17T22:09:20.600Z to 2026-12-17T22:09:21.072Z, HTTP 200, SHA-256 5d98bfc93141d8596013af3abb25f66bfc2f713a95b3f61923b6f078d8fb33b0
+Page 4: 2026-12-17T22:09:21.078Z to 2026-12-17T22:09:21.733Z, HTTP 200, SHA-256 c1c882cce6c3055e2550f32d5f7def291bb5fb16a56e115997994438bac23d56
+Page 5: 2026-12-17T22:09:21.736Z to 2026-12-17T22:09:22.103Z, HTTP 200, SHA-256 0f36fbfb199f608560882a7ebf9b12eb171faec00d2f05d635bc3662e28e9400
+Private snapshot SHA-256 (uncompressed): fa7c8b4608cc27d942b7839bcd21b7430fdf1d61896c914954616aac85d883da
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4834
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T15:28:04.871Z to 2026-12-18T15:28:05.395Z, HTTP 200, SHA-256 d447567ec8b14f22bb832f9fb5e578e9f67d09ce1bfc9125bdccf7c68ea2ecaa
+Page 2: 2026-12-18T15:28:05.400Z to 2026-12-18T15:28:05.799Z, HTTP 200, SHA-256 8f675324bf96e39e54984ef7dc57542e0120d3913a681f833de63f53a69a702a
+Page 3: 2026-12-18T15:28:05.805Z to 2026-12-18T15:28:06.240Z, HTTP 200, SHA-256 5d98bfc93141d8596013af3abb25f66bfc2f713a95b3f61923b6f078d8fb33b0
+Page 4: 2026-12-18T15:28:06.246Z to 2026-12-18T15:28:06.710Z, HTTP 200, SHA-256 c1c882cce6c3055e2550f32d5f7def291bb5fb16a56e115997994438bac23d56
+Page 5: 2026-12-18T15:28:06.716Z to 2026-12-18T15:28:07.087Z, HTTP 200, SHA-256 ac50272fafb0b91afc695fa6803b4f269fe993c92f55604d3005de96f160c46b
+Private snapshot SHA-256 (uncompressed): 57be2685417ec6d888273d5d10bcd4e22595b4aac1551cc3c05d0210b8f3f3bd
