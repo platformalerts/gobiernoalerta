@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 121109831_UNFOLLOW_pabloechenique_RaulSolisUE_bf830fd62a6b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pabloechenique (ID 25555639) https://x.com/pabloechenique
+Target: @RaulSolisUE (ID 1608873720294117379) https://x.com/RaulSolisUE
+X account fields (JSON extract): {"id":"1608873720294117379","name":"Raúl Solís ✌️🏳️‍🌈","username":"RaulSolisUE"}
+Observed at (UTC): 2026-12-18T12:11:09.831Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2683
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T04:04:14.900Z to 2026-12-18T04:04:15.318Z, HTTP 200, SHA-256 f62411575d7fc3884ff23c09186c2b6f7aff8e8dd132c7c6701be793b29b0884
+Page 2: 2026-12-18T04:04:15.323Z to 2026-12-18T04:04:15.797Z, HTTP 200, SHA-256 d4fee03a1c60a43f97157765a51b50b55d4af439cb6eaa03136c69329e82d672
+Page 3: 2026-12-18T04:04:15.804Z to 2026-12-18T04:04:16.141Z, HTTP 200, SHA-256 e45029a87b40a6b481bcdf3f7b79217f67cc41a905ac0d967212f5e871694757
+Private snapshot SHA-256 (uncompressed): 7cad4386029a31b292d4ee230b7f065b0f9a5d631a19eb2958a9ddd57294350b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2682
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T12:11:08.649Z to 2026-12-18T12:11:09.124Z, HTTP 200, SHA-256 2e49c09484190559d8fc3a62e9b3bec6d5897a81b00c592efc9b40470635c5b6
+Page 2: 2026-12-18T12:11:09.127Z to 2026-12-18T12:11:09.486Z, HTTP 200, SHA-256 5ee75a9a77e431ba9c12a8f958195c86ae6c0ffb5ab0ec6f1b17b097bb645206
+Page 3: 2026-12-18T12:11:09.492Z to 2026-12-18T12:11:09.831Z, HTTP 200, SHA-256 d56ddd791eba8d826eb23d3be4275eecbc375b8ee912e275f888c3ffbd88dafc
+Private snapshot SHA-256 (uncompressed): 174c56b919f0a6d743f883eeb48e0a3a1e3e064f37eadb834b29a68fdded923b
