@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 214418810_FOLLOW_aitor_esteban_ABecenti_9c1a2127813a
+Change: FOLLOW (inferred from account IDs)
+Source: @aitor_esteban (ID 158442670) https://x.com/aitor_esteban
+Target: @ABecenti (ID 3239191982) https://x.com/ABecenti
+X account fields (JSON extract): {"id":"3239191982","name":"Arlyssa D. Becenti","username":"ABecenti"}
+Observed at (UTC): 2026-12-18T21:44:18.810Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1972
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T16:51:26.258Z to 2026-12-18T16:51:26.691Z, HTTP 200, SHA-256 330a6607eef82dac6bb62f3b5d790468c26aca10445671315959c94d15494f08
+Page 2: 2026-12-18T16:51:26.696Z to 2026-12-18T16:51:27.117Z, HTTP 200, SHA-256 7a1e921412de5952408873442ce68075df6f5aaf1105a6e8e2d7b656a3402a17
+Private snapshot SHA-256 (uncompressed): 9823330bd760646734ff019dd740c57f909dca49bc892be609e87756a543d3cb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1973
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T21:44:18.054Z to 2026-12-18T21:44:18.458Z, HTTP 200, SHA-256 25d09f6b193cfa0ec145ac460fe9c9d11d864dd8b5ff782c6c9c6899b2366173
+Page 2: 2026-12-18T21:44:18.465Z to 2026-12-18T21:44:18.810Z, HTTP 200, SHA-256 cc0c91eda7af87040cd727ef95ae7e24c02a704bbf18aa7c1319a6ba603f564f
+Private snapshot SHA-256 (uncompressed): 16f2a54acd4d394f9537d86557594c1ccaaff0a7509d44fedd0944e887a0cb29
