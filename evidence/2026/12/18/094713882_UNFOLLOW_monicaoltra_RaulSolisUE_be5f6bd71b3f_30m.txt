@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094713882_UNFOLLOW_monicaoltra_RaulSolisUE_be5f6bd71b3f.txt
+Original SHA-256: 025367a6dd42ebe92786edaf234e789e2f805bd9e0d0fbb3bedda3e4a269659d
+Change: UNFOLLOW @monicaoltra (ID 197863865) -> @RaulSolisUE (ID 1608873720294117379)
+Original observation (UTC): 2026-12-18T09:47:13.882Z
+Verified at (UTC): 2026-12-18T10:17:21.936Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T09:47:21.393Z
+Profile response SHA-256: a9f4186931d956a034a1761952829f00d599fa5d2c0bfeea9468c443285f4e94
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4352
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T10:17:19.845Z to 2026-12-18T10:17:20.265Z, HTTP 200, SHA-256 23fcb393c01231a299fc7bd431c93ee6441c8c6a3077ff94696deb023a08dac1
+Page 2: 2026-12-18T10:17:20.268Z to 2026-12-18T10:17:20.761Z, HTTP 200, SHA-256 35a763886e9e4a76e70156f2a2851ff0823e0d67f50793b5243ce1903e0163f9
+Page 3: 2026-12-18T10:17:20.768Z to 2026-12-18T10:17:21.149Z, HTTP 200, SHA-256 1df3b8bf8cb73523e3f74f6af56f5314cdd983337dbc59640ac09842a0782739
+Page 4: 2026-12-18T10:17:21.155Z to 2026-12-18T10:17:21.531Z, HTTP 200, SHA-256 965263d7201757a8e4292724f5bb37cdb5b6e85f40b8de17c023a7b3729ae64e
+Page 5: 2026-12-18T10:17:21.534Z to 2026-12-18T10:17:21.936Z, HTTP 200, SHA-256 665e31ebf57d77e3e38bc743b164b91a952019d15d700834b63af22c05fd9bac
+Private snapshot SHA-256 (uncompressed): 2b589fc2ec74e6a49e31b8c178c1e076e1c606df25d072fa0c02170e9b301c29
