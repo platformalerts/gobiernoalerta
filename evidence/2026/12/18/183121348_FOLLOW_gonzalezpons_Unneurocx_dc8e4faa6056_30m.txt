@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183121348_FOLLOW_gonzalezpons_Unneurocx_dc8e4faa6056.txt
+Original SHA-256: 075996d8b83078eb019644e759a6327592fb67200616069681f88121dae88f05
+Change: FOLLOW @gonzalezpons (ID 106231214) -> @Unneurocx (ID 3326881803)
+Original observation (UTC): 2026-12-18T18:31:21.348Z
+Verified at (UTC): 2026-12-18T19:01:28.215Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T18:31:28.811Z
+Profile response SHA-256: 254d0211a37937e4940363be0d9e85177bd54d1fe7e85af529c4fc1c9e6c668a
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5524
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T19:01:25.847Z to 2026-12-18T19:01:26.201Z, HTTP 200, SHA-256 c9ef81cf2af3236751c413523be9f35884554027f8d6fc914d50698afaeb949f
+Page 2: 2026-12-18T19:01:26.205Z to 2026-12-18T19:01:26.544Z, HTTP 200, SHA-256 ab8351fe95fdee167bef9b5c8b7bf6ec0b8a2769867ae437ce2102a0b3f25c67
+Page 3: 2026-12-18T19:01:26.547Z to 2026-12-18T19:01:26.951Z, HTTP 200, SHA-256 995ec07877ca4486df89e6565a48fa7fbc7c9968d4c75fef1e73a2670fdefbb9
+Page 4: 2026-12-18T19:01:26.956Z to 2026-12-18T19:01:27.367Z, HTTP 200, SHA-256 189c99f29327dd903c1ff11e06acf40785107baf2901345eb5e64f6444451652
+Page 5: 2026-12-18T19:01:27.369Z to 2026-12-18T19:01:27.900Z, HTTP 200, SHA-256 6b230782975646870e56fa27bd0aab4581bfad08fe4e3c94216b30af571db4d3
+Page 6: 2026-12-18T19:01:27.904Z to 2026-12-18T19:01:28.215Z, HTTP 200, SHA-256 2c9b453a13d19e1b10a515f3b6ad27049cad8083a6a29eae13e5c47ca90e4d24
+Private snapshot SHA-256 (uncompressed): db0529e6bb9e5f71cfeb5f3772328cb7b127a4d37c8c6474284d839c559e2674
