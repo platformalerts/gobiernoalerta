@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133013364_UNFOLLOW_milagrostolon_FolkloreToleda1_3e14e604ea81.txt
+Original SHA-256: e60ca0f53b7de6c9710cb16c20e33ff79bf99ccd0968794797ec23a82f8d2938
+Change: UNFOLLOW @milagrostolon (ID 542031363) -> @FolkloreToleda1 (ID 1005798493473165313)
+Original observation (UTC): 2026-12-18T13:30:13.364Z
+Verified at (UTC): 2026-12-18T14:00:14.607Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T13:30:14.014Z
+Profile response SHA-256: d07b6dde03ed40f03b0e028d62bfed0c4cb069bf85c0fa50a4fc4b54543f044c
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1199
+GET https://api.twitter.com/2/users/542031363/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T14:00:13.845Z to 2026-12-18T14:00:14.318Z, HTTP 200, SHA-256 d3f8bf7479db6d6936deeed138e89c81a25578eb6f95ba0cce0974a4eff2c4ed
+Page 2: 2026-12-18T14:00:14.322Z to 2026-12-18T14:00:14.607Z, HTTP 200, SHA-256 43229c545c3e712ceb408f7d57a11eb3426ac41cee24dde0bcb6c3d761fad07b
+Private snapshot SHA-256 (uncompressed): 43974c49de253cefcc05a1524dd1214f7940b030652138db3a3b9cdcfea560b5
