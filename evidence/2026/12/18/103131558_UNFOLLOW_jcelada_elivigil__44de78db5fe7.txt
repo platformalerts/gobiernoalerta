@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 103131558_UNFOLLOW_jcelada_elivigil__44de78db5fe7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jcelada (ID 49954027) https://x.com/jcelada
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-18T10:31:31.558Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2781
+GET https://api.twitter.com/2/users/49954027/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T22:10:23.619Z to 2026-12-16T22:10:24.093Z, HTTP 200, SHA-256 ef74779fd2867f0f429392e0d596d7090cb176090df2d2f50d3e7025f7d0e17a
+Page 2: 2026-12-16T22:10:24.097Z to 2026-12-16T22:10:24.501Z, HTTP 200, SHA-256 e745f8992e4290f386d680e42570958a3c4a649fabd1114d818595dffa43395d
+Page 3: 2026-12-16T22:10:24.506Z to 2026-12-16T22:10:24.910Z, HTTP 200, SHA-256 8e8c0b1d3da20e8ea927aa76ef94022088a6556efd22a9f124c58767a23d86ec
+Private snapshot SHA-256 (uncompressed): f680d7d4bffc10752ee2fc736bab31165ac8f6a66251d88b3e750ff522f7e5b2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2780
+GET https://api.twitter.com/2/users/49954027/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T10:31:30.367Z to 2026-12-18T10:31:30.834Z, HTTP 200, SHA-256 1fc2d8f445bb618a8c90b659951495caa6b8c7075043c9cd501cbeecda1322d2
+Page 2: 2026-12-18T10:31:30.839Z to 2026-12-18T10:31:31.182Z, HTTP 200, SHA-256 ae5eebde090035174654e7d965730ba8ea5ee3eedfbcafe923790f1f11225ca2
+Page 3: 2026-12-18T10:31:31.184Z to 2026-12-18T10:31:31.558Z, HTTP 200, SHA-256 b410b7392fb24f608a1fe4e7ffb51c2cc5bf2a708f521e5767504a17fc134a78
+Private snapshot SHA-256 (uncompressed): b0d5c3072be3a8c977cf0d40e8e5bf6036991a31f751351b4c990993d80c6119
