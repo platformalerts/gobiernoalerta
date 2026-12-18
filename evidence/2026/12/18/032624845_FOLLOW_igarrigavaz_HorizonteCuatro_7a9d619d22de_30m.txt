@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032624845_FOLLOW_igarrigavaz_HorizonteCuatro_7a9d619d22de.txt
+Original SHA-256: 03b8da7a63657c7680b42dbe5c6887b6104b5293952aec31a6c62db703f7abcb
+Change: FOLLOW @igarrigavaz (ID 2876878144) -> @HorizonteCuatro (ID 1992742303665123328)
+Original observation (UTC): 2026-12-18T03:26:24.845Z
+Verified at (UTC): 2026-12-18T03:56:26.124Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:26:30.517Z
+Profile response SHA-256: 339d309d2a51d647759ccf6dd5e5489e59741d74a23b8bde453b7b1effb43481
+Latest visible post (UTC): 2026-12-18T00:17:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2995
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T03:56:24.850Z to 2026-12-18T03:56:25.334Z, HTTP 200, SHA-256 71e4e782d74b98e13f8ac36624f38bd50555d27736a275cb96e7a1f0ca7c3fe8
+Page 2: 2026-12-18T03:56:25.338Z to 2026-12-18T03:56:25.723Z, HTTP 200, SHA-256 267f0c0d2ede7ea7823b6f4c3669be06fd75187f1762c5af7cb4abb7aa15ecba
+Page 3: 2026-12-18T03:56:25.727Z to 2026-12-18T03:56:26.124Z, HTTP 200, SHA-256 236f39279d5866cd35eaf57a0f6d34b4878e0d351e247c81d23672f170e1dbf2
+Private snapshot SHA-256 (uncompressed): 47fb0b906c06553f45d5f438f188f25b3e1f33fe2d6166dbb7b3a5278ade596b
