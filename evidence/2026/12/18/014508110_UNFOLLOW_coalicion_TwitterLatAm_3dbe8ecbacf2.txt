@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 014508110_UNFOLLOW_coalicion_TwitterLatAm_3dbe8ecbacf2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @coalicion (ID 89543500) https://x.com/coalicion
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-18T01:45:08.110Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1388
+GET https://api.twitter.com/2/users/89543500/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T05:22:31.239Z to 2026-12-17T05:22:31.589Z, HTTP 200, SHA-256 737e69f5e15c3597e56038c6a566928eeb6a0564507ce91627f71c10f18b4441
+Page 2: 2026-12-17T05:22:31.593Z to 2026-12-17T05:22:31.903Z, HTTP 200, SHA-256 e292259c69290d6718f17c13c414e631005ee7ee3e2ca343f30f7e298ee50a0e
+Private snapshot SHA-256 (uncompressed): 207ce356691e3785fe63eca3caa7ec5845ecece333d84035aae0f983c69975b0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1387
+GET https://api.twitter.com/2/users/89543500/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T01:45:07.313Z to 2026-12-18T01:45:07.750Z, HTTP 200, SHA-256 737e69f5e15c3597e56038c6a566928eeb6a0564507ce91627f71c10f18b4441
+Page 2: 2026-12-18T01:45:07.752Z to 2026-12-18T01:45:08.110Z, HTTP 200, SHA-256 eba79e85d3563a0904a1df826975f3198928c4b672b33f3a9a4c1917992baa8d
+Private snapshot SHA-256 (uncompressed): ef788ee6c814c0900cfb49fae37ab33dcbe88133142346fae9d2e8eaf053d2a5
