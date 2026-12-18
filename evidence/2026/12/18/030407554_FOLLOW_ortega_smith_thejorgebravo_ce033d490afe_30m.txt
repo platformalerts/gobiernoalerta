@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030407554_FOLLOW_ortega_smith_thejorgebravo_ce033d490afe.txt
+Original SHA-256: 077f97ccbddc2815733698282742a79355e7f478aa153a9655ea36a57940ddba
+Change: FOLLOW @ortega_smith (ID 1118941682) -> @thejorgebravo (ID 1853340328327036928)
+Original observation (UTC): 2026-12-18T03:04:07.554Z
+Verified at (UTC): 2026-12-18T03:34:11.155Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:04:12.046Z
+Profile response SHA-256: ae29f53d8bcc78bbc4e1e46712f958c4df8b0062551cd030963b2cfcc165d635
+Latest visible post (UTC): 2026-11-26T15:07:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:34:10.844Z to 2026-12-18T03:34:11.155Z, HTTP 200, SHA-256 ffdff57e37af147f2ae84e8114f263e6ee7453238514cd7482e7f5ec6cf8b31f
+Private snapshot SHA-256 (uncompressed): 97064bc43caff02c7ed41c7023e82bb0a229ce521a8145895f8b6ec8a5d1c867
