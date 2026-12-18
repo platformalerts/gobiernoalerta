@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 094628190_UNFOLLOW_lilithverstryng_RaulSolisUE_ea661537a23e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @lilithverstryng (ID 4355812876) https://x.com/lilithverstryng
+Target: @RaulSolisUE (ID 1608873720294117379) https://x.com/RaulSolisUE
+X account fields (JSON extract): {"id":"1608873720294117379","name":"Raúl Solís ✌️🏳️‍🌈","username":"RaulSolisUE"}
+Observed at (UTC): 2026-12-18T09:46:28.190Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1652
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:43:21.204Z to 2026-12-18T04:43:21.544Z, HTTP 200, SHA-256 384ddf124e86d5c4cc91eb54983b2e7879a5b3c3e217fa3cc5f359f49feea51a
+Page 2: 2026-12-18T04:43:21.546Z to 2026-12-18T04:43:21.857Z, HTTP 200, SHA-256 c2f5ef36a98e85876a9cfbcf91b411551b946f14d4efb93097d23d10723121fc
+Private snapshot SHA-256 (uncompressed): 95f53bd6ce93e9a3dcb5d9dd51fb0cd3f5b5caefbcfeed23f680d2a17b520409
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1651
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T09:46:27.397Z to 2026-12-18T09:46:27.785Z, HTTP 200, SHA-256 a4eeb1b932e34467c8eb4d79411ed7c0924253437cc465376cd164514159e585
+Page 2: 2026-12-18T09:46:27.789Z to 2026-12-18T09:46:28.190Z, HTTP 200, SHA-256 f6ee8c6845ad56b544a147c0d856194ed200da849bd94f5e3ed5909b1bead369
+Private snapshot SHA-256 (uncompressed): f53a6ba9eacbdab26929bb1194f68b91197e5c6982f6d1d148fca474178accb5
