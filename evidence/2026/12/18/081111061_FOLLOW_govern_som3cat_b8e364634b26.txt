@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 081111061_FOLLOW_govern_som3cat_b8e364634b26
+Change: FOLLOW (inferred from account IDs)
+Source: @govern (ID 145670919) https://x.com/govern
+Target: @som3cat (ID 28373820) https://x.com/som3cat
+X account fields (JSON extract): {"id":"28373820","name":"3Cat","username":"som3cat"}
+Observed at (UTC): 2026-12-18T08:11:11.061Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 149
+GET https://api.twitter.com/2/users/145670919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:43:10.596Z to 2026-12-17T17:43:10.881Z, HTTP 200, SHA-256 59ef237c97c33ccbac85c1909255ed6ebb0fd1d71b8767050a9efb7c05d2ea58
+Private snapshot SHA-256 (uncompressed): 80376950273c781765b4b46f99544ebef3202832fc55ff5adb2250d7c0b57870
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 150
+GET https://api.twitter.com/2/users/145670919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T08:11:10.768Z to 2026-12-18T08:11:11.061Z, HTTP 200, SHA-256 7bbc19ee26a5c951ad993e2ab1aaa9e9f56f6dcef0d0edb3bee7cd5032ee1f41
+Private snapshot SHA-256 (uncompressed): 08656d664ff612804fa5457823e99df6aa2f1b9f7d4584e602aba9102fe61741
