@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182714094_UNFOLLOW_ivanedlm_hermanacorleone_546bb7dc0aa1.txt
+Original SHA-256: da73a781068377cf903da689f1a749f04b6adcaa0355c20c37683ef00456d17a
+Change: UNFOLLOW @ivanedlm (ID 48976307) -> @hermanacorleone (ID 588607995)
+Original observation (UTC): 2026-12-18T18:27:14.094Z
+Verified at (UTC): 2026-12-18T18:57:18.868Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T18:27:19.210Z
+Profile response SHA-256: ba6e29dada5b02624f939301fdadd711eabf977acc98047577ac2c8ad3043ec7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4329
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T18:57:16.830Z to 2026-12-18T18:57:17.191Z, HTTP 200, SHA-256 92ec21a425e0f728191b90f6acf021f1d2268087df6ff96c854acd93e767ac96
+Page 2: 2026-12-18T18:57:17.195Z to 2026-12-18T18:57:17.653Z, HTTP 200, SHA-256 2112aa200839294f385619cc2fc8e807d1a8cb21b8519acf4d8a5f4ef07ab0ad
+Page 3: 2026-12-18T18:57:17.660Z to 2026-12-18T18:57:18.109Z, HTTP 200, SHA-256 2dddfd72e75e843803dea08ef6f622eec0927685f153ca37799cea1325635b5b
+Page 4: 2026-12-18T18:57:18.114Z to 2026-12-18T18:57:18.531Z, HTTP 200, SHA-256 d619d8e089bda7a07917ca265ca6a09c90ac5e58e22a8e370515a7accf53d9ca
+Page 5: 2026-12-18T18:57:18.535Z to 2026-12-18T18:57:18.868Z, HTTP 200, SHA-256 556efaccab930bc7d17da26fea287a7de1f513335960671e41c887244101e6ba
+Private snapshot SHA-256 (uncompressed): a40d83a79536756202f1a518ea39bb0cf166abd92d409a604441dd297030bcd4
