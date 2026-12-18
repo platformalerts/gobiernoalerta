@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 044409453_UNFOLLOW_vicente_mompo__elivigil__a5fb9f9277e3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @vicente_mompo_ (ID 1977848810) https://x.com/vicente_mompo_
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-18T04:44:09.453Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1746
+GET https://api.twitter.com/2/users/1977848810/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:22:18.919Z to 2026-12-17T21:22:19.309Z, HTTP 200, SHA-256 f2e3a01f66ada14a1e7351564a425bbda3afc9d482c04648aeaa37aefda1e81f
+Page 2: 2026-12-17T21:22:19.313Z to 2026-12-17T21:22:19.675Z, HTTP 200, SHA-256 365d5c57680fa7873a6a4ae27a510394088bd511c715917fb443c03c7dea1e8d
+Private snapshot SHA-256 (uncompressed): 8d2f88670a0eafff625fd3f1fbd15ff2bb814d2a264154010d60b7875b6c53dd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1745
+GET https://api.twitter.com/2/users/1977848810/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:44:08.721Z to 2026-12-18T04:44:09.122Z, HTTP 200, SHA-256 7d02a554160423dc6fbb05fd32ce28c7d07e9b253fd2f13a4a180f54c6a33b0b
+Page 2: 2026-12-18T04:44:09.126Z to 2026-12-18T04:44:09.453Z, HTTP 200, SHA-256 49dbe492d86aa184f104f4199db68ae46fdad5a25a773ae5d79c31d5eaa23360
+Private snapshot SHA-256 (uncompressed): e9ff39190f4f4648b01e521f62688ea3da16a9630ccac0b50b55e468be902c3e
