@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 072109792_UNFOLLOW_albert_rivera_TwitterLatAm_cfe8eb3f0cb4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @albert_rivera (ID 108994652) https://x.com/albert_rivera
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-18T07:21:09.792Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2474
+GET https://api.twitter.com/2/users/108994652/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T16:21:11.980Z to 2026-12-17T16:21:12.416Z, HTTP 200, SHA-256 5311c2b1e43697e318658eae87b635d0d2bb0fccaca0ea2e4327c0bfc315eee1
+Page 2: 2026-12-17T16:21:12.418Z to 2026-12-17T16:21:12.810Z, HTTP 200, SHA-256 fd64d1712071d58893f39909bd548b2a64ce55a924de80a0ee4c0f60cd10ea10
+Page 3: 2026-12-17T16:21:12.813Z to 2026-12-17T16:21:13.166Z, HTTP 200, SHA-256 93ea22c4f259d709fba1238798b4b9c908835d825f990267e4f76100e2acd3d0
+Private snapshot SHA-256 (uncompressed): 7597a2a3c01c46390eb544e9a1dc61c064c55009cffbe7fa3b938d72f4637ed5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2473
+GET https://api.twitter.com/2/users/108994652/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T07:21:08.670Z to 2026-12-18T07:21:09.069Z, HTTP 200, SHA-256 5311c2b1e43697e318658eae87b635d0d2bb0fccaca0ea2e4327c0bfc315eee1
+Page 2: 2026-12-18T07:21:09.071Z to 2026-12-18T07:21:09.478Z, HTTP 200, SHA-256 fd64d1712071d58893f39909bd548b2a64ce55a924de80a0ee4c0f60cd10ea10
+Page 3: 2026-12-18T07:21:09.483Z to 2026-12-18T07:21:09.792Z, HTTP 200, SHA-256 4c26bf748092452fd6bea1f2e03756e914a21e4ec363abb8852c1e2aaf03ad49
+Private snapshot SHA-256 (uncompressed): 0e695b698d6793f65964f284926668cbaa02e131fae59905f46d7fc7e64483dd
