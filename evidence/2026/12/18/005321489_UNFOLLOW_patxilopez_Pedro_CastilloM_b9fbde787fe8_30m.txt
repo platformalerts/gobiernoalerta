@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005321489_UNFOLLOW_patxilopez_Pedro_CastilloM_b9fbde787fe8.txt
+Original SHA-256: 79022d6ec93909a62e3c4c3dc8aaf7ba89e08934e786134f7c13d9f8e5499e70
+Change: UNFOLLOW @patxilopez (ID 16084460) -> @Pedro_CastilloM (ID 904385876)
+Original observation (UTC): 2026-12-18T00:53:21.489Z
+Verified at (UTC): 2026-12-18T01:23:30.036Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T00:53:27.007Z
+Profile response SHA-256: b808bc726fda9eacedce7b2b08959fd6a014b899c469aa9cd3e43b3b77bc96b5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2631
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T01:23:28.886Z to 2026-12-18T01:23:29.232Z, HTTP 200, SHA-256 b88fdcab5e7eb4be489cc220b510d153f3872bbc7a9558fc751a999813b9b0b4
+Page 2: 2026-12-18T01:23:29.234Z to 2026-12-18T01:23:29.725Z, HTTP 200, SHA-256 172cd8b645c385217bea7e391acc525b062cd69a17be1200ed74aa62ad4e954a
+Page 3: 2026-12-18T01:23:29.730Z to 2026-12-18T01:23:30.036Z, HTTP 200, SHA-256 64b533ccce76a71bb89c12db0e3d6320724487c906f82ebd771c0a2a6a86636e
+Private snapshot SHA-256 (uncompressed): 1fec3f7c70b83a76f423ab2a080d52ed3dd5eb14397bc5176f42cfa4ff8bef1a
