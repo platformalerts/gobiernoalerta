@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144909898_FOLLOW_teruelexiste__TierrayaguaVeng_1618ddb5b412.txt
+Original SHA-256: f13d26fd664867dd452bf95054f2a6d17b7058985ab9ac9b5c46ca8bcb7b37ef
+Change: FOLLOW @teruelexiste_ (ID 988813578588258304) -> @TierrayaguaVeng (ID 2904070276)
+Original observation (UTC): 2026-12-18T14:49:09.898Z
+Verified at (UTC): 2026-12-18T15:19:18.520Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T14:49:19.055Z
+Profile response SHA-256: e4f29cdef6c0de65de6b10b331932f4981bc46b3714d13abc9afbca0a7e4e98e
+Latest visible post (UTC): 2026-12-18T13:22:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1404
+GET https://api.twitter.com/2/users/988813578588258304/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T15:19:17.853Z to 2026-12-18T15:19:18.218Z, HTTP 200, SHA-256 381bd58ee9b102636e017d104c1ed533fd1de1b5947e7caae0c2ac3b4ae1f4b7
+Page 2: 2026-12-18T15:19:18.220Z to 2026-12-18T15:19:18.520Z, HTTP 200, SHA-256 a590d67df28bd9d043a3d8df1843bb2d0f4bb63aa8c0cc15b6acdfb81596f41e
+Private snapshot SHA-256 (uncompressed): 428cd46dfcd26a14bfc57828be4fe30b40ee2effea18cfc8647d01730b5a2570
