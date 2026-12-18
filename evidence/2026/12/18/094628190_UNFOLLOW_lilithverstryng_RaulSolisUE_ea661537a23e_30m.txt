@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094628190_UNFOLLOW_lilithverstryng_RaulSolisUE_ea661537a23e.txt
+Original SHA-256: 19f22e004733f3328e72103aeee30d1b84ff0005ee06e0e2606f100a11589b88
+Change: UNFOLLOW @lilithverstryng (ID 4355812876) -> @RaulSolisUE (ID 1608873720294117379)
+Original observation (UTC): 2026-12-18T09:46:28.190Z
+Verified at (UTC): 2026-12-18T10:16:36.771Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T09:46:29.068Z
+Profile response SHA-256: a9f4186931d956a034a1761952829f00d599fa5d2c0bfeea9468c443285f4e94
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1651
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T10:16:35.851Z to 2026-12-18T10:16:36.324Z, HTTP 200, SHA-256 a4eeb1b932e34467c8eb4d79411ed7c0924253437cc465376cd164514159e585
+Page 2: 2026-12-18T10:16:36.326Z to 2026-12-18T10:16:36.771Z, HTTP 200, SHA-256 f6ee8c6845ad56b544a147c0d856194ed200da849bd94f5e3ed5909b1bead369
+Private snapshot SHA-256 (uncompressed): c43a2fe9dcefc44882e19265cbfd78dbfb3561c5a550ff522832d998cf1268ae
