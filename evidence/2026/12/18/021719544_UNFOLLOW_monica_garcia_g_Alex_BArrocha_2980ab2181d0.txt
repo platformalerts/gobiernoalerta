@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 021719544_UNFOLLOW_monica_garcia_g_Alex_BArrocha_2980ab2181d0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @monica_garcia_g (ID 561857372) https://x.com/monica_garcia_g
+Target: @Alex_BArrocha (ID 270661079) https://x.com/Alex_BArrocha
+X account fields (JSON extract): {"id":"270661079","name":"Alex B. Arrocha","username":"Alex_BArrocha"}
+Observed at (UTC): 2026-12-18T02:17:19.544Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3244
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T08:37:09.134Z to 2026-12-17T08:37:09.573Z, HTTP 200, SHA-256 f6323c6b0d9a7e859b662ef4737e062cf02c2a2a739032e0b3656f99cae1834d
+Page 2: 2026-12-17T08:37:09.578Z to 2026-12-17T08:37:09.987Z, HTTP 200, SHA-256 808de928a6a763054608600c955f9b96bd818677cd603c4183f3d60494ae4cc3
+Page 3: 2026-12-17T08:37:09.996Z to 2026-12-17T08:37:10.373Z, HTTP 200, SHA-256 c056ec3ed89a4770ef006da87cc53594bbeb7411a3852edc7d58eb98a72a52c8
+Page 4: 2026-12-17T08:37:10.377Z to 2026-12-17T08:37:10.649Z, HTTP 200, SHA-256 dde731169d74cd415f4556030c9a1b008101acb0fb9bf6c432865a2da3ed3432
+Private snapshot SHA-256 (uncompressed): 8c051f020955f1f14f94901d539614454278319e5a977783fe969b91c30998a8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3244
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T02:17:18.140Z to 2026-12-18T02:17:18.497Z, HTTP 200, SHA-256 5fc53fd84759991870e047f6ade21d6ca9df6f912b4da496055588bcdbafa2fd
+Page 2: 2026-12-18T02:17:18.498Z to 2026-12-18T02:17:18.896Z, HTTP 200, SHA-256 4ddecdf4a3f88a21e5af4461fa99f287ad1b5c02ef9e0fd1199fd075f65f9fb3
+Page 3: 2026-12-18T02:17:18.902Z to 2026-12-18T02:17:19.263Z, HTTP 200, SHA-256 c056ec3ed89a4770ef006da87cc53594bbeb7411a3852edc7d58eb98a72a52c8
+Page 4: 2026-12-18T02:17:19.268Z to 2026-12-18T02:17:19.544Z, HTTP 200, SHA-256 dde731169d74cd415f4556030c9a1b008101acb0fb9bf6c432865a2da3ed3432
+Private snapshot SHA-256 (uncompressed): 9b4d79144d8f4a9afe0fd49932cb1b8120ce31cdfdb1d124d999a4c39afad7c0
