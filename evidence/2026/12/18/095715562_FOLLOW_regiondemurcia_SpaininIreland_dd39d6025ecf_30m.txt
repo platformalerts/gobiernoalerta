@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095715562_FOLLOW_regiondemurcia_SpaininIreland_dd39d6025ecf.txt
+Original SHA-256: c0a18422a65ded4e68b08f419e7e2aa3f331cf840114dbfcf804e9e44ca440bf
+Change: FOLLOW @regiondemurcia (ID 99904689) -> @SpaininIreland (ID 2362493821)
+Original observation (UTC): 2026-12-18T09:57:15.562Z
+Verified at (UTC): 2026-12-18T10:27:16.506Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:57:23.084Z
+Profile response SHA-256: 058effef3d6acdbcdcdd344cd9426d81d762687a874efe6423b7519a07f2d3a2
+Latest visible post (UTC): 2026-12-15T16:00:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1264
+GET https://api.twitter.com/2/users/99904689/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T10:27:15.848Z to 2026-12-18T10:27:16.255Z, HTTP 200, SHA-256 4854d4d82199115efa5dbceddd66ab258fc04b0ada15caf9544a4a7d64f8d32c
+Page 2: 2026-12-18T10:27:16.257Z to 2026-12-18T10:27:16.506Z, HTTP 200, SHA-256 7e43a9a05b8f50387edfca3828d408fba68de4c10beedaf8d3d367717d111948
+Private snapshot SHA-256 (uncompressed): bb95cadceffce06c40d2a744356518254c6bd841b2a5fe5ed13035cff192069a
