@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235424749_UNFOLLOW_enisa_TwitterLatAm_962c3fb4756d.txt
+Original SHA-256: 76219ff09a2c18bb1bf6bc631a22c8a09ec8be6be71b3d793746e8bff8f6b010
+Change: UNFOLLOW @enisa (ID 1264361426) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T23:54:24.749Z
+Verified at (UTC): 2026-12-18T00:24:27.942Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T23:54:30.120Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4961
+GET https://api.twitter.com/2/users/1264361426/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T00:24:25.847Z to 2026-12-18T00:24:26.208Z, HTTP 200, SHA-256 346c21c1ca7c4c5a0abdc3b692b8dca5c8090112be9e2539abe99ce7d9e7c4ef
+Page 2: 2026-12-18T00:24:26.211Z to 2026-12-18T00:24:26.603Z, HTTP 200, SHA-256 60b5b7a4b892b04546f97b0e14acaaa0dcbcd04a4bc2718dd27361b72b52fb9f
+Page 3: 2026-12-18T00:24:26.614Z to 2026-12-18T00:24:26.988Z, HTTP 200, SHA-256 dfdf22a7a05f0fea2e13aaa618d0e1ea8030892a8874765d62cad68fb3720f02
+Page 4: 2026-12-18T00:24:26.996Z to 2026-12-18T00:24:27.474Z, HTTP 200, SHA-256 285ddcb0339324665e56d030763c38debfe93353b0575e777eaac8eb43a0bf30
+Page 5: 2026-12-18T00:24:27.479Z to 2026-12-18T00:24:27.942Z, HTTP 200, SHA-256 fda5211dde858ab4bbcd9d6c04c0386eedb47dd76005f0d20c26bd917351bfd4
+Private snapshot SHA-256 (uncompressed): 6e1b4279e03c537390b0bee29c6e052a2fbf026339b0610d3224ea7187f18139
