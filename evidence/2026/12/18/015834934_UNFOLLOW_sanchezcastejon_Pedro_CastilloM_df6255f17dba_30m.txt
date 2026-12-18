@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015834934_UNFOLLOW_sanchezcastejon_Pedro_CastilloM_df6255f17dba.txt
+Original SHA-256: 4406f78f7921e2d7835bf91111079e0a5a3ef06f0ea2dd08fe0f2d2970d90b83
+Change: UNFOLLOW @sanchezcastejon (ID 68740712) -> @Pedro_CastilloM (ID 904385876)
+Original observation (UTC): 2026-12-18T01:58:34.934Z
+Verified at (UTC): 2026-12-18T02:28:40.346Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T01:58:39.392Z
+Profile response SHA-256: b808bc726fda9eacedce7b2b08959fd6a014b899c469aa9cd3e43b3b77bc96b5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5615
+GET https://api.twitter.com/2/users/68740712/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T02:28:37.863Z to 2026-12-18T02:28:38.199Z, HTTP 200, SHA-256 afac18bd9f1eef882fdbee3c30938f7732da41ffa92f6400c3dc143aa3f038b4
+Page 2: 2026-12-18T02:28:38.201Z to 2026-12-18T02:28:38.687Z, HTTP 200, SHA-256 8a3da3971ec1189e984548d178bc75a3e547d7a52a46fa23362d00f13694d755
+Page 3: 2026-12-18T02:28:38.691Z to 2026-12-18T02:28:39.123Z, HTTP 200, SHA-256 0d7cb12c29d2856a0fed385571848470793895cd32f9c818381a04fbc996180b
+Page 4: 2026-12-18T02:28:39.125Z to 2026-12-18T02:28:39.521Z, HTTP 200, SHA-256 95782f3ee9773960f85ebe3758136a7c134e55a5e039a89206d1671826bc275d
+Page 5: 2026-12-18T02:28:39.525Z to 2026-12-18T02:28:39.985Z, HTTP 200, SHA-256 e55d40e860672fb6aad51e6585755bca79dbf670e4db37b763a1c299e4e2de21
+Page 6: 2026-12-18T02:28:39.989Z to 2026-12-18T02:28:40.346Z, HTTP 200, SHA-256 5e3e8a96df54d01a13e3fc03b955115d06220df705859fa3002211da8266acd2
+Private snapshot SHA-256 (uncompressed): cd9b75d6833ea72c9bc142d269ed9c256e1608e3531f522b73b576cf13e0217e
