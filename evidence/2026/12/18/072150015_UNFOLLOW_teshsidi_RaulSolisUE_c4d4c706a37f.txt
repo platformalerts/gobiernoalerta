@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 072150015_UNFOLLOW_teshsidi_RaulSolisUE_c4d4c706a37f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @RaulSolisUE (ID 1608873720294117379) https://x.com/RaulSolisUE
+X account fields (JSON extract): {"id":"1608873720294117379","name":"Raúl Solís ✌️🏳️‍🌈","username":"RaulSolisUE"}
+Observed at (UTC): 2026-12-18T07:21:50.015Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2912
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T23:39:08.739Z to 2026-12-17T23:39:09.184Z, HTTP 200, SHA-256 f10047784b04a770e4d43f54a7e22f1a2f3c19256ac46e2ca4f4467caf928cd1
+Page 2: 2026-12-17T23:39:09.189Z to 2026-12-17T23:39:09.544Z, HTTP 200, SHA-256 35440b7100f4fb9d4e6993f5ba20d154d48147446e0bd8dcabcf20ea5a9fc704
+Page 3: 2026-12-17T23:39:09.551Z to 2026-12-17T23:39:09.956Z, HTTP 200, SHA-256 274de6d3d65504fb35bd89ae0620b0a330b7981e5c8237be599cc25b93e0d8e3
+Private snapshot SHA-256 (uncompressed): f1eb90436b2b87945173d2ab7ad45a9fb9cf760066a4fa58555452e2ccadc314
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2910
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T07:21:48.879Z to 2026-12-18T07:21:49.302Z, HTTP 200, SHA-256 e25bc2ad2137f4a944ec3776d4636d69e655f0f92f7f5abbee2ea5777c3344e3
+Page 2: 2026-12-18T07:21:49.304Z to 2026-12-18T07:21:49.647Z, HTTP 200, SHA-256 7d2edad2817258c0da9fea960c3b2e57ac902a4216f17ee05b48335530febaed
+Page 3: 2026-12-18T07:21:49.653Z to 2026-12-18T07:21:50.015Z, HTTP 200, SHA-256 d00974729f0a3556b3589b661c492b95d55e75f683ea18e5924d2116529bc07b
+Private snapshot SHA-256 (uncompressed): 4d85a32f33c6a44a2e9aef2d3508020dc52e538b18efe3a4a06b6851059f3596
