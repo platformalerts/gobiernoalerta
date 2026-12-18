@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 183809926_UNFOLLOW_oscarlopeztwit_RaulSolisUE_2fa5c450bbbf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @oscarlopeztwit (ID 242080654) https://x.com/oscarlopeztwit
+Target: @RaulSolisUE (ID 1608873720294117379) https://x.com/RaulSolisUE
+X account fields (JSON extract): {"id":"1608873720294117379","name":"Raúl Solís ✌️🏳️‍🌈","username":"RaulSolisUE"}
+Observed at (UTC): 2026-12-18T18:38:09.926Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1746
+GET https://api.twitter.com/2/users/242080654/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T23:52:19.551Z to 2026-12-17T23:52:19.961Z, HTTP 200, SHA-256 73d1c5f3ba61b84aeafc55bae5a25d1c2e25cbeeb5f9cef9b03e18a0754a29af
+Page 2: 2026-12-17T23:52:19.965Z to 2026-12-17T23:52:20.382Z, HTTP 200, SHA-256 6189958979f03734cbafede75d8777754c61d91d4c043cf13b55ebc58c8afb66
+Private snapshot SHA-256 (uncompressed): 643664885b107cf06628c23055cd6d60c8958ecbc1c257d9126d64906d5b3086
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1745
+GET https://api.twitter.com/2/users/242080654/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T18:38:09.031Z to 2026-12-18T18:38:09.532Z, HTTP 200, SHA-256 e0d36ecbc630b43254a75c9a422813c722bc1a937fe6c616836f5206aafb263d
+Page 2: 2026-12-18T18:38:09.535Z to 2026-12-18T18:38:09.926Z, HTTP 200, SHA-256 686f876af7da95cfe8b9982f61da67f80792c625f7cff6f6121ff8b1e4796fb7
+Private snapshot SHA-256 (uncompressed): b034991538a68c9d1f61c14d2e8eb511120553674eb8eb3bc8598684de24b1fb
