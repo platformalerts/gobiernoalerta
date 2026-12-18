@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234310438_UNFOLLOW_puertosestado_TwitterLatAm_74b289633f84.txt
+Original SHA-256: dda094b31ae04b3aeb9cf6bd3b6522aad2337b5a5905f2ca1f5db59602a5a881
+Change: UNFOLLOW @puertosestado (ID 1095843602) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T23:43:10.438Z
+Verified at (UTC): 2026-12-18T00:13:18.185Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T23:43:18.355Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2988
+GET https://api.twitter.com/2/users/1095843602/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T00:13:16.852Z to 2026-12-18T00:13:17.216Z, HTTP 200, SHA-256 e832c09fd79dd43dd317269b09b76c2f39621a63b3f2fc631d1872e2c732dedc
+Page 2: 2026-12-18T00:13:17.218Z to 2026-12-18T00:13:17.643Z, HTTP 200, SHA-256 db3a3d5659e462606852335bb555f608578630406519887229b5c3427e78bc61
+Page 3: 2026-12-18T00:13:17.648Z to 2026-12-18T00:13:18.185Z, HTTP 200, SHA-256 ec6862c2732aceae95831d8e7a1a431bc013ccb21483fd7396f550e4901ee321
+Private snapshot SHA-256 (uncompressed): adb63a79e192a51060b5de8a373d490719ee4cf1dee6ac3773e883a249ec3d10
