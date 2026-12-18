@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141418221_UNFOLLOW_iratxegarper_RaulSolisUE_3895939f2354.txt
+Original SHA-256: f842b796c8da6bb5291214f70ba92b4e006dadf7f66e1c0c1b2d02936128c1d5
+Change: UNFOLLOW @iratxegarper (ID 900231078) -> @RaulSolisUE (ID 1608873720294117379)
+Original observation (UTC): 2026-12-18T14:14:18.221Z
+Verified at (UTC): 2026-12-18T14:44:27.341Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T14:14:19.087Z
+Profile response SHA-256: a9f4186931d956a034a1761952829f00d599fa5d2c0bfeea9468c443285f4e94
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3451
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T14:44:25.840Z to 2026-12-18T14:44:26.306Z, HTTP 200, SHA-256 84b13bc1ea9a08ff80f5895290350f3db004238061569a866ddca469a783b51b
+Page 2: 2026-12-18T14:44:26.308Z to 2026-12-18T14:44:26.700Z, HTTP 200, SHA-256 078de9918e620a34f216b1216a3bebfabd69d8930d5a9428c5071ea7cedd1d3f
+Page 3: 2026-12-18T14:44:26.704Z to 2026-12-18T14:44:27.051Z, HTTP 200, SHA-256 4c92cabf014c846c90711268a83aa7dc359b47f17b32b96716c97fa285a40f3d
+Page 4: 2026-12-18T14:44:27.055Z to 2026-12-18T14:44:27.341Z, HTTP 200, SHA-256 624d3537c8822cb517867154afe1e4ee32c3ecfb136d63b3f37891faf455f2b5
+Private snapshot SHA-256 (uncompressed): ca905d04bd91097196d16bc5ff1d547a8e0640d563e356c1b326ce4ca460d1ee
