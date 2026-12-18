@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045325153_UNFOLLOW_nngg_es_elivigil__1e90d6dc59e2.txt
+Original SHA-256: 3d5780bea2a5922e4d94b82a1b83fce65a052ec64fd0580264469dfca2e6c814
+Change: UNFOLLOW @nngg_es (ID 109286281) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-18T04:53:25.153Z
+Verified at (UTC): 2026-12-18T05:23:29.837Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T04:53:26.090Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2034
+GET https://api.twitter.com/2/users/109286281/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T05:23:28.853Z to 2026-12-18T05:23:29.188Z, HTTP 200, SHA-256 7230beaa505ddfa1d0f948ef29d4c28a67c7cb1e77553055929324e37dca7d14
+Page 2: 2026-12-18T05:23:29.191Z to 2026-12-18T05:23:29.622Z, HTTP 200, SHA-256 09832ed6e2063454d5b2040557b78a0942d9ab5f05905ce83eda3c2f4c7e066b
+Page 3: 2026-12-18T05:23:29.625Z to 2026-12-18T05:23:29.837Z, HTTP 200, SHA-256 d700d7af82cd720177dca9cb9668d5eb0697a2dc67f5f2992489e2394320a325
+Private snapshot SHA-256 (uncompressed): f20240c81556a70ee81a3355e35c06e4f6704709fd7a9bbf717b0dda6a991986
