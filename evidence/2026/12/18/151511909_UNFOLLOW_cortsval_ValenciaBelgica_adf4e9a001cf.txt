@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 151511909_UNFOLLOW_cortsval_ValenciaBelgica_adf4e9a001cf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cortsval (ID 370658603) https://x.com/cortsval
+Target: @ValenciaBelgica (ID 1530658057415446530) https://x.com/ValenciaBelgica
+X account fields (JSON extract): {"id":"1530658057415446530","name":"Espai Valencià a Bèlgica","username":"ValenciaBelgica"}
+Observed at (UTC): 2026-12-18T15:15:11.909Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4115
+GET https://api.twitter.com/2/users/370658603/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T16:28:16.526Z to 2026-12-17T16:28:16.954Z, HTTP 200, SHA-256 963edbd0d5ae34bdd1d0252c7a09215389dd665559ece3e0d9776ccd3e7d89bc
+Page 2: 2026-12-17T16:28:16.959Z to 2026-12-17T16:28:17.413Z, HTTP 200, SHA-256 0890d3babc116f7eae9f1b6999e6185b69961647afcb5e998400871b7060ae47
+Page 3: 2026-12-17T16:28:17.417Z to 2026-12-17T16:28:17.804Z, HTTP 200, SHA-256 1c41bc903da1ff1f107d31fbeeb4fad3c994256a4c50e83572eadfb6f497864f
+Page 4: 2026-12-17T16:28:17.806Z to 2026-12-17T16:28:18.309Z, HTTP 200, SHA-256 52f32547d1dff745a2775b4a3e813e51136080be430beb0ea9a2c79a85eae193
+Page 5: 2026-12-17T16:28:18.313Z to 2026-12-17T16:28:18.579Z, HTTP 200, SHA-256 994d03c413f19fc22ebc87c40d05dcfa66b0fa68273cb2a6e66cd4c8e5a1298d
+Private snapshot SHA-256 (uncompressed): 17b164563d211301713143d942294779e4c9acd88622372fa493c2f136776ee7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4114
+GET https://api.twitter.com/2/users/370658603/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T15:15:09.670Z to 2026-12-18T15:15:10.006Z, HTTP 200, SHA-256 fcb43893635ec522fd62360d2d87aa3b37d911808adb145a875ff2474cb3c535
+Page 2: 2026-12-18T15:15:10.011Z to 2026-12-18T15:15:10.380Z, HTTP 200, SHA-256 69f8bfbff80395b735cf185871dcc58136a98daad20328eec63986b0cf189f23
+Page 3: 2026-12-18T15:15:10.384Z to 2026-12-18T15:15:10.808Z, HTTP 200, SHA-256 20821faed0f082ceb40177a689f5b171aeaf9ac881ce862527a426bff4ee43de
+Page 4: 2026-12-18T15:15:10.813Z to 2026-12-18T15:15:11.630Z, HTTP 200, SHA-256 b42f097b25115b0438125ba04d5a6d9f6a66de0179121d6e9e5e7cb4d97a9780
+Page 5: 2026-12-18T15:15:11.634Z to 2026-12-18T15:15:11.909Z, HTTP 200, SHA-256 4c7bcb471b4b8263211311fb445ddabe22f46af2f591a47ad19b2f25a91de4ce
+Private snapshot SHA-256 (uncompressed): 88463bfccb54ea47ad477443c3b930c00b0a126863cd95afd62f07e73baf3954
