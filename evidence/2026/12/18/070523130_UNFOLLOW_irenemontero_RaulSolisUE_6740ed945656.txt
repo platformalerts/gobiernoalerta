@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 070523130_UNFOLLOW_irenemontero_RaulSolisUE_6740ed945656
+Change: UNFOLLOW (inferred from account IDs)
+Source: @irenemontero (ID 372812630) https://x.com/irenemontero
+Target: @RaulSolisUE (ID 1608873720294117379) https://x.com/RaulSolisUE
+X account fields (JSON extract): {"id":"1608873720294117379","name":"Raúl Solís ✌️🏳️‍🌈","username":"RaulSolisUE"}
+Observed at (UTC): 2026-12-18T07:05:23.130Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2300
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T03:52:15.738Z to 2026-12-18T03:52:16.108Z, HTTP 200, SHA-256 79faf2089b4c0fe27c76c6384770a49c4af74dfeeeb5f6a1bceddd7aa624e631
+Page 2: 2026-12-18T03:52:16.116Z to 2026-12-18T03:52:16.525Z, HTTP 200, SHA-256 e4ded21274f469b829496be2622e3d56a22ed81f9b1406aeca48268bb690655e
+Page 3: 2026-12-18T03:52:16.530Z to 2026-12-18T03:52:16.791Z, HTTP 200, SHA-256 4b3bd598e15a39cdad62740aac733801e17253383756edda6cd2c555e5093059
+Private snapshot SHA-256 (uncompressed): 3f0ca1afbb83c67e6e78171e130959db1ad28c1bd9defd90c7e2c5c46298ce26
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2299
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T07:05:21.957Z to 2026-12-18T07:05:22.333Z, HTTP 200, SHA-256 194b40813906c31dc6a2126de8407e8e75bd26831cb168d413a70ceb1893bf38
+Page 2: 2026-12-18T07:05:22.338Z to 2026-12-18T07:05:22.871Z, HTTP 200, SHA-256 faa418db455bc03691c4e4cf12cee751631c472fbb9d0b4426ea57776b55fa83
+Page 3: 2026-12-18T07:05:22.873Z to 2026-12-18T07:05:23.130Z, HTTP 200, SHA-256 9d656081d91dde081105d49c1d5dc9062dc20cb3baa928a69d517027c80d1977
+Private snapshot SHA-256 (uncompressed): 6d228b5d89e9a0642b45b15a69be5749360b6b2f06d2762a4b53d7dea4a11cdd
