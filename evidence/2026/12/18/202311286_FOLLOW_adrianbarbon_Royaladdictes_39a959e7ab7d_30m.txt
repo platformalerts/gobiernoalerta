@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202311286_FOLLOW_adrianbarbon_Royaladdictes_39a959e7ab7d.txt
+Original SHA-256: 21e2c5c84ab20f61b5a3a39404897dcbc17d316a37134048cb7b25f4fa2bf1d8
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @Royaladdictes (ID 2129584711404015616)
+Original observation (UTC): 2026-12-18T20:23:11.286Z
+Verified at (UTC): 2026-12-18T20:53:24.320Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T20:23:17.036Z
+Profile response SHA-256: b5c81f92430fa41d087b86efba1fdd0977f8e905a2d9eb9ad7afe5fbc5009035
+Latest visible post (UTC): 2026-12-18T17:00:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5135
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T20:53:21.862Z to 2026-12-18T20:53:22.372Z, HTTP 200, SHA-256 20b27b3d9bebc8344a4f442eabcec23de495e2f65d7e35651aa91e5dc6180a44
+Page 2: 2026-12-18T20:53:22.374Z to 2026-12-18T20:53:22.723Z, HTTP 200, SHA-256 e8d5c1569395e770021c19d79438635cf11c72a92a84d0b5874eac47765b49f1
+Page 3: 2026-12-18T20:53:22.734Z to 2026-12-18T20:53:23.187Z, HTTP 200, SHA-256 babf9795d2017b41428a42e7f726eb37e03901da6e9913c27eb2fc1b1d8067d7
+Page 4: 2026-12-18T20:53:23.197Z to 2026-12-18T20:53:23.664Z, HTTP 200, SHA-256 b69fa83588e17dc6a779261d8bfcecdf81e94e354b02ad9f565e3ed6db60c6f0
+Page 5: 2026-12-18T20:53:23.669Z to 2026-12-18T20:53:24.038Z, HTTP 200, SHA-256 e76c43396fd071003f2443c4476efa8826ed992fbc399f1b01f634fbe80aa497
+Page 6: 2026-12-18T20:53:24.043Z to 2026-12-18T20:53:24.320Z, HTTP 200, SHA-256 a0919a045aaa7e7c7064688774a1efbc80d3e5762e64aabee58ca43ea88b4306
+Private snapshot SHA-256 (uncompressed): 13dea99bedbbf427f068adc40629db4f0362415629521f7b0750825ee404c055
