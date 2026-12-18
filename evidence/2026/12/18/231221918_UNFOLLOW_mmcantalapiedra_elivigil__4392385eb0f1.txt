@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 231221918_UNFOLLOW_mmcantalapiedra_elivigil__4392385eb0f1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mmcantalapiedra (ID 1202914915763269632) https://x.com/mmcantalapiedra
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-18T23:12:21.918Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2718
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T23:06:04.662Z to 2026-12-17T23:06:05.064Z, HTTP 200, SHA-256 fd16d435091d61b74156abcda317358edf9cd3bc4a19fcfdfeccfbfa2d1ca828
+Page 2: 2026-12-17T23:06:05.069Z to 2026-12-17T23:06:05.517Z, HTTP 200, SHA-256 8a794aead846b13b6a0c859cb237654f5767be9dd6aab397866367603ecbce77
+Page 3: 2026-12-17T23:06:05.524Z to 2026-12-17T23:06:05.878Z, HTTP 200, SHA-256 2605572f400caa317fe905950a00c253232289a236eaef2d129882172974938a
+Private snapshot SHA-256 (uncompressed): 333a21c521ae374831b2be04cd681ce8bf285e2cca7545e043ccda5c39789b3b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2717
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T23:12:20.670Z to 2026-12-18T23:12:21.159Z, HTTP 200, SHA-256 a83995a1271254f8780a212c195f0bff83c5d1435487dc50284e05c7b3be0890
+Page 2: 2026-12-18T23:12:21.162Z to 2026-12-18T23:12:21.568Z, HTTP 200, SHA-256 24a422ece67636e7c3286f8658eaa9c9d0a7a42b77e00acebe713cc536edd13a
+Page 3: 2026-12-18T23:12:21.574Z to 2026-12-18T23:12:21.918Z, HTTP 200, SHA-256 ea0de3a429d032fa4859153443b793ac74ab8e49b713675ebed74b3ce6dc9793
+Private snapshot SHA-256 (uncompressed): 316474c8531a35c31b4238c02f5ef1f44d323c3b3a5841a6c6ac4139f5c2c80c
