@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 144708764_UNFOLLOW_ajuntpalma_TwitterLatAm_19ed4f4ffbe9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ajuntpalma (ID 94062495) https://x.com/ajuntpalma
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-18T14:47:08.764Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1162
+GET https://api.twitter.com/2/users/94062495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:01:11.545Z to 2026-12-17T16:01:11.944Z, HTTP 200, SHA-256 0f5bb766e6d46be81f393705230726dd16abf9c08ea4a7da2284dc5164bf179d
+Page 2: 2026-12-17T16:01:11.949Z to 2026-12-17T16:01:12.210Z, HTTP 200, SHA-256 40e1b5ba08111c4a3f32215003418423c0cfee9460b04f508866f5448d750d8c
+Private snapshot SHA-256 (uncompressed): 15aaacdb7c65ed8694845a47bec6e40bc254cff489736cc519d3b76ac1bbfdcb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1161
+GET https://api.twitter.com/2/users/94062495/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T14:47:08.102Z to 2026-12-18T14:47:08.492Z, HTTP 200, SHA-256 f546ffc699e512e3942e5c3384be7f826f5e5236408f71fdce34677c74c7f835
+Page 2: 2026-12-18T14:47:08.496Z to 2026-12-18T14:47:08.764Z, HTTP 200, SHA-256 fe72eb182f16903e87b3f74dec4b60d4155fc9144f2af7a96cfcafcbd2bcf73f
+Private snapshot SHA-256 (uncompressed): ff9387c39c9c775d3e6a27f164252a3262cadad4dec90c9dd103bdfa5278ab04
