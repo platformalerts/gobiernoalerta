@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 064015603_FOLLOW_serranoalfonso_Scarlettgco_21dc6e5b34f4
+Change: FOLLOW (inferred from account IDs)
+Source: @serranoalfonso (ID 239072447) https://x.com/serranoalfonso
+Target: @Scarlettgco (ID 2120790013948416000) https://x.com/Scarlettgco
+X account fields (JSON extract): {"id":"2120790013948416000","name":"Scarlett","username":"Scarlettgco"}
+Observed at (UTC): 2026-12-18T06:40:15.603Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1353
+GET https://api.twitter.com/2/users/239072447/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:25:28.717Z to 2026-12-17T21:25:29.064Z, HTTP 200, SHA-256 732eec3b41857e0779ff4d418ccd9803c128a0a0edfab4f1c7fa746bf499e221
+Page 2: 2026-12-17T21:25:29.068Z to 2026-12-17T21:25:29.358Z, HTTP 200, SHA-256 0461f273e1965228734426a8deb4b7c73ad1f0bb091df354198e1094fc67ba0b
+Private snapshot SHA-256 (uncompressed): 60e57a52fda5add13e2a767cbf908ded3d26dbe59221a665268b450626696dda
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1355
+GET https://api.twitter.com/2/users/239072447/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T06:40:14.907Z to 2026-12-18T06:40:15.313Z, HTTP 200, SHA-256 2fc32cfdd9640d275626f7e10575bb46f2df1af9e6be6833be9bf673052b0e73
+Page 2: 2026-12-18T06:40:15.317Z to 2026-12-18T06:40:15.603Z, HTTP 200, SHA-256 10617e3bdc24930bb4685d427ebbd412da8bcc4c22599f15f715344b3afc9db1
+Private snapshot SHA-256 (uncompressed): 89a5437ff22ff337a3ca0d458aa1347019fbb01a7347dd56fa52adee79ffbb43
