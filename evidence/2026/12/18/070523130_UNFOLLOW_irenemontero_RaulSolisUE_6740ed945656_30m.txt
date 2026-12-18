@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070523130_UNFOLLOW_irenemontero_RaulSolisUE_6740ed945656.txt
+Original SHA-256: 04a3cf0dceb2ef4c603d20f367cea3dd79f4f24b4c52b42a23b6c83cd12d8d4f
+Change: UNFOLLOW @irenemontero (ID 372812630) -> @RaulSolisUE (ID 1608873720294117379)
+Original observation (UTC): 2026-12-18T07:05:23.130Z
+Verified at (UTC): 2026-12-18T07:35:24.438Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T07:05:28.678Z
+Profile response SHA-256: a9f4186931d956a034a1761952829f00d599fa5d2c0bfeea9468c443285f4e94
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2299
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T07:35:23.349Z to 2026-12-18T07:35:23.717Z, HTTP 200, SHA-256 194b40813906c31dc6a2126de8407e8e75bd26831cb168d413a70ceb1893bf38
+Page 2: 2026-12-18T07:35:23.721Z to 2026-12-18T07:35:24.156Z, HTTP 200, SHA-256 faa418db455bc03691c4e4cf12cee751631c472fbb9d0b4426ea57776b55fa83
+Page 3: 2026-12-18T07:35:24.162Z to 2026-12-18T07:35:24.438Z, HTTP 200, SHA-256 9d656081d91dde081105d49c1d5dc9062dc20cb3baa928a69d517027c80d1977
+Private snapshot SHA-256 (uncompressed): 5887cb30e7eae2ccfc892ced8a87963154b3da0eedf0a5377165218b3bfa50c9
