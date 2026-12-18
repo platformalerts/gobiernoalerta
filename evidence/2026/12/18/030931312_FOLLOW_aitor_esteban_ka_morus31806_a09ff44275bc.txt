@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 030931312_FOLLOW_aitor_esteban_ka_morus31806_a09ff44275bc
+Change: FOLLOW (inferred from account IDs)
+Source: @aitor_esteban (ID 158442670) https://x.com/aitor_esteban
+Target: @ka_morus31806 (ID 1702419124649910272) https://x.com/ka_morus31806
+X account fields (JSON extract): {"id":"1702419124649910272","name":"Kot Morus","username":"ka_morus31806"}
+Observed at (UTC): 2026-12-18T03:09:31.312Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1971
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:16:04.830Z to 2026-12-17T17:16:05.204Z, HTTP 200, SHA-256 b260ad4a0050b8274b018aba842ef9c61b4a21831f4d5367a94603b4b2fee084
+Page 2: 2026-12-17T17:16:05.209Z to 2026-12-17T17:16:05.629Z, HTTP 200, SHA-256 a676343d603ddaffcb05053cc6964d6745c2d0afb7f44cdd63e146275d92c4cc
+Private snapshot SHA-256 (uncompressed): 2ab54fde9a983863cb00d00218d69e82c3fd648b7f13ca7b3a1cacc47849ebec
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1972
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:09:30.442Z to 2026-12-18T03:09:30.886Z, HTTP 200, SHA-256 51fef8bef6eaddc05ea1e0037224de154d0e718803da5e6cd69241ddd1e9f19e
+Page 2: 2026-12-18T03:09:30.891Z to 2026-12-18T03:09:31.312Z, HTTP 200, SHA-256 7a1e921412de5952408873442ce68075df6f5aaf1105a6e8e2d7b656a3402a17
+Private snapshot SHA-256 (uncompressed): 020a93889ac47d1d7ca673abf6933cf84ebf52643448ba537eb3953a3efb3768
