@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032922309_UNFOLLOW_igualdadgob_TwitterWomen_fade50df2439.txt
+Original SHA-256: 848d6e0a332583dc80b054f0e425ea27e1fadbe7c357424fe82dc1d3f59a356f
+Change: UNFOLLOW @igualdadgob (ID 1021401178272395264) -> @TwitterWomen (ID 2328002822)
+Original observation (UTC): 2026-12-18T03:29:22.309Z
+Verified at (UTC): 2026-12-18T03:59:30.964Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T03:29:25.642Z
+Profile response SHA-256: cea7e9e20b9c20f298039331ccdf11cd61726d609d79d83115a36c5b3f596d2b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 859
+GET https://api.twitter.com/2/users/1021401178272395264/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:59:30.600Z to 2026-12-18T03:59:30.964Z, HTTP 200, SHA-256 d4938560a43709afdd615422e1cb66c3b7373262ee73a6566240a6e23fad2b21
+Private snapshot SHA-256 (uncompressed): 56ecd675c9bebf8c9854bf0586c84bf914d4064ad4b29d9aeece4b2620a59e89
