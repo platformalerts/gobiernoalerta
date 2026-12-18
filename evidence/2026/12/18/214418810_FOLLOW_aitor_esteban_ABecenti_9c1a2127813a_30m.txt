@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214418810_FOLLOW_aitor_esteban_ABecenti_9c1a2127813a.txt
+Original SHA-256: 74b72386e779ca7025e94df0a87c9f16d41513e45b48399f19f97c21c870653e
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @ABecenti (ID 3239191982)
+Original observation (UTC): 2026-12-18T21:44:18.810Z
+Verified at (UTC): 2026-12-18T22:14:25.767Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T21:44:26.082Z
+Profile response SHA-256: 0c814b6530ad5aab045e41f84bf7aba9de440df55cc04ea0e489ed46c9491c7e
+Latest visible post (UTC): 2026-12-18T17:47:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1973
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T22:14:24.878Z to 2026-12-18T22:14:25.306Z, HTTP 200, SHA-256 25d09f6b193cfa0ec145ac460fe9c9d11d864dd8b5ff782c6c9c6899b2366173
+Page 2: 2026-12-18T22:14:25.308Z to 2026-12-18T22:14:25.767Z, HTTP 200, SHA-256 cc0c91eda7af87040cd727ef95ae7e24c02a704bbf18aa7c1319a6ba603f564f
+Private snapshot SHA-256 (uncompressed): 570150890e97b6eacd72b128dc0fddff88068fafd5b37506dcc6842fefcda9ff
