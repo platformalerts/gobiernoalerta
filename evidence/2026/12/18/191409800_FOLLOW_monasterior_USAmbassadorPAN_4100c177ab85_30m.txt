@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191409800_FOLLOW_monasterior_USAmbassadorPAN_4100c177ab85.txt
+Original SHA-256: 081442637f6fad58e32f1586d29d55e38b1af5a398a348471087c690397a5ecf
+Change: FOLLOW @monasterior (ID 2216589010) -> @USAmbassadorPAN (ID 552189033)
+Original observation (UTC): 2026-12-18T19:14:09.800Z
+Verified at (UTC): 2026-12-18T19:44:17.879Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T19:14:18.367Z
+Profile response SHA-256: 784a7908431a3525a25fc5124354c1cf88f6d68e41b609cdff697912b8ed7500
+Latest visible post (UTC): 2026-12-17T22:31:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2126
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T19:44:16.867Z to 2026-12-18T19:44:17.222Z, HTTP 200, SHA-256 8ae2e5621c1edd4d8abcd149c56d24ed36709a34c96f54e32f7a7a3a81b2d155
+Page 2: 2026-12-18T19:44:17.225Z to 2026-12-18T19:44:17.629Z, HTTP 200, SHA-256 a15988809a294fecc9347b21cec8590094578aa0d457f8668fe13c931b649cda
+Page 3: 2026-12-18T19:44:17.634Z to 2026-12-18T19:44:17.879Z, HTTP 200, SHA-256 c4b4ec8349e5e08f994f973ca843bc1a9e959eaada28b6a7b31de8bea4176dc8
+Private snapshot SHA-256 (uncompressed): fda7af99e2d762679535ea68f9e4ff79229d856e4576d33f8af23af936472035
