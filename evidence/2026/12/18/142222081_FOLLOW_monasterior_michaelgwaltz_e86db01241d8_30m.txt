@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142222081_FOLLOW_monasterior_michaelgwaltz_e86db01241d8.txt
+Original SHA-256: dc25fe1313dbebe15f629bee3eb1ba2dc70318e0b177aae6100b6cb7d08e2194
+Change: FOLLOW @monasterior (ID 2216589010) -> @michaelgwaltz (ID 833673914)
+Original observation (UTC): 2026-12-18T14:22:22.081Z
+Verified at (UTC): 2026-12-18T14:52:24.080Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T14:22:25.595Z
+Profile response SHA-256: 4fb927f235888484496ff37634dd1c1337f9b2db32969d421468b75ef50e10dd
+Latest visible post (UTC): 2026-12-17T14:25:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2125
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T14:52:22.853Z to 2026-12-18T14:52:23.241Z, HTTP 200, SHA-256 19cb4d92b4fb85fcc4c2099074a141615a2504f51abdc9b2eef922b61de53822
+Page 2: 2026-12-18T14:52:23.243Z to 2026-12-18T14:52:23.829Z, HTTP 200, SHA-256 c5238b5759d41144976afcbdee7ff223ea6aa22e28faed75ce328817182da97d
+Page 3: 2026-12-18T14:52:23.832Z to 2026-12-18T14:52:24.080Z, HTTP 200, SHA-256 cca8dff0facc663d4c2cdb09c878566c0654484fdb3f4b0100084e46cf5bdf79
+Private snapshot SHA-256 (uncompressed): c326d475e7b95488af4ff79172a4d0df0fae86c5fb17545f8da7c5748d8793b6
