@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051609573_UNFOLLOW_ppmadrid_TwitterLatAm_6ada15ff299a.txt
+Original SHA-256: 4a49733950bb4213cf30a939a8696a829a57ad190310813880268dadd5e71750
+Change: UNFOLLOW @ppmadrid (ID 18979745) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-18T05:16:09.573Z
+Verified at (UTC): 2026-12-18T05:46:13.569Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T05:16:16.314Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6113
+GET https://api.twitter.com/2/users/18979745/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-18T05:46:10.849Z to 2026-12-18T05:46:11.250Z, HTTP 200, SHA-256 1ef33998aa31e20c63aae0ba48a855636dc8d9b1424b77875b45212fab7efff4
+Page 2: 2026-12-18T05:46:11.253Z to 2026-12-18T05:46:11.647Z, HTTP 200, SHA-256 b69f1b747e7e3d343ca1207729b9dd7ab405ae1c3b378386327a7c16e771aa02
+Page 3: 2026-12-18T05:46:11.654Z to 2026-12-18T05:46:12.069Z, HTTP 200, SHA-256 f06cd4656b677ccd94e0adedc9b84bcf6af817ba699977b036eb0a0c0f2d6168
+Page 4: 2026-12-18T05:46:12.073Z to 2026-12-18T05:46:12.446Z, HTTP 200, SHA-256 40c7c54539707247a951e62633cc6c1844a636de664f20659fb7fdd7603159b0
+Page 5: 2026-12-18T05:46:12.451Z to 2026-12-18T05:46:12.914Z, HTTP 200, SHA-256 6f0ae2521fdd4573c7654f86ce37050825bdd5a9c162cd78f3be5c2940cefe83
+Page 6: 2026-12-18T05:46:12.918Z to 2026-12-18T05:46:13.304Z, HTTP 200, SHA-256 1b4e1260ef51615d45e721f25408c9730dac665b2ad86f38cd8affb766b089b3
+Page 7: 2026-12-18T05:46:13.308Z to 2026-12-18T05:46:13.569Z, HTTP 200, SHA-256 31f12b63571697a03bbb9abfed33dacf6e43f15918c83b12f3c4235c3437998b
+Private snapshot SHA-256 (uncompressed): 0ed07b6b8a314cfb3b217dd9e3ceed451bb631240c3c310ed68b1beeeda65af0
