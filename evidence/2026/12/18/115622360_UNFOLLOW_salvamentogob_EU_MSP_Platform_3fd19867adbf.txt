@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 115622360_UNFOLLOW_salvamentogob_EU_MSP_Platform_3fd19867adbf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @salvamentogob (ID 399345170) https://x.com/salvamentogob
+Target: @EU_MSP_Platform (ID 719897073173323778) https://x.com/EU_MSP_Platform
+X account fields (JSON extract): {"id":"719897073173323778","name":"EU MSP Platform","username":"EU_MSP_Platform"}
+Observed at (UTC): 2026-12-18T11:56:22.360Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2153
+GET https://api.twitter.com/2/users/399345170/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T06:04:17.967Z to 2026-12-18T06:04:18.355Z, HTTP 200, SHA-256 dc377d9907a0e567f1a60996ddbe9733b68975a4bde4bc3a8851eec05776a9c5
+Page 2: 2026-12-18T06:04:18.360Z to 2026-12-18T06:04:18.704Z, HTTP 200, SHA-256 bcfed638e58c9be49ac31a47218152e8701faa26270c7d1ffa7b8dec2c81c5a4
+Page 3: 2026-12-18T06:04:18.706Z to 2026-12-18T06:04:18.952Z, HTTP 200, SHA-256 a2b1db8b4b081707fba65a1ba875ce759955e8c106871b213d0154cd8f1fba1a
+Private snapshot SHA-256 (uncompressed): 2981eb85e8fd275ee22a2ba449cec13fc19eebdf44be605d13d4801539fcd507
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2152
+GET https://api.twitter.com/2/users/399345170/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T11:56:21.289Z to 2026-12-18T11:56:21.742Z, HTTP 200, SHA-256 6335a000d8a0ff4f407d117143a3f26edd64bf17364d33179a58e6b90c77658b
+Page 2: 2026-12-18T11:56:21.744Z to 2026-12-18T11:56:22.119Z, HTTP 200, SHA-256 b116f9aa1ddf74d6c6021dd6659dcde3ee3805abf92ee863fe9c61e82fcdda4b
+Page 3: 2026-12-18T11:56:22.122Z to 2026-12-18T11:56:22.360Z, HTTP 200, SHA-256 eb91d8b3865f2c5234fb4843574710dad7cde3c35b17490807237143bea48382
+Private snapshot SHA-256 (uncompressed): 917d9b39c29c025e52de76342fb27c213434a4069940ada52cf53801575b3fd3
