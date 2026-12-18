@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 210413430_FOLLOW_avtorresp_polonia3Cat_294dd04d8337
+Change: FOLLOW (inferred from account IDs)
+Source: @avtorresp (ID 484049273) https://x.com/avtorresp
+Target: @polonia3Cat (ID 84066250) https://x.com/polonia3Cat
+X account fields (JSON extract): {"id":"84066250","name":"Polònia","username":"polonia3Cat"}
+Observed at (UTC): 2026-12-18T21:04:13.430Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1709
+GET https://api.twitter.com/2/users/484049273/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:01:17.962Z to 2026-12-18T04:01:18.337Z, HTTP 200, SHA-256 a9e15e062bad3ddb02b75e54f22e7eefae5d722081127b550d32dfb0fa788d44
+Page 2: 2026-12-18T04:01:18.341Z to 2026-12-18T04:01:18.822Z, HTTP 200, SHA-256 4e182528d3e0467d2859ed1b7501d751546d6bbb5c3a174b388fcfc435a611d8
+Private snapshot SHA-256 (uncompressed): 97a2ed6bdb197a05d7aa18d2f912f29b7d2eb3145709534228f69d1346d9087c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1710
+GET https://api.twitter.com/2/users/484049273/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T21:04:12.648Z to 2026-12-18T21:04:13.071Z, HTTP 200, SHA-256 19a7019850cabf6d4c642d56f428188a77c64c1c11b05ef9782945f81eac282a
+Page 2: 2026-12-18T21:04:13.074Z to 2026-12-18T21:04:13.430Z, HTTP 200, SHA-256 64603ddbdc2d40958c2db76ac62c270a08e9c1b718db26bd4efbfe5aae104e30
+Private snapshot SHA-256 (uncompressed): 13de94f4d4a4137981a198ac2d3a978d9a1daa3f2c090866394ace64370cab2a
