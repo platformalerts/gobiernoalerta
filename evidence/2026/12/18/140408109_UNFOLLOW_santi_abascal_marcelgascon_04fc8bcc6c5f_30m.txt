@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140408109_UNFOLLOW_santi_abascal_marcelgascon_04fc8bcc6c5f.txt
+Original SHA-256: 18b2dd442bfe079e2b6a322e360e49a3662f460f49a9cb9973bd40c128510beb
+Change: UNFOLLOW @santi_abascal (ID 260788584) -> @marcelgascon (ID 1922165791056670720)
+Original observation (UTC): 2026-12-18T14:04:08.109Z
+Verified at (UTC): 2026-12-18T14:34:19.942Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T14:04:10.071Z
+Profile response SHA-256: 0c33d4208920371e57db02cbd45b75c314127805859c2f144a67e92417d15b9f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4445
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T14:34:17.855Z to 2026-12-18T14:34:18.251Z, HTTP 200, SHA-256 bb5be7bcd950c13df7e18140f1cdb5ab98d9255972b8ab480e5f8f316a8099c5
+Page 2: 2026-12-18T14:34:18.255Z to 2026-12-18T14:34:18.633Z, HTTP 200, SHA-256 9ac9fbfa58b343b68fb4a692667ed91d202e565f2f4baa5a7d7934f0716c16f1
+Page 3: 2026-12-18T14:34:18.639Z to 2026-12-18T14:34:19.165Z, HTTP 200, SHA-256 435f852728e69e0dd6f6edb659f08cc98e4667fdad06004a5b76418ec7134dda
+Page 4: 2026-12-18T14:34:19.170Z to 2026-12-18T14:34:19.642Z, HTTP 200, SHA-256 2f4f66b37f7fe963e5dd39a2f73ef5cb3049b1fcd42dc88a4855e2bbbd651390
+Page 5: 2026-12-18T14:34:19.646Z to 2026-12-18T14:34:19.942Z, HTTP 200, SHA-256 9e2a78c8337d963153830f604eba0c4aad457181df1fdc0c5a27a40e335b4481
+Private snapshot SHA-256 (uncompressed): 4055b804edccd6c9ea796ed85675bef68f78d3bb6ad43892294c8476749cda53
