@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 071144585_UNFOLLOW_monederojc_RaulSolisUE_cfd1d0107dea
+Change: UNFOLLOW (inferred from account IDs)
+Source: @monederojc (ID 108670198) https://x.com/monederojc
+Target: @RaulSolisUE (ID 1608873720294117379) https://x.com/RaulSolisUE
+X account fields (JSON extract): {"id":"1608873720294117379","name":"Raúl Solís ✌️🏳️‍🌈","username":"RaulSolisUE"}
+Observed at (UTC): 2026-12-18T07:11:44.585Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1726
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T01:40:32.671Z to 2026-12-18T01:40:33.072Z, HTTP 200, SHA-256 897d3c4b60830d941db9e1756f695a15a0ea4ce1e6f516651f5c1e11a48816d5
+Page 2: 2026-12-18T01:40:33.079Z to 2026-12-18T01:40:33.406Z, HTTP 200, SHA-256 587f0172ac35b886e9dc2e760a28641f5a68775a2abad8849490996f46fc0b47
+Private snapshot SHA-256 (uncompressed): f45960196cd03035c9469645cb00a82df38d17aaf1877d55955134a08119fa71
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1725
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T07:11:43.733Z to 2026-12-18T07:11:44.202Z, HTTP 200, SHA-256 f23527eeafe601a95aaa63b98ae1b0c2d8c54ebbd183ae7a6bba7efd428b9eea
+Page 2: 2026-12-18T07:11:44.210Z to 2026-12-18T07:11:44.585Z, HTTP 200, SHA-256 b1a109598a9057daa7ecc875bb353e43b937443c7f85cde92205cce5dea4d95f
+Private snapshot SHA-256 (uncompressed): 565ea43c12530e415b04ea0c0f97a828dc5d16918b4bf0d87c93cae3e90fa89a
