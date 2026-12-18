@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082005123_UNFOLLOW_santi_mbarajas_RaulSolisUE_23d5ae59c0d9.txt
+Original SHA-256: ef7f9cad849d311a83fa73278150cc4d9c7ab83cff667d67006dd6e1d7bb1c95
+Change: UNFOLLOW @santi_mbarajas (ID 853997057656401921) -> @RaulSolisUE (ID 1608873720294117379)
+Original observation (UTC): 2026-12-18T08:20:05.123Z
+Verified at (UTC): 2026-12-18T08:50:09.473Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T08:20:13.075Z
+Profile response SHA-256: a9f4186931d956a034a1761952829f00d599fa5d2c0bfeea9468c443285f4e94
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1245
+GET https://api.twitter.com/2/users/853997057656401921/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T08:50:08.845Z to 2026-12-18T08:50:09.207Z, HTTP 200, SHA-256 4aa17db549199b111fef69110d0b644afd88cb67226859c6d5ae0bc86ae7138e
+Page 2: 2026-12-18T08:50:09.210Z to 2026-12-18T08:50:09.473Z, HTTP 200, SHA-256 48f5510874db63c447dad15d4594e1fbac26e651005ac7377e9b0f79bae62473
+Private snapshot SHA-256 (uncompressed): 2672d4c6d89b7cab1afadd48537d3d7d75efda61e1a629374b16cac62e243142
