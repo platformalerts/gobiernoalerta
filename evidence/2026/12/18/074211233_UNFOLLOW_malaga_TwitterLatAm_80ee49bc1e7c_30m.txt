@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074211233_UNFOLLOW_malaga_TwitterLatAm_80ee49bc1e7c.txt
+Original SHA-256: 4fb5a2e991fa520e86c5b6cc0c86c59b82bde26d47150a621a5a4297c182f98a
+Change: UNFOLLOW @malaga (ID 329315514) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-18T07:42:11.233Z
+Verified at (UTC): 2026-12-18T08:12:15.094Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T07:42:14.042Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5732
+GET https://api.twitter.com/2/users/329315514/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T08:12:12.859Z to 2026-12-18T08:12:13.203Z, HTTP 200, SHA-256 e26558324b486f3b11c2a46752733a88f036e45a3c985ed50832e2221f459e7c
+Page 2: 2026-12-18T08:12:13.205Z to 2026-12-18T08:12:13.552Z, HTTP 200, SHA-256 da41d0c5264a89e499a4d2088dcd44cdb61843f62e91c31a4eec7b541cd13113
+Page 3: 2026-12-18T08:12:13.557Z to 2026-12-18T08:12:13.997Z, HTTP 200, SHA-256 2a355d8f4c6bc66229a16df4bd9488c9db9264ec6e7c7eef91719a97d55def68
+Page 4: 2026-12-18T08:12:14.002Z to 2026-12-18T08:12:14.327Z, HTTP 200, SHA-256 0806d16aea536ad9958f7d6761568eaa4cc82903205101a537f6eb56a184cf9d
+Page 5: 2026-12-18T08:12:14.330Z to 2026-12-18T08:12:14.786Z, HTTP 200, SHA-256 65c4738489e82f689a885932bca7c338159c79410ad5414516a1f1708a930548
+Page 6: 2026-12-18T08:12:14.790Z to 2026-12-18T08:12:15.094Z, HTTP 200, SHA-256 3f6fd7d59a61203a18b89c9fcee6c5a14bd8a49bcd226d6a7b7ad812a29d740c
+Private snapshot SHA-256 (uncompressed): 6e89a1bac611c1a8c2404816fc1d6d9e973ecd60d6b33b7cb039237d9ebd4243
