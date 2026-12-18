@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234214531_FOLLOW_jmilei_IbarzabalMurphy_7af60700b23f.txt
+Original SHA-256: 471eb204ce9f40bfca548e6d553fa777ae40971d0b1175d212f179ccfe458888
+Change: FOLLOW @jmilei (ID 4020276615) -> @IbarzabalMurphy (ID 2107838751632224256)
+Original observation (UTC): 2026-12-17T23:42:14.531Z
+Verified at (UTC): 2026-12-18T00:12:22.513Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T23:42:22.079Z
+Profile response SHA-256: 03459e77be5aad5148dcf40105daba05d2b950d499749e783827b99d2d6cd0b7
+Latest visible post (UTC): 2026-12-17T03:28:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1452
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T00:12:21.849Z to 2026-12-18T00:12:22.219Z, HTTP 200, SHA-256 e7e0762a22c6bf81ffab934cf77782d9a8d140f827cf39fbcc325a56c93e3198
+Page 2: 2026-12-18T00:12:22.221Z to 2026-12-18T00:12:22.513Z, HTTP 200, SHA-256 7e4c9bc65a677b110a4811657f93da435b01cdd2b59b1e62f8fdbc56897bcd1f
+Private snapshot SHA-256 (uncompressed): d5d47e9805191223613c6f331eb09bec878a22d5d87f1bca3347d3c33eff7539
