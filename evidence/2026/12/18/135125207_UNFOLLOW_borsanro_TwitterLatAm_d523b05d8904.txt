@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 135125207_UNFOLLOW_borsanro_TwitterLatAm_d523b05d8904
+Change: UNFOLLOW (inferred from account IDs)
+Source: @borsanro (ID 353645938) https://x.com/borsanro
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-18T13:51:25.207Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2815
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T13:50:14.730Z to 2026-12-17T13:50:15.118Z, HTTP 200, SHA-256 2820ee1b1abdd305d8dd859de984d8337a30e0fd980b1cda7a49a943e728f583
+Page 2: 2026-12-17T13:50:15.123Z to 2026-12-17T13:50:15.718Z, HTTP 200, SHA-256 f59c01de7602d56db4059c185ab0963c7eb48d8d122e452945a94e468c3b5ba0
+Page 3: 2026-12-17T13:50:15.719Z to 2026-12-17T13:50:16.108Z, HTTP 200, SHA-256 169e1c6daac5cd15fb668877315958a8ce151842c6bb7ed7397e7450a1a7df14
+Private snapshot SHA-256 (uncompressed): be9f5636100b8af566457e5fa277410ca1e676f3c600a609eebb4942dbe85220
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2814
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T13:51:23.932Z to 2026-12-18T13:51:24.306Z, HTTP 200, SHA-256 2820ee1b1abdd305d8dd859de984d8337a30e0fd980b1cda7a49a943e728f583
+Page 2: 2026-12-18T13:51:24.310Z to 2026-12-18T13:51:24.750Z, HTTP 200, SHA-256 f59c01de7602d56db4059c185ab0963c7eb48d8d122e452945a94e468c3b5ba0
+Page 3: 2026-12-18T13:51:24.753Z to 2026-12-18T13:51:25.207Z, HTTP 200, SHA-256 1288f06b83ba75ade37b3c0fde8abfd282cdfcdb068fd872726103f72fdee4d6
+Private snapshot SHA-256 (uncompressed): 3d7c824a9277378ecfe665afcb4e2fd78b28aaf517400d460c25b4557df3e1d6
