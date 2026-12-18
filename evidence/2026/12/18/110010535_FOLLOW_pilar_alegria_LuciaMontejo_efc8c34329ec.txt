@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 110010535_FOLLOW_pilar_alegria_LuciaMontejo_efc8c34329ec
+Change: FOLLOW (inferred from account IDs)
+Source: @pilar_alegria (ID 399370765) https://x.com/pilar_alegria
+Target: @LuciaMontejo (ID 222611947) https://x.com/LuciaMontejo
+X account fields (JSON extract): {"id":"222611947","name":"Lucía Montejo 💜🔻","username":"LuciaMontejo"}
+Observed at (UTC): 2026-12-18T11:00:10.535Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2260
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T00:48:29.052Z to 2026-12-17T00:48:29.438Z, HTTP 200, SHA-256 666072aa6f372c5baa3bd29a8586bb2a5d4d72513a3b1dd792095b5f4df8da7e
+Page 2: 2026-12-17T00:48:29.442Z to 2026-12-17T00:48:29.837Z, HTTP 200, SHA-256 470fb4cca4b7eecf0b179949359f88f16e8aca55e35fe9893104145ebc2885d2
+Page 3: 2026-12-17T00:48:29.841Z to 2026-12-17T00:48:30.123Z, HTTP 200, SHA-256 02090a4f41f5e32808bcd21f8cdb22aa573a8a33446b22ba25f8975f0895fa70
+Private snapshot SHA-256 (uncompressed): 6885a06f79685a47088d322fffbb5a49ea9157d0aaa1fcffed7b78f061cb3b22
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2261
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T11:00:09.258Z to 2026-12-18T11:00:09.741Z, HTTP 200, SHA-256 59947a206ca29eb6606a9df569231ef1209338ed1da413d91879c81cbfc25a52
+Page 2: 2026-12-18T11:00:09.746Z to 2026-12-18T11:00:10.231Z, HTTP 200, SHA-256 d6df9c0922da8763a585e3ccd2d6c5121b026fa5e8050a7f74d993a86b3b653f
+Page 3: 2026-12-18T11:00:10.236Z to 2026-12-18T11:00:10.535Z, HTTP 200, SHA-256 3965cf501dc43c94dcb1f57bd19c5ec0a3700c752d65b89087e7d90607c055eb
+Private snapshot SHA-256 (uncompressed): 432b42b138a4f0754faf7eabdbae15f0407afd04bbd72a7eda784f8706681769
