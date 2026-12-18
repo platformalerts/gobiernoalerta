@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102732380_UNFOLLOW_mjosecatala_elivigil__c906dec072ae.txt
+Original SHA-256: 57848c17058075bf2c7fa3aeb220a829acaf7dbd3d3d91b4bb40d3cf5feba337
+Change: UNFOLLOW @mjosecatala (ID 129861742) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-18T10:27:32.380Z
+Verified at (UTC): 2026-12-18T10:57:41.994Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T10:27:38.027Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2327
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T10:57:40.949Z to 2026-12-18T10:57:41.329Z, HTTP 200, SHA-256 77e617abdc8613859e9c26a7f18d4cf9b285e7a4120e3709a5196e40bf83c46e
+Page 2: 2026-12-18T10:57:41.331Z to 2026-12-18T10:57:41.658Z, HTTP 200, SHA-256 4221a6350097037c614217361e65c91c4807be6fb45d45d4132a9b55900ccb0d
+Page 3: 2026-12-18T10:57:41.662Z to 2026-12-18T10:57:41.994Z, HTTP 200, SHA-256 4d81d5e00acc1a55ff303f8145066890a75f1dc7401eac0b16a2cef335ca4272
+Private snapshot SHA-256 (uncompressed): 66ea0cdeabb36bd4dd9eb66328145f2a294c084da82ea5a81085b18fedbe33a1
