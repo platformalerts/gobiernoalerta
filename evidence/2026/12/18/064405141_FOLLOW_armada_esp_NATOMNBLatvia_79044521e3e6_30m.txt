@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064405141_FOLLOW_armada_esp_NATOMNBLatvia_79044521e3e6.txt
+Original SHA-256: 33d2b2b9c55688ddab384b1cba592f3b19df80aab7b76730c167fe069a5083df
+Change: FOLLOW @armada_esp (ID 501606977) -> @NATOMNBLatvia (ID 1037258363661414400)
+Original observation (UTC): 2026-12-18T06:44:05.141Z
+Verified at (UTC): 2026-12-18T07:14:16.201Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T06:44:07.552Z
+Profile response SHA-256: 6b1045a0fa92e765846995d078e760f5e46c0a18359e9877ee6d95a37454c06b
+Latest visible post (UTC): 2026-11-20T14:39:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 368
+GET https://api.twitter.com/2/users/501606977/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:14:15.849Z to 2026-12-18T07:14:16.201Z, HTTP 200, SHA-256 eaaac40d167d863c4acd21216efbefd03ec62045edc342402369f1ff3af941c9
+Private snapshot SHA-256 (uncompressed): 71cc4b91ee6c392c2d2454d47176a7372559f0ffbd16cd1d8c1df8674d0f474e
