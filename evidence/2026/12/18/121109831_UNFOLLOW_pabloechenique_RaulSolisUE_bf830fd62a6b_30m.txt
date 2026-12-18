@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121109831_UNFOLLOW_pabloechenique_RaulSolisUE_bf830fd62a6b.txt
+Original SHA-256: 62bbc3fab5d189ed3c32d603295b16af4292bbef35fb5be845fb3c437e7303a7
+Change: UNFOLLOW @pabloechenique (ID 25555639) -> @RaulSolisUE (ID 1608873720294117379)
+Original observation (UTC): 2026-12-18T12:11:09.831Z
+Verified at (UTC): 2026-12-18T12:41:17.103Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T12:11:21.183Z
+Profile response SHA-256: a9f4186931d956a034a1761952829f00d599fa5d2c0bfeea9468c443285f4e94
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2682
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T12:41:15.842Z to 2026-12-18T12:41:16.227Z, HTTP 200, SHA-256 2e49c09484190559d8fc3a62e9b3bec6d5897a81b00c592efc9b40470635c5b6
+Page 2: 2026-12-18T12:41:16.229Z to 2026-12-18T12:41:16.674Z, HTTP 200, SHA-256 5ee75a9a77e431ba9c12a8f958195c86ae6c0ffb5ab0ec6f1b17b097bb645206
+Page 3: 2026-12-18T12:41:16.680Z to 2026-12-18T12:41:17.103Z, HTTP 200, SHA-256 d56ddd791eba8d826eb23d3be4275eecbc375b8ee912e275f888c3ffbd88dafc
+Private snapshot SHA-256 (uncompressed): cdbb1d3dfe287528c74a7f1e228d27d4405d978a58a1ded95acc1c3cc7ea52e6
