@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155119800_UNFOLLOW_mguardiolam_elivigil__72a3afb22709.txt
+Original SHA-256: b8f1bd5b1d69cfdc15bcf76141f645e08eb772f52c9dbce5f884acfdb2be8122
+Change: UNFOLLOW @mguardiolam (ID 1490631187232178177) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-18T15:51:19.800Z
+Verified at (UTC): 2026-12-18T16:21:29.310Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T15:51:30.064Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3254
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T16:21:27.851Z to 2026-12-18T16:21:28.181Z, HTTP 200, SHA-256 9a9b118fc3396d275b8046d64f11254efaebec7251a2f08364f5cb16d68209f5
+Page 2: 2026-12-18T16:21:28.184Z to 2026-12-18T16:21:28.605Z, HTTP 200, SHA-256 70da8f0c207c37655dc16a8cd4261543aba055a92d327e6011e407219389debc
+Page 3: 2026-12-18T16:21:28.611Z to 2026-12-18T16:21:29.014Z, HTTP 200, SHA-256 b7712bdf6f0efed1507a8c2aeebc2ef4665be307041738b6a3cf31d02774ae0c
+Page 4: 2026-12-18T16:21:29.019Z to 2026-12-18T16:21:29.310Z, HTTP 200, SHA-256 27e077cb246f037c16a6e556d313230169786e6b4ca058cd928d1368b2c7536d
+Private snapshot SHA-256 (uncompressed): 195b19bb3ca0f001183479cd61f7793cc0686502394b23043ef35b5be3049e19
