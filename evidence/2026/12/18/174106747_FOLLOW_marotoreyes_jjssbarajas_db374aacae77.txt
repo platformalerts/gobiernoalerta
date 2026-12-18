@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 174106747_FOLLOW_marotoreyes_jjssbarajas_db374aacae77
+Change: FOLLOW (inferred from account IDs)
+Source: @marotoreyes (ID 1013051904396595200) https://x.com/marotoreyes
+Target: @jjssbarajas (ID 1422574420640641024) https://x.com/jjssbarajas
+X account fields (JSON extract): {"id":"1422574420640641024","name":"Juventudes Socialistas de Barajas\/♥️","username":"jjssbarajas"}
+Observed at (UTC): 2026-12-18T17:41:06.747Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1256
+GET https://api.twitter.com/2/users/1013051904396595200/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T09:23:14.771Z to 2026-12-16T09:23:18.796Z, HTTP 200, SHA-256 d207b324ca5f2259a35b0bfc562dfbcc63320cf1207861042413b52e0532608d
+Page 2: 2026-12-16T09:23:18.801Z to 2026-12-16T09:23:19.711Z, HTTP 200, SHA-256 c689a03f52e87fb38a70181a5f3f1fe561629ddd62ebdadeb0bd53af978cb423
+Private snapshot SHA-256 (uncompressed): a5a99b830be14b1e22970590772d33d7d4815d2475fc53c4d213e0fa2cdc1c8d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1256
+GET https://api.twitter.com/2/users/1013051904396595200/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T17:41:05.919Z to 2026-12-18T17:41:06.320Z, HTTP 200, SHA-256 9288dc044931fb396d6d5900075a017100f31574efcc0742f1f50acafc7edb51
+Page 2: 2026-12-18T17:41:06.324Z to 2026-12-18T17:41:06.747Z, HTTP 200, SHA-256 7541a789cf0520e4946120d79d491aeccaeed9eba31fd6fe01a84bc9c14e29b3
+Private snapshot SHA-256 (uncompressed): 726bfed7ae50dc81e3c4942950950d0c0e309070c1a92b92a5f7d65ce9f3bd01
