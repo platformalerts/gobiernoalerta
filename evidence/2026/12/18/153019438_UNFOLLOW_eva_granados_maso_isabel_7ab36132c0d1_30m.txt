@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153019438_UNFOLLOW_eva_granados_maso_isabel_7ab36132c0d1.txt
+Original SHA-256: 018d96629af69a33db9e82031fe0bb71309aac2a4526b69bf0e66c88c5dc49d2
+Change: UNFOLLOW @eva_granados (ID 210607838) -> @maso_isabel (ID 2743099482)
+Original observation (UTC): 2026-12-18T15:30:19.438Z
+Verified at (UTC): 2026-12-18T16:00:24.406Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T15:30:26.649Z
+Profile response SHA-256: 67efc48ed2c6a859dc0dcd9ebadc9d3262b9e59b468dae51e7c9a3f8815d58f4
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5805
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T16:00:21.857Z to 2026-12-18T16:00:22.312Z, HTTP 200, SHA-256 ebefff77f8edac1fef14cfe7dac9a6da2f57c591226ae7119f0e7defc9f4e44f
+Page 2: 2026-12-18T16:00:22.315Z to 2026-12-18T16:00:22.704Z, HTTP 200, SHA-256 80f6a2c4d46bd3f8b3b059521c6648ac14279c39869a6919edc51cc06754e0c9
+Page 3: 2026-12-18T16:00:22.710Z to 2026-12-18T16:00:23.145Z, HTTP 200, SHA-256 e742e33b3d28dc0b6b5abaaccf537fe0dfc9c52b4c25e9a6e83d49764f07c106
+Page 4: 2026-12-18T16:00:23.148Z to 2026-12-18T16:00:23.549Z, HTTP 200, SHA-256 c886fa9ccd81a4621e0bf3dd527a46af8471ec76965bf98847d89491ae219867
+Page 5: 2026-12-18T16:00:23.553Z to 2026-12-18T16:00:23.974Z, HTTP 200, SHA-256 0cd9aaee85529ecc102f0f7f9a72ec04700fa3a12454c4f5c8287871cab770b4
+Page 6: 2026-12-18T16:00:23.978Z to 2026-12-18T16:00:24.406Z, HTTP 200, SHA-256 596767de9a5e811b550610acdcdb3bb577ff814bd8f8a3ac1febb162043a8efc
+Private snapshot SHA-256 (uncompressed): 31b44bb3408994bb121e53d3756c6214db205cf4f333164f72312025cd3ec9c7
