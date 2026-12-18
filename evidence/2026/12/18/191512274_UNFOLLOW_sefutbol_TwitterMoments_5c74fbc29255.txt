@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 191512274_UNFOLLOW_sefutbol_TwitterMoments_5c74fbc29255
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sefutbol (ID 1139001474) https://x.com/sefutbol
+Target: @TwitterMoments (ID 3260518932) https://x.com/TwitterMoments
+X account fields (JSON extract): {"id":"3260518932","name":"Twitter Moments","username":"TwitterMoments"}
+Observed at (UTC): 2026-12-18T19:15:12.274Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 328
+GET https://api.twitter.com/2/users/1139001474/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:52:11.423Z to 2026-12-17T11:52:11.721Z, HTTP 200, SHA-256 b4ef9115c84c1f4cd393106886d069d166fc403bbe32a469d85a243ec32e9ff3
+Private snapshot SHA-256 (uncompressed): bc5368a44cb9f76ea2c04f4d2c6435521ffa4aca66b9e0ea7ff4399c937aa80c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 327
+GET https://api.twitter.com/2/users/1139001474/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:15:12.004Z to 2026-12-18T19:15:12.274Z, HTTP 200, SHA-256 e1b9d880100e9e507b9866b9787c771547b767c3246204babe0a120bc84c2d99
+Private snapshot SHA-256 (uncompressed): edc49543d7917be32859c1ab656172a786e604f7e96d3e2c6f27dc055ad5f962
