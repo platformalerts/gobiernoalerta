@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 224423592_FOLLOW_eajpnv_EUDEL_eus_9deb590235ec
+Change: FOLLOW (inferred from account IDs)
+Source: @eajpnv (ID 83784273) https://x.com/eajpnv
+Target: @EUDEL_eus (ID 1177530888957177858) https://x.com/EUDEL_eus
+X account fields (JSON extract): {"id":"1177530888957177858","name":"Euskadiko Udalen Elkartea Municipios Vascos","username":"EUDEL_eus"}
+Observed at (UTC): 2026-12-18T22:44:23.592Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 114
+GET https://api.twitter.com/2/users/83784273/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:09:10.438Z to 2026-12-18T03:09:10.716Z, HTTP 200, SHA-256 851e59938a6e2508e19167f58652a7d04f0cd70934d4a77242c94e38cf7b33af
+Private snapshot SHA-256 (uncompressed): 665d27a8ab1d9f37f6d4aeb09dd721c03e0c5a6b1f02c4c1990baaa9f135b515
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 115
+GET https://api.twitter.com/2/users/83784273/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:44:23.323Z to 2026-12-18T22:44:23.592Z, HTTP 200, SHA-256 1e9491e8bfedaba07134719fd93279c5a9841bad1dbef71c4a4eac7427bf4930
+Private snapshot SHA-256 (uncompressed): e4e12401436b2b6d7d66142c1c7ce8b8ffa26de7990ce00cbb4b939748d7cfa0
