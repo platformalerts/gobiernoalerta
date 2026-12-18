@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014635031_FOLLOW_rebeca_torro_JacoboDelgadoB_3309c11e9715.txt
+Original SHA-256: 4526ead0d2f3283cc6045cc966d171a4314bacb02248990578ccbb416fde3465
+Change: FOLLOW @rebeca_torro (ID 98963212) -> @JacoboDelgadoB (ID 3291647831)
+Original observation (UTC): 2026-12-18T01:46:35.031Z
+Verified at (UTC): 2026-12-18T02:16:39.370Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T01:46:44.007Z
+Profile response SHA-256: 67bdaa16ecedc6506a22c3e6f9b2fbe3824b2f9274229bc8741f2f43233af74d
+Latest visible post (UTC): 2026-11-26T10:59:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4735
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T02:16:36.927Z to 2026-12-18T02:16:37.308Z, HTTP 200, SHA-256 196bdcbb76c0a8fdde57f725133a5b38e7ef460210ec4a1708d6af36919fe0f6
+Page 2: 2026-12-18T02:16:37.311Z to 2026-12-18T02:16:38.021Z, HTTP 200, SHA-256 17be4ecef215ed8e5264370b2fda45fb9023769320edb7db49bbb3689ca36e75
+Page 3: 2026-12-18T02:16:38.023Z to 2026-12-18T02:16:38.375Z, HTTP 200, SHA-256 dee521720db60badec645401eeb59136932a0cc58deba1717a43cc7c13ff65c4
+Page 4: 2026-12-18T02:16:38.377Z to 2026-12-18T02:16:39.017Z, HTTP 200, SHA-256 9e6bfe02bad98d9d942e7c3c3c2fd517aed3e3f954ccc46f16ca3b37977b5a79
+Page 5: 2026-12-18T02:16:39.021Z to 2026-12-18T02:16:39.370Z, HTTP 200, SHA-256 7598599e7d9449c7bd8b2773c071b0e54f828dece5ffcc3db7320813010cdd6b
+Private snapshot SHA-256 (uncompressed): ae2f7d35f324bf9df247aacba93fa39d28ee2f5a653779cbb4f3af992c50a25e
