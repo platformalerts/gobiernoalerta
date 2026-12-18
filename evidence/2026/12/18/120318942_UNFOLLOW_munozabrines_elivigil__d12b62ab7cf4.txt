@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 120318942_UNFOLLOW_munozabrines_elivigil__d12b62ab7cf4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @munozabrines (ID 1521793974008168448) https://x.com/munozabrines
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-18T12:03:18.942Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 645
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T22:01:08.386Z to 2026-12-17T22:01:08.753Z, HTTP 200, SHA-256 e95f0c256133dd585d0cee898df40c73a030c3bb03e5f15fe2d176c793071f24
+Private snapshot SHA-256 (uncompressed): 5b316c10042a2f5b28a32dc88a4a76d419856761dabcec5bc00edd153bdaa2a2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 644
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T12:03:18.558Z to 2026-12-18T12:03:18.942Z, HTTP 200, SHA-256 c524e97560fc633a22af3a2560e74ff0930e9216f41ea20eb6f4e964d854c6f7
+Private snapshot SHA-256 (uncompressed): d066658b9561722711a70e847958d506e9ff2e20ba27ebc3fba74da819fee865
