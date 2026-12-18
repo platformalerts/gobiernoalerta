@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 185416559_UNFOLLOW_ortega_smith_thejorgebravo_ba0e99f91b59
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ortega_smith (ID 1118941682) https://x.com/ortega_smith
+Target: @thejorgebravo (ID 1853340328327036928) https://x.com/thejorgebravo
+X account fields (JSON extract): {"id":"1853340328327036928","name":"Jorge Bravo","username":"thejorgebravo"}
+Observed at (UTC): 2026-12-18T18:54:16.559Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T06:30:09.098Z to 2026-12-18T06:30:09.492Z, HTTP 200, SHA-256 ffdff57e37af147f2ae84e8114f263e6ee7453238514cd7482e7f5ec6cf8b31f
+Private snapshot SHA-256 (uncompressed): c7e7d4b1e2ad71f2361370098d35bf84af38d5462d21c7b395122fd5a7c3922d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 719
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:54:16.116Z to 2026-12-18T18:54:16.559Z, HTTP 200, SHA-256 9b64e541f0754a1499f69f5b14f6cbf69c1c4990367413d3dcdfee2d56b132fd
+Private snapshot SHA-256 (uncompressed): e2730e1c8aa61043510b1a3970410b0608aece5c2fa6d39a3fafa0d994c01c01
