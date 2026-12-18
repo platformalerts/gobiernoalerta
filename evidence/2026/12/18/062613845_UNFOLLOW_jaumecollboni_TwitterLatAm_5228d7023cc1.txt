@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 062613845_UNFOLLOW_jaumecollboni_TwitterLatAm_5228d7023cc1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jaumecollboni (ID 16200585) https://x.com/jaumecollboni
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-18T06:26:13.845Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4998
+GET https://api.twitter.com/2/users/16200585/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T09:31:42.122Z to 2026-12-17T09:31:42.504Z, HTTP 200, SHA-256 4f881909d8a13ba2e40ce03509e5f0d38c38140c6588e779ae86c619a0e81657
+Page 2: 2026-12-17T09:31:42.507Z to 2026-12-17T09:31:42.930Z, HTTP 200, SHA-256 913063ccc7ed4ab84bf87ed949c760b267974bd9d3da755e2eef33426d443f00
+Page 3: 2026-12-17T09:31:42.933Z to 2026-12-17T09:31:43.315Z, HTTP 200, SHA-256 0c67287ecb93d0a1aa26b76babe8b4ce65a759dbbf37a7c5125e5e6a76e18862
+Page 4: 2026-12-17T09:31:43.317Z to 2026-12-17T09:31:43.778Z, HTTP 200, SHA-256 e0e5c990fa0f890bca5498e57e84227d6ac72ee257577230d8cc28b04146aac0
+Page 5: 2026-12-17T09:31:43.782Z to 2026-12-17T09:31:44.183Z, HTTP 200, SHA-256 84873c667187ca3bd808ecc8b67f648fb3d769f71f4fdd0de81c39d452fe2dae
+Private snapshot SHA-256 (uncompressed): c921743e887b1d0522dd4c9ee213d0a4b46e70fdcbd1478586d560da05a39d7a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4997
+GET https://api.twitter.com/2/users/16200585/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T06:26:11.729Z to 2026-12-18T06:26:12.097Z, HTTP 200, SHA-256 4f881909d8a13ba2e40ce03509e5f0d38c38140c6588e779ae86c619a0e81657
+Page 2: 2026-12-18T06:26:12.101Z to 2026-12-18T06:26:12.567Z, HTTP 200, SHA-256 913063ccc7ed4ab84bf87ed949c760b267974bd9d3da755e2eef33426d443f00
+Page 3: 2026-12-18T06:26:12.572Z to 2026-12-18T06:26:12.918Z, HTTP 200, SHA-256 0c67287ecb93d0a1aa26b76babe8b4ce65a759dbbf37a7c5125e5e6a76e18862
+Page 4: 2026-12-18T06:26:12.922Z to 2026-12-18T06:26:13.312Z, HTTP 200, SHA-256 e0e5c990fa0f890bca5498e57e84227d6ac72ee257577230d8cc28b04146aac0
+Page 5: 2026-12-18T06:26:13.317Z to 2026-12-18T06:26:13.845Z, HTTP 200, SHA-256 861cbf824c4b261224d720221e9bc8ce58094501dbd7266394bf90cae46b3d6d
+Private snapshot SHA-256 (uncompressed): 55cdb1cc22566b68f5ce1b1f3883237740869154435ac10ad8508ebbdcf2cbc8
