@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000407419_UNFOLLOW_victorcaminovlc_elivigil__37da1b524f42.txt
+Original SHA-256: 5b4c625360d31c68beb606b1a77d60dc39cb5a03a5e64c10dd396568a0939472
+Change: UNFOLLOW @victorcaminovlc (ID 295284777) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-18T00:04:07.419Z
+Verified at (UTC): 2026-12-18T00:34:15.510Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T00:04:12.023Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3616
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T00:34:13.952Z to 2026-12-18T00:34:14.373Z, HTTP 200, SHA-256 c3e5662916f3f1e6918ec969146f3bf179cb5f6257c8ffe887b685a0602bc0f7
+Page 2: 2026-12-18T00:34:14.377Z to 2026-12-18T00:34:14.762Z, HTTP 200, SHA-256 68e2eac928e42f6b17e9e3c53197c510ac8ccc4ee52dbdfc9b0570f2093d5461
+Page 3: 2026-12-18T00:34:14.768Z to 2026-12-18T00:34:15.151Z, HTTP 200, SHA-256 5007ade5dc8137c3ec892e182ae83965e185d3acd441f658b40922af5c7e883b
+Page 4: 2026-12-18T00:34:15.156Z to 2026-12-18T00:34:15.510Z, HTTP 200, SHA-256 de8cf744289dea36d2ba4a570bac0b921dda03712ed90a4fc33cc928c9eab4c5
+Private snapshot SHA-256 (uncompressed): 0cb2afa15495bf12855a67f59cf9edf02db2b76af72738232cbc3e532ad7588f
