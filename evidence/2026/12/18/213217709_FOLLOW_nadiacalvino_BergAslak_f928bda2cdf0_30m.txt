@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213217709_FOLLOW_nadiacalvino_BergAslak_f928bda2cdf0.txt
+Original SHA-256: f1a318ba1ad76217b22889dd03b5e2d3e32cdc05098bab14b9eee31eee4ea87c
+Change: FOLLOW @nadiacalvino (ID 602263392) -> @BergAslak (ID 1187115072281337857)
+Original observation (UTC): 2026-12-18T21:32:17.709Z
+Verified at (UTC): 2026-12-18T22:02:21.567Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T21:32:27.065Z
+Profile response SHA-256: 6a614f163113bebb589f114cc40a26d98ee02e09b6ed803c9750e50182247b8f
+Latest visible post (UTC): 2026-11-29T04:04:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1304
+GET https://api.twitter.com/2/users/602263392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T22:02:20.864Z to 2026-12-18T22:02:21.267Z, HTTP 200, SHA-256 6c4e6cbdc44c110840c99b8c9746a5ba24a5aa922ab47f616977f646117d1027
+Page 2: 2026-12-18T22:02:21.269Z to 2026-12-18T22:02:21.567Z, HTTP 200, SHA-256 b24fcfa32ff6db06211b78369216776a01fe21d4f4f94de2de5bd3abb3cadcb5
+Private snapshot SHA-256 (uncompressed): 6ac5952d242172d4456bea081a3c55f9119765497c6b256469f179bfb2e96936
