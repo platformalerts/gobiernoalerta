@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031636414_UNFOLLOW_chuecanatalia_NONE2_ON_17e1b7f34981.txt
+Original SHA-256: 75a6b031e6ae85f84adf8a92eefc912ffa02495636535489c2f6e9a7c3028e3b
+Change: UNFOLLOW @chuecanatalia (ID 1090647522425622529) -> @NONE2_ON (ID 459202451)
+Original observation (UTC): 2026-12-18T03:16:36.414Z
+Verified at (UTC): 2026-12-18T03:46:41.132Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T03:16:43.568Z
+Profile response SHA-256: 3cfd55b6d7f46e1297ad2b8f20233000e25ab3cffa0f3ba240c1752d2b313fc1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 389
+GET https://api.twitter.com/2/users/1090647522425622529/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:46:40.860Z to 2026-12-18T03:46:41.132Z, HTTP 200, SHA-256 94f58fdc7132c25c848f93d721dcd2bedeb39be3c7c46e6bd9fb11aa94f38648
+Private snapshot SHA-256 (uncompressed): 6771e9a8d539b932ac876a1801856cdaf4c009f821f9b50344bc512a33f899bc
