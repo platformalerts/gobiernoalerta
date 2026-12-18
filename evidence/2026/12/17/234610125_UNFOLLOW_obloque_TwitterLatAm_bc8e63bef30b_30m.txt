@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234610125_UNFOLLOW_obloque_TwitterLatAm_bc8e63bef30b.txt
+Original SHA-256: 93f64d282d9863fdedc3a98e4849534e0906c1ec4a0b5ba604ecdd9eefab55ed
+Change: UNFOLLOW @obloque (ID 155544328) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T23:46:10.125Z
+Verified at (UTC): 2026-12-18T00:16:17.401Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T23:46:21.019Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5541
+GET https://api.twitter.com/2/users/155544328/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T00:16:14.846Z to 2026-12-18T00:16:15.195Z, HTTP 200, SHA-256 909bf5e4b4f7e0bab9bd0de718ec986865fb241db618dc116d57341a7e924803
+Page 2: 2026-12-18T00:16:15.198Z to 2026-12-18T00:16:15.595Z, HTTP 200, SHA-256 d3080b6dedc66bde61de200dcfc2b2d1be42c50e187b3c84603a184ef4b9f469
+Page 3: 2026-12-18T00:16:15.597Z to 2026-12-18T00:16:16.028Z, HTTP 200, SHA-256 ff2dad6c26908b0482ae89a4e644d889deb620ea81d7940f701078c03f9a2e3b
+Page 4: 2026-12-18T00:16:16.032Z to 2026-12-18T00:16:16.565Z, HTTP 200, SHA-256 a275c705be1f6096e70cdf32a528898d25162cb7448fb8041d73b221a144de1d
+Page 5: 2026-12-18T00:16:16.569Z to 2026-12-18T00:16:17.083Z, HTTP 200, SHA-256 84f1481871f509419aa9ec35e772f646c904613d0aca2187ea82be30a10911d6
+Page 6: 2026-12-18T00:16:17.091Z to 2026-12-18T00:16:17.401Z, HTTP 200, SHA-256 816d47b19835b77024562b6f5eab134d18d3429397d93ab6967b6c5784b076c1
+Private snapshot SHA-256 (uncompressed): 6e53fbe6e4e292b0d9a2d8740c532eb74e8c76a24f9c07a72e1edcab8ce56893
