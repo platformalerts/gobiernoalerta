@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181226133_UNFOLLOW_instrabajoyss_JuanRDuarte_2974acd96b6f.txt
+Original SHA-256: 337af699c36bff6fcb31ded2fd72b1a86182920b7f4b76a6d1d1ce79e5972a86
+Change: UNFOLLOW @instrabajoyss (ID 827258953926995969) -> @JuanRDuarte (ID 1385226278)
+Original observation (UTC): 2026-12-18T18:12:26.133Z
+Verified at (UTC): 2026-12-18T18:42:36.792Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T18:12:32.627Z
+Profile response SHA-256: f702697600e085821330a217cf64817dc82b6556e7ff070dd8f956a5638f4069
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4317
+GET https://api.twitter.com/2/users/827258953926995969/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T18:42:34.848Z to 2026-12-18T18:42:35.319Z, HTTP 200, SHA-256 180c3753fcc7550811673c769ea1f9f18e6025408446759e186bcf85e99402fd
+Page 2: 2026-12-18T18:42:35.322Z to 2026-12-18T18:42:35.668Z, HTTP 200, SHA-256 c2c19fb6632bd2cc06bb372a95a7409c431a69611b5cfd5e932a686ab79e4b7c
+Page 3: 2026-12-18T18:42:35.676Z to 2026-12-18T18:42:36.074Z, HTTP 200, SHA-256 810e1f33358d46c9f996d23575b24d864782f1b6ad15916ee6769ce11fd3e6b9
+Page 4: 2026-12-18T18:42:36.079Z to 2026-12-18T18:42:36.494Z, HTTP 200, SHA-256 de869136c2890760f9013329d9cb276b80dae9b1b3ccc8916ccf9814abe76462
+Page 5: 2026-12-18T18:42:36.500Z to 2026-12-18T18:42:36.792Z, HTTP 200, SHA-256 cc92a143d28494765ef0962b593f01b9cb06aac4d55121c6018f8be450f10965
+Private snapshot SHA-256 (uncompressed): c3ba04b9176795a5356db2a2a4f0efbbaba5e768bfce584b09ca5614c2f6aeba
