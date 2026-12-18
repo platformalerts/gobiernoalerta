@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152414051_UNFOLLOW_eliasbendodo_elivigil__2fc8f4e54f91.txt
+Original SHA-256: ffe15776d15c56c4e0e10e57b638386affc99d4ec19991e4bac9c4a1aa7724f3
+Change: UNFOLLOW @eliasbendodo (ID 172378536) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-18T15:24:14.051Z
+Verified at (UTC): 2026-12-18T15:54:25.394Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T15:24:19.229Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7402
+GET https://api.twitter.com/2/users/172378536/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-18T15:54:21.849Z to 2026-12-18T15:54:22.281Z, HTTP 200, SHA-256 bcdb4142a639be4693d6a17add29485c07c24b62c6310c071c4c124881163cb5
+Page 2: 2026-12-18T15:54:22.283Z to 2026-12-18T15:54:22.806Z, HTTP 200, SHA-256 b1949a78a189412f20c9fb5ef1cfc039cd70ac84807c6ae687f08c2ea12e5bca
+Page 3: 2026-12-18T15:54:22.808Z to 2026-12-18T15:54:23.224Z, HTTP 200, SHA-256 96a1cd728609ef6dea7d82e90015ceb3800d19c424dfcf854ce94384ebe8fc3b
+Page 4: 2026-12-18T15:54:23.228Z to 2026-12-18T15:54:23.631Z, HTTP 200, SHA-256 2b4ddae3f64d67bf6dba7632c1ceafb32688864cfa71d2db1d73aa08cae731d1
+Page 5: 2026-12-18T15:54:23.636Z to 2026-12-18T15:54:24.222Z, HTTP 200, SHA-256 81212e69c372cfee7629750db478f9f76a492d6b6668756736eb98c88f9ab34d
+Page 6: 2026-12-18T15:54:24.227Z to 2026-12-18T15:54:24.718Z, HTTP 200, SHA-256 101a8774692e00ca682a87d629dced020afc2d81bf847725034e998d6a0264d7
+Page 7: 2026-12-18T15:54:24.722Z to 2026-12-18T15:54:25.103Z, HTTP 200, SHA-256 d5f8e02edd40619df8eacf74eb55c8faeba61563a7ed0ed11819193a3e3f6de7
+Page 8: 2026-12-18T15:54:25.107Z to 2026-12-18T15:54:25.394Z, HTTP 200, SHA-256 d47aecaf46f843220633ca83a3b8fd90b0912f4db3a88813fe74e74f7255ce8a
+Private snapshot SHA-256 (uncompressed): 2911c4a0fdb135d2414198a51e7e85052aaf040b484503ed4c893b74b1dc4446
