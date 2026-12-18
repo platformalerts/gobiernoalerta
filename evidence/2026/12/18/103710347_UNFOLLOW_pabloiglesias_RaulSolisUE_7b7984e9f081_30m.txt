@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103710347_UNFOLLOW_pabloiglesias_RaulSolisUE_7b7984e9f081.txt
+Original SHA-256: 2dc57cc88824218329cfd659a7558515c5cfcfff7a1fbfb9d0f04ed6842ae6cd
+Change: UNFOLLOW @pabloiglesias (ID 158342368) -> @RaulSolisUE (ID 1608873720294117379)
+Original observation (UTC): 2026-12-18T10:37:10.347Z
+Verified at (UTC): 2026-12-18T11:07:17.003Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T10:37:13.997Z
+Profile response SHA-256: a9f4186931d956a034a1761952829f00d599fa5d2c0bfeea9468c443285f4e94
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7933
+GET https://api.twitter.com/2/users/158342368/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-18T11:07:13.846Z to 2026-12-18T11:07:14.202Z, HTTP 200, SHA-256 b75b215d9a35710b46153e2fcbd1c1844409e9359341c455f0d409eef6b2dcc4
+Page 2: 2026-12-18T11:07:14.204Z to 2026-12-18T11:07:14.550Z, HTTP 200, SHA-256 ee410e7eb3cbd6529a676724d7cd53eaaf1c2865388f402067ee49f47d3188ab
+Page 3: 2026-12-18T11:07:14.557Z to 2026-12-18T11:07:14.961Z, HTTP 200, SHA-256 cbc6fb8e6f13d49f995a9cc4810db89e513ed5577177ad9c5f90de17f211f536
+Page 4: 2026-12-18T11:07:14.965Z to 2026-12-18T11:07:15.436Z, HTTP 200, SHA-256 c7c4c3b82b913743d98f1fcd8a4a4544491b8526c3180b42234f244070c48f28
+Page 5: 2026-12-18T11:07:15.440Z to 2026-12-18T11:07:15.817Z, HTTP 200, SHA-256 b8eacb24deac8a04500f23616bdd03d9e3257ff9d876b139cf81273b07f9b319
+Page 6: 2026-12-18T11:07:15.824Z to 2026-12-18T11:07:16.216Z, HTTP 200, SHA-256 60b1c7e157d22a6a4e4fa6d51dcfe3eb3521810d07b24bc573e01fae1c64371b
+Page 7: 2026-12-18T11:07:16.221Z to 2026-12-18T11:07:16.652Z, HTTP 200, SHA-256 90d7a44ecdc3f17d589df64762b97842dc96a1eb820fb10721f56a36fe1313c0
+Page 8: 2026-12-18T11:07:16.657Z to 2026-12-18T11:07:17.003Z, HTTP 200, SHA-256 b6f0ea901ea3a9c66484e7183d191829c2bae18732f489c53a5372d9a8952152
+Private snapshot SHA-256 (uncompressed): fb556a07feba8c9d03abb811a6ccc6dcf219b4fba6dbd1cbb6b6ba9c4917a5ae
