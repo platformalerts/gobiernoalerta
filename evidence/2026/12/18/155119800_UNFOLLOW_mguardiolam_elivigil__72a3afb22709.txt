@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 155119800_UNFOLLOW_mguardiolam_elivigil__72a3afb22709
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mguardiolam (ID 1490631187232178177) https://x.com/mguardiolam
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-18T15:51:19.800Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3255
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T13:57:18.206Z to 2026-12-17T13:57:18.933Z, HTTP 200, SHA-256 9a9b118fc3396d275b8046d64f11254efaebec7251a2f08364f5cb16d68209f5
+Page 2: 2026-12-17T13:57:18.935Z to 2026-12-17T13:57:19.345Z, HTTP 200, SHA-256 70da8f0c207c37655dc16a8cd4261543aba055a92d327e6011e407219389debc
+Page 3: 2026-12-17T13:57:19.348Z to 2026-12-17T13:57:20.034Z, HTTP 200, SHA-256 1488a544cbad22436bbd5204e5549f342b0a243f127f8a861b032cc8af88f638
+Page 4: 2026-12-17T13:57:20.037Z to 2026-12-17T13:57:20.325Z, HTTP 200, SHA-256 16beddb14ac369128a9bfc8a5c088ea48c4866f0110b99afbefb3ee9f34a2c29
+Private snapshot SHA-256 (uncompressed): 0e22c238709f92dfbdc532be83d9efc2f1664347eb0d3d059833227b2e7e27a2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3254
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T15:51:18.084Z to 2026-12-18T15:51:18.620Z, HTTP 200, SHA-256 9a9b118fc3396d275b8046d64f11254efaebec7251a2f08364f5cb16d68209f5
+Page 2: 2026-12-18T15:51:18.628Z to 2026-12-18T15:51:18.977Z, HTTP 200, SHA-256 70da8f0c207c37655dc16a8cd4261543aba055a92d327e6011e407219389debc
+Page 3: 2026-12-18T15:51:18.983Z to 2026-12-18T15:51:19.401Z, HTTP 200, SHA-256 b7712bdf6f0efed1507a8c2aeebc2ef4665be307041738b6a3cf31d02774ae0c
+Page 4: 2026-12-18T15:51:19.409Z to 2026-12-18T15:51:19.800Z, HTTP 200, SHA-256 27e077cb246f037c16a6e556d313230169786e6b4ca058cd928d1368b2c7536d
+Private snapshot SHA-256 (uncompressed): f54507c8efed5f3f42d156309093350e2b87af2b1dcdef51f12b9749964a948f
