@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173812782_UNFOLLOW_agarzon_Hexisfilo_e6db616d7c34.txt
+Original SHA-256: 286e5ea7035985007520dfcd6e2d3b50fb961a8e9ac1f2a25676c02ac4852392
+Change: UNFOLLOW @agarzon (ID 11904592) -> @Hexisfilo (ID 2425528731)
+Original observation (UTC): 2026-12-18T17:38:12.782Z
+Verified at (UTC): 2026-12-18T18:08:15.581Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T17:38:16.549Z
+Profile response SHA-256: d622d34203459daae9c425ece3bcf0871a57b53eab9ec75cb8ce46d1d9fbb51e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1990
+GET https://api.twitter.com/2/users/11904592/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T18:08:14.849Z to 2026-12-18T18:08:15.236Z, HTTP 200, SHA-256 8d5fa725c3ef431ac87be6cdb0e8b202a79be8ab5a18d829baa712e0c06e345d
+Page 2: 2026-12-18T18:08:15.238Z to 2026-12-18T18:08:15.581Z, HTTP 200, SHA-256 16e1f15133d52bf6fc14207d6024dafa6e7638d6725151582be6cdf0c4355036
+Private snapshot SHA-256 (uncompressed): 0cb81756de60ba68008d96f21940e12bf36d8506646271da37185f2eb6ae4f78
