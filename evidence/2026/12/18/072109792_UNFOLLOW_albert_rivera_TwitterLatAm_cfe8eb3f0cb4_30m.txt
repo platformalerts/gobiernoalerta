@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072109792_UNFOLLOW_albert_rivera_TwitterLatAm_cfe8eb3f0cb4.txt
+Original SHA-256: bf65e05b85c0a8133c34f31e78cb503d5a6aab22ca0b5e4a9bf90d3d2f480277
+Change: UNFOLLOW @albert_rivera (ID 108994652) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-18T07:21:09.792Z
+Verified at (UTC): 2026-12-18T07:51:19.720Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T07:21:16.313Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2473
+GET https://api.twitter.com/2/users/108994652/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T07:51:18.617Z to 2026-12-18T07:51:19.022Z, HTTP 200, SHA-256 5311c2b1e43697e318658eae87b635d0d2bb0fccaca0ea2e4327c0bfc315eee1
+Page 2: 2026-12-18T07:51:19.025Z to 2026-12-18T07:51:19.421Z, HTTP 200, SHA-256 fd64d1712071d58893f39909bd548b2a64ce55a924de80a0ee4c0f60cd10ea10
+Page 3: 2026-12-18T07:51:19.425Z to 2026-12-18T07:51:19.720Z, HTTP 200, SHA-256 4c26bf748092452fd6bea1f2e03756e914a21e4ec363abb8852c1e2aaf03ad49
+Private snapshot SHA-256 (uncompressed): 25552dde4c0db19153042909d56c032005059506cf95a94f537aaa13659062ae
