@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 202806517_FOLLOW_cepyme__CIEMBadajoz_6f44c728b838
+Change: FOLLOW (inferred from account IDs)
+Source: @cepyme_ (ID 819254822) https://x.com/cepyme_
+Target: @CIEMBadajoz (ID 1592492364135895040) https://x.com/CIEMBadajoz
+X account fields (JSON extract): {"id":"1592492364135895040","name":"CIEM","username":"CIEMBadajoz"}
+Observed at (UTC): 2026-12-18T20:28:06.517Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2207
+GET https://api.twitter.com/2/users/819254822/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T05:49:24.457Z to 2026-12-17T05:49:24.831Z, HTTP 200, SHA-256 5eade36f7d094b844c8eb76984b29f2777721eaf7ad5cbcc99d433f831e0d7fa
+Page 2: 2026-12-17T05:49:24.838Z to 2026-12-17T05:49:25.205Z, HTTP 200, SHA-256 f5331f0b31e895d7a8c5c60ec824e7c484c7e83391d987134ccf7c579beda3c2
+Page 3: 2026-12-17T05:49:25.208Z to 2026-12-17T05:49:25.482Z, HTTP 200, SHA-256 e5b79f45438e6e26e70ea7bfedddffe3c985559888f2dd57dfa600753e15acac
+Private snapshot SHA-256 (uncompressed): ddabbeb9f56b52ee1531961e315c1860802abf813baae3b0aa04df68d9a2172f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2208
+GET https://api.twitter.com/2/users/819254822/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T20:28:05.214Z to 2026-12-18T20:28:05.770Z, HTTP 200, SHA-256 97a5729c9f361ddc6fb2734be135f71c16bdf3aaa3f1ba32d17ae6e7dd4ac7db
+Page 2: 2026-12-18T20:28:05.776Z to 2026-12-18T20:28:06.250Z, HTTP 200, SHA-256 6d44e5107de0676d324c3a9d005032f226ef220b4eab4324fa4dd339c67aa4e9
+Page 3: 2026-12-18T20:28:06.255Z to 2026-12-18T20:28:06.517Z, HTTP 200, SHA-256 728b1201c20853f6f439dc16b1173db5ab873646df8017867a5f205e1261005f
+Private snapshot SHA-256 (uncompressed): d5b665b4a2e27fc88cd525eb85e446f487ab34345629fcc94e56f13cbcb84486
