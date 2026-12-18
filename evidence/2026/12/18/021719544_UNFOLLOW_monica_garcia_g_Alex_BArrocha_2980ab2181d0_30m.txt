@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021719544_UNFOLLOW_monica_garcia_g_Alex_BArrocha_2980ab2181d0.txt
+Original SHA-256: 4907dd7daf5250aa6446382cbc5232fdc9fec12bdb0332fc76f5d5ca925baad0
+Change: UNFOLLOW @monica_garcia_g (ID 561857372) -> @Alex_BArrocha (ID 270661079)
+Original observation (UTC): 2026-12-18T02:17:19.544Z
+Verified at (UTC): 2026-12-18T02:47:26.418Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T02:17:23.954Z
+Profile response SHA-256: 315c986854e7be31fbb73f49e72ec45e978e29ae57bce8ba034094f55103d5f8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3244
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T02:47:24.854Z to 2026-12-18T02:47:25.207Z, HTTP 200, SHA-256 5fc53fd84759991870e047f6ade21d6ca9df6f912b4da496055588bcdbafa2fd
+Page 2: 2026-12-18T02:47:25.210Z to 2026-12-18T02:47:25.764Z, HTTP 200, SHA-256 4ddecdf4a3f88a21e5af4461fa99f287ad1b5c02ef9e0fd1199fd075f65f9fb3
+Page 3: 2026-12-18T02:47:25.772Z to 2026-12-18T02:47:26.155Z, HTTP 200, SHA-256 c056ec3ed89a4770ef006da87cc53594bbeb7411a3852edc7d58eb98a72a52c8
+Page 4: 2026-12-18T02:47:26.157Z to 2026-12-18T02:47:26.418Z, HTTP 200, SHA-256 dde731169d74cd415f4556030c9a1b008101acb0fb9bf6c432865a2da3ed3432
+Private snapshot SHA-256 (uncompressed): 10b8e366ccd1b88b7660637519eeaa37f0b12bd17d6a51d4bba3535dc698cdc6
