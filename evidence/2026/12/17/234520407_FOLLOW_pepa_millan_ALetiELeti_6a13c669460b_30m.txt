@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234520407_FOLLOW_pepa_millan_ALetiELeti_6a13c669460b.txt
+Original SHA-256: 2cee341b3e37412f2722f728e43fe305dc469fef701561ff460a2a83c84bd418
+Change: FOLLOW @pepa_millan (ID 1103432653536149504) -> @ALetiELeti (ID 1848444415368368129)
+Original observation (UTC): 2026-12-17T23:45:20.407Z
+Verified at (UTC): 2026-12-18T00:15:30.552Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T23:45:25.731Z
+Profile response SHA-256: 17be9e639b317d4a6ca8a2982a81725f83de9411efd9f4fa86ac90e1808aa5e6
+Latest visible post (UTC): 2026-12-17T21:30:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1125
+GET https://api.twitter.com/2/users/1103432653536149504/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T00:15:29.842Z to 2026-12-18T00:15:30.310Z, HTTP 200, SHA-256 120e9235340b4c798076f7c2c62e0c1a7dedc0240d590d56af77fa1ef4e8805e
+Page 2: 2026-12-18T00:15:30.312Z to 2026-12-18T00:15:30.552Z, HTTP 200, SHA-256 40ecead2227ae26ccd3cb25d92be3fae86ec7b0246c78c090b0106d7e458f918
+Private snapshot SHA-256 (uncompressed): a4bd86e02bcc5d285dec3b0c33321ec64ccaf9cfd82b4a62e7e4a3d19fac2e53
