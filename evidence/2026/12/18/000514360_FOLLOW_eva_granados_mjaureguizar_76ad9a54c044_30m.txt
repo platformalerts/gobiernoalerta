@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000514360_FOLLOW_eva_granados_mjaureguizar_76ad9a54c044.txt
+Original SHA-256: 6e29e1e09d97b9ba627cbead5fccc8d766306f644a207b553932f8af76030178
+Change: FOLLOW @eva_granados (ID 210607838) -> @mjaureguizar (ID 121175486)
+Original observation (UTC): 2026-12-18T00:05:14.360Z
+Verified at (UTC): 2026-12-18T00:35:22.446Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T00:05:18.106Z
+Profile response SHA-256: 1ead1ebe99b524593a09ed04c310ccb14877c858111a1ad429e90fe4bef7d9c1
+Latest visible post (UTC): 2026-12-17T22:39:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5805
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T00:35:19.871Z to 2026-12-18T00:35:20.245Z, HTTP 200, SHA-256 eaabc9115c7a76a8e299c53e2c8e2746b3b5fb0836f0b5dfe4ba57c7e3f3c48f
+Page 2: 2026-12-18T00:35:20.247Z to 2026-12-18T00:35:20.669Z, HTTP 200, SHA-256 754a96f72a5a5949ab509b649e7062d951ba636ce41de58ccf578e22ac9f216b
+Page 3: 2026-12-18T00:35:20.672Z to 2026-12-18T00:35:21.151Z, HTTP 200, SHA-256 3fe5b528b54094331cfce5cb7a073e335b410cae3b83b6f1b6d6d192f9556e5a
+Page 4: 2026-12-18T00:35:21.154Z to 2026-12-18T00:35:21.545Z, HTTP 200, SHA-256 c886fa9ccd81a4621e0bf3dd527a46af8471ec76965bf98847d89491ae219867
+Page 5: 2026-12-18T00:35:21.549Z to 2026-12-18T00:35:22.037Z, HTTP 200, SHA-256 0cd9aaee85529ecc102f0f7f9a72ec04700fa3a12454c4f5c8287871cab770b4
+Page 6: 2026-12-18T00:35:22.042Z to 2026-12-18T00:35:22.446Z, HTTP 200, SHA-256 596767de9a5e811b550610acdcdb3bb577ff814bd8f8a3ac1febb162043a8efc
+Private snapshot SHA-256 (uncompressed): 22d0e1a905f5104e3f09c6b7f43618b7084b01bda84166cf6d703bfa9bbf48ee
