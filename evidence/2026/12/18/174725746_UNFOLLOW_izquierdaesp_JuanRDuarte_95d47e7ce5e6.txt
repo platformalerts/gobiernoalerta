@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 174725746_UNFOLLOW_izquierdaesp_JuanRDuarte_95d47e7ce5e6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @izquierdaesp (ID 1707364831836135424) https://x.com/izquierdaesp
+Target: @JuanRDuarte (ID 1385226278) https://x.com/JuanRDuarte
+X account fields (JSON extract): {"id":"1385226278","name":"Juan Ramon Duarte","username":"JuanRDuarte"}
+Observed at (UTC): 2026-12-18T17:47:25.746Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 230
+GET https://api.twitter.com/2/users/1707364831836135424/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T10:22:30.051Z to 2026-12-18T10:22:30.328Z, HTTP 200, SHA-256 f1f99407b020033374874ae829cc6434e4f528733a03686e6a1ce093cae1abad
+Private snapshot SHA-256 (uncompressed): d2980faab5c6a7907932802ca8d15beea8c36b00538551d9b1312b4b75d6d793
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 229
+GET https://api.twitter.com/2/users/1707364831836135424/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:47:25.452Z to 2026-12-18T17:47:25.746Z, HTTP 200, SHA-256 fb0ae9b16cca92b5db2d5f3436551c6e31967e2e86f1e41c1f7882971787f86b
+Private snapshot SHA-256 (uncompressed): d31a0e8a6d029ab9a3171632f89e4f807d3124dc19d693e0c716f1df6b2c4daf
