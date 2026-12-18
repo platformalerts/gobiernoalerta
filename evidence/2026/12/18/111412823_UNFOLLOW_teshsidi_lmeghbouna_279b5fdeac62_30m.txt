@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111412823_UNFOLLOW_teshsidi_lmeghbouna_279b5fdeac62.txt
+Original SHA-256: 9898e933f0185b323d08c4e4338ae4ced1b04725fd0a3421577a04819dc157aa
+Change: UNFOLLOW @teshsidi (ID 1266577880) -> @lmeghbouna (ID 1322608825506168833)
+Original observation (UTC): 2026-12-18T11:14:12.823Z
+Verified at (UTC): 2026-12-18T11:44:14.092Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T11:14:19.028Z
+Profile response SHA-256: fd05501de02e4e87f73ab6dc6ce9da8fc5da71283cc4711556e06a72c377fd52
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2909
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T11:44:12.850Z to 2026-12-18T11:44:13.260Z, HTTP 200, SHA-256 25c21d60897eb4c63fc34d5a06f409c868c7b893d91a63b0e3f09a5e41b5822b
+Page 2: 2026-12-18T11:44:13.262Z to 2026-12-18T11:44:13.620Z, HTTP 200, SHA-256 c17197a452beec33d249241b0549b29e9c0521288823a7cfe540dcdf5790a76e
+Page 3: 2026-12-18T11:44:13.622Z to 2026-12-18T11:44:14.092Z, HTTP 200, SHA-256 5b0f842cf73bc3317f33faf1a408e9d64949874afb1428cac6a83e4f946fadcf
+Private snapshot SHA-256 (uncompressed): ae3e58f55088871d435ac20a44ad5eefcc9391ed7c8f8f6c7832dfb0437c1393
