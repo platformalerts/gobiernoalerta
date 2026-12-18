@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024519595_UNFOLLOW_jon_echeverria__elivigil__5c0c9d17fd90.txt
+Original SHA-256: 33163cf3517ef0d05382be15575b7823d37f7c7f86abed12887e595fe33bd9e0
+Change: UNFOLLOW @jon_echeverria_ (ID 1184913506522546176) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-18T02:45:19.595Z
+Verified at (UTC): 2026-12-18T03:15:28.529Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T02:45:24.775Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1106
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:15:27.856Z to 2026-12-18T03:15:28.228Z, HTTP 200, SHA-256 a68f336f474c276b06cc22598ccd6f92e5eee05dfadca0a32d34c8491de2edab
+Page 2: 2026-12-18T03:15:28.230Z to 2026-12-18T03:15:28.529Z, HTTP 200, SHA-256 c089cad7253813721f386133477a660d4074030ec48f5f8d00828924851fa948
+Private snapshot SHA-256 (uncompressed): 03cfb7848a9fe00cef703ad8b7bcc054898866637ef1edb38307fd754d5ad6f6
