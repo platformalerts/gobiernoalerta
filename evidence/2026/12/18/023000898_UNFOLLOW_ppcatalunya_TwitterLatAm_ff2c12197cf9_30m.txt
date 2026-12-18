@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023000898_UNFOLLOW_ppcatalunya_TwitterLatAm_ff2c12197cf9.txt
+Original SHA-256: fdbb2a046e0b7ef98769ce5fe78cf717a691980c57ea6c639d0a876ab3aa7c82
+Change: UNFOLLOW @ppcatalunya (ID 77963344) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-18T02:30:00.898Z
+Verified at (UTC): 2026-12-18T03:00:02.751Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T02:30:08.535Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1145
+GET https://api.twitter.com/2/users/77963344/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:00:01.890Z to 2026-12-18T03:00:02.482Z, HTTP 200, SHA-256 a2a378b8aa0e6d42e01ba3021ca4a8cfcf6526f7fa784b69c91ea21a4679b536
+Page 2: 2026-12-18T03:00:02.484Z to 2026-12-18T03:00:02.751Z, HTTP 200, SHA-256 76a152fe12081eca65ea1fab829fbd6de345383c5d944998bdc5ff0667018258
+Private snapshot SHA-256 (uncompressed): 4313296aaea65ea23fcbcb31ab29585b7b426206576dd3ec361bb6eca31984dc
