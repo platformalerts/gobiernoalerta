@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 023000898_UNFOLLOW_ppcatalunya_TwitterLatAm_ff2c12197cf9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ppcatalunya (ID 77963344) https://x.com/ppcatalunya
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-18T02:30:00.898Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1146
+GET https://api.twitter.com/2/users/77963344/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T15:28:07.515Z to 2026-12-17T15:28:07.920Z, HTTP 200, SHA-256 a2a378b8aa0e6d42e01ba3021ca4a8cfcf6526f7fa784b69c91ea21a4679b536
+Page 2: 2026-12-17T15:28:07.922Z to 2026-12-17T15:28:08.203Z, HTTP 200, SHA-256 97de672dbb1758419064c76999d2773f0d4d5dcdfe9ec11b7619066960ce3f3a
+Private snapshot SHA-256 (uncompressed): f11dacb227fa2be31ad67743da542ec48614ad4f6a90289a80e2588a78298e57
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1145
+GET https://api.twitter.com/2/users/77963344/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T02:30:00.264Z to 2026-12-18T02:30:00.653Z, HTTP 200, SHA-256 a2a378b8aa0e6d42e01ba3021ca4a8cfcf6526f7fa784b69c91ea21a4679b536
+Page 2: 2026-12-18T02:30:00.657Z to 2026-12-18T02:30:00.898Z, HTTP 200, SHA-256 76a152fe12081eca65ea1fab829fbd6de345383c5d944998bdc5ff0667018258
+Private snapshot SHA-256 (uncompressed): f66a9b8a21fec4ae2c8741364d430063935fdf5b27834f23c34fabaec62dd7b6
