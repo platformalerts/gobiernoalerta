@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202806517_FOLLOW_cepyme__CIEMBadajoz_6f44c728b838.txt
+Original SHA-256: 2e13a9d62cfee6730e13809d242c594a30b89610c21d3f9671831113f18e80e0
+Change: FOLLOW @cepyme_ (ID 819254822) -> @CIEMBadajoz (ID 1592492364135895040)
+Original observation (UTC): 2026-12-18T20:28:06.517Z
+Verified at (UTC): 2026-12-18T20:58:14.957Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T20:28:17.066Z
+Profile response SHA-256: 866b5b8ae2b6036aa1ae38f02765ba91789aa9af40c99a063a7c4b8f612c2c2c
+Latest visible post (UTC): 2026-12-16T12:04:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2208
+GET https://api.twitter.com/2/users/819254822/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T20:58:13.863Z to 2026-12-18T20:58:14.290Z, HTTP 200, SHA-256 97a5729c9f361ddc6fb2734be135f71c16bdf3aaa3f1ba32d17ae6e7dd4ac7db
+Page 2: 2026-12-18T20:58:14.292Z to 2026-12-18T20:58:14.642Z, HTTP 200, SHA-256 6d44e5107de0676d324c3a9d005032f226ef220b4eab4324fa4dd339c67aa4e9
+Page 3: 2026-12-18T20:58:14.647Z to 2026-12-18T20:58:14.957Z, HTTP 200, SHA-256 728b1201c20853f6f439dc16b1173db5ab873646df8017867a5f205e1261005f
+Private snapshot SHA-256 (uncompressed): 67f2681df0055a71115bf2afd6691b84f435edc27aefc8b7517128d33de7ed11
