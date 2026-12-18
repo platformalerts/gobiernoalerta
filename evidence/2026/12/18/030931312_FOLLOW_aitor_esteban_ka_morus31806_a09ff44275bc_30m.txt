@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030931312_FOLLOW_aitor_esteban_ka_morus31806_a09ff44275bc.txt
+Original SHA-256: 95612957a94d01c1624063a3f8ebf42fac7f98322668da8fb5213b57fa112847
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @ka_morus31806 (ID 1702419124649910272)
+Original observation (UTC): 2026-12-18T03:09:31.312Z
+Verified at (UTC): 2026-12-18T03:39:34.705Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:09:35.176Z
+Profile response SHA-256: 55e67edf1e92a3084e60e21f41b9b0741f8fe0a686935b63d57ebdf53ce9f527
+Latest visible post (UTC): 2026-12-18T02:25:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1972
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:39:33.852Z to 2026-12-18T03:39:34.254Z, HTTP 200, SHA-256 330a6607eef82dac6bb62f3b5d790468c26aca10445671315959c94d15494f08
+Page 2: 2026-12-18T03:39:34.256Z to 2026-12-18T03:39:34.705Z, HTTP 200, SHA-256 7a1e921412de5952408873442ce68075df6f5aaf1105a6e8e2d7b656a3402a17
+Private snapshot SHA-256 (uncompressed): 2dd265a2eba7e2a9a6f4e2118fba31707944544db2c3f5cd3644b6a7166050b9
