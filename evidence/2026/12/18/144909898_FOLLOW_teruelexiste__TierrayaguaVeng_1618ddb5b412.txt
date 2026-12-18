@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 144909898_FOLLOW_teruelexiste__TierrayaguaVeng_1618ddb5b412
+Change: FOLLOW (inferred from account IDs)
+Source: @teruelexiste_ (ID 988813578588258304) https://x.com/teruelexiste_
+Target: @TierrayaguaVeng (ID 2904070276) https://x.com/TierrayaguaVeng
+X account fields (JSON extract): {"id":"2904070276","name":"tierrayagua","username":"TierrayaguaVeng"}
+Observed at (UTC): 2026-12-18T14:49:09.898Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1402
+GET https://api.twitter.com/2/users/988813578588258304/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T07:30:16.990Z to 2026-12-18T07:30:17.409Z, HTTP 200, SHA-256 7b7c69f50de2750652467f5ec520a907ba2287db9fb15ab24dc1167e091a4a18
+Page 2: 2026-12-18T07:30:17.414Z to 2026-12-18T07:30:17.699Z, HTTP 200, SHA-256 c03e2b04f8cb489f9ecc8a4c7bc09f52f1512f43c3b7cc05375277a3c6fdac27
+Private snapshot SHA-256 (uncompressed): 9764cb0e82e436defda6c3ce9780a68724c4b43496617619ec2e7bd15b5a0d7f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1404
+GET https://api.twitter.com/2/users/988813578588258304/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T14:49:09.206Z to 2026-12-18T14:49:09.592Z, HTTP 200, SHA-256 381bd58ee9b102636e017d104c1ed533fd1de1b5947e7caae0c2ac3b4ae1f4b7
+Page 2: 2026-12-18T14:49:09.594Z to 2026-12-18T14:49:09.898Z, HTTP 200, SHA-256 a590d67df28bd9d043a3d8df1843bb2d0f4bb63aa8c0cc15b6acdfb81596f41e
+Private snapshot SHA-256 (uncompressed): 168f90fa5762e9bb068d7b8b17cc2bc22f80c54ecc3e8522ac45c792b3767b0d
