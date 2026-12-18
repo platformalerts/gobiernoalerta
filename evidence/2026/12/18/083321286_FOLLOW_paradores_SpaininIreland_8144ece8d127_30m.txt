@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083321286_FOLLOW_paradores_SpaininIreland_8144ece8d127.txt
+Original SHA-256: dd63c9d6eedef70741f89d200d18c15a44ee521362622e59dbeb0cf1eb918109
+Change: FOLLOW @paradores (ID 156424934) -> @SpaininIreland (ID 2362493821)
+Original observation (UTC): 2026-12-18T08:33:21.286Z
+Verified at (UTC): 2026-12-18T09:03:30.169Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T08:33:24.280Z
+Profile response SHA-256: 058effef3d6acdbcdcdd344cd9426d81d762687a874efe6423b7519a07f2d3a2
+Latest visible post (UTC): 2026-12-15T16:00:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 453
+GET https://api.twitter.com/2/users/156424934/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T09:03:29.852Z to 2026-12-18T09:03:30.169Z, HTTP 200, SHA-256 13c53977461a70b7236ea1d9581694948dc7f9e3db99b201217afa1e2d118bb0
+Private snapshot SHA-256 (uncompressed): 3b5c5e478232dd8d6b6a92b4d5000ce21895e7eb4f29a6c9f6466c7d56d3fbc3
