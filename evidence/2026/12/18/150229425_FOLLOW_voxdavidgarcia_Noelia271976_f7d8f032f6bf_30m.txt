@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150229425_FOLLOW_voxdavidgarcia_Noelia271976_f7d8f032f6bf.txt
+Original SHA-256: e4b037802fa892b13f5985e53c644df3e21ba7c38b85701e87a4c005eca0f667
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @Noelia271976 (ID 1702453314141466626)
+Original observation (UTC): 2026-12-18T15:02:29.425Z
+Verified at (UTC): 2026-12-18T15:32:37.089Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T15:02:38.115Z
+Profile response SHA-256: 5fcff992e1559ba2a3da6ee7aa73dc01263683b6b64eb4656cef115fef3a9808
+Latest visible post (UTC): 2026-12-18T13:25:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2867
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T15:32:35.857Z to 2026-12-18T15:32:36.237Z, HTTP 200, SHA-256 df6d5bb0b61e234738625cd8cf7a63e7c7fe779279983981fd29ecb0ab2dd2b2
+Page 2: 2026-12-18T15:32:36.242Z to 2026-12-18T15:32:36.694Z, HTTP 200, SHA-256 a404b0846ec8bdd7b3762bf8e380fc499fbe6610c058269df4ec8c86ccc4fb98
+Page 3: 2026-12-18T15:32:36.703Z to 2026-12-18T15:32:37.089Z, HTTP 200, SHA-256 2c422736940cc63939a57f391c50c9ee6ddceee6220164682a15a90cf5c45638
+Private snapshot SHA-256 (uncompressed): 9451fe8cafd6b46df23a2c362a091ffaa22e5258e9e3541cbed1ca8292ed0d40
