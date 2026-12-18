@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193617179_UNFOLLOW_meerrocio_DEBORAHKAHAN1_e5b3c099d159.txt
+Original SHA-256: 73121f074ae32c9637db17ab8b0f00a20070c3a1ff2017ac0004044ed9abe9f6
+Change: UNFOLLOW @meerrocio (ID 4525423215) -> @DEBORAHKAHAN1 (ID 1300201440774848512)
+Original observation (UTC): 2026-12-18T19:36:17.179Z
+Verified at (UTC): 2026-12-18T20:06:27.693Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T19:36:19.046Z
+Profile response SHA-256: 485e67b04573144d53e81c1570e7e6d6480b79dcb3bb6739bfd5278c2bbd5dbd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1950
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T20:06:26.862Z to 2026-12-18T20:06:27.290Z, HTTP 200, SHA-256 b7fc9f203e7c8e5fd68d5438615a9c98b6ff78d6de2d18432818f054c7285b24
+Page 2: 2026-12-18T20:06:27.293Z to 2026-12-18T20:06:27.693Z, HTTP 200, SHA-256 ea0846ab0f3917662d44a2d5537239c638dc4993e478745ebbf12dc920351055
+Private snapshot SHA-256 (uncompressed): e742b330c7950d766239921f9093a3973b948927ad099c510dd28cea63b6b970
