@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 173812782_UNFOLLOW_agarzon_Hexisfilo_e6db616d7c34
+Change: UNFOLLOW (inferred from account IDs)
+Source: @agarzon (ID 11904592) https://x.com/agarzon
+Target: @Hexisfilo (ID 2425528731) https://x.com/Hexisfilo
+X account fields (JSON extract): {"id":"2425528731","name":"JLMP","username":"Hexisfilo"}
+Observed at (UTC): 2026-12-18T17:38:12.782Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1991
+GET https://api.twitter.com/2/users/11904592/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T15:49:14.965Z to 2026-12-18T15:49:15.461Z, HTTP 200, SHA-256 e00a0762ecebd30f7aa8a2ed48044e02d8bbee8c44a7c37fbeb832621498d70e
+Page 2: 2026-12-18T15:49:15.465Z to 2026-12-18T15:49:15.890Z, HTTP 200, SHA-256 13dfdaa1c9cfa4a39d8c4229e836e6ad7e30857d64d3ced871858d35eba0483b
+Private snapshot SHA-256 (uncompressed): 95332939112f54aef7bde3a72a975c1a5b74b4ca15cfe0aac0036b340a66a638
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1990
+GET https://api.twitter.com/2/users/11904592/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T17:38:11.972Z to 2026-12-18T17:38:12.377Z, HTTP 200, SHA-256 8d5fa725c3ef431ac87be6cdb0e8b202a79be8ab5a18d829baa712e0c06e345d
+Page 2: 2026-12-18T17:38:12.382Z to 2026-12-18T17:38:12.782Z, HTTP 200, SHA-256 16e1f15133d52bf6fc14207d6024dafa6e7638d6725151582be6cdf0c4355036
+Private snapshot SHA-256 (uncompressed): 08c4f684b95ad78d83bd478496adff062ae708ab92b73f4d877751d7b71bcd79
