@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 010751295_UNFOLLOW_podemoscongreso_XData_1c407c22d741
+Change: UNFOLLOW (inferred from account IDs)
+Source: @podemoscongreso (ID 4782845498) https://x.com/podemoscongreso
+Target: @XData (ID 1526228120) https://x.com/XData
+X account fields (JSON extract): {"id":"1526228120","name":"Data","username":"XData"}
+Observed at (UTC): 2026-12-18T01:07:51.295Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 914
+GET https://api.twitter.com/2/users/4782845498/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:37:09.177Z to 2026-12-16T21:37:09.528Z, HTTP 200, SHA-256 a4f549205de94ce794396fa228449bfcc112d13a0e614028c576630794c7530b
+Private snapshot SHA-256 (uncompressed): 74a350c294a73125c499671563ae6a5e04220e623c6550050c958a16cbb65693
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 913
+GET https://api.twitter.com/2/users/4782845498/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:07:50.924Z to 2026-12-18T01:07:51.295Z, HTTP 200, SHA-256 80eb1001d342994cd5c4e6cc3b0ad9cd09e352d5d6460e3da0aeb3a4de846b48
+Private snapshot SHA-256 (uncompressed): 23da4576b8bd4c203f8537d89fc489cd8cbc2816b8ef0ee184aad12e1f1b2eb5
