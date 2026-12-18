@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115622360_UNFOLLOW_salvamentogob_EU_MSP_Platform_3fd19867adbf.txt
+Original SHA-256: 21a09296833008ae36548ee56e4d80d9ff7e047d2c471f9d95f083fd666355e4
+Change: UNFOLLOW @salvamentogob (ID 399345170) -> @EU_MSP_Platform (ID 719897073173323778)
+Original observation (UTC): 2026-12-18T11:56:22.360Z
+Verified at (UTC): 2026-12-18T12:26:30.994Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T11:56:30.049Z
+Profile response SHA-256: ee3ccc2785dd3a7dd903c7ec03d1f7ffd72aed255532815c309632736b1df449
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2152
+GET https://api.twitter.com/2/users/399345170/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T12:26:29.886Z to 2026-12-18T12:26:30.306Z, HTTP 200, SHA-256 6335a000d8a0ff4f407d117143a3f26edd64bf17364d33179a58e6b90c77658b
+Page 2: 2026-12-18T12:26:30.308Z to 2026-12-18T12:26:30.695Z, HTTP 200, SHA-256 b116f9aa1ddf74d6c6021dd6659dcde3ee3805abf92ee863fe9c61e82fcdda4b
+Page 3: 2026-12-18T12:26:30.701Z to 2026-12-18T12:26:30.994Z, HTTP 200, SHA-256 eb91d8b3865f2c5234fb4843574710dad7cde3c35b17490807237143bea48382
+Private snapshot SHA-256 (uncompressed): f2821afe7efdbb075be0f10b9b016032581121f0e56f7ea9b1fa50a53ad8ccab
