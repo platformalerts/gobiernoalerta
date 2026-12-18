@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071239972_UNFOLLOW_victorcaminovlc_RaulSolisUE_3e9767f2d51b.txt
+Original SHA-256: 1f6198136ff4f8220a8b8d5fd531e6f2c4769af2a4d099741ae663f30489fc1d
+Change: UNFOLLOW @victorcaminovlc (ID 295284777) -> @RaulSolisUE (ID 1608873720294117379)
+Original observation (UTC): 2026-12-18T07:12:39.972Z
+Verified at (UTC): 2026-12-18T07:42:48.067Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T07:12:48.279Z
+Profile response SHA-256: a9f4186931d956a034a1761952829f00d599fa5d2c0bfeea9468c443285f4e94
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3615
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T07:42:46.611Z to 2026-12-18T07:42:46.976Z, HTTP 200, SHA-256 d6e40069b93af1a97365bae1801a7b39fd915faed68764f55416d1be3709bd52
+Page 2: 2026-12-18T07:42:46.979Z to 2026-12-18T07:42:47.378Z, HTTP 200, SHA-256 3b4e14bcc61325dc25c809aaba0f5adb09225c4a0d82623ba8771fbd7d4a5d95
+Page 3: 2026-12-18T07:42:47.383Z to 2026-12-18T07:42:47.731Z, HTTP 200, SHA-256 6e311257b0f99638f6885980944cdf9d8d0d3ed87e1280c09d467adaa24430e4
+Page 4: 2026-12-18T07:42:47.738Z to 2026-12-18T07:42:48.067Z, HTTP 200, SHA-256 a47853a694d01548468c11811736d6a68cd4f1688578e8f790af085b1d5fa8d8
+Private snapshot SHA-256 (uncompressed): eb3f403038da8eef271ee2932e1fb170de345eb890004d441ad15f72b57d59d0
