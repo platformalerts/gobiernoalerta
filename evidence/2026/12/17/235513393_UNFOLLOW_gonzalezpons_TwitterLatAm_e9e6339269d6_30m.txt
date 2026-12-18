@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235513393_UNFOLLOW_gonzalezpons_TwitterLatAm_e9e6339269d6.txt
+Original SHA-256: 2a186ec7e244e5101f3979bba03d4645ce8f7c628b2ef80dce57212390c3bc5c
+Change: UNFOLLOW @gonzalezpons (ID 106231214) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-17T23:55:13.393Z
+Verified at (UTC): 2026-12-18T00:25:24.339Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T23:55:14.427Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5524
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T00:25:21.885Z to 2026-12-18T00:25:22.243Z, HTTP 200, SHA-256 db81b1b253580dfd1b70f424a3d30a7dd6c4b24015c72c72f2cfdb2124bc1cfb
+Page 2: 2026-12-18T00:25:22.245Z to 2026-12-18T00:25:22.680Z, HTTP 200, SHA-256 67965d0e64be357672282af1c6a608c290dcf21b79e9dc3ef97e981a8321c261
+Page 3: 2026-12-18T00:25:22.688Z to 2026-12-18T00:25:23.200Z, HTTP 200, SHA-256 995ec07877ca4486df89e6565a48fa7fbc7c9968d4c75fef1e73a2670fdefbb9
+Page 4: 2026-12-18T00:25:23.203Z to 2026-12-18T00:25:23.621Z, HTTP 200, SHA-256 189c99f29327dd903c1ff11e06acf40785107baf2901345eb5e64f6444451652
+Page 5: 2026-12-18T00:25:23.625Z to 2026-12-18T00:25:23.993Z, HTTP 200, SHA-256 6b230782975646870e56fa27bd0aab4581bfad08fe4e3c94216b30af571db4d3
+Page 6: 2026-12-18T00:25:24.000Z to 2026-12-18T00:25:24.339Z, HTTP 200, SHA-256 2c9b453a13d19e1b10a515f3b6ad27049cad8083a6a29eae13e5c47ca90e4d24
+Private snapshot SHA-256 (uncompressed): eda1cf1c9b85e709e753df0f381ff5632663db79c90da9331a026b236416938a
