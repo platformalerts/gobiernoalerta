@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064015603_UNFOLLOW_serranoalfonso_elivigil__ca12bf766471.txt
+Original SHA-256: 526ab2476752084de9a8a62c72446d2b80a4ed5de3c2adc861e5d75440df8900
+Change: UNFOLLOW @serranoalfonso (ID 239072447) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-18T06:40:15.603Z
+Verified at (UTC): 2026-12-18T07:10:18.550Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T06:40:25.035Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1355
+GET https://api.twitter.com/2/users/239072447/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T07:10:17.847Z to 2026-12-18T07:10:18.221Z, HTTP 200, SHA-256 2fc32cfdd9640d275626f7e10575bb46f2df1af9e6be6833be9bf673052b0e73
+Page 2: 2026-12-18T07:10:18.224Z to 2026-12-18T07:10:18.550Z, HTTP 200, SHA-256 10617e3bdc24930bb4685d427ebbd412da8bcc4c22599f15f715344b3afc9db1
+Private snapshot SHA-256 (uncompressed): c4b1cc165cbaedd37939433ab22c4521cd064f4743e6817423837c967157484a
