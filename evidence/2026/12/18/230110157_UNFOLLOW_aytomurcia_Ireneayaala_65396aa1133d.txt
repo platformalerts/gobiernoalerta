@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 230110157_UNFOLLOW_aytomurcia_Ireneayaala_65396aa1133d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aytomurcia (ID 847087711) https://x.com/aytomurcia
+Target: @Ireneayaala (ID 1472529011439976450) https://x.com/Ireneayaala
+X account fields (JSON extract): {"id":"1472529011439976450","name":"Irene","username":"Ireneayaala"}
+Observed at (UTC): 2026-12-18T23:01:10.157Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 387
+GET https://api.twitter.com/2/users/847087711/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T02:18:10.099Z to 2026-12-18T02:18:10.439Z, HTTP 200, SHA-256 b477c60c4ab8e6f2b9fdb157f25a2741b9dfa76b6d7ed05003b7a217dc8a1e1d
+Private snapshot SHA-256 (uncompressed): 43eb301c1cb0ebfbe4b5336037b8c0a0af778091b7c3f4359558a5a623c921b9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 386
+GET https://api.twitter.com/2/users/847087711/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:01:09.840Z to 2026-12-18T23:01:10.157Z, HTTP 200, SHA-256 d2cd17b11a2d873e17cda8135f1511ab2536b36654b0e85246f1c38ae8647615
+Private snapshot SHA-256 (uncompressed): 257ea49008759511e3393f964e8775df4690dae116c402344326d5c52c85e525
