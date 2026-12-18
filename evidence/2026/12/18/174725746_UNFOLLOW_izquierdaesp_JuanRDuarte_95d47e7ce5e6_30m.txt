@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174725746_UNFOLLOW_izquierdaesp_JuanRDuarte_95d47e7ce5e6.txt
+Original SHA-256: aa9f708a67c6f402b1e9781494b82eb098bdb52362dd414d3a883d61cfd2e0d4
+Change: UNFOLLOW @izquierdaesp (ID 1707364831836135424) -> @JuanRDuarte (ID 1385226278)
+Original observation (UTC): 2026-12-18T17:47:25.746Z
+Verified at (UTC): 2026-12-18T18:17:29.261Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T17:47:29.061Z
+Profile response SHA-256: f702697600e085821330a217cf64817dc82b6556e7ff070dd8f956a5638f4069
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 229
+GET https://api.twitter.com/2/users/1707364831836135424/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:17:29.009Z to 2026-12-18T18:17:29.261Z, HTTP 200, SHA-256 fb0ae9b16cca92b5db2d5f3436551c6e31967e2e86f1e41c1f7882971787f86b
+Private snapshot SHA-256 (uncompressed): 04f09252320c0bda564eb45371b5935c73cc73b54fd672db56448bc1623bec64
