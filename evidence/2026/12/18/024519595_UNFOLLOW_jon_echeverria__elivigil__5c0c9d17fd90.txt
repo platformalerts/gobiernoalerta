@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024519595_UNFOLLOW_jon_echeverria__elivigil__5c0c9d17fd90
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jon_echeverria_ (ID 1184913506522546176) https://x.com/jon_echeverria_
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-18T02:45:19.595Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1107
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T23:16:33.662Z to 2026-12-17T23:16:34.043Z, HTTP 200, SHA-256 a68f336f474c276b06cc22598ccd6f92e5eee05dfadca0a32d34c8491de2edab
+Page 2: 2026-12-17T23:16:34.044Z to 2026-12-17T23:16:34.267Z, HTTP 200, SHA-256 63166dbdc66ed42dfe05d22b21a945f1767bb41c6f7e7b5005a14b5f007cf0f7
+Private snapshot SHA-256 (uncompressed): b7d8335bfdaaa9cc7e3464df52f5cc850740ea7d1fb5ce31dbc38744c19c0122
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1106
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T02:45:18.867Z to 2026-12-18T02:45:19.257Z, HTTP 200, SHA-256 a68f336f474c276b06cc22598ccd6f92e5eee05dfadca0a32d34c8491de2edab
+Page 2: 2026-12-18T02:45:19.261Z to 2026-12-18T02:45:19.595Z, HTTP 200, SHA-256 c089cad7253813721f386133477a660d4074030ec48f5f8d00828924851fa948
+Private snapshot SHA-256 (uncompressed): b3b2ee3e2edb7c6d64fb1e65ac4a520b38e8253ea37be0a58cb8328382226e7c
