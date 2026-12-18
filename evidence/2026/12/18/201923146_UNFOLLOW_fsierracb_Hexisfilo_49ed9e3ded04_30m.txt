@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201923146_UNFOLLOW_fsierracb_Hexisfilo_49ed9e3ded04.txt
+Original SHA-256: 3558fab7528bc2458155dbff97a7cad8f0825d1398241a19d7e567e87bc382db
+Change: UNFOLLOW @fsierracb (ID 1061334733) -> @Hexisfilo (ID 2425528731)
+Original observation (UTC): 2026-12-18T20:19:23.146Z
+Verified at (UTC): 2026-12-18T20:49:23.821Z
+Elapsed seconds: 1800
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T20:19:31.052Z
+Profile response SHA-256: d622d34203459daae9c425ece3bcf0871a57b53eab9ec75cb8ce46d1d9fbb51e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 983
+GET https://api.twitter.com/2/users/1061334733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:49:23.393Z to 2026-12-18T20:49:23.821Z, HTTP 200, SHA-256 7abfa3f1b3ac857170b7f8133a92c709f3c7c420a1cdbc6f42c740563e378aba
+Private snapshot SHA-256 (uncompressed): 27bd79c6c55cd9bfa5c8b72be35c5e92fa4ebb1975d255a8996a342d655d7ca1
