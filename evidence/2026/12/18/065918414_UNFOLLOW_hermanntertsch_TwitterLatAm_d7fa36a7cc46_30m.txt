@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065918414_UNFOLLOW_hermanntertsch_TwitterLatAm_d7fa36a7cc46.txt
+Original SHA-256: bae9292a2ac7158b4f9f11694aace17b526a1d864de4cc3cc4b87a598ebb4685
+Change: UNFOLLOW @hermanntertsch (ID 257332880) -> @TwitterLatAm (ID 85426644)
+Original observation (UTC): 2026-12-18T06:59:18.414Z
+Verified at (UTC): 2026-12-18T07:29:26.929Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T06:59:20.881Z
+Profile response SHA-256: b303701a448239768ab2e459b921f6033e70c862c5193e029c0ac91d7ab9f6d9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4786
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T07:29:24.855Z to 2026-12-18T07:29:25.346Z, HTTP 200, SHA-256 7093350641bae76ecec797398bc967ff6e58de8d93f88e43ca6b86476f37137c
+Page 2: 2026-12-18T07:29:25.349Z to 2026-12-18T07:29:25.810Z, HTTP 200, SHA-256 f4944014e5e2e482ef9d88339dc0421a3049862f5b235e438cc6f4af6f7ebaa1
+Page 3: 2026-12-18T07:29:25.814Z to 2026-12-18T07:29:26.199Z, HTTP 200, SHA-256 3b017fa4971f9f5f91719cfcbd09d9eeca8474349513b39bf978cc2e5f375b27
+Page 4: 2026-12-18T07:29:26.202Z to 2026-12-18T07:29:26.608Z, HTTP 200, SHA-256 b897856510a1be84e89a15c2dd312bfa28e1802254d9305da0135421c0c354d0
+Page 5: 2026-12-18T07:29:26.612Z to 2026-12-18T07:29:26.929Z, HTTP 200, SHA-256 e2433d0e03b6cc2c471e9c4b499698e96a639837c44b9c24e60f91f111feed4e
+Private snapshot SHA-256 (uncompressed): b39321c72b464b57f594d91670335bb0ed2558eb8f4f018502267d3ea5481fc0
