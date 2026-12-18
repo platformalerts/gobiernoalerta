@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030033577_UNFOLLOW_ppopular_elivigil__46d539c8ff65.txt
+Original SHA-256: 9d7c41d18eae8acf5f7365b000030142914fa49357541fd950dcb037d748f1cf
+Change: UNFOLLOW @ppopular (ID 20509689) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-18T03:00:33.577Z
+Verified at (UTC): 2026-12-18T03:30:46.350Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T03:00:35.510Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5239
+GET https://api.twitter.com/2/users/20509689/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T03:30:43.839Z to 2026-12-18T03:30:44.236Z, HTTP 200, SHA-256 bcc903134fe9ad57c4bb5c8cdb12b168a7c322d3a24a872d6d0e5343f84d4057
+Page 2: 2026-12-18T03:30:44.241Z to 2026-12-18T03:30:44.694Z, HTTP 200, SHA-256 767d5499f089748ff129ff1364a776584a122b6f0579d6f5eb280e75e6906a5b
+Page 3: 2026-12-18T03:30:44.698Z to 2026-12-18T03:30:45.181Z, HTTP 200, SHA-256 b4f2403f9cf9c17dae980460c35de7a6f8fc2c4a4f0d72578e1b916a01d9e2a1
+Page 4: 2026-12-18T03:30:45.185Z to 2026-12-18T03:30:45.667Z, HTTP 200, SHA-256 674d23922914e1b9a882893542abb8d9adc9807026ceb91d857b1a5f08ca1fd1
+Page 5: 2026-12-18T03:30:45.672Z to 2026-12-18T03:30:46.082Z, HTTP 200, SHA-256 aae9c7b99741ca024469b078c4ce221a7b7e3a29b3d7e477322d2a709de3af43
+Page 6: 2026-12-18T03:30:46.085Z to 2026-12-18T03:30:46.350Z, HTTP 200, SHA-256 26ecb65c00db710d5c2e2291ada0fcec383d9f22fa2b331ee12ea2d1bd877fa7
+Private snapshot SHA-256 (uncompressed): 23881e4eff261ccff4f7d546bc3f1470ab8909290e0437310f8249c364fdcb22
