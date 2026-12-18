@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110010535_FOLLOW_pilar_alegria_LuciaMontejo_efc8c34329ec.txt
+Original SHA-256: 20ac8c033fc68a5573b0660d1616808bd480b5ceecd118c574236658d91b25c9
+Change: FOLLOW @pilar_alegria (ID 399370765) -> @LuciaMontejo (ID 222611947)
+Original observation (UTC): 2026-12-18T11:00:10.535Z
+Verified at (UTC): 2026-12-18T11:30:15.097Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T11:00:14.030Z
+Profile response SHA-256: 71fe69356345cdca580ae6b55cd0668c35cd5ccf019a7b1c9d04b0b3f67786d2
+Latest visible post (UTC): 2026-12-17T23:01:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2261
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T11:30:13.865Z to 2026-12-18T11:30:14.409Z, HTTP 200, SHA-256 59947a206ca29eb6606a9df569231ef1209338ed1da413d91879c81cbfc25a52
+Page 2: 2026-12-18T11:30:14.412Z to 2026-12-18T11:30:14.802Z, HTTP 200, SHA-256 d6df9c0922da8763a585e3ccd2d6c5121b026fa5e8050a7f74d993a86b3b653f
+Page 3: 2026-12-18T11:30:14.808Z to 2026-12-18T11:30:15.097Z, HTTP 200, SHA-256 3965cf501dc43c94dcb1f57bd19c5ec0a3700c752d65b89087e7d90607c055eb
+Private snapshot SHA-256 (uncompressed): 363ff6765ae0c84218373a15c57ba9aa62b4f216f47af38dfad19310df05fc78
