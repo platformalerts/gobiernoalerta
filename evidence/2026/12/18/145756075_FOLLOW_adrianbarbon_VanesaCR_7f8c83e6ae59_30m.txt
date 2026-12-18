@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145756075_FOLLOW_adrianbarbon_VanesaCR_7f8c83e6ae59.txt
+Original SHA-256: d1293807b64ef6a6b114e903854237456c31ff8dc3507a38e7614b3ff5cc97a5
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @VanesaCR (ID 271146003)
+Original observation (UTC): 2026-12-18T14:57:56.075Z
+Verified at (UTC): 2026-12-18T15:28:08.842Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T14:57:59.027Z
+Profile response SHA-256: 56c09bf64cb370eef1d608e4e4ab4adcfdd40602c374060b0735c7dcd0f543aa
+Latest visible post (UTC): 2026-12-18T11:10:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5134
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T15:28:05.858Z to 2026-12-18T15:28:06.363Z, HTTP 200, SHA-256 83f2c5f14c940cc0a5d4c54e55c99778d47575ac89bec03f3d6faf3e394436ee
+Page 2: 2026-12-18T15:28:06.367Z to 2026-12-18T15:28:07.090Z, HTTP 200, SHA-256 efe48c9b993b6225438e32a2e0d1c06cee31e371d98aa2a5da9a8162f0059a95
+Page 3: 2026-12-18T15:28:07.097Z to 2026-12-18T15:28:07.565Z, HTTP 200, SHA-256 d9ad6d8a36e2645de28767377db1a53216b3960cfac8d8929b2430908ca44980
+Page 4: 2026-12-18T15:28:07.571Z to 2026-12-18T15:28:08.066Z, HTTP 200, SHA-256 327db3e46f24097d2d90ced855d322d280c92ce43d81d208b915f490d0f0137f
+Page 5: 2026-12-18T15:28:08.072Z to 2026-12-18T15:28:08.599Z, HTTP 200, SHA-256 6bbf6309c57da0da8f19e7f16f339f7e1840569ccd7514e126b730356cac5cdc
+Page 6: 2026-12-18T15:28:08.601Z to 2026-12-18T15:28:08.842Z, HTTP 200, SHA-256 e27679f399d1f9ba684001ff638bb12ec7c43189ef63180181676cb0fdc3b5a7
+Private snapshot SHA-256 (uncompressed): 1d7709bac89ee8a2960fd03901a22d2925b3fa625bdab6cacef440a37446b653
