@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 010905638_UNFOLLOW_prcantabria_TwitterLatAm_55366fadbcf0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @prcantabria (ID 90848443) https://x.com/prcantabria
+Target: @TwitterLatAm (ID 85426644) https://x.com/TwitterLatAm
+X account fields (JSON extract): {"id":"85426644","name":"Twitter Latin America","username":"TwitterLatAm"}
+Observed at (UTC): 2026-12-18T01:09:05.638Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 947
+GET https://api.twitter.com/2/users/90848443/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T15:51:20.000Z to 2026-12-17T15:51:20.392Z, HTTP 200, SHA-256 e613b0b526d6e549174eaa218d8b1e5dcc48dddca1d40dff4e9e937f557f94d7
+Private snapshot SHA-256 (uncompressed): ba7004eaface9ad3be8c1f5b4d060b67be9f4c8b05aa99368a059b938a07b1fd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 946
+GET https://api.twitter.com/2/users/90848443/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:09:05.226Z to 2026-12-18T01:09:05.638Z, HTTP 200, SHA-256 917e2f3124dbd8e743ecdd16808b5e60c99fcc8d44198fed491303a8d9d40cf3
+Private snapshot SHA-256 (uncompressed): 31340bf8cbb8e27eed3518ee99b7504af4b5425668fd4991feeaaedc9fc2a920
