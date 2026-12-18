@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151511909_UNFOLLOW_cortsval_ValenciaBelgica_adf4e9a001cf.txt
+Original SHA-256: 6655169f53a577ee9225aa38fee4b3d26c696a96766bfb76ef7e3b1ea2d7773a
+Change: UNFOLLOW @cortsval (ID 370658603) -> @ValenciaBelgica (ID 1530658057415446530)
+Original observation (UTC): 2026-12-18T15:15:11.909Z
+Verified at (UTC): 2026-12-18T15:45:24.818Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T15:15:18.087Z
+Profile response SHA-256: 2353a9dfabd9e66b32075ac9a460bac7638b05fd1c4d65a81253429ff16639b5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4114
+GET https://api.twitter.com/2/users/370658603/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T15:45:22.849Z to 2026-12-18T15:45:23.264Z, HTTP 200, SHA-256 fcb43893635ec522fd62360d2d87aa3b37d911808adb145a875ff2474cb3c535
+Page 2: 2026-12-18T15:45:23.267Z to 2026-12-18T15:45:23.600Z, HTTP 200, SHA-256 69f8bfbff80395b735cf185871dcc58136a98daad20328eec63986b0cf189f23
+Page 3: 2026-12-18T15:45:23.605Z to 2026-12-18T15:45:24.003Z, HTTP 200, SHA-256 20821faed0f082ceb40177a689f5b171aeaf9ac881ce862527a426bff4ee43de
+Page 4: 2026-12-18T15:45:24.008Z to 2026-12-18T15:45:24.548Z, HTTP 200, SHA-256 b42f097b25115b0438125ba04d5a6d9f6a66de0179121d6e9e5e7cb4d97a9780
+Page 5: 2026-12-18T15:45:24.550Z to 2026-12-18T15:45:24.818Z, HTTP 200, SHA-256 4c7bcb471b4b8263211311fb445ddabe22f46af2f591a47ad19b2f25a91de4ce
+Private snapshot SHA-256 (uncompressed): 68a073dd02254f49bd0d72472f04f9dddd82927444af0757e157525d66031faa
