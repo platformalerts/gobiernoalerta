@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064015603_FOLLOW_serranoalfonso_CryptoTT83_e2fb4c6f4473.txt
+Original SHA-256: 6d60f53d68e22044899d8ac8327327408b885725fa98ce03bb36496fefe76f1d
+Change: FOLLOW @serranoalfonso (ID 239072447) -> @CryptoTT83 (ID 2111052420583145472)
+Original observation (UTC): 2026-12-18T06:40:15.603Z
+Verified at (UTC): 2026-12-18T07:10:18.550Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T06:40:24.294Z
+Profile response SHA-256: 3255e68a383958ede387354c340ff8d48ad8c089a08548d5841692b20d53bae2
+Latest visible post (UTC): 2026-12-18T00:19:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1355
+GET https://api.twitter.com/2/users/239072447/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T07:10:17.847Z to 2026-12-18T07:10:18.221Z, HTTP 200, SHA-256 2fc32cfdd9640d275626f7e10575bb46f2df1af9e6be6833be9bf673052b0e73
+Page 2: 2026-12-18T07:10:18.224Z to 2026-12-18T07:10:18.550Z, HTTP 200, SHA-256 10617e3bdc24930bb4685d427ebbd412da8bcc4c22599f15f715344b3afc9db1
+Private snapshot SHA-256 (uncompressed): c4b1cc165cbaedd37939433ab22c4521cd064f4743e6817423837c967157484a
