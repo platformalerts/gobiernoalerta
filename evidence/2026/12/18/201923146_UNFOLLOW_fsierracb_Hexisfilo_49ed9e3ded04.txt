@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 201923146_UNFOLLOW_fsierracb_Hexisfilo_49ed9e3ded04
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fsierracb (ID 1061334733) https://x.com/fsierracb
+Target: @Hexisfilo (ID 2425528731) https://x.com/Hexisfilo
+X account fields (JSON extract): {"id":"2425528731","name":"JLMP","username":"Hexisfilo"}
+Observed at (UTC): 2026-12-18T20:19:23.146Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 984
+GET https://api.twitter.com/2/users/1061334733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T15:21:18.477Z to 2026-12-18T15:21:18.999Z, HTTP 200, SHA-256 c81e0949caf79f69a30767c6f19c1612dba4323d8a22b72829583c11d7bfb792
+Private snapshot SHA-256 (uncompressed): c9b189e693daa1341f533548812345c6833e836778512b03e5c6a2af01bbda8a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 983
+GET https://api.twitter.com/2/users/1061334733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:19:22.580Z to 2026-12-18T20:19:23.146Z, HTTP 200, SHA-256 7abfa3f1b3ac857170b7f8133a92c709f3c7c420a1cdbc6f42c740563e378aba
+Private snapshot SHA-256 (uncompressed): 91ff2e2828b7d76ff87b0cd848884acba376c10671861f093a274c6ccfeb2f50
