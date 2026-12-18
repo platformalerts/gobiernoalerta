@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210727136_UNFOLLOW_fondosue_esp_EU_MSP_Platform_cf24647f900c.txt
+Original SHA-256: 137ef970d86f5b56adad63c73f5d65240f680d58d2004dcd8e766146740220fa
+Change: UNFOLLOW @fondosue_esp (ID 1423562291010838528) -> @EU_MSP_Platform (ID 719897073173323778)
+Original observation (UTC): 2026-12-18T21:07:27.136Z
+Verified at (UTC): 2026-12-18T21:37:33.105Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T21:07:36.071Z
+Profile response SHA-256: ee3ccc2785dd3a7dd903c7ec03d1f7ffd72aed255532815c309632736b1df449
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 340
+GET https://api.twitter.com/2/users/1423562291010838528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:37:32.845Z to 2026-12-18T21:37:33.105Z, HTTP 200, SHA-256 ee5c17b8317c3f6c03d8c94e660ff69d9c51008a3f0109962de3732c03dd80ce
+Private snapshot SHA-256 (uncompressed): 18957829c551ec0f0b74ea539a4ffb3c04084c76c81c8a7a8e1089c9790dd9e3
