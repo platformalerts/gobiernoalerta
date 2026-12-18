@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185416559_UNFOLLOW_ortega_smith_thejorgebravo_ba0e99f91b59.txt
+Original SHA-256: 8554afaa9f291512195b3187f435a55c923fe76acf308bafcc5938790fd56b60
+Change: UNFOLLOW @ortega_smith (ID 1118941682) -> @thejorgebravo (ID 1853340328327036928)
+Original observation (UTC): 2026-12-18T18:54:16.559Z
+Verified at (UTC): 2026-12-18T19:24:25.377Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T18:54:24.022Z
+Profile response SHA-256: 1791584d7a756a1eb8d05cf9f76e9716743ea50ac6039ef3dca0505dd38e7a73
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 719
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:24:24.949Z to 2026-12-18T19:24:25.377Z, HTTP 200, SHA-256 9b64e541f0754a1499f69f5b14f6cbf69c1c4990367413d3dcdfee2d56b132fd
+Private snapshot SHA-256 (uncompressed): 424d04af7ea79750f60b48afc22842db4bf19c0bd724c9d0f9938864323762e1
