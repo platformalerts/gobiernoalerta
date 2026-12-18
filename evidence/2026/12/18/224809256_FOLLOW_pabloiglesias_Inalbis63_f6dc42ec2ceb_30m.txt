@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224809256_FOLLOW_pabloiglesias_Inalbis63_f6dc42ec2ceb.txt
+Original SHA-256: 4d3abfa04107c6df242576fe62f122bd52aaa6cb92601e3ca660293535a477c7
+Change: FOLLOW @pabloiglesias (ID 158342368) -> @Inalbis63 (ID 366274576)
+Original observation (UTC): 2026-12-18T22:48:09.256Z
+Verified at (UTC): 2026-12-18T23:18:17.814Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:48:17.274Z
+Profile response SHA-256: 2555ed03e9f5ad7a5c06e0e321018df68b7ebbfb274685eefd5482ec1e90544a
+Latest visible post (UTC): 2026-12-18T14:46:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7934
+GET https://api.twitter.com/2/users/158342368/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-18T23:18:14.856Z to 2026-12-18T23:18:15.218Z, HTTP 200, SHA-256 1d6c8f4b0acd453d35f87a3ed241eb42fb891a51d24e2d54193f5c1b7254292f
+Page 2: 2026-12-18T23:18:15.221Z to 2026-12-18T23:18:15.581Z, HTTP 200, SHA-256 b7911de547cb46de94c7148b5a74b946a1486a963f4d7eccbec675d5e7dd4992
+Page 3: 2026-12-18T23:18:15.587Z to 2026-12-18T23:18:15.944Z, HTTP 200, SHA-256 8cd8208a49872dbc84bd0bae8eebc1cd48958b628496ca0196cd969476730e31
+Page 4: 2026-12-18T23:18:15.949Z to 2026-12-18T23:18:16.322Z, HTTP 200, SHA-256 7dce44095a5a97fe54872083c41610ba1b4b1793463811aedcf192f4ae784291
+Page 5: 2026-12-18T23:18:16.325Z to 2026-12-18T23:18:16.686Z, HTTP 200, SHA-256 9aabd3da62537c1497db906ea819de4f13261bbc616ceb79df093b3e773f66a8
+Page 6: 2026-12-18T23:18:16.692Z to 2026-12-18T23:18:17.084Z, HTTP 200, SHA-256 055068ec05e5f2e859c0ad73d4f9d686bdb42afff4cdd29470d185e19bcaf755
+Page 7: 2026-12-18T23:18:17.086Z to 2026-12-18T23:18:17.440Z, HTTP 200, SHA-256 3ca16ac45fe8cf140a53243df376be2e894d4499e756aa9a5ee5363b76a2781e
+Page 8: 2026-12-18T23:18:17.444Z to 2026-12-18T23:18:17.814Z, HTTP 200, SHA-256 8fc74f7a50b6f7d553ce82bd87a01e337925c0a50201226cbfcd61e87519f345
+Private snapshot SHA-256 (uncompressed): e56119d36b7d4860fbf47216e1233f4733e692e622a37a392533457227616cb7
