@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 155228404_UNFOLLOW_ionebelarra_RaulSolisUE_aa879896b781
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ionebelarra (ID 344739325) https://x.com/ionebelarra
+Target: @RaulSolisUE (ID 1608873720294117379) https://x.com/RaulSolisUE
+X account fields (JSON extract): {"id":"1608873720294117379","name":"Raúl Solís ✌️🏳️‍🌈","username":"RaulSolisUE"}
+Observed at (UTC): 2026-12-18T15:52:28.404Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2898
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T19:05:30.409Z to 2026-12-17T19:05:30.808Z, HTTP 200, SHA-256 b0cff68075303b2a117d88ac1f3af556f223f2bf3594f0bcd8761213f537dde4
+Page 2: 2026-12-17T19:05:30.811Z to 2026-12-17T19:05:31.177Z, HTTP 200, SHA-256 6231bfcf5df665f7c50599b33d80e490b73d9eb823a757a97b45680b6e236a5e
+Page 3: 2026-12-17T19:05:31.181Z to 2026-12-17T19:05:31.574Z, HTTP 200, SHA-256 c327f089c60a5b861d50c1ea7b1fd353f490a5e92983ad55a337214d158f71c8
+Private snapshot SHA-256 (uncompressed): 7b60ffeb9e19296d87337703970156173825f6f4a6c89c7cbf7e012daa0ffe83
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2896
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T15:52:27.274Z to 2026-12-18T15:52:27.660Z, HTTP 200, SHA-256 d23bb0adad93c1b9c989562da7411055e3a1cc47733e91f7878ab20fd909c826
+Page 2: 2026-12-18T15:52:27.667Z to 2026-12-18T15:52:28.041Z, HTTP 200, SHA-256 5489719e7d8c223f9c45c4061ebcc2e7f246b60580d1838eedfb2bd9afbaaba8
+Page 3: 2026-12-18T15:52:28.046Z to 2026-12-18T15:52:28.404Z, HTTP 200, SHA-256 2d8d1c0702042593469e04802e010fac4a0da6872571bf76e7e0a065d6c86814
+Private snapshot SHA-256 (uncompressed): 0ade46ae1605e53969b6e0cf8237cbb9f403f612cbaaab834cad2bca3bb35542
