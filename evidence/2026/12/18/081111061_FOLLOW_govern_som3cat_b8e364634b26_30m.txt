@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081111061_FOLLOW_govern_som3cat_b8e364634b26.txt
+Original SHA-256: 94afbdde3e0bd6896f2a9c257184ef653d71fceeb4dbb3312f51f8bdee904e14
+Change: FOLLOW @govern (ID 145670919) -> @som3cat (ID 28373820)
+Original observation (UTC): 2026-12-18T08:11:11.061Z
+Verified at (UTC): 2026-12-18T08:41:20.117Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T08:11:18.668Z
+Profile response SHA-256: c3c8afbd4a03c86d1a45e40d9278289670749f49497fa4f6077ffa67cb05609d
+Latest visible post (UTC): 2026-12-18T08:06:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 150
+GET https://api.twitter.com/2/users/145670919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T08:41:19.852Z to 2026-12-18T08:41:20.117Z, HTTP 200, SHA-256 7bbc19ee26a5c951ad993e2ab1aaa9e9f56f6dcef0d0edb3bee7cd5032ee1f41
+Private snapshot SHA-256 (uncompressed): bade4961bb16d5cbed0a5f12d3bae53cfad1475d3c246d960bddf06b3e851936
