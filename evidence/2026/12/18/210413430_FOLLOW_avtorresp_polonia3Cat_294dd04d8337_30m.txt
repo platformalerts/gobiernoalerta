@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210413430_FOLLOW_avtorresp_polonia3Cat_294dd04d8337.txt
+Original SHA-256: 76a345506f4d37bb60a3b18bcd7e0d73ef721e892923b43dc10c72b69906420f
+Change: FOLLOW @avtorresp (ID 484049273) -> @polonia3Cat (ID 84066250)
+Original observation (UTC): 2026-12-18T21:04:13.430Z
+Verified at (UTC): 2026-12-18T21:34:15.434Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T21:04:19.052Z
+Profile response SHA-256: 337091ba4ca40474129a1df5f8bbab27d91252e95565810b837bd064d62c9b07
+Latest visible post (UTC): 2026-12-18T07:47:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1710
+GET https://api.twitter.com/2/users/484049273/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T21:34:14.675Z to 2026-12-18T21:34:15.103Z, HTTP 200, SHA-256 19a7019850cabf6d4c642d56f428188a77c64c1c11b05ef9782945f81eac282a
+Page 2: 2026-12-18T21:34:15.107Z to 2026-12-18T21:34:15.434Z, HTTP 200, SHA-256 64603ddbdc2d40958c2db76ac62c270a08e9c1b718db26bd4efbfe5aae104e30
+Private snapshot SHA-256 (uncompressed): dee86b4a5626394f71420c23f7348a708b78c00185bcded03656b3f1a6061aca
