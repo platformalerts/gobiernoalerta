@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090709523_FOLLOW_jc_girauta_marcelgascon_dac667db2430.txt
+Original SHA-256: c7666e2a13a16d02e0f6ef187f46664cba248643d63fc555031a5f75ace016d0
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @marcelgascon (ID 1922165791056670720)
+Original observation (UTC): 2026-12-18T09:07:09.523Z
+Verified at (UTC): 2026-12-18T09:37:17.192Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:07:16.830Z
+Profile response SHA-256: c6cf4052149784a8ccf4bc96062e021604ce8716b2eaf5c78f546b31259967fe
+Latest visible post (UTC): 2026-12-18T08:43:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 913
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T09:37:16.851Z to 2026-12-18T09:37:17.192Z, HTTP 200, SHA-256 e325143fa43b705b13d9cbbb2e257c82a88e33751fae5bb691e7e8c8ad060c0e
+Private snapshot SHA-256 (uncompressed): 1f9f54eb671070ad980dd06b1de28493db6657eb88d68bb263c48e70f1cf10fc
