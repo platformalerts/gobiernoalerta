@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 150229425_FOLLOW_voxdavidgarcia_Noelia271976_f7d8f032f6bf
+Change: FOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @Noelia271976 (ID 1702453314141466626) https://x.com/Noelia271976
+X account fields (JSON extract): {"id":"1702453314141466626","name":"✝️V💚X🇪🇦 Noelia😏Sapiosexual🧠👅CI: 140","username":"Noelia271976"}
+Observed at (UTC): 2026-12-18T15:02:29.425Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2866
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T09:25:19.702Z to 2026-12-18T09:25:20.343Z, HTTP 200, SHA-256 a7caa63002c0063b08e41b6d8898972702bb7f6ca23a42eed2d8b96e272c5f06
+Page 2: 2026-12-18T09:25:20.347Z to 2026-12-18T09:25:20.765Z, HTTP 200, SHA-256 327170b7886630c6da2a73c32a47f15ef85faf5549f89a740ce150cec5505234
+Page 3: 2026-12-18T09:25:20.773Z to 2026-12-18T09:25:21.114Z, HTTP 200, SHA-256 b2971e47cebecf04baaaa2935736251895cce0afc4d0737abbbaf9e08b6ece3f
+Private snapshot SHA-256 (uncompressed): ca8ca1493daaa46272bb7a414ca0822162c10bf4704b6614f8f756d8b3b8c7dd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2867
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T15:02:28.268Z to 2026-12-18T15:02:28.633Z, HTTP 200, SHA-256 df6d5bb0b61e234738625cd8cf7a63e7c7fe779279983981fd29ecb0ab2dd2b2
+Page 2: 2026-12-18T15:02:28.638Z to 2026-12-18T15:02:29.033Z, HTTP 200, SHA-256 a404b0846ec8bdd7b3762bf8e380fc499fbe6610c058269df4ec8c86ccc4fb98
+Page 3: 2026-12-18T15:02:29.042Z to 2026-12-18T15:02:29.425Z, HTTP 200, SHA-256 2c422736940cc63939a57f391c50c9ee6ddceee6220164682a15a90cf5c45638
+Private snapshot SHA-256 (uncompressed): 3cea2cf22b9d70a48e9f693c94c255140dc81b622da9d37fa0a7a15f721a6ccd
