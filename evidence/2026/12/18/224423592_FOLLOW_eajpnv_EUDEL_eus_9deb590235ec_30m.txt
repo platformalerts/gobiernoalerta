@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224423592_FOLLOW_eajpnv_EUDEL_eus_9deb590235ec.txt
+Original SHA-256: ab40e16437759e72026d8712775b0e9dcc191048cdd49588d79f6d389ee056f8
+Change: FOLLOW @eajpnv (ID 83784273) -> @EUDEL_eus (ID 1177530888957177858)
+Original observation (UTC): 2026-12-18T22:44:23.592Z
+Verified at (UTC): 2026-12-18T23:14:29.082Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:44:30.216Z
+Profile response SHA-256: ae45b497a973d1f97a419dc25c1813c673dc72c12fbccec28ffd60975fb8ac13
+Latest visible post (UTC): 2026-12-11T13:57:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 115
+GET https://api.twitter.com/2/users/83784273/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:14:28.852Z to 2026-12-18T23:14:29.082Z, HTTP 200, SHA-256 1e9491e8bfedaba07134719fd93279c5a9841bad1dbef71c4a4eac7427bf4930
+Private snapshot SHA-256 (uncompressed): e235d4d251dd7ade6bef6863666e875fbe589da51d2bd3a3d5a5ae4e27745aa1
