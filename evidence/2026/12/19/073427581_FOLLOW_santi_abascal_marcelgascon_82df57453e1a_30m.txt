@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073427581_FOLLOW_santi_abascal_marcelgascon_82df57453e1a.txt
+Original SHA-256: 3d7beae2608d6decda9abb3252003fa43f01e5f2e73d957f0f3390a2c2982067
+Change: FOLLOW @santi_abascal (ID 260788584) -> @marcelgascon (ID 1922165791056670720)
+Original observation (UTC): 2026-12-19T07:34:27.581Z
+Verified at (UTC): 2026-12-19T08:04:35.654Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T07:34:34.060Z
+Profile response SHA-256: 50c08e1fcda67c9193c423303b58a0032bd50f45474e9513a5b9ad7d6bf85fdc
+Latest visible post (UTC): 2026-12-19T02:35:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4446
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T08:04:33.851Z to 2026-12-19T08:04:34.200Z, HTTP 200, SHA-256 eab73e4affc03b22c505b133f6983ca881104294d0e03f7c6da6022ae0dbef28
+Page 2: 2026-12-19T08:04:34.202Z to 2026-12-19T08:04:34.577Z, HTTP 200, SHA-256 e897ec18f118766c1b47802afbf3a958634af347ee17da8a57e7273c7c39fe3e
+Page 3: 2026-12-19T08:04:34.584Z to 2026-12-19T08:04:34.928Z, HTTP 200, SHA-256 a7b8e5fe4cb3948af076556c96c513cdfe4870a4ef4100d92cdab1cbf11fc934
+Page 4: 2026-12-19T08:04:34.931Z to 2026-12-19T08:04:35.329Z, HTTP 200, SHA-256 2c7a345bccd2439834f7666f88b22c87203be0aba2bdf37ad93ab6b518a9f60d
+Page 5: 2026-12-19T08:04:35.333Z to 2026-12-19T08:04:35.654Z, HTTP 200, SHA-256 bb81302ec23078a5abba3d86f20a5b32b9d88e676c19b15fcf9dedaae2ade510
+Private snapshot SHA-256 (uncompressed): 3380d6ef36d0d7bc051657a0fa2179b34a15eecadc6714acdd73f7f7d8c0dcb7
