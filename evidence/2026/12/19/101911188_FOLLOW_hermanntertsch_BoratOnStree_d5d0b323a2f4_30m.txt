@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101911188_FOLLOW_hermanntertsch_BoratOnStree_d5d0b323a2f4.txt
+Original SHA-256: f0b78065b2eb5053caabf848d77f9342e04f672ac95f8b7763bbf447f0dea329
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @BoratOnStree (ID 1103844421353627648)
+Original observation (UTC): 2026-12-19T10:19:11.188Z
+Verified at (UTC): 2026-12-19T10:49:19.835Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T10:19:21.294Z
+Profile response SHA-256: 6cd8a73a86d2a7172b7e57ee0c71437f591419b606bf887560c6b1906fc5a96e
+Latest visible post (UTC): 2026-12-19T05:25:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4790
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T10:49:17.857Z to 2026-12-19T10:49:18.209Z, HTTP 200, SHA-256 079a2a5e79ee31ce5cbb0abe3605aeee6ffd581b48320e107dde45acec8d0fbf
+Page 2: 2026-12-19T10:49:18.211Z to 2026-12-19T10:49:18.581Z, HTTP 200, SHA-256 81b2e9de42fe4127534fad9889cffcd374ae0891972edd70e8fe4903fe795255
+Page 3: 2026-12-19T10:49:18.589Z to 2026-12-19T10:49:19.124Z, HTTP 200, SHA-256 8155490e78df17d310136fbc4c9b8d54e13d41fb9fa9a0fb243d1476df4ff6e6
+Page 4: 2026-12-19T10:49:19.126Z to 2026-12-19T10:49:19.460Z, HTTP 200, SHA-256 43af30ede6c68ee61891f7cffaa6d8a360f5ad9d760c061c27d08c6f0a6994e3
+Page 5: 2026-12-19T10:49:19.464Z to 2026-12-19T10:49:19.835Z, HTTP 200, SHA-256 12e9bbcb41ec003ee1d5401319959a9f8f6ef3db5900970813fc616a43457023
+Private snapshot SHA-256 (uncompressed): a98250188416812e3a71f0061e1bb2c483ec3142fb5960966dfd93351ccd4079
