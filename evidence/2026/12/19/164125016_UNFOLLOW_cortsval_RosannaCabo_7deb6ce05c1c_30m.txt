@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164125016_UNFOLLOW_cortsval_RosannaCabo_7deb6ce05c1c.txt
+Original SHA-256: 1364bf3fe7fc2bd4d522ecc184543779c1de34bd35a73526add94a5e4ab77565
+Change: UNFOLLOW @cortsval (ID 370658603) -> @RosannaCabo (ID 153762814)
+Original observation (UTC): 2026-12-19T16:41:25.016Z
+Verified at (UTC): 2026-12-19T17:11:33.794Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T16:41:27.041Z
+Profile response SHA-256: 1f3b5ca16e646e8440b5d47c91be9135912461909c052881c7196223b927dea3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4113
+GET https://api.twitter.com/2/users/370658603/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T17:11:31.843Z to 2026-12-19T17:11:32.229Z, HTTP 200, SHA-256 fcb43893635ec522fd62360d2d87aa3b37d911808adb145a875ff2474cb3c535
+Page 2: 2026-12-19T17:11:32.232Z to 2026-12-19T17:11:32.735Z, HTTP 200, SHA-256 1cfd78579d19945f9650c1fe9a1d96e1930bbb9c9992a8b870a668b990247b6c
+Page 3: 2026-12-19T17:11:32.740Z to 2026-12-19T17:11:33.128Z, HTTP 200, SHA-256 9f8996eac00e4d0e3432c3d4c87b37bdf6264bc72dd347723d2f0de1763d07aa
+Page 4: 2026-12-19T17:11:33.132Z to 2026-12-19T17:11:33.519Z, HTTP 200, SHA-256 e649bd5e47acfa22f0a5f2b71a8561d60fd23b5a74a68111822d86b26b623b38
+Page 5: 2026-12-19T17:11:33.523Z to 2026-12-19T17:11:33.794Z, HTTP 200, SHA-256 6b2c8861126746624bec778f7eefd602c22181e4fb1170001d4ac4961e113006
+Private snapshot SHA-256 (uncompressed): 2c02ca075919059c1beec684c70438887cc606ab25f7ab0741911540043f61a2
