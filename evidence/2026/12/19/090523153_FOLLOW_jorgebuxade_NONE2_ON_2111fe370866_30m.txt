@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090523153_FOLLOW_jorgebuxade_NONE2_ON_2111fe370866.txt
+Original SHA-256: 510d3d4fadbdd5787c88adabfa3b00333ba1cc77cf0f7f8560f84c0dccdde16e
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @NONE2_ON (ID 459202451)
+Original observation (UTC): 2026-12-19T09:05:23.153Z
+Verified at (UTC): 2026-12-19T09:35:27.643Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T09:05:33.777Z
+Profile response SHA-256: 70d6bd1b80f36e6fb958de56154581bf68a8f1dfa530a52f9c4a42683d51c2bc
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6312
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-19T09:35:24.850Z to 2026-12-19T09:35:25.287Z, HTTP 200, SHA-256 607b88d46dde954506e8b7f80d6d8f56cce9fee8fadd088c7a8ee35fdb628c55
+Page 2: 2026-12-19T09:35:25.289Z to 2026-12-19T09:35:25.712Z, HTTP 200, SHA-256 19d7bf023973f1f4e00229ac55371d5d98fe9c6a171bc2fb63fb4c3c4fa56307
+Page 3: 2026-12-19T09:35:25.717Z to 2026-12-19T09:35:26.147Z, HTTP 200, SHA-256 87c1454d671ebad7211c221fba5f84c1e18642ee8eb33d56aeecfb1ae746a71b
+Page 4: 2026-12-19T09:35:26.154Z to 2026-12-19T09:35:26.530Z, HTTP 200, SHA-256 4a44321a2cae8e7a7c84542e427539307ad6174b615e8d13f0fbe2c60103c16f
+Page 5: 2026-12-19T09:35:26.540Z to 2026-12-19T09:35:27.016Z, HTTP 200, SHA-256 2dcc63cc1712141e84e402a5a496aaac18fda8ccc9450e9c315bbdb4daa1be96
+Page 6: 2026-12-19T09:35:27.022Z to 2026-12-19T09:35:27.392Z, HTTP 200, SHA-256 2890650b7eae78f7b8804a3bb7dd7109739a9d6150d9043639f5d24886a913b2
+Page 7: 2026-12-19T09:35:27.395Z to 2026-12-19T09:35:27.643Z, HTTP 200, SHA-256 876354ebdb81bdb84c19017123850583cb66673dcc9832d8cc6a019ae9ca89e6
+Private snapshot SHA-256 (uncompressed): 16a556c9e7932f1a56fa09f0c8fa2c7547727974eff9410c725ac9a036dbc8b2
