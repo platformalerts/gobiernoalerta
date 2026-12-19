@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 210526498_FOLLOW_mufaceoficial_noealbur_60971be143ad
+Change: FOLLOW (inferred from account IDs)
+Source: @mufaceoficial (ID 1240252832651018240) https://x.com/mufaceoficial
+Target: @noealbur (ID 471233376) https://x.com/noealbur
+X account fields (JSON extract): {"id":"471233376","name":"Noe","username":"noealbur"}
+Observed at (UTC): 2026-12-19T21:05:26.498Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 715
+GET https://api.twitter.com/2/users/1240252832651018240/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T03:03:55.219Z to 2026-12-19T03:03:55.684Z, HTTP 200, SHA-256 fce0b774e32a7605b5af1f4a886ed4f8cfa17773556f979c6a7b3f81914b3d34
+Private snapshot SHA-256 (uncompressed): 3720835423df90a5e52b2be5bc9d5d95d3e54c9815323bbfbcf2cce5698d492e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 716
+GET https://api.twitter.com/2/users/1240252832651018240/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T21:05:26.148Z to 2026-12-19T21:05:26.498Z, HTTP 200, SHA-256 3b79a56bb8ee540cedd0d8035e3b0ed78a01d2edfc1d2ac2d428cee1b7a20908
+Private snapshot SHA-256 (uncompressed): a862549cd048b9ec62a60535fcc4d1e6d8fffcf521bcad4679c3a075d94349c1
