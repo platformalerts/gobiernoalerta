@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003750442_FOLLOW_begonavillacis_princess_ehmy_198f8a6eb9e6.txt
+Original SHA-256: 1e3a10a8f7d91f193feb4f1c507a25a95d820ff3f9884b6011f58119d625aead
+Change: FOLLOW @begonavillacis (ID 2765834914) -> @princess_ehmy (ID 1329651078)
+Original observation (UTC): 2026-12-19T00:37:50.442Z
+Verified at (UTC): 2026-12-19T01:07:55.364Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T00:37:59.031Z
+Profile response SHA-256: c599eb1fb0bdad0c30f6e625048b1e6f0968930f1238e101b78fe52f187e7c07
+Latest visible post (UTC): 2026-12-18T20:59:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2008
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T01:07:54.168Z to 2026-12-19T01:07:54.663Z, HTTP 200, SHA-256 7da58188983aa09d3d43cd7acf5c614db73b461f345d2440c622df455257c32c
+Page 2: 2026-12-19T01:07:54.665Z to 2026-12-19T01:07:55.174Z, HTTP 200, SHA-256 e2f505622bb81c40e72cfafd95912b8ddb1e9e74bde231989595a7424eb216d2
+Page 3: 2026-12-19T01:07:55.179Z to 2026-12-19T01:07:55.364Z, HTTP 200, SHA-256 f45548ab5f4b043c5321980f46bf18a89df087fdb2bc2a589e5e1b59749869f4
+Private snapshot SHA-256 (uncompressed): ddf44da982e1df4b9968d1473f596a9a5cdcee0270bea13476390633c43d8608
