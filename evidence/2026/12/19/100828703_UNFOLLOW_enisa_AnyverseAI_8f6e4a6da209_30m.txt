@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100828703_UNFOLLOW_enisa_AnyverseAI_8f6e4a6da209.txt
+Original SHA-256: fabdb87de8f785595f594a268e0f7b1001e9425107ac8da00104bf1e41485a14
+Change: UNFOLLOW @enisa (ID 1264361426) -> @AnyverseAI (ID 1073135493141987328)
+Original observation (UTC): 2026-12-19T10:08:28.703Z
+Verified at (UTC): 2026-12-19T10:38:38.951Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-19T10:08:37.612Z
+Profile response SHA-256: ab8e2ec89592dfaa97bd555ad2b28ceeee0efbe4443c5baca566fb357aca7c1c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4960
+GET https://api.twitter.com/2/users/1264361426/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T10:38:36.858Z to 2026-12-19T10:38:37.280Z, HTTP 200, SHA-256 e76980059b670b27fa3938619431e60fb0b5f573f2b081d3299e890a49afe69a
+Page 2: 2026-12-19T10:38:37.284Z to 2026-12-19T10:38:37.650Z, HTTP 200, SHA-256 50c590388fb4e7775f1de747c27263e8a3dfcc6120147393c63657530fdb5c6f
+Page 3: 2026-12-19T10:38:37.661Z to 2026-12-19T10:38:38.095Z, HTTP 200, SHA-256 261dc408f057cfb9701a8bc9168f389b948a297303fd5cb1d6c77dd7b02be761
+Page 4: 2026-12-19T10:38:38.104Z to 2026-12-19T10:38:38.502Z, HTTP 200, SHA-256 ac4fefddab00ab57beec78b0adac7a6e0a62a5fca816bb2651ee05dbc9961f91
+Page 5: 2026-12-19T10:38:38.506Z to 2026-12-19T10:38:38.951Z, HTTP 200, SHA-256 e281a976591020a96d8983cf584c677a4ee6ca2e134613535edc36ea4919e5c3
+Private snapshot SHA-256 (uncompressed): 5c809a8d1bdb54408cba38a89dc7d38e2b13539d4bbdbd3d62e07073aad99aa6
