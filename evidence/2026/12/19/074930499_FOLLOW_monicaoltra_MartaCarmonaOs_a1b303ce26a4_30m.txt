@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074930499_FOLLOW_monicaoltra_MartaCarmonaOs_a1b303ce26a4.txt
+Original SHA-256: 2be4dbe63e515454bf128a059afa9740e5af9e1d89d6711599a78ab0f90299a2
+Change: FOLLOW @monicaoltra (ID 197863865) -> @MartaCarmonaOs (ID 155688678)
+Original observation (UTC): 2026-12-19T07:49:30.499Z
+Verified at (UTC): 2026-12-19T08:19:42.800Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T07:49:39.051Z
+Profile response SHA-256: 36ccbcb879d22fecba06cf2d2ae9b0e661b18c42ba13f86a77bdb4af935193c9
+Latest visible post (UTC): 2026-12-18T17:30:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4353
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T08:19:40.850Z to 2026-12-19T08:19:41.309Z, HTTP 200, SHA-256 97d91f23223841c7f3d8212cf9b04c55fc26bba77b01339508510d43502253a1
+Page 2: 2026-12-19T08:19:41.312Z to 2026-12-19T08:19:41.737Z, HTTP 200, SHA-256 0899e9ba930f1eaa456affa12191069837de49bd997b3b2b77ac3758a2d15235
+Page 3: 2026-12-19T08:19:41.744Z to 2026-12-19T08:19:42.114Z, HTTP 200, SHA-256 391bec375d8e64431319d229ea570f8307b7603eed59187156f0ecd579a28684
+Page 4: 2026-12-19T08:19:42.119Z to 2026-12-19T08:19:42.526Z, HTTP 200, SHA-256 9d7b0dc86690ad012b7d911bde01792fec8d04caf3254c9730dc9519fb3cfde1
+Page 5: 2026-12-19T08:19:42.530Z to 2026-12-19T08:19:42.800Z, HTTP 200, SHA-256 f09899b75413a18ada8216ef62fb73d5df7c61e7bf96e820caee1e9a39373f24
+Private snapshot SHA-256 (uncompressed): 7106e25040cf5a76e11aee970d7b115abd3451a66d44af63191a71c5b2cc3e00
