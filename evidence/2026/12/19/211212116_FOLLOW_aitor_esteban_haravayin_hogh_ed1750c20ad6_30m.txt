@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211212116_FOLLOW_aitor_esteban_haravayin_hogh_ed1750c20ad6.txt
+Original SHA-256: c10b8e010197a04a02b53f424906a5068d0bc3013569d9b14464a6988683e82f
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @haravayin_hogh (ID 1514774853873995777)
+Original observation (UTC): 2026-12-19T21:12:12.116Z
+Verified at (UTC): 2026-12-19T21:42:18.961Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T21:12:22.888Z
+Profile response SHA-256: 2d1e1e5b66523e0f549ec6f60d436547b301fcd4ea7cfb2438d87bc62980296e
+Latest visible post (UTC): 2026-12-19T10:27:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1977
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T21:42:18.269Z to 2026-12-19T21:42:18.626Z, HTTP 200, SHA-256 0e626fbde080377e82749f8fe6e36b71a0385b2b2675cc09897931931ebbbdc6
+Page 2: 2026-12-19T21:42:18.629Z to 2026-12-19T21:42:18.961Z, HTTP 200, SHA-256 80c8a7c656d73f887ee402f3629efd8ab8c039ad3b63f4ccab4ceab3ebb9ecc9
+Private snapshot SHA-256 (uncompressed): 4e49864a2387bb4d58c50792025d34b3473baca54e8303d4ec8249624550d086
