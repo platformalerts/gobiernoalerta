@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 023515263_FOLLOW_chuecanatalia_NONE2_ON_2122eba82638
+Change: FOLLOW (inferred from account IDs)
+Source: @chuecanatalia (ID 1090647522425622529) https://x.com/chuecanatalia
+Target: @NONE2_ON (ID 459202451) https://x.com/NONE2_ON
+X account fields (JSON extract): {"id":"459202451","name":"NONE2_,","username":"NONE2_ON"}
+Observed at (UTC): 2026-12-19T02:35:15.263Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 389
+GET https://api.twitter.com/2/users/1090647522425622529/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T19:51:18.940Z to 2026-12-18T19:51:19.268Z, HTTP 200, SHA-256 94f58fdc7132c25c848f93d721dcd2bedeb39be3c7c46e6bd9fb11aa94f38648
+Private snapshot SHA-256 (uncompressed): d86be67e5aab98f04102d2f35c59b1c7c0e9cde477b4c25f4fccfc57877fa0ef
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 390
+GET https://api.twitter.com/2/users/1090647522425622529/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T02:35:14.963Z to 2026-12-19T02:35:15.263Z, HTTP 200, SHA-256 ba91c7dbe7c8bbcc4a1491335c22150e5c87e2b47cf20300862b71960a544ad5
+Private snapshot SHA-256 (uncompressed): 3f51ace2144df7522116fcee369201fd155b0c745439327e01dbe225d8e3c2b4
