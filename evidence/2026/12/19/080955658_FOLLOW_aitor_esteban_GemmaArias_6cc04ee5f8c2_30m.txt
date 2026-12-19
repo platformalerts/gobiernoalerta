@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080955658_FOLLOW_aitor_esteban_GemmaArias_6cc04ee5f8c2.txt
+Original SHA-256: ae7dc9de4181762d1da36c0caf6f3f79c696ca1744dd99adf3f96a77c69150c4
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @GemmaArias (ID 70677330)
+Original observation (UTC): 2026-12-19T08:09:55.658Z
+Verified at (UTC): 2026-12-19T08:40:02.827Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T08:09:58.061Z
+Profile response SHA-256: 21b71a93664aa23331c856becfdc7c04e7bf84451aa40f91cf81e108292e9575
+Latest visible post (UTC): 2026-12-17T20:59:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1974
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:40:01.872Z to 2026-12-19T08:40:02.267Z, HTTP 200, SHA-256 6c65bec006c21a280e789b127c6525700ec28a1c3f68afbfcd8008cec038af4a
+Page 2: 2026-12-19T08:40:02.270Z to 2026-12-19T08:40:02.827Z, HTTP 200, SHA-256 f15c9e1e72498279e3638a7dcceaa1767a9e07de8ef46fa23a22294dde94e94c
+Private snapshot SHA-256 (uncompressed): 8d8eb4704f1e671e97c729f38e525982a8e9ef4aa2ac8946823a76d5a725ec86
