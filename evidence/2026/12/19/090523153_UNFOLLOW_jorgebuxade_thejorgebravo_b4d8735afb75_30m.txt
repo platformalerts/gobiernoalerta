@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090523153_UNFOLLOW_jorgebuxade_thejorgebravo_b4d8735afb75.txt
+Original SHA-256: 262395c378e39731895f1c8c8bddd10136703e4f433f7e0119ce163bc5bc806f
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @thejorgebravo (ID 1853340328327036928)
+Original observation (UTC): 2026-12-19T09:05:23.153Z
+Verified at (UTC): 2026-12-19T09:35:27.643Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T09:05:35.720Z
+Profile response SHA-256: 1791584d7a756a1eb8d05cf9f76e9716743ea50ac6039ef3dca0505dd38e7a73
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6312
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-19T09:35:24.850Z to 2026-12-19T09:35:25.287Z, HTTP 200, SHA-256 607b88d46dde954506e8b7f80d6d8f56cce9fee8fadd088c7a8ee35fdb628c55
+Page 2: 2026-12-19T09:35:25.289Z to 2026-12-19T09:35:25.712Z, HTTP 200, SHA-256 19d7bf023973f1f4e00229ac55371d5d98fe9c6a171bc2fb63fb4c3c4fa56307
+Page 3: 2026-12-19T09:35:25.717Z to 2026-12-19T09:35:26.147Z, HTTP 200, SHA-256 87c1454d671ebad7211c221fba5f84c1e18642ee8eb33d56aeecfb1ae746a71b
+Page 4: 2026-12-19T09:35:26.154Z to 2026-12-19T09:35:26.530Z, HTTP 200, SHA-256 4a44321a2cae8e7a7c84542e427539307ad6174b615e8d13f0fbe2c60103c16f
+Page 5: 2026-12-19T09:35:26.540Z to 2026-12-19T09:35:27.016Z, HTTP 200, SHA-256 2dcc63cc1712141e84e402a5a496aaac18fda8ccc9450e9c315bbdb4daa1be96
+Page 6: 2026-12-19T09:35:27.022Z to 2026-12-19T09:35:27.392Z, HTTP 200, SHA-256 2890650b7eae78f7b8804a3bb7dd7109739a9d6150d9043639f5d24886a913b2
+Page 7: 2026-12-19T09:35:27.395Z to 2026-12-19T09:35:27.643Z, HTTP 200, SHA-256 876354ebdb81bdb84c19017123850583cb66673dcc9832d8cc6a019ae9ca89e6
+Private snapshot SHA-256 (uncompressed): 16a556c9e7932f1a56fa09f0c8fa2c7547727974eff9410c725ac9a036dbc8b2
