@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095511895_FOLLOW_parlamentoand_eladiaillescas_87f6c0fd1308.txt
+Original SHA-256: 714fcdf5b6d61b594a9e51c4a8233d2c98b6b8e09b7cee72b30a74367e2ca6d9
+Change: FOLLOW @parlamentoand (ID 581763309) -> @eladiaillescas (ID 1488582894612267010)
+Original observation (UTC): 2026-12-19T09:55:11.895Z
+Verified at (UTC): 2026-12-19T10:25:19.129Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T09:55:21.369Z
+Profile response SHA-256: 87eb401b2ef364702b172c74966739f56315529cf6da705c893135618b21fa62
+Latest visible post (UTC): 2023-12-08T07:23:41Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 221
+GET https://api.twitter.com/2/users/581763309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:25:18.857Z to 2026-12-19T10:25:19.129Z, HTTP 200, SHA-256 d680a7cc026ccf98949a979c9593e572e580c051f34f99abe50d9c162b75ecb5
+Private snapshot SHA-256 (uncompressed): 64bf6c99416e8fe55ce5b9114a2bfcdd2e72dbe2219a21b548e9280e12a19352
