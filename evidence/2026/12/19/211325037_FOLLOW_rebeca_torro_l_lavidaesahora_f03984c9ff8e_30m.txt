@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211325037_FOLLOW_rebeca_torro_l_lavidaesahora_f03984c9ff8e.txt
+Original SHA-256: 81d4ce245430c437bc9b1c90418dac97c939d3207c3eafdf1916c85f78c6f55b
+Change: FOLLOW @rebeca_torro (ID 98963212) -> @l_lavidaesahora (ID 1722244828212387840)
+Original observation (UTC): 2026-12-19T21:13:25.037Z
+Verified at (UTC): 2026-12-19T21:43:35.846Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T21:13:29.147Z
+Profile response SHA-256: 374d26f83672a3d50969544e3992e3755667fd785bdaae8b65acaeda1d621552
+Latest visible post (UTC): 2026-12-18T17:24:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4736
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T21:43:33.858Z to 2026-12-19T21:43:34.272Z, HTTP 200, SHA-256 5848d93e0692be452c27c74a60eaab6c1e496e46dde4adb1f7c75c560f137bab
+Page 2: 2026-12-19T21:43:34.274Z to 2026-12-19T21:43:34.839Z, HTTP 200, SHA-256 a039bb48f0bd49d30e660816be9ee0e09becce6c5ee7442b5f3fd9a35c418b8b
+Page 3: 2026-12-19T21:43:34.843Z to 2026-12-19T21:43:35.191Z, HTTP 200, SHA-256 c7287761317e9ee7dc4558d3fa53f8ed2cd13d022e5ff370d49f742a578b43b1
+Page 4: 2026-12-19T21:43:35.193Z to 2026-12-19T21:43:35.540Z, HTTP 200, SHA-256 66b998371a5192cd7fbf98514d985f8d9d7d134e88bd3d7f281549924171c06a
+Page 5: 2026-12-19T21:43:35.542Z to 2026-12-19T21:43:35.846Z, HTTP 200, SHA-256 4e0df7b01085254813bce7cab88ba7b05ce5fb3ae423f7f7d622fa106adaba20
+Private snapshot SHA-256 (uncompressed): 63326ffa31e4d07b84e4bc05a677e7649d8757a13559011c6646c6da9fece128
