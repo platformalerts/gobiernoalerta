@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230720797_FOLLOW_jorgebuxade_jobjob7575_cb83ff46a16b.txt
+Original SHA-256: c6807329495a843b33a85b604bd7d52796f4509cec2d756652f3c317891f9db2
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @jobjob7575 (ID 1639340279999102989)
+Original observation (UTC): 2026-12-19T23:07:20.797Z
+Verified at (UTC): 2026-12-19T23:37:27.286Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T23:07:24.252Z
+Profile response SHA-256: 101fe48282e2144faf0be9d353fe3bb5fede49da645f59436373f93c1a940a99
+Latest visible post (UTC): 2026-12-19T23:01:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6312
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-19T23:37:24.869Z to 2026-12-19T23:37:25.239Z, HTTP 200, SHA-256 1ebb584119de6d1ae2ce6baa85503144db6498b199566c0146d6dc4188b362c9
+Page 2: 2026-12-19T23:37:25.243Z to 2026-12-19T23:37:25.625Z, HTTP 200, SHA-256 fc4b97c53aa24c85b3d315b2c4b590f16f6d6b47c966f86c6c02b45eabfdfbd4
+Page 3: 2026-12-19T23:37:25.630Z to 2026-12-19T23:37:25.960Z, HTTP 200, SHA-256 07574cbf3e6b2746c299db01c525e571fa7e6d3f03219bd31a8f164cf3c32e52
+Page 4: 2026-12-19T23:37:25.964Z to 2026-12-19T23:37:26.326Z, HTTP 200, SHA-256 1b3e7e8059dcbf7eb63426fe9f0a906f60f6ff808d88f4da80e57bc12b8fcd82
+Page 5: 2026-12-19T23:37:26.331Z to 2026-12-19T23:37:26.660Z, HTTP 200, SHA-256 e9054097e07f1f2ea43354e59fdc5f5341500aa03b9c6efc6d96ae938d30128f
+Page 6: 2026-12-19T23:37:26.666Z to 2026-12-19T23:37:26.997Z, HTTP 200, SHA-256 f09ddcc9859594a5a7f8b053701291a38a75baf82328a06bf4a410b36978270e
+Page 7: 2026-12-19T23:37:27.002Z to 2026-12-19T23:37:27.286Z, HTTP 200, SHA-256 876354ebdb81bdb84c19017123850583cb66673dcc9832d8cc6a019ae9ca89e6
+Private snapshot SHA-256 (uncompressed): 98cebb9c330393581e36197a5b8a0fb30c97f750747e8b009101f88a2cc42f1c
