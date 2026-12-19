@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 184908104_FOLLOW_consejotbg_Confilegal_6a24d489e54b
+Change: FOLLOW (inferred from account IDs)
+Source: @consejotbg (ID 3169923819) https://x.com/consejotbg
+Target: @Confilegal (ID 190327580) https://x.com/Confilegal
+X account fields (JSON extract): {"id":"190327580","name":"Confilegal","username":"Confilegal"}
+Observed at (UTC): 2026-12-19T18:49:08.104Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 397
+GET https://api.twitter.com/2/users/3169923819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T17:51:22.819Z to 2026-12-16T17:51:23.141Z, HTTP 200, SHA-256 06620f12462acbfdd79772fcf272fbb34c5ff079e20f93839812e27932ff509c
+Private snapshot SHA-256 (uncompressed): 403b252647e3f93a46a9bac82bc0ce892c13cd5de25362ccad2cdae69450a94b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 398
+GET https://api.twitter.com/2/users/3169923819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T18:49:07.777Z to 2026-12-19T18:49:08.104Z, HTTP 200, SHA-256 ff137e37152dbc9044ff5d9b02c8202bbbb4b84b3ca58bc7490eee1b27279718
+Private snapshot SHA-256 (uncompressed): 81e1e2b97dda2d2a0569eab0abfda772cce496b41b1ca050ca432bcb2355cfd5
