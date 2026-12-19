@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130528646_UNFOLLOW_congreso_es_FidelVasquzPSUV_61f5d7e5b7b8.txt
+Original SHA-256: 73c2f0a5c3c0d80de81675dc2fb15a6ddbb8de16f8c9aea04498c4674d98cb91
+Change: UNFOLLOW @congreso_es (ID 44091448) -> @FidelVasquzPSUV (ID 129863001)
+Original observation (UTC): 2026-12-19T13:05:28.646Z
+Verified at (UTC): 2026-12-19T13:35:32.287Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T13:05:34.015Z
+Profile response SHA-256: 03d545d4fb916d45ed1b2a9b1a75c0d1a2690477e7d6067dc6148696b4d2e604
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1295
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T13:35:31.589Z to 2026-12-19T13:35:31.966Z, HTTP 200, SHA-256 ca3fef1e2331994548f026db1291986d2fa3d6ff92c3de3a7ae09fc7fc2c25ef
+Page 2: 2026-12-19T13:35:31.969Z to 2026-12-19T13:35:32.287Z, HTTP 200, SHA-256 95e8bebf10242a8fb867e61949360073ccfe691a66998a4c4b288ea8d58d9210
+Private snapshot SHA-256 (uncompressed): 955676c18c4111aae8186e79b8372bf34193b54e36b00bc30518e3ca344b731e
