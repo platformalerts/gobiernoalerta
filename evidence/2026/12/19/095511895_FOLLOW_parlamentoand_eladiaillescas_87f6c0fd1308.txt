@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 095511895_FOLLOW_parlamentoand_eladiaillescas_87f6c0fd1308
+Change: FOLLOW (inferred from account IDs)
+Source: @parlamentoand (ID 581763309) https://x.com/parlamentoand
+Target: @eladiaillescas (ID 1488582894612267010) https://x.com/eladiaillescas
+X account fields (JSON extract): {"id":"1488582894612267010","name":"@eladiaillescas","username":"eladiaillescas"}
+Observed at (UTC): 2026-12-19T09:55:11.895Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 219
+GET https://api.twitter.com/2/users/581763309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:54:34.784Z to 2026-12-18T07:54:35.061Z, HTTP 200, SHA-256 91b351a63fa8173283fd3afb3e0239e75cac60c47dd134786f1099c870571b2a
+Private snapshot SHA-256 (uncompressed): c2dfc2e13c42ee17f3d7a6abbc34de811980bda4f8bce72abb0cc007a8b81e1b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 221
+GET https://api.twitter.com/2/users/581763309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T09:55:11.615Z to 2026-12-19T09:55:11.895Z, HTTP 200, SHA-256 d680a7cc026ccf98949a979c9593e572e580c051f34f99abe50d9c162b75ecb5
+Private snapshot SHA-256 (uncompressed): 4270bb10cd4d9e8ee9c352d1bb2fd84f1ce7bc2e14d7df91cb78217fe453f826
