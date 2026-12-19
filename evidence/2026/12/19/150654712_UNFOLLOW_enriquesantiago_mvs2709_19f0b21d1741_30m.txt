@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150654712_UNFOLLOW_enriquesantiago_mvs2709_19f0b21d1741.txt
+Original SHA-256: bd68c4a8069071bfad34a6c59abfc1f5a87bb655ae14e013eff50a235c795004
+Change: UNFOLLOW @enriquesantiago (ID 293012562) -> @mvs2709 (ID 110897736)
+Original observation (UTC): 2026-12-19T15:06:54.712Z
+Verified at (UTC): 2026-12-19T15:37:02.200Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-19T15:06:58.218Z
+Profile response SHA-256: fedfdfcadf4fb9c83bb0dc3cc48578cb8785ac79ff8a03b5e54764fdfe91533e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2358
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T15:37:00.856Z to 2026-12-19T15:37:01.253Z, HTTP 200, SHA-256 c7b10759f07393dc911e68ab9564439892b544bb4368a33e26a2d142c8db5459
+Page 2: 2026-12-19T15:37:01.258Z to 2026-12-19T15:37:01.785Z, HTTP 200, SHA-256 85ce11f2d551099d985f5e5cfe4b3e1919e575e499b1995f3a0af989211ac9c0
+Page 3: 2026-12-19T15:37:01.787Z to 2026-12-19T15:37:02.200Z, HTTP 200, SHA-256 f441a0936a89a256a4a567a06bf343a7c343d64dc66c6804befcbba76cfd128d
+Private snapshot SHA-256 (uncompressed): e5ca3d0ff3dbabd5536c6c6c5c80565832d6651849469b47965f2f7f4628df15
