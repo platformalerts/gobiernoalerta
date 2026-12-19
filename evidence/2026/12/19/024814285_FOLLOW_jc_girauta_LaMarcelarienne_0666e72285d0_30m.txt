@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024814285_FOLLOW_jc_girauta_LaMarcelarienne_0666e72285d0.txt
+Original SHA-256: 29234ad00014ff2afddb270ff5836adc0d32e6a953bfbbeef7e11d2870ea3600
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @LaMarcelarienne (ID 962356422825709568)
+Original observation (UTC): 2026-12-19T02:48:14.285Z
+Verified at (UTC): 2026-12-19T03:18:25.318Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T02:48:23.269Z
+Profile response SHA-256: fc510202d5d48c8766ffee60fa23d4d8cc9a9af7f356b566a791607cc8cac20e
+Latest visible post (UTC): 2026-12-18T19:11:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 915
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T03:18:24.848Z to 2026-12-19T03:18:25.318Z, HTTP 200, SHA-256 dfa77e9c0ce18fb5c80e74b8034a3f3f77cc769664f70603c865057f3f496910
+Private snapshot SHA-256 (uncompressed): 8bb4d0ff003620d2c876350959cb856bb50f2327d772c0285c4a7e79bb78c9e3
