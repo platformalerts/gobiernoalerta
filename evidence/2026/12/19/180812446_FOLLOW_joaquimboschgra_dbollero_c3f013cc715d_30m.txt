@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180812446_FOLLOW_joaquimboschgra_dbollero_c3f013cc715d.txt
+Original SHA-256: efde9cd1252fc0d44673073b23c92bb074150d772fcdd48f4dca7cfedd2d7cea
+Change: FOLLOW @joaquimboschgra (ID 337016752) -> @dbollero (ID 115002108)
+Original observation (UTC): 2026-12-19T18:08:12.446Z
+Verified at (UTC): 2026-12-19T18:38:22.977Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T18:08:29.625Z
+Profile response SHA-256: e387c1dadbbf202e84550b0c9b8d4503330fcac761bf456f937e120bbc8498e3
+Latest visible post (UTC): 2026-12-19T11:21:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2569
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T18:38:21.920Z to 2026-12-19T18:38:22.282Z, HTTP 200, SHA-256 316028bbba098b1570bb72e82fd09b57a49d6f0ab5484ab706bc4f875763a91f
+Page 2: 2026-12-19T18:38:22.285Z to 2026-12-19T18:38:22.637Z, HTTP 200, SHA-256 3c1146c5fb579fe0005a36c3b76e987623f2d6fcb8764cab026f8d6a0b71a568
+Page 3: 2026-12-19T18:38:22.641Z to 2026-12-19T18:38:22.977Z, HTTP 200, SHA-256 ab2731a3a6fa72888012a3ea7ae36813ae0e75fc21eed3807da7de7cebda44e2
+Private snapshot SHA-256 (uncompressed): dcfdb3ef10ee626be45ac7802a7fbbd5b39418eebb9c4e873a61fa1a8078f2d5
