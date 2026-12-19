@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231325490_FOLLOW_junqueras_catreligio_571aeb5dafe3.txt
+Original SHA-256: d4a88f31254211cf7f1ccfb65cb73d7adf3f649a0be38f35cf9a42bbebf50012
+Change: FOLLOW @junqueras (ID 31416615) -> @catreligio (ID 132498165)
+Original observation (UTC): 2026-12-19T23:13:25.490Z
+Verified at (UTC): 2026-12-19T23:43:40.547Z
+Elapsed seconds: 1815
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T23:13:30.175Z
+Profile response SHA-256: 580194cb05fa51dabeba463fc4abc3e3cfa7c31cb9e82b01cb2d2d7d6378b040
+Latest visible post (UTC): 2026-12-19T15:56:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1363
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T23:43:39.841Z to 2026-12-19T23:43:40.272Z, HTTP 200, SHA-256 b391e51d2554bb485c20dc9f5c26911fd1600699c454241838283b0f8c4a54d6
+Page 2: 2026-12-19T23:43:40.275Z to 2026-12-19T23:43:40.547Z, HTTP 200, SHA-256 497c6eeb8f90bfc281b9e202eb555cea3d1edef5cb8050a29becac68840cca23
+Private snapshot SHA-256 (uncompressed): c0521b36bbcc20d058ad602212fb870f5b1009b79ffcdbca691ec09cbf9b960d
