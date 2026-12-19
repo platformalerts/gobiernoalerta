@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092013523_FOLLOW_gabrielrufian_Alicia___Gomez_2a7ccb1f8796.txt
+Original SHA-256: 32e5cb96b6c912f609c37372fdce24f8bbc829590057f5851df4ca24cbc2c2d4
+Change: FOLLOW @gabrielrufian (ID 2904896141) -> @Alicia___Gomez (ID 234506072)
+Original observation (UTC): 2026-12-19T09:20:13.523Z
+Verified at (UTC): 2026-12-19T09:52:26.255Z
+Elapsed seconds: 1933
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T09:20:21.911Z
+Profile response SHA-256: 65293c809b15dd806d23378a11aeaa5333bd950dc91f5dd68950197a3c4e207b
+Latest visible post (UTC): 2026-12-18T14:00:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4885
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T09:52:24.264Z to 2026-12-19T09:52:24.622Z, HTTP 200, SHA-256 a147782f175f3b13b6e869160becc33625238c0a20c54eae6ec5905dbdad8a20
+Page 2: 2026-12-19T09:52:24.625Z to 2026-12-19T09:52:25.048Z, HTTP 200, SHA-256 8032954278cfe1ae7ae8f4eb0e4cfaae8aaae2b60131b5ff61517cbbe2e1a1e6
+Page 3: 2026-12-19T09:52:25.050Z to 2026-12-19T09:52:25.451Z, HTTP 200, SHA-256 1d2dc9cb03d3b476b365c5c1c2a68681ab552c4d16d4c85641ddf29450ffca2b
+Page 4: 2026-12-19T09:52:25.455Z to 2026-12-19T09:52:25.867Z, HTTP 200, SHA-256 8be8ed576fa34b34ce89a91b55f9bb7056e7548456d71452959e0b3277f05f85
+Page 5: 2026-12-19T09:52:25.869Z to 2026-12-19T09:52:26.255Z, HTTP 200, SHA-256 35fa0ebe290fb6263dc54698c8489a2b9a02c907feb49b75ce82a9b84a82d1c9
+Private snapshot SHA-256 (uncompressed): e56a9518f8b4b1335edb9e7aa7597ee3efea58cd9240510ae90b0f8d4a875c8c
