@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 003750442_FOLLOW_begonavillacis_princess_ehmy_198f8a6eb9e6
+Change: FOLLOW (inferred from account IDs)
+Source: @begonavillacis (ID 2765834914) https://x.com/begonavillacis
+Target: @princess_ehmy (ID 1329651078) https://x.com/princess_ehmy
+X account fields (JSON extract): {"id":"1329651078","name":"Emmy🎀°","username":"princess_ehmy"}
+Observed at (UTC): 2026-12-19T00:37:50.442Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2007
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T17:18:17.869Z to 2026-12-18T17:18:18.271Z, HTTP 200, SHA-256 c49f2903d99d766522caedecb93c97b1d549f9d1079af025f93c9cf453605987
+Page 2: 2026-12-18T17:18:18.276Z to 2026-12-18T17:18:18.644Z, HTTP 200, SHA-256 0e9f2c75a4b2b6446a0bc209e2698773cb7f86f31e4b52c9d5d0694d2a197f77
+Page 3: 2026-12-18T17:18:18.649Z to 2026-12-18T17:18:18.852Z, HTTP 200, SHA-256 bb0a1840c86efe2e6f1b0e4e0e59521e1a8869ecd406d1d8ff298c69c5cea9c6
+Private snapshot SHA-256 (uncompressed): 85d1d7bb5453fc02a5bcb92a1d7f85487c58e5e2fff2c5bafbb6d4361d2ef6e2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2008
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T00:37:49.349Z to 2026-12-19T00:37:49.771Z, HTTP 200, SHA-256 7da58188983aa09d3d43cd7acf5c614db73b461f345d2440c622df455257c32c
+Page 2: 2026-12-19T00:37:49.776Z to 2026-12-19T00:37:50.212Z, HTTP 200, SHA-256 e2f505622bb81c40e72cfafd95912b8ddb1e9e74bde231989595a7424eb216d2
+Page 3: 2026-12-19T00:37:50.217Z to 2026-12-19T00:37:50.442Z, HTTP 200, SHA-256 f45548ab5f4b043c5321980f46bf18a89df087fdb2bc2a589e5e1b59749869f4
+Private snapshot SHA-256 (uncompressed): 2f9aa902411f3555ab245479a46bf6dd700a30b9f36f8f74ffb67d485f2251a1
