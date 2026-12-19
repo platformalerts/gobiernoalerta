@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170323223_UNFOLLOW_monederojc_FidelVsquezPSUV_5f6f0345bdf0.txt
+Original SHA-256: 423aebe8228251225095e6a9c22d74b4a37ccfc9d5e111be5df579aa5436c610
+Change: UNFOLLOW @monederojc (ID 108670198) -> @FidelVsquezPSUV (ID 148098956)
+Original observation (UTC): 2026-12-19T17:03:23.223Z
+Verified at (UTC): 2026-12-19T17:33:25.778Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T17:03:33.285Z
+Profile response SHA-256: 43592aacb3557522c8e9595559ddf08972fb34ba38f4f240df6496cbcf1c68b5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T17:33:24.857Z to 2026-12-19T17:33:25.325Z, HTTP 200, SHA-256 f23527eeafe601a95aaa63b98ae1b0c2d8c54ebbd183ae7a6bba7efd428b9eea
+Page 2: 2026-12-19T17:33:25.329Z to 2026-12-19T17:33:25.778Z, HTTP 200, SHA-256 c9396c5c3968d95c00c34959890c1d58d5c385987ead050358fb06ae5f48c115
+Private snapshot SHA-256 (uncompressed): 70cc5b129d7f6f2e3b430f26f2e13ac13ccb1157cd15e76776f0fe9250580ad2
