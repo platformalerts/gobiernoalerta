@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 170323223_UNFOLLOW_monederojc_FidelVsquezPSUV_5f6f0345bdf0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @monederojc (ID 108670198) https://x.com/monederojc
+Target: @FidelVsquezPSUV (ID 148098956) https://x.com/FidelVsquezPSUV
+X account fields (JSON extract): {"id":"148098956","name":"FIDEL E. VASQUEZ I.","username":"FidelVsquezPSUV"}
+Observed at (UTC): 2026-12-19T17:03:23.223Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1725
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T07:11:43.733Z to 2026-12-18T07:11:44.202Z, HTTP 200, SHA-256 f23527eeafe601a95aaa63b98ae1b0c2d8c54ebbd183ae7a6bba7efd428b9eea
+Page 2: 2026-12-18T07:11:44.210Z to 2026-12-18T07:11:44.585Z, HTTP 200, SHA-256 b1a109598a9057daa7ecc875bb353e43b937443c7f85cde92205cce5dea4d95f
+Private snapshot SHA-256 (uncompressed): 565ea43c12530e415b04ea0c0f97a828dc5d16918b4bf0d87c93cae3e90fa89a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T17:03:22.334Z to 2026-12-19T17:03:22.904Z, HTTP 200, SHA-256 f23527eeafe601a95aaa63b98ae1b0c2d8c54ebbd183ae7a6bba7efd428b9eea
+Page 2: 2026-12-19T17:03:22.911Z to 2026-12-19T17:03:23.223Z, HTTP 200, SHA-256 c9396c5c3968d95c00c34959890c1d58d5c385987ead050358fb06ae5f48c115
+Private snapshot SHA-256 (uncompressed): 32db7231abe5e8a77d00d3cd90497e5d7bf6d07a6bdb4b5159f7a89b3907ab15
