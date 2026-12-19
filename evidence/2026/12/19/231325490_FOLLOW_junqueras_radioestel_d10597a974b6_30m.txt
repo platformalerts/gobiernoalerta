@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231325490_FOLLOW_junqueras_radioestel_d10597a974b6.txt
+Original SHA-256: 33677c3ea19d506dc76591eedda2e6de70a099f6ae94b05939dd40be931ab24c
+Change: FOLLOW @junqueras (ID 31416615) -> @radioestel (ID 226863878)
+Original observation (UTC): 2026-12-19T23:13:25.490Z
+Verified at (UTC): 2026-12-19T23:43:40.547Z
+Elapsed seconds: 1815
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T23:13:30.429Z
+Profile response SHA-256: d1c98a03f6dcc2a18f423cfda5bcc10cbd59e6db46d7c8ed6b30b2c1524fb148
+Latest visible post (UTC): 2026-12-19T10:30:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1363
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T23:43:39.841Z to 2026-12-19T23:43:40.272Z, HTTP 200, SHA-256 b391e51d2554bb485c20dc9f5c26911fd1600699c454241838283b0f8c4a54d6
+Page 2: 2026-12-19T23:43:40.275Z to 2026-12-19T23:43:40.547Z, HTTP 200, SHA-256 497c6eeb8f90bfc281b9e202eb555cea3d1edef5cb8050a29becac68840cca23
+Private snapshot SHA-256 (uncompressed): c0521b36bbcc20d058ad602212fb870f5b1009b79ffcdbca691ec09cbf9b960d
