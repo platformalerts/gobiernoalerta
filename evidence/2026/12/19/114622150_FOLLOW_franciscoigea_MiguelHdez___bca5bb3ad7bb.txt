@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 114622150_FOLLOW_franciscoigea_MiguelHdez___bca5bb3ad7bb
+Change: FOLLOW (inferred from account IDs)
+Source: @franciscoigea (ID 493242970) https://x.com/franciscoigea
+Target: @MiguelHdez__ (ID 1375353392294469634) https://x.com/MiguelHdez__
+X account fields (JSON extract): {"id":"1375353392294469634","name":"Miguel Hernández Gilabert","username":"MiguelHdez__"}
+Observed at (UTC): 2026-12-19T11:46:22.150Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2245
+GET https://api.twitter.com/2/users/493242970/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T08:28:08.597Z to 2026-12-19T08:28:09.042Z, HTTP 200, SHA-256 2988ac39057b6159057fb733ebb19958a2f1bb5083e77181efccc2da562240be
+Page 2: 2026-12-19T08:28:09.047Z to 2026-12-19T08:28:09.406Z, HTTP 200, SHA-256 689d6fb62473e3a484e738b3e3101ac8e5971a545dbb093cafd0d12a3d283f05
+Page 3: 2026-12-19T08:28:09.411Z to 2026-12-19T08:28:09.662Z, HTTP 200, SHA-256 9c6ebdbda2d446fed9532f691d941cc77dfdb7758e292067ff287fcef167afe6
+Private snapshot SHA-256 (uncompressed): a85455da416afff3da2ea60c0558c320d97fbe131d39b423dde1534c2213c25c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2246
+GET https://api.twitter.com/2/users/493242970/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T11:46:20.845Z to 2026-12-19T11:46:21.286Z, HTTP 200, SHA-256 f3a519119d2d2b966ca3e0c242a8a88384f48a429582799ea8508e30cd3dd45f
+Page 2: 2026-12-19T11:46:21.292Z to 2026-12-19T11:46:21.885Z, HTTP 200, SHA-256 ac4a69d4072e8f8367c9d2f2586e41cc6f8654509e05025ea50fb897725e2431
+Page 3: 2026-12-19T11:46:21.891Z to 2026-12-19T11:46:22.150Z, HTTP 200, SHA-256 21db1c7db403017fbc40ac82da268d84534e901aab888ad201963b25cf2e3f48
+Private snapshot SHA-256 (uncompressed): 98dd90f68cad5c0ec533e01714a1fb1314d8061dd8b400b7bffbeb57e1f6e59b
