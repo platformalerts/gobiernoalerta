@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 051227059_FOLLOW_alferma1_Gullon_esp_b99587c97269
+Change: FOLLOW (inferred from account IDs)
+Source: @alferma1 (ID 218094642) https://x.com/alferma1
+Target: @Gullon_esp (ID 1329043356933120002) https://x.com/Gullon_esp
+X account fields (JSON extract): {"id":"1329043356933120002","name":"Gullón","username":"Gullon_esp"}
+Observed at (UTC): 2026-12-19T05:12:27.059Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2952
+GET https://api.twitter.com/2/users/218094642/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T09:45:12.336Z to 2026-12-18T09:45:12.738Z, HTTP 200, SHA-256 0c6465566110e361ee85c0709e88cf690878c6e3e9466e82c2527fa457035e25
+Page 2: 2026-12-18T09:45:12.739Z to 2026-12-18T09:45:13.254Z, HTTP 200, SHA-256 aa815a2fc7f1d67222aafa172dbbb1a1b5f52ea20db4dfffd25eb5bf030ac668
+Page 3: 2026-12-18T09:45:13.258Z to 2026-12-18T09:45:13.578Z, HTTP 200, SHA-256 cfa21a5b8798ef13a7d9b42d0bb3e01839f35ac56c5a29d028b49f4ada9b300b
+Private snapshot SHA-256 (uncompressed): 0ee3660a2942eec60aa685c0e6bc5aed201c75953fb46894ce11f165b3e8bdb7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2953
+GET https://api.twitter.com/2/users/218094642/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T05:12:25.998Z to 2026-12-19T05:12:26.395Z, HTTP 200, SHA-256 69b423b5cc753239acc1a7ea9dba76c7576340562a605c0d946d249b1b4376ca
+Page 2: 2026-12-19T05:12:26.399Z to 2026-12-19T05:12:26.742Z, HTTP 200, SHA-256 11868cfac226354222016b89b0eaedd06377ecfa5616a0e0095b415a310314da
+Page 3: 2026-12-19T05:12:26.744Z to 2026-12-19T05:12:27.059Z, HTTP 200, SHA-256 92157fbf9e62c2b52bc532e76ac2d5fd34f659420b64335e915049e30cc94173
+Private snapshot SHA-256 (uncompressed): 684c477074b217084518030bd7303ccecc21e0a7442cfa18811f5ac7bd08974b
