@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021021300_FOLLOW_meerrocio_DEBORAHKAHAN1_f5e8de540962.txt
+Original SHA-256: 5faf5101b7e099209ad0ff70baa4cb7032ef3834cc3e10d8887a67cd7bb926da
+Change: FOLLOW @meerrocio (ID 4525423215) -> @DEBORAHKAHAN1 (ID 1300201440774848512)
+Original observation (UTC): 2026-12-19T02:10:21.300Z
+Verified at (UTC): 2026-12-19T02:40:31.551Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T02:10:31.515Z
+Profile response SHA-256: 33866aa68f4c98b5937ce601e89b2c655e4e8dc0141bdb5f8390ccf5ab4bc0b0
+Latest visible post (UTC): 2026-12-18T16:16:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1951
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T02:40:30.855Z to 2026-12-19T02:40:31.197Z, HTTP 200, SHA-256 d9848bd60e3a40a0d3d4e8ab358071f286c03c57c4781acec45a4e9695bc64f8
+Page 2: 2026-12-19T02:40:31.201Z to 2026-12-19T02:40:31.551Z, HTTP 200, SHA-256 54187e012de46114fc34812dd50493e5be9711a02b86875a6f2d9ec04046452d
+Private snapshot SHA-256 (uncompressed): 32f1d25a6084d59e589aadc2cc3413918ec180adb49a73198de02236e327cc83
