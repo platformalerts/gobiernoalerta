@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 211212116_FOLLOW_aitor_esteban_GobiernoAlerta_5a16b955bcdd
+Change: FOLLOW (inferred from account IDs)
+Source: @aitor_esteban (ID 158442670) https://x.com/aitor_esteban
+Target: @GobiernoAlerta (ID 1299503617850966016) https://x.com/GobiernoAlerta
+X account fields (JSON extract): {"id":"1299503617850966016","name":"GobiernoAlerta","username":"GobiernoAlerta"}
+Observed at (UTC): 2026-12-19T21:12:12.116Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1974
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:09:54.696Z to 2026-12-19T08:09:55.288Z, HTTP 200, SHA-256 6c65bec006c21a280e789b127c6525700ec28a1c3f68afbfcd8008cec038af4a
+Page 2: 2026-12-19T08:09:55.295Z to 2026-12-19T08:09:55.658Z, HTTP 200, SHA-256 f15c9e1e72498279e3638a7dcceaa1767a9e07de8ef46fa23a22294dde94e94c
+Private snapshot SHA-256 (uncompressed): 218278b2584a9654f915d16199b3d335278d1260b0aa27812f49a36cd57280af
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1977
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T21:12:11.394Z to 2026-12-19T21:12:11.771Z, HTTP 200, SHA-256 0e626fbde080377e82749f8fe6e36b71a0385b2b2675cc09897931931ebbbdc6
+Page 2: 2026-12-19T21:12:11.773Z to 2026-12-19T21:12:12.116Z, HTTP 200, SHA-256 80c8a7c656d73f887ee402f3629efd8ab8c039ad3b63f4ccab4ceab3ebb9ecc9
+Private snapshot SHA-256 (uncompressed): d5822aef40838c3602a5c80fa6cdde03f15358df843448dfbf3ffef620c93fcf
