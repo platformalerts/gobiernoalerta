@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 002411424_FOLLOW_orriolsderipoll_LaBressola_d3e2d29f5e3a
+Change: FOLLOW (inferred from account IDs)
+Source: @orriolsderipoll (ID 1727894954) https://x.com/orriolsderipoll
+Target: @LaBressola (ID 246856633) https://x.com/LaBressola
+X account fields (JSON extract): {"id":"246856633","name":"La Bressola","username":"LaBressola"}
+Observed at (UTC): 2026-12-19T00:24:11.424Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 421
+GET https://api.twitter.com/2/users/1727894954/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:50:07.942Z to 2026-12-18T05:50:08.252Z, HTTP 200, SHA-256 fa8526e0a7479bba6e79b52b1a13ce071a76c1b4bcbe0cc1fecd0f2cad48256f
+Private snapshot SHA-256 (uncompressed): a709e0eff6a9ad39ab5cc2e8288ee17e40b570130f1dd0795e285f3d194d6a86
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 422
+GET https://api.twitter.com/2/users/1727894954/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T00:24:11.114Z to 2026-12-19T00:24:11.424Z, HTTP 200, SHA-256 f5c6c00c1241eeebc12e45e55115b37df79c6710bf3be5f9dd1b2f8d0798b26b
+Private snapshot SHA-256 (uncompressed): aec585440fb4740d7721deeaa3e9e3772af533e55c375a92c003b1b04e58b961
