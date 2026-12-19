@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211212116_FOLLOW_aitor_esteban_GobiernoAlerta_5a16b955bcdd.txt
+Original SHA-256: 9c21ad713b541e9c39dff24206ea90b0a5268b7391755e1be77d2e8d4872fcb4
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @GobiernoAlerta (ID 1299503617850966016)
+Original observation (UTC): 2026-12-19T21:12:12.116Z
+Verified at (UTC): 2026-12-19T21:42:18.961Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T21:12:22.435Z
+Profile response SHA-256: a463d91544651e6f2191b56ee53268749c1592908096b6ec48d64c1dccd73277
+Latest visible post (UTC): 2026-12-19T15:07:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1977
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T21:42:18.269Z to 2026-12-19T21:42:18.626Z, HTTP 200, SHA-256 0e626fbde080377e82749f8fe6e36b71a0385b2b2675cc09897931931ebbbdc6
+Page 2: 2026-12-19T21:42:18.629Z to 2026-12-19T21:42:18.961Z, HTTP 200, SHA-256 80c8a7c656d73f887ee402f3629efd8ab8c039ad3b63f4ccab4ceab3ebb9ecc9
+Private snapshot SHA-256 (uncompressed): 4e49864a2387bb4d58c50792025d34b3473baca54e8303d4ec8249624550d086
