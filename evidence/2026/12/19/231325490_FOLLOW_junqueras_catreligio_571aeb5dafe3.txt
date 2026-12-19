@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 231325490_FOLLOW_junqueras_catreligio_571aeb5dafe3
+Change: FOLLOW (inferred from account IDs)
+Source: @junqueras (ID 31416615) https://x.com/junqueras
+Target: @catreligio (ID 132498165) https://x.com/catreligio
+X account fields (JSON extract): {"id":"132498165","name":"Catalunya Religió","username":"catreligio"}
+Observed at (UTC): 2026-12-19T23:13:25.490Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1361
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T02:17:55.311Z to 2026-12-19T02:17:55.709Z, HTTP 200, SHA-256 7927e3eb59c06fd4952b8aae87ed60702e9e50f527098bf00cf9fd5a4f527842
+Page 2: 2026-12-19T02:17:55.712Z to 2026-12-19T02:17:56.005Z, HTTP 200, SHA-256 0b470402c9ff6f0ba418c3410d8df0bb4fcc8881aba5562734fe449f56f15b55
+Private snapshot SHA-256 (uncompressed): ff723db6d1aafbc1441993953c6ef750eeef8d37ac7fabaaf404827118c390c9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1363
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T23:13:24.725Z to 2026-12-19T23:13:25.169Z, HTTP 200, SHA-256 b391e51d2554bb485c20dc9f5c26911fd1600699c454241838283b0f8c4a54d6
+Page 2: 2026-12-19T23:13:25.173Z to 2026-12-19T23:13:25.490Z, HTTP 200, SHA-256 497c6eeb8f90bfc281b9e202eb555cea3d1edef5cb8050a29becac68840cca23
+Private snapshot SHA-256 (uncompressed): adb8b1957d986567c9fc737d9a4eb3b9f76326499a10a3e20fb3f0597b826fe9
