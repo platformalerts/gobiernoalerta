@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064413579_FOLLOW_isabelperezmoi1_Idafu8_3c93f5bf31fe.txt
+Original SHA-256: adedd6fce1e0805d39ee3c670171398a23371758a7033d240f6e775b74a52991
+Change: FOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @Idafu8 (ID 383129434)
+Original observation (UTC): 2026-12-19T06:44:13.579Z
+Verified at (UTC): 2026-12-19T07:14:20.916Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:44:18.277Z
+Profile response SHA-256: 4e69ac97a40de6f16a6e14958e0920d286fd55dad2823b191fe8726027174b58
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4997
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T07:14:18.959Z to 2026-12-19T07:14:19.363Z, HTTP 200, SHA-256 58198dd28729227d73b7993b11c06652d70825aed1a3b2cabb402889d76f2fde
+Page 2: 2026-12-19T07:14:19.367Z to 2026-12-19T07:14:19.729Z, HTTP 200, SHA-256 26e0f0160a747a5edd7a89ebecfd70da0d952d8745d0a9d134b16ba96637b837
+Page 3: 2026-12-19T07:14:19.738Z to 2026-12-19T07:14:20.132Z, HTTP 200, SHA-256 e1d564995e8e3c245f91a1e798555f331b70884800efd50c8fd35412f9a9e7dd
+Page 4: 2026-12-19T07:14:20.144Z to 2026-12-19T07:14:20.509Z, HTTP 200, SHA-256 a443df99d40e63667899a1bdace0edbb92b8312c4189b8f1000e52402b13d089
+Page 5: 2026-12-19T07:14:20.517Z to 2026-12-19T07:14:20.916Z, HTTP 200, SHA-256 cc515cabc374ff4b02b7bfe1c187372ed56ffe212d03d876f911ed13083c2e49
+Private snapshot SHA-256 (uncompressed): 23dea02b1e42232ae41b0f75eb5ac00ef8c159b22922721a569a3892c2337fc3
