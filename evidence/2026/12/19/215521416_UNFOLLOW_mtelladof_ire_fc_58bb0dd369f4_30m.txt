@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215521416_UNFOLLOW_mtelladof_ire_fc_58bb0dd369f4.txt
+Original SHA-256: 541fbb0b46b9c78b273aabd69aafb39234d8d27c299a95d51422b67222942b9d
+Change: UNFOLLOW @mtelladof (ID 294046649) -> @ire_fc (ID 3248749954)
+Original observation (UTC): 2026-12-19T21:55:21.416Z
+Verified at (UTC): 2026-12-19T22:25:31.513Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T21:55:26.038Z
+Profile response SHA-256: 964e602b1feb12a3ffa6bc399ac1bb23993658f94d37e3989297dcbf6861ee62
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6088
+GET https://api.twitter.com/2/users/294046649/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-19T22:25:28.849Z to 2026-12-19T22:25:29.231Z, HTTP 200, SHA-256 710b28adb0aae4dbcf1463582d6a1c2ae898d3e1d5fbc509b812ae4689df84cc
+Page 2: 2026-12-19T22:25:29.233Z to 2026-12-19T22:25:29.621Z, HTTP 200, SHA-256 6731065b3d5b63aed5bf013bbc16425329e4e082b3e77855cdb5cfd59e6f19c9
+Page 3: 2026-12-19T22:25:29.628Z to 2026-12-19T22:25:30.012Z, HTTP 200, SHA-256 d8414fb2c720b059655a529ad06ce36850662ef4247df73acd279cb882d1006d
+Page 4: 2026-12-19T22:25:30.018Z to 2026-12-19T22:25:30.503Z, HTTP 200, SHA-256 b1617e0b70470871b55ee0ae12e94a847a89ac7aa13766c9c44c92b06103971c
+Page 5: 2026-12-19T22:25:30.507Z to 2026-12-19T22:25:30.856Z, HTTP 200, SHA-256 c06b772af61b3e173f1859c42b914ce3b1183130831113786e9bfa30b1d9aee9
+Page 6: 2026-12-19T22:25:30.862Z to 2026-12-19T22:25:31.252Z, HTTP 200, SHA-256 e2f34e132d83bd365a63ddccf500374b89a8df22d4812712465b8b2fe41f4770
+Page 7: 2026-12-19T22:25:31.257Z to 2026-12-19T22:25:31.513Z, HTTP 200, SHA-256 3c9cf84626aa0aefb10fe329ce63bd97b9f6f81e18746a6898cc4aadd0927c60
+Private snapshot SHA-256 (uncompressed): a4eb52b410ec55f6ce80cda47e8c39b9101545aa89de753440c7269763c2cd94
