@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191605836_UNFOLLOW_lauraborras_LopezJaume_4bed7de71133.txt
+Original SHA-256: cd35d10b2543b5585c463a62cee905087fe1718599335693d123391a4b16e181
+Change: UNFOLLOW @lauraborras (ID 19002571) -> @LopezJaume (ID 567540905)
+Original observation (UTC): 2026-12-19T19:16:05.836Z
+Verified at (UTC): 2026-12-19T19:46:12.568Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T19:16:13.057Z
+Profile response SHA-256: 9095803aca067d9b7e9b1ac29216a749d48e692ec65db5f16915ecab5a15a38c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1714
+GET https://api.twitter.com/2/users/19002571/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T19:46:11.860Z to 2026-12-19T19:46:12.219Z, HTTP 200, SHA-256 723d06df2d0599889b4eac2d63413b669c9593e7e68dd28c5db4739c51271461
+Page 2: 2026-12-19T19:46:12.222Z to 2026-12-19T19:46:12.568Z, HTTP 200, SHA-256 7f978ce575487166d8015fe2bbb2affe973fcf1db9e99802223260ca47da7c75
+Private snapshot SHA-256 (uncompressed): 08ab389bbc7f97b49cb1f7dcb0afb382a5356d7632fe1df9cc263210b3caf6a1
