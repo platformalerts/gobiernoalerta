@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002411424_FOLLOW_orriolsderipoll_LaBressola_d3e2d29f5e3a.txt
+Original SHA-256: f6aeb4d06dce449f0c5213ec42db7068fabc296902fd13899c4a0c5c1d4e3540
+Change: FOLLOW @orriolsderipoll (ID 1727894954) -> @LaBressola (ID 246856633)
+Original observation (UTC): 2026-12-19T00:24:11.424Z
+Verified at (UTC): 2026-12-19T00:54:14.205Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T00:24:16.345Z
+Profile response SHA-256: 8dc5e4a19de7ddac877ea94043007aa2c48fbb300aab811d131005408c18dd2c
+Latest visible post (UTC): 2026-12-18T15:01:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 422
+GET https://api.twitter.com/2/users/1727894954/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T00:54:13.849Z to 2026-12-19T00:54:14.205Z, HTTP 200, SHA-256 f5c6c00c1241eeebc12e45e55115b37df79c6710bf3be5f9dd1b2f8d0798b26b
+Private snapshot SHA-256 (uncompressed): 173df3ed9ee367762be025be64775d57b3d2a5d16500fb10b70242241879e569
