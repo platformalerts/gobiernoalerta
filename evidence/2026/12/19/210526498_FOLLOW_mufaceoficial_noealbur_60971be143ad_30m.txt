@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210526498_FOLLOW_mufaceoficial_noealbur_60971be143ad.txt
+Original SHA-256: e51a16020c165b8866da5ea81e9fdef7d49758a8c2faf8ef62bdc5475af083e9
+Change: FOLLOW @mufaceoficial (ID 1240252832651018240) -> @noealbur (ID 471233376)
+Original observation (UTC): 2026-12-19T21:05:26.498Z
+Verified at (UTC): 2026-12-19T21:35:29.209Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T21:05:31.313Z
+Profile response SHA-256: 5a0dee69bb225f0200d84669ac769f94d903d294472bc0e95172e9ff1944e5d7
+Latest visible post (UTC): 2026-04-16T18:27:12Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 716
+GET https://api.twitter.com/2/users/1240252832651018240/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T21:35:28.844Z to 2026-12-19T21:35:29.209Z, HTTP 200, SHA-256 3b79a56bb8ee540cedd0d8035e3b0ed78a01d2edfc1d2ac2d428cee1b7a20908
+Private snapshot SHA-256 (uncompressed): 9b46ff3c951398bfd36a0b9dd81dcc3324aa8eb86b5b3e799cdd26e02b64daef
