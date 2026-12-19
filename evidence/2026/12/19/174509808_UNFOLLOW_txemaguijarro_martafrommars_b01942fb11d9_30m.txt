@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174509808_UNFOLLOW_txemaguijarro_martafrommars_b01942fb11d9.txt
+Original SHA-256: 18b2db25134f9a25c7536d6d5e8028e7aa734144d83d186936c306ef308400be
+Change: UNFOLLOW @txemaguijarro (ID 752439542859304960) -> @martafrommars (ID 98265463)
+Original observation (UTC): 2026-12-19T17:45:09.808Z
+Verified at (UTC): 2026-12-19T18:15:14.945Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T17:45:21.108Z
+Profile response SHA-256: 2a43b74f63cf7853fb481a980302253205b5a69e0019b32a28290603270bbfed
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2180
+GET https://api.twitter.com/2/users/752439542859304960/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T18:15:13.870Z to 2026-12-19T18:15:14.300Z, HTTP 200, SHA-256 2acfb9703d2e7bb645c92c5fda85e2d33c49635acea5d8ec1b3633d741edb74c
+Page 2: 2026-12-19T18:15:14.302Z to 2026-12-19T18:15:14.690Z, HTTP 200, SHA-256 d250fd2c8cea7ac157fad4663a63cae53b8299f76046e0ed74d806fb88252139
+Page 3: 2026-12-19T18:15:14.692Z to 2026-12-19T18:15:14.945Z, HTTP 200, SHA-256 95a56fbaf6605768ec75dafcee648471955510d3a83964ea17ad83244202303a
+Private snapshot SHA-256 (uncompressed): 23aba040b5e0158b666ce86b72b4a20f2bbea523dbd49aed392e73bd43a8d60b
