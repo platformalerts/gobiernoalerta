@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095511895_FOLLOW_parlamentoand_josemsimon_28138e66e45d.txt
+Original SHA-256: f118d64e0a29d0694b9233b47040598e13e0d73bc0daf523e14625710a5328b1
+Change: FOLLOW @parlamentoand (ID 581763309) -> @josemsimon (ID 558920691)
+Original observation (UTC): 2026-12-19T09:55:11.895Z
+Verified at (UTC): 2026-12-19T10:25:19.129Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T09:55:21.675Z
+Profile response SHA-256: c98c787dce5f44b356088aaca8832151fdf5fd12f82f135d022757e081f17033
+Latest visible post (UTC): 2026-12-18T20:19:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 221
+GET https://api.twitter.com/2/users/581763309/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:25:18.857Z to 2026-12-19T10:25:19.129Z, HTTP 200, SHA-256 d680a7cc026ccf98949a979c9593e572e580c051f34f99abe50d9c162b75ecb5
+Private snapshot SHA-256 (uncompressed): 64bf6c99416e8fe55ce5b9114a2bfcdd2e72dbe2219a21b548e9280e12a19352
