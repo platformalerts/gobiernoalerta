@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221205164_FOLLOW_luisplanas_TheRealSantino_edd6ca526e41.txt
+Original SHA-256: 61b08df1dddcbbc1c1fa93776de08023edb2a96685d80cc14bd29bc5ffabc1e4
+Change: FOLLOW @luisplanas (ID 1559212609) -> @TheRealSantino (ID 887847250340315136)
+Original observation (UTC): 2026-12-19T22:12:05.164Z
+Verified at (UTC): 2026-12-19T22:42:14.272Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T22:12:14.153Z
+Profile response SHA-256: 6fc6eeb85a2d74c49ea95188394c92af1a64813dfa5438ad19e8d5b186cf2b72
+Latest visible post (UTC): 2026-12-19T22:09:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 867
+GET https://api.twitter.com/2/users/1559212609/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T22:42:13.836Z to 2026-12-19T22:42:14.272Z, HTTP 200, SHA-256 9796a69dd4fef7ca5a21612aa9f202d6953414f8c97c3127335036d8986838b3
+Private snapshot SHA-256 (uncompressed): 2059fe2d41c354083a59ce8c56a5c5a910a95ae7f24a4d0deec4e32a82ec472a
