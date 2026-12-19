@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051227059_FOLLOW_alferma1_Gullon_esp_b99587c97269.txt
+Original SHA-256: 6bd09483ef29ebc54be29099f287a1a7ebde780d3a6488edd9cdbf6eb638dca1
+Change: FOLLOW @alferma1 (ID 218094642) -> @Gullon_esp (ID 1329043356933120002)
+Original observation (UTC): 2026-12-19T05:12:27.059Z
+Verified at (UTC): 2026-12-19T05:42:37.134Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T05:12:35.489Z
+Profile response SHA-256: c082480724fec9582a359ac6849cd39c1ccfeff37c8f453632661d07b2b9bdfc
+Latest visible post (UTC): 2026-12-18T14:19:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2953
+GET https://api.twitter.com/2/users/218094642/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T05:42:35.860Z to 2026-12-19T05:42:36.315Z, HTTP 200, SHA-256 69b423b5cc753239acc1a7ea9dba76c7576340562a605c0d946d249b1b4376ca
+Page 2: 2026-12-19T05:42:36.319Z to 2026-12-19T05:42:36.791Z, HTTP 200, SHA-256 11868cfac226354222016b89b0eaedd06377ecfa5616a0e0095b415a310314da
+Page 3: 2026-12-19T05:42:36.795Z to 2026-12-19T05:42:37.134Z, HTTP 200, SHA-256 92157fbf9e62c2b52bc532e76ac2d5fd34f659420b64335e915049e30cc94173
+Private snapshot SHA-256 (uncompressed): c277e6afabedb8c70e340ede92452fb1e12c3322e6c421a5a16446e60d9b324a
