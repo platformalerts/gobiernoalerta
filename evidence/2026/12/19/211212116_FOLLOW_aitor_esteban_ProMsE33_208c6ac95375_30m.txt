@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211212116_FOLLOW_aitor_esteban_ProMsE33_208c6ac95375.txt
+Original SHA-256: 4f0d84998d3e7f664ba9de49ae9df01173d26386a0fbc81d0eb81cdf5937425d
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @ProMsE33 (ID 1599884442432151552)
+Original observation (UTC): 2026-12-19T21:12:12.116Z
+Verified at (UTC): 2026-12-19T21:42:18.961Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T21:12:22.638Z
+Profile response SHA-256: 3fe0b3596580d7808cfe0a1af0e0f765bb84d38c959c9618c525c7325dd17b2f
+Latest visible post (UTC): 2026-12-19T16:05:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1977
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T21:42:18.269Z to 2026-12-19T21:42:18.626Z, HTTP 200, SHA-256 0e626fbde080377e82749f8fe6e36b71a0385b2b2675cc09897931931ebbbdc6
+Page 2: 2026-12-19T21:42:18.629Z to 2026-12-19T21:42:18.961Z, HTTP 200, SHA-256 80c8a7c656d73f887ee402f3629efd8ab8c039ad3b63f4ccab4ceab3ebb9ecc9
+Private snapshot SHA-256 (uncompressed): 4e49864a2387bb4d58c50792025d34b3473baca54e8303d4ec8249624550d086
