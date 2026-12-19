@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 142212967_FOLLOW_dolorsmm_jotaefete_ebca5709cbaf
+Change: FOLLOW (inferred from account IDs)
+Source: @dolorsmm (ID 283559538) https://x.com/dolorsmm
+Target: @jotaefete (ID 141627874) https://x.com/jotaefete
+X account fields (JSON extract): {"id":"141627874","name":"José","username":"jotaefete"}
+Observed at (UTC): 2026-12-19T14:22:12.967Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1275
+GET https://api.twitter.com/2/users/283559538/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:46:17.296Z to 2026-12-19T08:46:17.695Z, HTTP 200, SHA-256 b662b68968e93f560fa5504d1df2e0d56fdf12fed5a1f354ea2bafc9eaff3975
+Page 2: 2026-12-19T08:46:17.699Z to 2026-12-19T08:46:17.944Z, HTTP 200, SHA-256 3a50d4307a232cded644c0ede629e5970b993ae03e4b4bd337ec9d74f622a0ee
+Private snapshot SHA-256 (uncompressed): 82f64bdcc0063e197de01fcc657d211bb42ce1ba255af5907cdc59ff6f462971
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1276
+GET https://api.twitter.com/2/users/283559538/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T14:22:12.164Z to 2026-12-19T14:22:12.690Z, HTTP 200, SHA-256 b662b68968e93f560fa5504d1df2e0d56fdf12fed5a1f354ea2bafc9eaff3975
+Page 2: 2026-12-19T14:22:12.692Z to 2026-12-19T14:22:12.967Z, HTTP 200, SHA-256 59ffda2caf499df943652426aaeaba26678cac854f916ccbdc28f9fba8b2fb4e
+Private snapshot SHA-256 (uncompressed): 2f99718c9a840500ecc9245321f0d7026881f930f3175858402bb713e350cad9
