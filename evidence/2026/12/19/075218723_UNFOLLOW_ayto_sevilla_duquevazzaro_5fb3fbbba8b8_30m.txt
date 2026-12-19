@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075218723_UNFOLLOW_ayto_sevilla_duquevazzaro_5fb3fbbba8b8.txt
+Original SHA-256: 20c0ad4243f3e7366fa46c40ce443ddc4fea3c16d462c235cf89b046c6cbdfb9
+Change: UNFOLLOW @ayto_sevilla (ID 500706654) -> @duquevazzaro (ID 454345617)
+Original observation (UTC): 2026-12-19T07:52:18.723Z
+Verified at (UTC): 2026-12-19T08:22:25.912Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T07:52:23.113Z
+Profile response SHA-256: c227665cde15135f80dcff9b13803aa50eb6858ae5b2a045dee26fb486bd6db9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5347
+GET https://api.twitter.com/2/users/500706654/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-19T08:22:23.695Z to 2026-12-19T08:22:24.042Z, HTTP 200, SHA-256 88d7304aa170f84144374fe79c0f326598e2fe5c13668c2b0df327dc1af978ff
+Page 2: 2026-12-19T08:22:24.044Z to 2026-12-19T08:22:24.372Z, HTTP 200, SHA-256 cdcca1ce21aae44567b9b6024a269abd3e1b6a4d46bce5df662d6d0bf1d6905d
+Page 3: 2026-12-19T08:22:24.378Z to 2026-12-19T08:22:24.763Z, HTTP 200, SHA-256 bae60ff7dda7e68ede84bd0f8ec180755141b10bacbce5e258a6528bf470d55a
+Page 4: 2026-12-19T08:22:24.768Z to 2026-12-19T08:22:25.120Z, HTTP 200, SHA-256 a98aa79103ad7d19b1264beacbefc5352e9da3f2893364f73a5b7f92e0f1fa38
+Page 5: 2026-12-19T08:22:25.125Z to 2026-12-19T08:22:25.660Z, HTTP 200, SHA-256 90d0140d83136390b568d3d14945311d76de302ebc0b976e25b6191e13c4466f
+Page 6: 2026-12-19T08:22:25.663Z to 2026-12-19T08:22:25.912Z, HTTP 200, SHA-256 b42995dcf9c006ae0329a478ab78814318be38384936eba4621ab1aa752d333e
+Private snapshot SHA-256 (uncompressed): b321e217c77a87104aa2ae8c79346d16bfa6b919a123722ea1d7e9bfa2b4c673
