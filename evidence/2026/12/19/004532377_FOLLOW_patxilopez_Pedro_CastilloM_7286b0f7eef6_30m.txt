@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004532377_FOLLOW_patxilopez_Pedro_CastilloM_7286b0f7eef6.txt
+Original SHA-256: 12c0031c11917e8bf51390eb8f9353d0b8a0afb81f8520f90634c5036535e709
+Change: FOLLOW @patxilopez (ID 16084460) -> @Pedro_CastilloM (ID 904385876)
+Original observation (UTC): 2026-12-19T00:45:32.377Z
+Verified at (UTC): 2026-12-19T01:15:42.693Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T00:45:41.120Z
+Profile response SHA-256: ed370041d134e20b79c576c6ec9b177f6169d7133e8cda467422790fed382a1b
+Latest visible post (UTC): 2026-12-19T00:13:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2632
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T01:15:41.591Z to 2026-12-19T01:15:41.961Z, HTTP 200, SHA-256 3a3a5faafa6c14091a3af7415221afd096efa77d00857214bece6ebfca13fa28
+Page 2: 2026-12-19T01:15:41.964Z to 2026-12-19T01:15:42.370Z, HTTP 200, SHA-256 9775ab511920705b1df5c8c0c70ccfc88dc2170e47c668264e3dc5a715e23d5b
+Page 3: 2026-12-19T01:15:42.375Z to 2026-12-19T01:15:42.693Z, HTTP 200, SHA-256 7cb61d2e5c59e997fbe4f372c9881513836bc2dbc25a8346eab2315e5af36bf9
+Private snapshot SHA-256 (uncompressed): c785f9cfa8c00cabbdf7c8e2184b16e6132b72f3264cc3a036147f20491eaff4
