@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044905762_UNFOLLOW_juanbravobaena_elivigil__a69304d68b28.txt
+Original SHA-256: 99d72e2e0b93a06962a806566203e49c51868539785dabcc2df263c185cae730
+Change: UNFOLLOW @juanbravobaena (ID 798234114) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-19T04:49:05.762Z
+Verified at (UTC): 2026-12-19T05:19:14.838Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T04:49:14.305Z
+Profile response SHA-256: 085372171396b47a81d4eeb1ebbb9a00eee58256d6680e3a5d20e220ba7a9453
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2192
+GET https://api.twitter.com/2/users/798234114/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T05:19:13.850Z to 2026-12-19T05:19:14.172Z, HTTP 200, SHA-256 105474addea949baced820664d1f9451e5e9ed7ec25b976e9b1087933ba736ba
+Page 2: 2026-12-19T05:19:14.175Z to 2026-12-19T05:19:14.575Z, HTTP 200, SHA-256 400f4a0f37b416aa4b3ce27201b35f4da117fd234d237844ee4873a7d87bc2af
+Page 3: 2026-12-19T05:19:14.580Z to 2026-12-19T05:19:14.838Z, HTTP 200, SHA-256 d1dab92e38023206e4c424de9277b3944e1938211f89cdc7e2c3cce44353e402
+Private snapshot SHA-256 (uncompressed): b4e47d087d612addff9d37955e8c8342e032fb2f8991a6ba8c1ec2d04f50e8b6
