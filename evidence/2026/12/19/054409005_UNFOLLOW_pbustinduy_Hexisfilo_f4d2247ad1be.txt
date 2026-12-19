@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 054409005_UNFOLLOW_pbustinduy_Hexisfilo_f4d2247ad1be
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pbustinduy (ID 597499972) https://x.com/pbustinduy
+Target: @Hexisfilo (ID 2425528731) https://x.com/Hexisfilo
+X account fields (JSON extract): {"id":"2425528731","name":"JLMP","username":"Hexisfilo"}
+Observed at (UTC): 2026-12-19T05:44:09.005Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3249
+GET https://api.twitter.com/2/users/597499972/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T09:44:19.377Z to 2026-12-18T09:44:19.751Z, HTTP 200, SHA-256 5adc5cbe61f7e113767de5a3852cae5042644dfe5751c31366199c9aeb6c6124
+Page 2: 2026-12-18T09:44:19.755Z to 2026-12-18T09:44:20.159Z, HTTP 200, SHA-256 b3160c89704cd97bfcec0e14acb0e2a351d67c4837a0fa5ea94adfc1595470ae
+Page 3: 2026-12-18T09:44:20.165Z to 2026-12-18T09:44:20.495Z, HTTP 200, SHA-256 d861f7230a7784a7d904778501fa71be3620df9d35ada36ffc143888675de615
+Page 4: 2026-12-18T09:44:20.499Z to 2026-12-18T09:44:20.772Z, HTTP 200, SHA-256 b9e9cf0ddb193bb09fc995e6ec7947ea12ea4061914782fc6c05c0927a61a47d
+Private snapshot SHA-256 (uncompressed): 3dbc570da2ee2f75540947364df738dde1d222ab1e16f13357eba8c01e52c5de
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3248
+GET https://api.twitter.com/2/users/597499972/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T05:44:07.505Z to 2026-12-19T05:44:08.016Z, HTTP 200, SHA-256 0663a52bb60e5a785d389586b1c9e9fee0c7e8c9423d4909f8a6eb510111ad97
+Page 2: 2026-12-19T05:44:08.019Z to 2026-12-19T05:44:08.383Z, HTTP 200, SHA-256 b27a3c8141fc28e779a491f95dc18fe077cc2ef871bba99cedd2619445a4c503
+Page 3: 2026-12-19T05:44:08.389Z to 2026-12-19T05:44:08.746Z, HTTP 200, SHA-256 778ba51a43b7e77f55c6fa7722cc479adf8a3081e536fe27839ba850ca99be11
+Page 4: 2026-12-19T05:44:08.749Z to 2026-12-19T05:44:09.005Z, HTTP 200, SHA-256 45d4c0e4601ef291844fb9cd389dec1d4722ab0a65cec1f0db40eb91dc497124
+Private snapshot SHA-256 (uncompressed): eaf646b198bb99ce5a9ca4db80f07d7182231b9c5234cfb2ad59e72db2a91fd0
