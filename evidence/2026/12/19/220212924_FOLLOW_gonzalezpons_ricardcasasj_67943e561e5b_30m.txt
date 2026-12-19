@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220212924_FOLLOW_gonzalezpons_ricardcasasj_67943e561e5b.txt
+Original SHA-256: d8b62a88332e0e4d46f603d6df241c12484a9ce63be8c34294e2a29cb50322ce
+Change: FOLLOW @gonzalezpons (ID 106231214) -> @ricardcasasj (ID 261894343)
+Original observation (UTC): 2026-12-19T22:02:12.924Z
+Verified at (UTC): 2026-12-19T22:32:25.298Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T22:02:18.109Z
+Profile response SHA-256: 39a8f2f86c0bc2f147dcf436349d283431b307a43bc904c49483ab11f52b1a33
+Latest visible post (UTC): 2026-12-19T18:43:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5524
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-19T22:32:22.864Z to 2026-12-19T22:32:23.411Z, HTTP 200, SHA-256 c9ef81cf2af3236751c413523be9f35884554027f8d6fc914d50698afaeb949f
+Page 2: 2026-12-19T22:32:23.414Z to 2026-12-19T22:32:23.765Z, HTTP 200, SHA-256 ab8351fe95fdee167bef9b5c8b7bf6ec0b8a2769867ae437ce2102a0b3f25c67
+Page 3: 2026-12-19T22:32:23.768Z to 2026-12-19T22:32:24.273Z, HTTP 200, SHA-256 995ec07877ca4486df89e6565a48fa7fbc7c9968d4c75fef1e73a2670fdefbb9
+Page 4: 2026-12-19T22:32:24.278Z to 2026-12-19T22:32:24.647Z, HTTP 200, SHA-256 189c99f29327dd903c1ff11e06acf40785107baf2901345eb5e64f6444451652
+Page 5: 2026-12-19T22:32:24.652Z to 2026-12-19T22:32:24.970Z, HTTP 200, SHA-256 6b230782975646870e56fa27bd0aab4581bfad08fe4e3c94216b30af571db4d3
+Page 6: 2026-12-19T22:32:24.975Z to 2026-12-19T22:32:25.298Z, HTTP 200, SHA-256 2c9b453a13d19e1b10a515f3b6ad27049cad8083a6a29eae13e5c47ca90e4d24
+Private snapshot SHA-256 (uncompressed): 73cd7f5ac5b756eb74b69ff42e74a7e7e813e1cd33d56a76ff4444064baf0c89
