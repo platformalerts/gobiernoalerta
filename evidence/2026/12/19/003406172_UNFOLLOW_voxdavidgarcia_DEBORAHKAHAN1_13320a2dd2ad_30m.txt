@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003406172_UNFOLLOW_voxdavidgarcia_DEBORAHKAHAN1_13320a2dd2ad.txt
+Original SHA-256: 7ef60119d9fe4ba6de65b2cd564d72f116023cda276673816cce09924f95fb1a
+Change: UNFOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @DEBORAHKAHAN1 (ID 1300201440774848512)
+Original observation (UTC): 2026-12-19T00:34:06.172Z
+Verified at (UTC): 2026-12-19T01:04:15.966Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T00:34:07.275Z
+Profile response SHA-256: 485e67b04573144d53e81c1570e7e6d6480b79dcb3bb6739bfd5278c2bbd5dbd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2866
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T01:04:14.842Z to 2026-12-19T01:04:15.219Z, HTTP 200, SHA-256 9a6fdd0c7270a2cd8587309f5840b0493c000df3bc9ac101b547492a4953a0fd
+Page 2: 2026-12-19T01:04:15.221Z to 2026-12-19T01:04:15.607Z, HTTP 200, SHA-256 327170b7886630c6da2a73c32a47f15ef85faf5549f89a740ce150cec5505234
+Page 3: 2026-12-19T01:04:15.616Z to 2026-12-19T01:04:15.966Z, HTTP 200, SHA-256 b2971e47cebecf04baaaa2935736251895cce0afc4d0737abbbaf9e08b6ece3f
+Private snapshot SHA-256 (uncompressed): f6b1a25499dbbcd591f1a07845d7144401eb7215baca1269a3dcadaf51518284
