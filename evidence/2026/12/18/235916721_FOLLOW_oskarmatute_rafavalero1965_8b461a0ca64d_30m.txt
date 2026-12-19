@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235916721_FOLLOW_oskarmatute_rafavalero1965_8b461a0ca64d.txt
+Original SHA-256: d16334d385f356fcbd1fae65286945a5e50a2849c2fad9df9950aeae68932760
+Change: FOLLOW @oskarmatute (ID 27675374) -> @rafavalero1965 (ID 2316857714)
+Original observation (UTC): 2026-12-18T23:59:16.721Z
+Verified at (UTC): 2026-12-19T00:29:21.676Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T23:59:25.033Z
+Profile response SHA-256: 20fde062923112007df0ec7d72019ca44f3d5579070b3de175e790c0226b96d2
+Latest visible post (UTC): 2026-12-18T07:56:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4118
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T00:29:19.850Z to 2026-12-19T00:29:20.191Z, HTTP 200, SHA-256 60f52a1c9d06ba035d86a0898a69ffccc153510c4c08a09b4f0a1a982e7362a0
+Page 2: 2026-12-19T00:29:20.193Z to 2026-12-19T00:29:20.571Z, HTTP 200, SHA-256 5ea5c965921391192036b6fae3c35534491b0b6969b0d146547c1ab0d35cecf3
+Page 3: 2026-12-19T00:29:20.576Z to 2026-12-19T00:29:21.101Z, HTTP 200, SHA-256 022341c0f33668f7d6515a4df97d22555102e18e0d022c513fdfc8d1bbf7c241
+Page 4: 2026-12-19T00:29:21.105Z to 2026-12-19T00:29:21.454Z, HTTP 200, SHA-256 7a1f4802013f89b5ab253548056ff00d0cf9c4a3f2c2e5a18db34024b3472fee
+Page 5: 2026-12-19T00:29:21.458Z to 2026-12-19T00:29:21.676Z, HTTP 200, SHA-256 745e8cfea802b41fe51cfb848272335ad20c2a4e10329d446a368033458885fd
+Private snapshot SHA-256 (uncompressed): 73d533853b98ca8daa42b51c318141303c0b8a4c76a0a0a5539e91243cfbcb08
