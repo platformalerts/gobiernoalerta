@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 220229923_FOLLOW_jon_echeverria__ChapuApaolaza_3e00ad55957b
+Change: FOLLOW (inferred from account IDs)
+Source: @jon_echeverria_ (ID 1184913506522546176) https://x.com/jon_echeverria_
+Target: @ChapuApaolaza (ID 6794952) https://x.com/ChapuApaolaza
+X account fields (JSON extract): {"id":"6794952","name":"Chapu Apaolaza","username":"ChapuApaolaza"}
+Observed at (UTC): 2026-12-19T22:02:29.923Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1106
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T02:45:18.867Z to 2026-12-18T02:45:19.257Z, HTTP 200, SHA-256 a68f336f474c276b06cc22598ccd6f92e5eee05dfadca0a32d34c8491de2edab
+Page 2: 2026-12-18T02:45:19.261Z to 2026-12-18T02:45:19.595Z, HTTP 200, SHA-256 c089cad7253813721f386133477a660d4074030ec48f5f8d00828924851fa948
+Private snapshot SHA-256 (uncompressed): b3b2ee3e2edb7c6d64fb1e65ac4a520b38e8253ea37be0a58cb8328382226e7c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1107
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T22:02:29.272Z to 2026-12-19T22:02:29.680Z, HTTP 200, SHA-256 12c75e69d756618fe05dccd3949c6c78469b5f179bb5907215d89f9c6ede6679
+Page 2: 2026-12-19T22:02:29.682Z to 2026-12-19T22:02:29.923Z, HTTP 200, SHA-256 8d769c2466430c15022339ecdd33a7e22c4abb1f6b56cfdd9c0e93a79a3b4899
+Private snapshot SHA-256 (uncompressed): b2546b9de40cb1db570f182e213b1cbce9ac6fe3f135fe7445097e28c4c4586b
