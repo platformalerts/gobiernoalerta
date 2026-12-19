@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144906911_FOLLOW_vox_es_i_ruiz_jarabo_56fd7330e15f.txt
+Original SHA-256: 317ea8d872257fbce87f9fc8d1bf76be80a4a9961d3e240a4fd9634694367164
+Change: FOLLOW @vox_es (ID 2201623465) -> @i_ruiz_jarabo (ID 1435508006796546049)
+Original observation (UTC): 2026-12-19T14:49:06.911Z
+Verified at (UTC): 2026-12-19T15:19:13.688Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T14:49:13.068Z
+Profile response SHA-256: ab2eb6224ab83cee658a639efc41e26c671035eab450d35a4260a468a1c702d3
+Latest visible post (UTC): 2026-02-12T07:43:40Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T15:19:12.852Z to 2026-12-19T15:19:13.291Z, HTTP 200, SHA-256 82afb0fb6cacda986327c22e55c0180dd725f0234d0cce6f1469332ffb6347ca
+Page 2: 2026-12-19T15:19:13.296Z to 2026-12-19T15:19:13.688Z, HTTP 200, SHA-256 bb55f8efd0ee4aaeb1184266e964cbd3f9f68b751647663cee952de664e764f6
+Private snapshot SHA-256 (uncompressed): 8fadd44919087539a22aeb36079e6e74c2503ef7dd23223f350aa110cf23e4a6
