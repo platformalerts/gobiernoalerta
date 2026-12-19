@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142212967_FOLLOW_dolorsmm_jotaefete_ebca5709cbaf.txt
+Original SHA-256: d4c5a96a7245bf2b7337ab40390207dc9620d09c38147763d96ce26b654bf019
+Change: FOLLOW @dolorsmm (ID 283559538) -> @jotaefete (ID 141627874)
+Original observation (UTC): 2026-12-19T14:22:12.967Z
+Verified at (UTC): 2026-12-19T14:52:18.524Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T14:22:16.062Z
+Profile response SHA-256: 7f0cc0db2e98295473bd4fbfe5dbb8c255ed8bebb9b5712b75ee071fe8e92570
+Latest visible post (UTC): 2026-12-19T12:21:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1276
+GET https://api.twitter.com/2/users/283559538/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T14:52:17.916Z to 2026-12-19T14:52:18.278Z, HTTP 200, SHA-256 b662b68968e93f560fa5504d1df2e0d56fdf12fed5a1f354ea2bafc9eaff3975
+Page 2: 2026-12-19T14:52:18.281Z to 2026-12-19T14:52:18.524Z, HTTP 200, SHA-256 59ffda2caf499df943652426aaeaba26678cac854f916ccbdc28f9fba8b2fb4e
+Private snapshot SHA-256 (uncompressed): 11a19b674839189509b83d7983e9040139bd7e14c444636600ba369d46eca70b
