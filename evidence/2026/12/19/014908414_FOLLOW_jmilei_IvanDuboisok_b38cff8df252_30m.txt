@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014908414_FOLLOW_jmilei_IvanDuboisok_b38cff8df252.txt
+Original SHA-256: e3dc587f31c8b9532702dee387a744aa824233abe20adc465b67192366ee71a4
+Change: FOLLOW @jmilei (ID 4020276615) -> @IvanDuboisok (ID 257767185)
+Original observation (UTC): 2026-12-19T01:49:08.414Z
+Verified at (UTC): 2026-12-19T02:19:09.657Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T01:49:09.813Z
+Profile response SHA-256: 87a2dd50c623f37ffea6359d7518688aa89dea158ff82a94188c991a08c1605d
+Latest visible post (UTC): 2026-11-22T06:32:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1455
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T02:19:08.858Z to 2026-12-19T02:19:09.349Z, HTTP 200, SHA-256 52cb45ae14e1d68142f175e1841382b207c9bb192267c0b399aab02fd629eda8
+Page 2: 2026-12-19T02:19:09.351Z to 2026-12-19T02:19:09.657Z, HTTP 200, SHA-256 1de864f4ea0d0982fb10cd86855f93e9acaba968248f12175e13d4328322f9dd
+Private snapshot SHA-256 (uncompressed): dff149a18c63ab964edc9feb803989b153a3f066cd537b55305165857d0e3e45
