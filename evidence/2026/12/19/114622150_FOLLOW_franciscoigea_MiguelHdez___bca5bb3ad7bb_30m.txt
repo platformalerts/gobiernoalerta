@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114622150_FOLLOW_franciscoigea_MiguelHdez___bca5bb3ad7bb.txt
+Original SHA-256: c850de032923a41e2df15356414e2006979ed7d4ac6fbd215319a15ad1e05fcf
+Change: FOLLOW @franciscoigea (ID 493242970) -> @MiguelHdez__ (ID 1375353392294469634)
+Original observation (UTC): 2026-12-19T11:46:22.150Z
+Verified at (UTC): 2026-12-19T12:16:26.982Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T11:46:27.275Z
+Profile response SHA-256: cc19c4701181acad7dd68fd1699898a3aecc7f8704daefded69acb108e151373
+Latest visible post (UTC): 2026-12-19T06:06:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2246
+GET https://api.twitter.com/2/users/493242970/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T12:16:25.850Z to 2026-12-19T12:16:26.276Z, HTTP 200, SHA-256 f3a519119d2d2b966ca3e0c242a8a88384f48a429582799ea8508e30cd3dd45f
+Page 2: 2026-12-19T12:16:26.279Z to 2026-12-19T12:16:26.715Z, HTTP 200, SHA-256 ac4a69d4072e8f8367c9d2f2586e41cc6f8654509e05025ea50fb897725e2431
+Page 3: 2026-12-19T12:16:26.721Z to 2026-12-19T12:16:26.982Z, HTTP 200, SHA-256 21db1c7db403017fbc40ac82da268d84534e901aab888ad201963b25cf2e3f48
+Private snapshot SHA-256 (uncompressed): 6955b03d1b3020b5dfc3827374aabb6c8b09ce7e462316b3d132def49e9eb886
