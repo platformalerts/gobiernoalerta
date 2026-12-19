@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 014908414_FOLLOW_jmilei_IvanDuboisok_b38cff8df252
+Change: FOLLOW (inferred from account IDs)
+Source: @jmilei (ID 4020276615) https://x.com/jmilei
+Target: @IvanDuboisok (ID 257767185) https://x.com/IvanDuboisok
+X account fields (JSON extract): {"id":"257767185","name":"Ivan Dubois","username":"IvanDuboisok"}
+Observed at (UTC): 2026-12-19T01:49:08.414Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1452
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T02:21:38.226Z to 2026-12-18T02:21:38.705Z, HTTP 200, SHA-256 e7e0762a22c6bf81ffab934cf77782d9a8d140f827cf39fbcc325a56c93e3198
+Page 2: 2026-12-18T02:21:38.710Z to 2026-12-18T02:21:39.010Z, HTTP 200, SHA-256 7e4c9bc65a677b110a4811657f93da435b01cdd2b59b1e62f8fdbc56897bcd1f
+Private snapshot SHA-256 (uncompressed): e78e447c911bd5c4f16bbad409a7d9e383c617be24e45e7011c7930287b7aaba
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1455
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T01:49:07.619Z to 2026-12-19T01:49:08.121Z, HTTP 200, SHA-256 52cb45ae14e1d68142f175e1841382b207c9bb192267c0b399aab02fd629eda8
+Page 2: 2026-12-19T01:49:08.127Z to 2026-12-19T01:49:08.414Z, HTTP 200, SHA-256 1de864f4ea0d0982fb10cd86855f93e9acaba968248f12175e13d4328322f9dd
+Private snapshot SHA-256 (uncompressed): 4ffb26b02bed2ac21373d4ba76ea99882e6e6249e4c82603977992f0a1387cc4
