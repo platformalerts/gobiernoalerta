@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184908104_FOLLOW_consejotbg_Confilegal_6a24d489e54b.txt
+Original SHA-256: c1f61755b36121a7ee608d8687ed856229c1c5dc643d7c3a540dc27d1de80633
+Change: FOLLOW @consejotbg (ID 3169923819) -> @Confilegal (ID 190327580)
+Original observation (UTC): 2026-12-19T18:49:08.104Z
+Verified at (UTC): 2026-12-19T19:19:17.212Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T18:49:12.218Z
+Profile response SHA-256: cebbe8af946988082008f8b7d1766343dda3bac01f6b4ac892ad615231e37263
+Latest visible post (UTC): 2026-12-18T18:08:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 398
+GET https://api.twitter.com/2/users/3169923819/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T19:19:16.961Z to 2026-12-19T19:19:17.212Z, HTTP 200, SHA-256 ff137e37152dbc9044ff5d9b02c8202bbbb4b84b3ca58bc7490eee1b27279718
+Private snapshot SHA-256 (uncompressed): 9b7b79b5f5551bc32da6c03d0b67c4162f7dbdedbf69b2e84c321b28c4f147f5
