@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183317041_FOLLOW_jc_girauta_drkaanyl_0a90a436f904.txt
+Original SHA-256: 3b6c818a8997714c83c611a42e26fa1452f5cc5147f7fc79dd828b60acf606d1
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @drkaanyl (ID 833676941702078464)
+Original observation (UTC): 2026-12-19T18:33:17.041Z
+Verified at (UTC): 2026-12-19T19:03:19.241Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T18:33:28.823Z
+Profile response SHA-256: 0578f9afe0eb11b193cfcb4b74cafe35fe4ff7cf45b5aa86dcbfadb90af0c60b
+Latest visible post (UTC): 2026-12-19T18:08:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 915
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T19:03:18.889Z to 2026-12-19T19:03:19.241Z, HTTP 200, SHA-256 e5f135638e87db82c8f9f0af30a0bbaa7fb43d074fb3e6cd163a3a906c0eeca8
+Private snapshot SHA-256 (uncompressed): de912f79c4e34c7c2bbc22931716b0f22b17aa578d37b57d50fc436fb92ed193
