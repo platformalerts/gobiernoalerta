@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014908414_FOLLOW_jmilei_ACambiasoOK_594bc9ae2212.txt
+Original SHA-256: bd0408f03ba3990f24933e67d3c18d57e800782c18a0ea5afe62f29447ee0431
+Change: FOLLOW @jmilei (ID 4020276615) -> @ACambiasoOK (ID 432148581)
+Original observation (UTC): 2026-12-19T01:49:08.414Z
+Verified at (UTC): 2026-12-19T02:19:09.657Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T01:49:09.556Z
+Profile response SHA-256: 938c49344b535e5eb9c1a6241d11705da229306420fcc2690be901fec0bc32e9
+Latest visible post (UTC): 2024-07-13T10:04:54Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1455
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T02:19:08.858Z to 2026-12-19T02:19:09.349Z, HTTP 200, SHA-256 52cb45ae14e1d68142f175e1841382b207c9bb192267c0b399aab02fd629eda8
+Page 2: 2026-12-19T02:19:09.351Z to 2026-12-19T02:19:09.657Z, HTTP 200, SHA-256 1de864f4ea0d0982fb10cd86855f93e9acaba968248f12175e13d4328322f9dd
+Private snapshot SHA-256 (uncompressed): dff149a18c63ab964edc9feb803989b153a3f066cd537b55305165857d0e3e45
