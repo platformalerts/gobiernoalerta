@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054409005_UNFOLLOW_pbustinduy_Hexisfilo_f4d2247ad1be.txt
+Original SHA-256: 861eedf4f1a5f367856cdb0f6744dfb5b559f63ee3291e060c5a2dbd8dfeb179
+Change: UNFOLLOW @pbustinduy (ID 597499972) -> @Hexisfilo (ID 2425528731)
+Original observation (UTC): 2026-12-19T05:44:09.005Z
+Verified at (UTC): 2026-12-19T06:14:11.380Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T05:44:13.028Z
+Profile response SHA-256: d622d34203459daae9c425ece3bcf0871a57b53eab9ec75cb8ce46d1d9fbb51e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3248
+GET https://api.twitter.com/2/users/597499972/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T06:14:09.862Z to 2026-12-19T06:14:10.284Z, HTTP 200, SHA-256 0663a52bb60e5a785d389586b1c9e9fee0c7e8c9423d4909f8a6eb510111ad97
+Page 2: 2026-12-19T06:14:10.288Z to 2026-12-19T06:14:10.704Z, HTTP 200, SHA-256 b27a3c8141fc28e779a491f95dc18fe077cc2ef871bba99cedd2619445a4c503
+Page 3: 2026-12-19T06:14:10.709Z to 2026-12-19T06:14:11.092Z, HTTP 200, SHA-256 778ba51a43b7e77f55c6fa7722cc479adf8a3081e536fe27839ba850ca99be11
+Page 4: 2026-12-19T06:14:11.094Z to 2026-12-19T06:14:11.380Z, HTTP 200, SHA-256 45d4c0e4601ef291844fb9cd389dec1d4722ab0a65cec1f0db40eb91dc497124
+Private snapshot SHA-256 (uncompressed): 8d3a3dd4fa28e478ef7c6365967d5fe534334be80ae21db28ce3f0d8a0a22531
