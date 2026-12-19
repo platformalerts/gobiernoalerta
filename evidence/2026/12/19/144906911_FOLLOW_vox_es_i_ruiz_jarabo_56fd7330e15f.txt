@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 144906911_FOLLOW_vox_es_i_ruiz_jarabo_56fd7330e15f
+Change: FOLLOW (inferred from account IDs)
+Source: @vox_es (ID 2201623465) https://x.com/vox_es
+Target: @i_ruiz_jarabo (ID 1435508006796546049) https://x.com/i_ruiz_jarabo
+X account fields (JSON extract): {"id":"1435508006796546049","name":"Ignacio Ruiz-Jarabo Colomer","username":"i_ruiz_jarabo"}
+Observed at (UTC): 2026-12-19T14:49:06.911Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1915
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T16:33:15.713Z to 2026-12-18T16:33:16.067Z, HTTP 200, SHA-256 7a1ff083d699008d4afbe259751fb0404b480db253457bc8f27e9018c979a983
+Page 2: 2026-12-18T16:33:16.070Z to 2026-12-18T16:33:16.500Z, HTTP 200, SHA-256 d7b916072db61bd8b07d22034b1d3c23ade98362582b8a3f990e23ffe08649b8
+Private snapshot SHA-256 (uncompressed): 665c13d2c7692d73bd78b9dd44b50edffe93993d238d9e8b65f23d7158e7cdcd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T14:49:06.117Z to 2026-12-19T14:49:06.524Z, HTTP 200, SHA-256 82afb0fb6cacda986327c22e55c0180dd725f0234d0cce6f1469332ffb6347ca
+Page 2: 2026-12-19T14:49:06.529Z to 2026-12-19T14:49:06.911Z, HTTP 200, SHA-256 bb55f8efd0ee4aaeb1184266e964cbd3f9f68b751647663cee952de664e764f6
+Private snapshot SHA-256 (uncompressed): c883bbee5630d56690cbc090f050f9e000cd0d929d53d49e37f4aa018cc74ed4
