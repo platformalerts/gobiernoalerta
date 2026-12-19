@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101911188_FOLLOW_hermanntertsch_Juanegron_d37f209ec080.txt
+Original SHA-256: 3651d5f514f0ba61634579c6a674ad8b0580b81da346005302f0f574c56089e6
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @Juanegron (ID 142280400)
+Original observation (UTC): 2026-12-19T10:19:11.188Z
+Verified at (UTC): 2026-12-19T10:49:19.835Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T10:19:21.691Z
+Profile response SHA-256: 706f9a1a760c2b3e29f9e746e5c08cfec65705298fda5ef3a25da311b2eb4e35
+Latest visible post (UTC): 2026-12-19T05:54:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4790
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T10:49:17.857Z to 2026-12-19T10:49:18.209Z, HTTP 200, SHA-256 079a2a5e79ee31ce5cbb0abe3605aeee6ffd581b48320e107dde45acec8d0fbf
+Page 2: 2026-12-19T10:49:18.211Z to 2026-12-19T10:49:18.581Z, HTTP 200, SHA-256 81b2e9de42fe4127534fad9889cffcd374ae0891972edd70e8fe4903fe795255
+Page 3: 2026-12-19T10:49:18.589Z to 2026-12-19T10:49:19.124Z, HTTP 200, SHA-256 8155490e78df17d310136fbc4c9b8d54e13d41fb9fa9a0fb243d1476df4ff6e6
+Page 4: 2026-12-19T10:49:19.126Z to 2026-12-19T10:49:19.460Z, HTTP 200, SHA-256 43af30ede6c68ee61891f7cffaa6d8a360f5ad9d760c061c27d08c6f0a6994e3
+Page 5: 2026-12-19T10:49:19.464Z to 2026-12-19T10:49:19.835Z, HTTP 200, SHA-256 12e9bbcb41ec003ee1d5401319959a9f8f6ef3db5900970813fc616a43457023
+Private snapshot SHA-256 (uncompressed): a98250188416812e3a71f0061e1bb2c483ec3142fb5960966dfd93351ccd4079
