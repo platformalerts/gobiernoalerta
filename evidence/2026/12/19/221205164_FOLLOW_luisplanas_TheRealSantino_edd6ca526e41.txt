@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 221205164_FOLLOW_luisplanas_TheRealSantino_edd6ca526e41
+Change: FOLLOW (inferred from account IDs)
+Source: @luisplanas (ID 1559212609) https://x.com/luisplanas
+Target: @TheRealSantino (ID 887847250340315136) https://x.com/TheRealSantino
+X account fields (JSON extract): {"id":"887847250340315136","name":"SANTINO","username":"TheRealSantino"}
+Observed at (UTC): 2026-12-19T22:12:05.164Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 866
+GET https://api.twitter.com/2/users/1559212609/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:21:14.359Z to 2026-12-19T10:21:14.690Z, HTTP 200, SHA-256 38c812cbc45f8c5dfff59e1ad01552844959eea6c4dcd124bb03d68726e6dbd1
+Private snapshot SHA-256 (uncompressed): fbefdaf4397aaf72cbb395b646b0b1a3b5fa1efed5db6a0ed3a16b13c7fdcda4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 867
+GET https://api.twitter.com/2/users/1559212609/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T22:12:04.823Z to 2026-12-19T22:12:05.164Z, HTTP 200, SHA-256 9796a69dd4fef7ca5a21612aa9f202d6953414f8c97c3127335036d8986838b3
+Private snapshot SHA-256 (uncompressed): 7fc0724086217ce56dced8c1aa12b28e6df91b877c1c596d6d27213605613cd6
