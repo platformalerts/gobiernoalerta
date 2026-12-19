@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 080955658_FOLLOW_aitor_esteban_GemmaArias_6cc04ee5f8c2
+Change: FOLLOW (inferred from account IDs)
+Source: @aitor_esteban (ID 158442670) https://x.com/aitor_esteban
+Target: @GemmaArias (ID 70677330) https://x.com/GemmaArias
+X account fields (JSON extract): {"id":"70677330","name":"Gemma Arias-Vasquez","username":"GemmaArias"}
+Observed at (UTC): 2026-12-19T08:09:55.658Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1973
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T04:30:20.696Z to 2026-12-19T04:30:21.054Z, HTTP 200, SHA-256 25d09f6b193cfa0ec145ac460fe9c9d11d864dd8b5ff782c6c9c6899b2366173
+Page 2: 2026-12-19T04:30:21.055Z to 2026-12-19T04:30:21.395Z, HTTP 200, SHA-256 cc0c91eda7af87040cd727ef95ae7e24c02a704bbf18aa7c1319a6ba603f564f
+Private snapshot SHA-256 (uncompressed): 06fd9a6e799cc987b5a171952b37c1c529fb8ece601787092f40665a709ebf2d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1974
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:09:54.696Z to 2026-12-19T08:09:55.288Z, HTTP 200, SHA-256 6c65bec006c21a280e789b127c6525700ec28a1c3f68afbfcd8008cec038af4a
+Page 2: 2026-12-19T08:09:55.295Z to 2026-12-19T08:09:55.658Z, HTTP 200, SHA-256 f15c9e1e72498279e3638a7dcceaa1767a9e07de8ef46fa23a22294dde94e94c
+Private snapshot SHA-256 (uncompressed): 218278b2584a9654f915d16199b3d335278d1260b0aa27812f49a36cd57280af
