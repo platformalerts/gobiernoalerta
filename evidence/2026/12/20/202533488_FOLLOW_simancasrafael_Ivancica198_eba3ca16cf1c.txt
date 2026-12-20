@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 202533488_FOLLOW_simancasrafael_Ivancica198_eba3ca16cf1c
+Change: FOLLOW (inferred from account IDs)
+Source: @simancasrafael (ID 402219133) https://x.com/simancasrafael
+Target: @Ivancica198 (ID 2017304425992183808) https://x.com/Ivancica198
+X account fields (JSON extract): {"id":"2017304425992183808","name":"Ivancica","username":"Ivancica198"}
+Observed at (UTC): 2026-12-20T20:25:33.488Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2422
+GET https://api.twitter.com/2/users/402219133/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T08:05:22.195Z to 2026-12-20T08:05:22.604Z, HTTP 200, SHA-256 dc0d9511e77227af2607d05eacc383b0d94c738cf2f0d16b30ea42f23f8b1939
+Page 2: 2026-12-20T08:05:22.608Z to 2026-12-20T08:05:23.058Z, HTTP 200, SHA-256 52d309f96a6f375bf2be4830d7c2dcaa0108081b3bc4e3a51aee78472dee2795
+Page 3: 2026-12-20T08:05:23.064Z to 2026-12-20T08:05:23.377Z, HTTP 200, SHA-256 7584eceba5e9de54976486b47e0e165d3b695b427ba54a9c8eddb1d3089a284d
+Private snapshot SHA-256 (uncompressed): 2af08fb15349b1cc45cea9df8ad91249bbf14c2f4fb5b3b6563036741531ca2d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2423
+GET https://api.twitter.com/2/users/402219133/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T20:25:32.193Z to 2026-12-20T20:25:32.610Z, HTTP 200, SHA-256 5e27368893c353e1389208d06b1fc272ce5cb89a52188206f08528091ebe3401
+Page 2: 2026-12-20T20:25:32.612Z to 2026-12-20T20:25:33.174Z, HTTP 200, SHA-256 198f82252fcc7d0803d70ffa510db78df8e9000be516a8c550806c63445639b7
+Page 3: 2026-12-20T20:25:33.178Z to 2026-12-20T20:25:33.488Z, HTTP 200, SHA-256 a0351eeb17df15b2ed78b0fedab8b33a8b0f2ce954e114a2b9d218e6d3a23f9f
+Private snapshot SHA-256 (uncompressed): c04e59f1e229588900af9dfd4c9c511296f1866800850d04fa462964fa639d5a
