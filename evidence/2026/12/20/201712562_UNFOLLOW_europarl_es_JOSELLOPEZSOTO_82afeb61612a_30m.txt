@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201712562_UNFOLLOW_europarl_es_JOSELLOPEZSOTO_82afeb61612a.txt
+Original SHA-256: ab83272b83da95c282e0ea0e2981ec59e5e33900e48722e5868d9fff379fc5c5
+Change: UNFOLLOW @europarl_es (ID 36626651) -> @JOSELLOPEZSOTO (ID 421316231)
+Original observation (UTC): 2026-12-20T20:17:12.562Z
+Verified at (UTC): 2026-12-20T20:47:20.485Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T20:17:16.041Z
+Profile response SHA-256: 45aa84c01e0fab05c26d69893e210e981692b72e2fb9d906141284d7ba05bd95
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3447
+GET https://api.twitter.com/2/users/36626651/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T20:47:18.851Z to 2026-12-20T20:47:19.462Z, HTTP 200, SHA-256 7a655254484f19143571f2fb507837101b5bfa44054244d5d7147d2a095715b5
+Page 2: 2026-12-20T20:47:19.465Z to 2026-12-20T20:47:19.823Z, HTTP 200, SHA-256 1804f9920526c4d2536d8961c0f296d6b79fbabe00e38d9fb374ce598545df06
+Page 3: 2026-12-20T20:47:19.827Z to 2026-12-20T20:47:20.175Z, HTTP 200, SHA-256 f66bb09a7b90287420ebb6668b33422442a0edb015a13348b1563965b239205a
+Page 4: 2026-12-20T20:47:20.182Z to 2026-12-20T20:47:20.485Z, HTTP 200, SHA-256 43bb7f8ceaf12fbe1ef706f21142a1735b37b7f2dfe22368220cd828b17eab4d
+Private snapshot SHA-256 (uncompressed): 1ffce7dbd57675bee2bff683d6c131665a063ea9c42bd6a71f337c5ec20ae2cd
