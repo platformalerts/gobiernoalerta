@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230211224_FOLLOW_victorcaminovlc_Ampa_Cab_94fbc250fbbf.txt
+Original SHA-256: 4790e1e68fb390fbdcecd2526cd93f1b9eb3d3880efe13f9047d17358c8a5b2a
+Change: FOLLOW @victorcaminovlc (ID 295284777) -> @Ampa_Cab (ID 713094942)
+Original observation (UTC): 2026-12-20T23:02:11.224Z
+Verified at (UTC): 2026-12-20T23:32:17.559Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T23:02:17.023Z
+Profile response SHA-256: 1f835fff78753d678fe67eb70ea9df498d64a0d9379353f7b8251ae74398e720
+Latest visible post (UTC): 2026-12-20T17:52:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3618
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T23:32:15.953Z to 2026-12-20T23:32:16.341Z, HTTP 200, SHA-256 3e77d84165ae62ce5bc248afd5f3ae245b893a567419e5d0b14bb65a1d53c38b
+Page 2: 2026-12-20T23:32:16.347Z to 2026-12-20T23:32:16.871Z, HTTP 200, SHA-256 fb20e6509f8a8d1340f03d4343909e6394b3fe0da50ce160f765f7da61b63bae
+Page 3: 2026-12-20T23:32:16.875Z to 2026-12-20T23:32:17.268Z, HTTP 200, SHA-256 7829442bfe45de327da80f07b62a111cb2dc93c8336b8cf8181fabfbc9a73e1d
+Page 4: 2026-12-20T23:32:17.273Z to 2026-12-20T23:32:17.559Z, HTTP 200, SHA-256 1d428fb09fa4f9980e0db9648e6cc05929bdbb8bfe9ffd3a41c0d9037d1ae6bc
+Private snapshot SHA-256 (uncompressed): c44c7e10c4d639288b15d6a12b4c64d1fc849a8e165070d30992747c86178b1c
