@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161508302_UNFOLLOW_voxdavidgarcia_LevanteEsp_46e40d429afb.txt
+Original SHA-256: d573bfd35b21e75a3482dd400b857d9f89de6125da15455d3b8fa1e2c191c89a
+Change: UNFOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @LevanteEsp (ID 1467957765918371840)
+Original observation (UTC): 2026-12-20T16:15:08.302Z
+Verified at (UTC): 2026-12-20T16:45:12.080Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T16:15:18.051Z
+Profile response SHA-256: b879ea8a2b8554b509b6122e07fb45158fd4599a815ff1dc9d6bc99e213e3f6f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2866
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T16:45:10.878Z to 2026-12-20T16:45:11.239Z, HTTP 200, SHA-256 df6d5bb0b61e234738625cd8cf7a63e7c7fe779279983981fd29ecb0ab2dd2b2
+Page 2: 2026-12-20T16:45:11.245Z to 2026-12-20T16:45:11.679Z, HTTP 200, SHA-256 0b77b670ad682969d5f29d928d69d08edda8ea0435fed767c888d88bdafe5525
+Page 3: 2026-12-20T16:45:11.688Z to 2026-12-20T16:45:12.080Z, HTTP 200, SHA-256 7e11524b6712ed98b621873f6827247fbc64085a3c74964c4ee680749246ce29
+Private snapshot SHA-256 (uncompressed): e900a225616f3f09fcdea3e484407172c5426d6acedb498477678259f586c355
