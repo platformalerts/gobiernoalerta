@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212921791_FOLLOW_borsanro_som3cat_8c492080b973.txt
+Original SHA-256: c1dbd39b8bbd1fb1a4ace759df97d18d41a218e3e4970199e1d8f7ce7e214ab5
+Change: FOLLOW @borsanro (ID 353645938) -> @som3cat (ID 28373820)
+Original observation (UTC): 2026-12-20T21:29:21.791Z
+Verified at (UTC): 2026-12-20T21:59:26.025Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T21:29:27.051Z
+Profile response SHA-256: 958ac461ef099b20bd51c2152d2fa541de928745efb9a6ce64a008c3087a9943
+Latest visible post (UTC): 2026-12-20T21:08:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2815
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T21:59:24.851Z to 2026-12-20T21:59:25.219Z, HTTP 200, SHA-256 c97bb9cb0f07ac29150c021a1656c847b85c9fee1528931af0ad70a3e704ab55
+Page 2: 2026-12-20T21:59:25.221Z to 2026-12-20T21:59:25.665Z, HTTP 200, SHA-256 90e087045b4cb11821d70216f0e72bd5a8a320564c3209338a4920d9b9ba2082
+Page 3: 2026-12-20T21:59:25.670Z to 2026-12-20T21:59:26.025Z, HTTP 200, SHA-256 0f35dc9048aaa476d45dc12e1c8e6eeb23443f4ef09721d84e2f460fcec17693
+Private snapshot SHA-256 (uncompressed): 55ce4fe27f07df8519d707466c0e0bb2c5ecdbf3e37cd6f5d74b5785f0241d26
