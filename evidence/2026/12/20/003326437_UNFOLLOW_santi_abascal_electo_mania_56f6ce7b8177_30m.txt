@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003326437_UNFOLLOW_santi_abascal_electo_mania_56f6ce7b8177.txt
+Original SHA-256: 992170821b58c5776927e54292e58f692d4d6b2ead87b79dfdd5deb53133c503
+Change: UNFOLLOW @santi_abascal (ID 260788584) -> @electo_mania (ID 1361984828)
+Original observation (UTC): 2026-12-20T00:33:26.437Z
+Verified at (UTC): 2026-12-20T01:03:30.812Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T00:33:33.168Z
+Profile response SHA-256: a8ebc2c19ab1baca5e65254894329a0d1bc545195572abc6a4fc58b86e23dc6c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4444
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T01:03:28.841Z to 2026-12-20T01:03:29.182Z, HTTP 200, SHA-256 be7fc7e2600574d176edde7240d29f85972bbc1385e0f054631bdd70bff4d44d
+Page 2: 2026-12-20T01:03:29.186Z to 2026-12-20T01:03:29.606Z, HTTP 200, SHA-256 e897ec18f118766c1b47802afbf3a958634af347ee17da8a57e7273c7c39fe3e
+Page 3: 2026-12-20T01:03:29.614Z to 2026-12-20T01:03:29.988Z, HTTP 200, SHA-256 d9b97dca3470c562e1f07f3f50808561d11af85c3dd714eb6004b8e4e7ee3a11
+Page 4: 2026-12-20T01:03:29.995Z to 2026-12-20T01:03:30.540Z, HTTP 200, SHA-256 be1d46baa345c83865d2cd14b4cdd536063ac26be8b3e354bf34697ec1687fec
+Page 5: 2026-12-20T01:03:30.543Z to 2026-12-20T01:03:30.812Z, HTTP 200, SHA-256 819d1843734ca5d505d2ad638ca0c8acfc9c575c977e76a429edce4e2ae411d1
+Private snapshot SHA-256 (uncompressed): a9e0cc4c1a706cdbfc80a55cdbf17bb854aa357abbf789b7890c8481215d85e5
