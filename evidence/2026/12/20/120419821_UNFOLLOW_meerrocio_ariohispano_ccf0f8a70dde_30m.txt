@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120419821_UNFOLLOW_meerrocio_ariohispano_ccf0f8a70dde.txt
+Original SHA-256: ec3fb5ed9785453d975d509507f1ddeee6ee1e285bed24bf1c9c790338b6cae8
+Change: UNFOLLOW @meerrocio (ID 4525423215) -> @ariohispano (ID 1928423344426352640)
+Original observation (UTC): 2026-12-20T12:04:19.821Z
+Verified at (UTC): 2026-12-20T12:34:26.621Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T12:04:25.968Z
+Profile response SHA-256: 019cb080a470e69e391f46c599c149245b6c8e633ee4aa485d6b0c3401ebacdd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1950
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T12:34:25.842Z to 2026-12-20T12:34:26.226Z, HTTP 200, SHA-256 8f74f6af57dfca88722c10262a6c9509394a30198866425e672de8fd211fcb63
+Page 2: 2026-12-20T12:34:26.231Z to 2026-12-20T12:34:26.621Z, HTTP 200, SHA-256 ea0846ab0f3917662d44a2d5537239c638dc4993e478745ebbf12dc920351055
+Private snapshot SHA-256 (uncompressed): 725de1c53784fae1790502f693653bc0f1c4fa0869c763e79d1dbe9041049cae
