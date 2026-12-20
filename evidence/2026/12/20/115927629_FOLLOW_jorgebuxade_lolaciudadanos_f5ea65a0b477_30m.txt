@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115927629_FOLLOW_jorgebuxade_lolaciudadanos_f5ea65a0b477.txt
+Original SHA-256: cf404734f2ca36c440d71f9d34f6965b11367740001349019f0a7015d32c0c9c
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @lolaciudadanos (ID 3135346048)
+Original observation (UTC): 2026-12-20T11:59:27.629Z
+Verified at (UTC): 2026-12-20T12:29:31.334Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T11:59:34.038Z
+Profile response SHA-256: fed854502ee29cbadbc6a5cfad303102448d2a04c249d9e16c3c498a637a37bc
+Latest visible post (UTC): 2026-12-19T20:12:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6313
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-20T12:29:27.863Z to 2026-12-20T12:29:28.280Z, HTTP 200, SHA-256 978771bd8b5de34e9b2a3b06ab2465f2ac394d8cdea45a899324b9b53d81a9fd
+Page 2: 2026-12-20T12:29:28.282Z to 2026-12-20T12:29:28.918Z, HTTP 200, SHA-256 4b3a1ef24459fd5facec68076daa940867b72a88691a4da06a967298b353b60c
+Page 3: 2026-12-20T12:29:28.927Z to 2026-12-20T12:29:29.431Z, HTTP 200, SHA-256 12da84a4a6ce511badf0349c20e7c5bbd536bdbe2a52f65f287b9490620860af
+Page 4: 2026-12-20T12:29:29.440Z to 2026-12-20T12:29:29.819Z, HTTP 200, SHA-256 0f25031632bf0277fc7060b2c396fd7534d049afe9df9995b34d26e12a1c153b
+Page 5: 2026-12-20T12:29:29.823Z to 2026-12-20T12:29:30.431Z, HTTP 200, SHA-256 17e65067de02c5a015677f78512aa029cd88941ac739c651dc35708be025363d
+Page 6: 2026-12-20T12:29:30.440Z to 2026-12-20T12:29:30.927Z, HTTP 200, SHA-256 a43a3f2bf66d4bd6812e3b59be7493243848558ae4e8e669d2d41c0c71ec3dd8
+Page 7: 2026-12-20T12:29:30.935Z to 2026-12-20T12:29:31.334Z, HTTP 200, SHA-256 535f1d104f6d2fdebdedb09e84b70912b7604670a382b373976105af6a014733
+Private snapshot SHA-256 (uncompressed): e4d1b133da8352c5200f3e7a611a18425bb4f608de356e31f4fff40d7ff5817b
