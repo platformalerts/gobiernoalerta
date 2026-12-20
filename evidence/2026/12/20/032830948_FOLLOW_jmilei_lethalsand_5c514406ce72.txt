@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 032830948_FOLLOW_jmilei_lethalsand_5c514406ce72
+Change: FOLLOW (inferred from account IDs)
+Source: @jmilei (ID 4020276615) https://x.com/jmilei
+Target: @lethalsand (ID 1725571354940911616) https://x.com/lethalsand
+X account fields (JSON extract): {"id":"1725571354940911616","name":"︎⭑ BOM","username":"lethalsand"}
+Observed at (UTC): 2026-12-20T03:28:30.948Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1455
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:42:13.519Z to 2026-12-19T08:42:13.927Z, HTTP 200, SHA-256 52cb45ae14e1d68142f175e1841382b207c9bb192267c0b399aab02fd629eda8
+Page 2: 2026-12-19T08:42:13.932Z to 2026-12-19T08:42:14.218Z, HTTP 200, SHA-256 1de864f4ea0d0982fb10cd86855f93e9acaba968248f12175e13d4328322f9dd
+Private snapshot SHA-256 (uncompressed): f7dd7273a3dac9470013cc9e3b831e404071d8cf7e74b648487ac4546a3470cc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1456
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T03:28:30.262Z to 2026-12-20T03:28:30.664Z, HTTP 200, SHA-256 d73651980cab1b14e8f0cf03a2e53f22aa3de9b5f3435c54f007deb603a03259
+Page 2: 2026-12-20T03:28:30.670Z to 2026-12-20T03:28:30.948Z, HTTP 200, SHA-256 fb8b20de879ecb688f7d6c826cfda804bcd6aa1c725a803bd61a1fb63168be9d
+Private snapshot SHA-256 (uncompressed): 1777baaa04596a9a7635a0fe25db9783bf7596f32e84a643a2f2bce52c14a4a4
