@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032830948_FOLLOW_jmilei_lethalsand_5c514406ce72.txt
+Original SHA-256: 61b6dcc97361c4f8bc3c1839124d1e0ee302820b94aa064db7858df819779af1
+Change: FOLLOW @jmilei (ID 4020276615) -> @lethalsand (ID 1725571354940911616)
+Original observation (UTC): 2026-12-20T03:28:30.948Z
+Verified at (UTC): 2026-12-20T03:58:34.506Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T03:28:37.307Z
+Profile response SHA-256: 958ace2508001bafaa895e67c82c9fd2d3598f5f6abf635625120979796519f9
+Latest visible post (UTC): 2026-12-19T18:28:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1456
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T03:58:33.852Z to 2026-12-20T03:58:34.226Z, HTTP 200, SHA-256 d73651980cab1b14e8f0cf03a2e53f22aa3de9b5f3435c54f007deb603a03259
+Page 2: 2026-12-20T03:58:34.230Z to 2026-12-20T03:58:34.506Z, HTTP 200, SHA-256 fb8b20de879ecb688f7d6c826cfda804bcd6aa1c725a803bd61a1fb63168be9d
+Private snapshot SHA-256 (uncompressed): fcc70a72d5fa8e172d18f486f49b6b757797e78da25ed2c44b6a5d98bf66a531
