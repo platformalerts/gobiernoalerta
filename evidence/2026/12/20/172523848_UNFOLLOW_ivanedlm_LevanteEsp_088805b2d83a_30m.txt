@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172523848_UNFOLLOW_ivanedlm_LevanteEsp_088805b2d83a.txt
+Original SHA-256: 0cadab6c3c5bcadadeaddf2e00a3207a479a1a71e13354b5a989b99d6ac7052b
+Change: UNFOLLOW @ivanedlm (ID 48976307) -> @LevanteEsp (ID 1467957765918371840)
+Original observation (UTC): 2026-12-20T17:25:23.848Z
+Verified at (UTC): 2026-12-20T17:55:26.711Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T17:25:26.198Z
+Profile response SHA-256: b879ea8a2b8554b509b6122e07fb45158fd4599a815ff1dc9d6bc99e213e3f6f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4330
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T17:55:24.863Z to 2026-12-20T17:55:25.256Z, HTTP 200, SHA-256 39a18e03f93ae0824ba089fc8ce641679b0a3d6f6a55360285c0ff7d7efab9df
+Page 2: 2026-12-20T17:55:25.259Z to 2026-12-20T17:55:25.625Z, HTTP 200, SHA-256 dde11bd2a52f336041f412b719e426a2daabf5961e7ab5b8441ad5d6f91f5811
+Page 3: 2026-12-20T17:55:25.632Z to 2026-12-20T17:55:26.007Z, HTTP 200, SHA-256 53a57de3361a81b67358daded69f11df71a70c660ac754961124555e39ea3744
+Page 4: 2026-12-20T17:55:26.012Z to 2026-12-20T17:55:26.426Z, HTTP 200, SHA-256 917204274356f6629f17ddb5d97eca3f5f0303ee80aa0d827ebebddb5b11fa05
+Page 5: 2026-12-20T17:55:26.433Z to 2026-12-20T17:55:26.711Z, HTTP 200, SHA-256 e44406348b0ef23f8d098f4c101a9462965bee21f9959a116edf81985ae3d607
+Private snapshot SHA-256 (uncompressed): 3e0d04f895cf0774f9b4455ec88279e6f70fcdcd1e150aa2a7c7f9cc46dc1dbb
