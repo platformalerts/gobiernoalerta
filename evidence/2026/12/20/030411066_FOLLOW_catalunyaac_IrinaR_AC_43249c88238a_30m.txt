@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030411066_FOLLOW_catalunyaac_IrinaR_AC_43249c88238a.txt
+Original SHA-256: c91a6597c53e75dfc876678437acf1c817568a31d62f35313aa29770fd89e1b7
+Change: FOLLOW @catalunyaac (ID 1242495397056204803) -> @IrinaR_AC (ID 2131550708558168064)
+Original observation (UTC): 2026-12-20T03:04:11.066Z
+Verified at (UTC): 2026-12-20T03:34:12.880Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T03:04:17.077Z
+Profile response SHA-256: 0c8ceef35e8a31680299dccf13c273457bfa3b2dc13a8927aefa6e38adbd7575
+Latest visible post (UTC): 2026-12-19T22:59:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 337
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T03:34:12.628Z to 2026-12-20T03:34:12.880Z, HTTP 200, SHA-256 56905160ee54b302d90dfa548af15ab9eb216efff9b851d88f1d373c0a7ff93f
+Private snapshot SHA-256 (uncompressed): 0bc36766474e464e0d36117b9d5fbbb21a5e5693eb85faa3052a6d744788d6ea
