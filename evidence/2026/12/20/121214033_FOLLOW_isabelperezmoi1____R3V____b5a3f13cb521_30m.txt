@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121214033_FOLLOW_isabelperezmoi1____R3V____b5a3f13cb521.txt
+Original SHA-256: 1f2629efdfd589af1f69cf37b69b206548b6183b56310b1654a2bf43c88ebaf4
+Change: FOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @___R3V___ (ID 1452587375058735113)
+Original observation (UTC): 2026-12-20T12:12:14.033Z
+Verified at (UTC): 2026-12-20T12:42:17.143Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T12:12:19.579Z
+Profile response SHA-256: db2be012c92e7ddc16145fc3f9b8865e017ca6daed4fef522e0d86af42840178
+Latest visible post (UTC): 2026-12-20T11:25:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4997
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T12:42:14.860Z to 2026-12-20T12:42:15.212Z, HTTP 200, SHA-256 e7492e7651bb2f76df735fcb7a8fab1f549b3e872eeb6a11bd6d0ec9cf84ce4a
+Page 2: 2026-12-20T12:42:15.215Z to 2026-12-20T12:42:15.836Z, HTTP 200, SHA-256 ce31371e99ea0aff03432913dcec949b06a05422abc4cee72348cc082078ed14
+Page 3: 2026-12-20T12:42:15.840Z to 2026-12-20T12:42:16.324Z, HTTP 200, SHA-256 1bcd69bae84cad803bba44dba6730efa543c0b41cca5210fd60708e0e7baf5fa
+Page 4: 2026-12-20T12:42:16.328Z to 2026-12-20T12:42:16.778Z, HTTP 200, SHA-256 da7328c846c64c9605936b2daf200f91ad1bbf9c27b5efba7b28297452f0bd49
+Page 5: 2026-12-20T12:42:16.783Z to 2026-12-20T12:42:17.143Z, HTTP 200, SHA-256 cc515cabc374ff4b02b7bfe1c187372ed56ffe212d03d876f911ed13083c2e49
+Private snapshot SHA-256 (uncompressed): 1d27786e42e30f567bfe153dbd24e82b8ac72fd83e150566d65287db1d0d9ea5
