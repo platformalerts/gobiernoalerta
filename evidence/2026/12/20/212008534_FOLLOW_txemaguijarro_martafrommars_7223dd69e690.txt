@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 212008534_FOLLOW_txemaguijarro_martafrommars_7223dd69e690
+Change: FOLLOW (inferred from account IDs)
+Source: @txemaguijarro (ID 752439542859304960) https://x.com/txemaguijarro
+Target: @martafrommars (ID 98265463) https://x.com/martafrommars
+X account fields (JSON extract): {"id":"98265463","name":"Martita Pereira #freepalestine ⚛👁️⃤","username":"martafrommars"}
+Observed at (UTC): 2026-12-20T21:20:08.534Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2180
+GET https://api.twitter.com/2/users/752439542859304960/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T03:08:15.332Z to 2026-12-20T03:08:15.764Z, HTTP 200, SHA-256 2acfb9703d2e7bb645c92c5fda85e2d33c49635acea5d8ec1b3633d741edb74c
+Page 2: 2026-12-20T03:08:15.768Z to 2026-12-20T03:08:16.182Z, HTTP 200, SHA-256 d250fd2c8cea7ac157fad4663a63cae53b8299f76046e0ed74d806fb88252139
+Page 3: 2026-12-20T03:08:16.189Z to 2026-12-20T03:08:16.439Z, HTTP 200, SHA-256 95a56fbaf6605768ec75dafcee648471955510d3a83964ea17ad83244202303a
+Private snapshot SHA-256 (uncompressed): eef46ff506a5027e46811e0a3cf7341ec4879e188802c308601f8ebd00533631
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2181
+GET https://api.twitter.com/2/users/752439542859304960/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T21:20:07.358Z to 2026-12-20T21:20:07.788Z, HTTP 200, SHA-256 0f9d8085f111b173864be6c4c4bd3f5320c247f35ab0216ba4bf3a563cde1c9b
+Page 2: 2026-12-20T21:20:07.793Z to 2026-12-20T21:20:08.294Z, HTTP 200, SHA-256 b2a8686c9396e18b70b49d1eedaca0d450b33f5938964e7f37586e025003a211
+Page 3: 2026-12-20T21:20:08.298Z to 2026-12-20T21:20:08.534Z, HTTP 200, SHA-256 f471fdd6ab8bac3487d023442f7764e90fdd0b2b1f1e84c0641afb1820ba5df0
+Private snapshot SHA-256 (uncompressed): 2da59337f68d3bb0372920c381ffc3bf4489b0e4ea69d4637bada483e141b786
