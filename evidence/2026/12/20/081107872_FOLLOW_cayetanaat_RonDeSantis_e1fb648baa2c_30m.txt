@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081107872_FOLLOW_cayetanaat_RonDeSantis_e1fb648baa2c.txt
+Original SHA-256: ab5f9b688713e45b236aa8374115be1e06535dfbf3a5815a54748638282715dc
+Change: FOLLOW @cayetanaat (ID 303168830) -> @RonDeSantis (ID 487297085)
+Original observation (UTC): 2026-12-20T08:11:07.872Z
+Verified at (UTC): 2026-12-20T08:41:13.230Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T08:11:16.365Z
+Profile response SHA-256: d4bd2ba8f1e724aaaa263b44ffc24ed16e321ac9cf1a5b88a7571e439fab09ec
+Latest visible post (UTC): 2026-12-19T18:47:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 754
+GET https://api.twitter.com/2/users/303168830/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T08:41:12.855Z to 2026-12-20T08:41:13.230Z, HTTP 200, SHA-256 2525168dd6e5c7b0878cc73ca96bfc30f0f3623a925728188d466193742c7fd9
+Private snapshot SHA-256 (uncompressed): 5b3c4327c8cda13f7fe63567fc469a03540bec255c4e0ee2b65f38f20dfe3d58
