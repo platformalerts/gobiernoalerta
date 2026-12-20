@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181605072_FOLLOW_milagrostolon_FolkloreToleda1_802ad1039d06.txt
+Original SHA-256: d845a9b8530928e31de9e4e48462aade8c8fec641523a2f8015815b4780ffeea
+Change: FOLLOW @milagrostolon (ID 542031363) -> @FolkloreToleda1 (ID 1005798493473165313)
+Original observation (UTC): 2026-12-20T18:16:05.072Z
+Verified at (UTC): 2026-12-20T18:46:10.520Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T18:16:09.255Z
+Profile response SHA-256: eb1958db81c13e74ac988ca44cf4cf2829465bc89aca259885468ec6a827802c
+Latest visible post (UTC): 2026-09-04T09:25:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1200
+GET https://api.twitter.com/2/users/542031363/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T18:46:09.853Z to 2026-12-20T18:46:10.279Z, HTTP 200, SHA-256 81c3f3829918cb8324ba14418ffb01a94b7ba0173aae54234f171a0099117e51
+Page 2: 2026-12-20T18:46:10.283Z to 2026-12-20T18:46:10.520Z, HTTP 200, SHA-256 7f0a3868536ebd711897ae1115444ff437f0f2e8e2de19b804e4f60719bbebd4
+Private snapshot SHA-256 (uncompressed): ceef352ec3d3aeb360d5e82f747a526e68faa1d97b80bf94407eabd639371bb8
