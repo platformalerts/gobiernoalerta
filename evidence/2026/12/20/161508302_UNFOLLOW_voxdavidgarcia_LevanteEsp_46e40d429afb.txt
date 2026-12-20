@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 161508302_UNFOLLOW_voxdavidgarcia_LevanteEsp_46e40d429afb
+Change: UNFOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @LevanteEsp (ID 1467957765918371840) https://x.com/LevanteEsp
+X account fields (JSON extract): {"id":"1467957765918371840","name":"Levante 🇪🇸","username":"LevanteEsp"}
+Observed at (UTC): 2026-12-20T16:15:08.302Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2867
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T09:49:14.593Z to 2026-12-20T09:49:15.067Z, HTTP 200, SHA-256 df6d5bb0b61e234738625cd8cf7a63e7c7fe779279983981fd29ecb0ab2dd2b2
+Page 2: 2026-12-20T09:49:15.070Z to 2026-12-20T09:49:15.486Z, HTTP 200, SHA-256 a404b0846ec8bdd7b3762bf8e380fc499fbe6610c058269df4ec8c86ccc4fb98
+Page 3: 2026-12-20T09:49:15.496Z to 2026-12-20T09:49:15.922Z, HTTP 200, SHA-256 806d48eb6d65b81f16e845cb49b2a4d243dc41eafc99b6a0a359410839d1cd11
+Private snapshot SHA-256 (uncompressed): b80dd40f2fc87569fb76f60cd70d9791fa4f1a4d06b995074dfd0b3aef827d4e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2866
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T16:15:06.273Z to 2026-12-20T16:15:07.367Z, HTTP 200, SHA-256 df6d5bb0b61e234738625cd8cf7a63e7c7fe779279983981fd29ecb0ab2dd2b2
+Page 2: 2026-12-20T16:15:07.373Z to 2026-12-20T16:15:07.804Z, HTTP 200, SHA-256 0b77b670ad682969d5f29d928d69d08edda8ea0435fed767c888d88bdafe5525
+Page 3: 2026-12-20T16:15:07.820Z to 2026-12-20T16:15:08.302Z, HTTP 200, SHA-256 7e11524b6712ed98b621873f6827247fbc64085a3c74964c4ee680749246ce29
+Private snapshot SHA-256 (uncompressed): c75e31346b3c26d1a983d247becd10e7c38b82db518884df48120a66ebd32c90
