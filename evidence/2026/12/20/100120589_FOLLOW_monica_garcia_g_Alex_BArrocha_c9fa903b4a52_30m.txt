@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100120589_FOLLOW_monica_garcia_g_Alex_BArrocha_c9fa903b4a52.txt
+Original SHA-256: fc3963b8bb02ec11b459062c5feecc7a6162fdc37ba1f47d6e3018052c4a1359
+Change: FOLLOW @monica_garcia_g (ID 561857372) -> @Alex_BArrocha (ID 270661079)
+Original observation (UTC): 2026-12-20T10:01:20.589Z
+Verified at (UTC): 2026-12-20T10:31:24.649Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T10:01:29.092Z
+Profile response SHA-256: 5df609f94432b1914866fbc9d77a68a01f9e7c2032a825e2b296837c95b2b2fb
+Latest visible post (UTC): 2026-12-20T09:28:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3245
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T10:31:22.850Z to 2026-12-20T10:31:23.401Z, HTTP 200, SHA-256 f6323c6b0d9a7e859b662ef4737e062cf02c2a2a739032e0b3656f99cae1834d
+Page 2: 2026-12-20T10:31:23.403Z to 2026-12-20T10:31:23.906Z, HTTP 200, SHA-256 aeb7851766cad6dd30e705342fdd6aa8b9887c7ad70ae117b093a3e988995e0e
+Page 3: 2026-12-20T10:31:23.909Z to 2026-12-20T10:31:24.387Z, HTTP 200, SHA-256 3f1d16359d3e328b1f5fc3a593db6a83570ec7de49031d6e055a8d47f2d4785b
+Page 4: 2026-12-20T10:31:24.390Z to 2026-12-20T10:31:24.649Z, HTTP 200, SHA-256 c9b51d9b070172bb6689b02ff16010cb9a45ea8f8577abdbf39c2a0e59c57ed5
+Private snapshot SHA-256 (uncompressed): fb1bea9d64bf8be940a308c7682933f9aaa8fb6da828c0c667a4c460253a5f4f
