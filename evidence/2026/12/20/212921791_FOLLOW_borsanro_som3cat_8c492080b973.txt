@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 212921791_FOLLOW_borsanro_som3cat_8c492080b973
+Change: FOLLOW (inferred from account IDs)
+Source: @borsanro (ID 353645938) https://x.com/borsanro
+Target: @som3cat (ID 28373820) https://x.com/som3cat
+X account fields (JSON extract): {"id":"28373820","name":"3Cat","username":"som3cat"}
+Observed at (UTC): 2026-12-20T21:29:21.791Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2814
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T20:12:09.173Z to 2026-12-19T20:12:09.527Z, HTTP 200, SHA-256 2820ee1b1abdd305d8dd859de984d8337a30e0fd980b1cda7a49a943e728f583
+Page 2: 2026-12-19T20:12:09.531Z to 2026-12-19T20:12:09.928Z, HTTP 200, SHA-256 f59c01de7602d56db4059c185ab0963c7eb48d8d122e452945a94e468c3b5ba0
+Page 3: 2026-12-19T20:12:09.934Z to 2026-12-19T20:12:10.270Z, HTTP 200, SHA-256 1288f06b83ba75ade37b3c0fde8abfd282cdfcdb068fd872726103f72fdee4d6
+Private snapshot SHA-256 (uncompressed): 1d7fb81216d58ec96f6e1550193f39124fc0f6477ae10c7374eb2c2b25025a03
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2815
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T21:29:20.478Z to 2026-12-20T21:29:20.900Z, HTTP 200, SHA-256 c97bb9cb0f07ac29150c021a1656c847b85c9fee1528931af0ad70a3e704ab55
+Page 2: 2026-12-20T21:29:20.907Z to 2026-12-20T21:29:21.412Z, HTTP 200, SHA-256 90e087045b4cb11821d70216f0e72bd5a8a320564c3209338a4920d9b9ba2082
+Page 3: 2026-12-20T21:29:21.414Z to 2026-12-20T21:29:21.791Z, HTTP 200, SHA-256 0f35dc9048aaa476d45dc12e1c8e6eeb23443f4ef09721d84e2f460fcec17693
+Private snapshot SHA-256 (uncompressed): 831fa471572ab162e45647bf047d1f07bfe7c27c9fcc92e9ad185ffa9eb1485d
