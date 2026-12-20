@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 081107872_FOLLOW_cayetanaat_RonDeSantis_e1fb648baa2c
+Change: FOLLOW (inferred from account IDs)
+Source: @cayetanaat (ID 303168830) https://x.com/cayetanaat
+Target: @RonDeSantis (ID 487297085) https://x.com/RonDeSantis
+X account fields (JSON extract): {"id":"487297085","name":"Ron DeSantis","username":"RonDeSantis"}
+Observed at (UTC): 2026-12-20T08:11:07.872Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 753
+GET https://api.twitter.com/2/users/303168830/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:06:17.424Z to 2026-12-19T10:06:17.732Z, HTTP 200, SHA-256 ea8c7b38ff5da974d7940666fe5732bee1a26459f159c3cda3d13a0c21cd6ec0
+Private snapshot SHA-256 (uncompressed): 411fcea71c2052b67c3bb7c6a47e0dc705391cd7a3ba5152eacbb26a4530d164
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 754
+GET https://api.twitter.com/2/users/303168830/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T08:11:07.540Z to 2026-12-20T08:11:07.872Z, HTTP 200, SHA-256 2525168dd6e5c7b0878cc73ca96bfc30f0f3623a925728188d466193742c7fd9
+Private snapshot SHA-256 (uncompressed): 5984e9e7b54fe1dfcff42a457be15ee8cc7e82691c67d4e660cadfb456edecf4
