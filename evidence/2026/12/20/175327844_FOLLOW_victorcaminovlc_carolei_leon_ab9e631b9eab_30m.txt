@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175327844_FOLLOW_victorcaminovlc_carolei_leon_ab9e631b9eab.txt
+Original SHA-256: 3c0d3333b397d2ad45e995ac21849b3b72b26ff1b297bc8084abedd621f4e804
+Change: FOLLOW @victorcaminovlc (ID 295284777) -> @carolei_leon (ID 1400077618318393348)
+Original observation (UTC): 2026-12-20T17:53:27.844Z
+Verified at (UTC): 2026-12-20T18:23:29.473Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T17:53:28.148Z
+Profile response SHA-256: 4256397cdc7d1ab80a36a4b9937beac1667364daf10ae4d17a819446706db1b2
+Latest visible post (UTC): 2026-12-20T09:35:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3617
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T18:23:27.855Z to 2026-12-20T18:23:28.378Z, HTTP 200, SHA-256 d7a914dc57710f133efecd12fb99f212fbae6b7cb94fda84d5eee85384c80eb1
+Page 2: 2026-12-20T18:23:28.380Z to 2026-12-20T18:23:28.710Z, HTTP 200, SHA-256 c94ad0958b7ae0fd011d4890dbecc92215d882284fec6172a2a41476564942c7
+Page 3: 2026-12-20T18:23:28.713Z to 2026-12-20T18:23:29.120Z, HTTP 200, SHA-256 7f4a783285cb8e0b7a479732e2ce12bb2d226c785990072fdd1d63e2822e95db
+Page 4: 2026-12-20T18:23:29.125Z to 2026-12-20T18:23:29.473Z, HTTP 200, SHA-256 51a67df360c5e9c9f66d96cf883824b73d6ede16374cef391828d06bd4e2aed9
+Private snapshot SHA-256 (uncompressed): 2d545830d1de8fc326cca7a0b6257afde0af296b53a4851abafa42ef46acf138
