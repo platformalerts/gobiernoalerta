@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011210901_FOLLOW_adrianbarbon_Adrian_Lastra_d4ad1b37e26b.txt
+Original SHA-256: e32470989d00901e2ed6bc56fd8ca10a2503d9eb5094f51632959993c77ba4de
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @Adrian_Lastra (ID 281550628)
+Original observation (UTC): 2026-12-20T01:12:10.901Z
+Verified at (UTC): 2026-12-20T01:42:18.263Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-20T01:12:19.019Z
+Profile response SHA-256: 4cf4689624c10d8c1c7512818dde08dca43277b5b8fb79cab9e77ba5c541dac9
+Latest visible post (UTC): 2024-08-19T11:36:06Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5139
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-20T01:42:15.859Z to 2026-12-20T01:42:16.312Z, HTTP 200, SHA-256 9d05ad88f8885bdfbdb32e81306bffe609175ca0b1d8d313f7f4334eda5ce929
+Page 2: 2026-12-20T01:42:16.315Z to 2026-12-20T01:42:16.757Z, HTTP 200, SHA-256 4b1679f8fe17dd4e531d60fe019932a70c05cef7572e2ea9258e3298af84efcc
+Page 3: 2026-12-20T01:42:16.763Z to 2026-12-20T01:42:17.144Z, HTTP 200, SHA-256 b15d7adfa74117b24451824c636dce4f9cbcbd96c814cdced475bee7348728f0
+Page 4: 2026-12-20T01:42:17.147Z to 2026-12-20T01:42:17.575Z, HTTP 200, SHA-256 b7919da9eab1b9472a585a4a5639d9588b01aba652a7dbb0af9e35007fbbf64d
+Page 5: 2026-12-20T01:42:17.578Z to 2026-12-20T01:42:18.024Z, HTTP 200, SHA-256 13a63fffb2b14cd6567086400bca2cdc1ae5f61aebe3a613b66ac96804f08856
+Page 6: 2026-12-20T01:42:18.029Z to 2026-12-20T01:42:18.263Z, HTTP 200, SHA-256 38ea598903058939395a8837d720e4a3099f36a23102feaf9c26882b953d3c29
+Private snapshot SHA-256 (uncompressed): b9db1562a341ffc0368be25a16db1ff0867acaa55d55500c6645ecf47a855534
