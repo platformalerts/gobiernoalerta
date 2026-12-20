@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162314298_FOLLOW_junqueras_AlertesInfos_ff8cee625690.txt
+Original SHA-256: b741747507540b9a9e3f224b32940ac2a238dc5bc02540eaa2b065ec8e272130
+Change: FOLLOW @junqueras (ID 31416615) -> @AlertesInfos (ID 959531564341317632)
+Original observation (UTC): 2026-12-20T16:23:14.298Z
+Verified at (UTC): 2026-12-20T16:53:22.644Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T16:23:25.082Z
+Profile response SHA-256: 1276a9745b091a73cc74bcdca43143abecb6ed345edb13f2c89f2cacf7ebb982
+Latest visible post (UTC): 2026-12-20T16:22:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1364
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T16:53:21.855Z to 2026-12-20T16:53:22.232Z, HTTP 200, SHA-256 e2f296c316c8615403d16e405ae569147b6b4138c16bb028359d45b64ff2cec7
+Page 2: 2026-12-20T16:53:22.238Z to 2026-12-20T16:53:22.644Z, HTTP 200, SHA-256 ceaf877a78fdd5848c7b2166e102f3d0f9259ff85ec9f8e65304b7195da6b360
+Private snapshot SHA-256 (uncompressed): f3e148b0426fdcf0bff1766651c2bd9ba43f92b0c21c05d74d455472b7002a6d
