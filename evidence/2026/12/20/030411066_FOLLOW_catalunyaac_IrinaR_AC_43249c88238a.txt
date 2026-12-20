@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 030411066_FOLLOW_catalunyaac_IrinaR_AC_43249c88238a
+Change: FOLLOW (inferred from account IDs)
+Source: @catalunyaac (ID 1242495397056204803) https://x.com/catalunyaac
+Target: @IrinaR_AC (ID 2131550708558168064) https://x.com/IrinaR_AC
+X account fields (JSON extract): {"id":"2131550708558168064","name":"Irina Rodríguez","username":"IrinaR_AC"}
+Observed at (UTC): 2026-12-20T03:04:11.066Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 336
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T18:04:06.283Z to 2026-12-19T18:04:06.639Z, HTTP 200, SHA-256 c2e671052c53bd9cb00523b080287c51a572698b6f0f552d2d1b75c1af21432d
+Private snapshot SHA-256 (uncompressed): f9f72840b71880f5ec863fb2aa8a202ffd985a20c9bb512f1ec67fce5507390d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 337
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T03:04:10.809Z to 2026-12-20T03:04:11.066Z, HTTP 200, SHA-256 56905160ee54b302d90dfa548af15ab9eb216efff9b851d88f1d373c0a7ff93f
+Private snapshot SHA-256 (uncompressed): 544dde4820f29163ce5ff0443ad3945cff1fd4b82c8c200592c065601b99f839
