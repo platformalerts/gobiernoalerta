@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221411131_FOLLOW_se_comercio_lluisquet_801a0242447c.txt
+Original SHA-256: 1d75fce7ce8c8f857b3605afc8e821a43c6f0dce5316ac0ec4d0492e13043aa2
+Change: FOLLOW @se_comercio (ID 882555609148784640) -> @lluisquet (ID 1858771588889403392)
+Original observation (UTC): 2026-12-20T22:14:11.131Z
+Verified at (UTC): 2026-12-20T22:44:16.124Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T22:14:17.145Z
+Profile response SHA-256: 586ce4613ae5ded6201d6f0918af95a9914de3bd1f144548385a327f5b821b27
+Latest visible post (UTC): 2026-12-20T20:12:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 278
+GET https://api.twitter.com/2/users/882555609148784640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T22:44:15.858Z to 2026-12-20T22:44:16.124Z, HTTP 200, SHA-256 e70390f5a1c7d8ae53191a89d96fb506226322ceab95f40000b9da3ee756eb4b
+Private snapshot SHA-256 (uncompressed): 81d87e6d17f76888be59ae364e3af3974c4a751422b0a9427bed854562fe264f
