@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194516465_FOLLOW_jcelada_miinmitxu_32cb87d6172f.txt
+Original SHA-256: 78884aaf97320b7ae4260d49c7ee0f6c5a77afe7f1856f505e702ea1feb72a98
+Change: FOLLOW @jcelada (ID 49954027) -> @miinmitxu (ID 124811639)
+Original observation (UTC): 2026-12-20T19:45:16.465Z
+Verified at (UTC): 2026-12-20T20:15:18.101Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T19:45:23.528Z
+Profile response SHA-256: 0b316bb0219de1921ec7280146f3c453726413186ccfe6d4fdfbfbffea91d7f8
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2782
+GET https://api.twitter.com/2/users/49954027/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T20:15:16.856Z to 2026-12-20T20:15:17.297Z, HTTP 200, SHA-256 21d648d2dee7f4b5c7155d4f205cb37ace54b5b3314a8a5798be505f96b8f5b5
+Page 2: 2026-12-20T20:15:17.300Z to 2026-12-20T20:15:17.722Z, HTTP 200, SHA-256 5024aec7a3fcae50411698138468282eddbb774844dcd723c4a6941bd4957450
+Page 3: 2026-12-20T20:15:17.728Z to 2026-12-20T20:15:18.101Z, HTTP 200, SHA-256 1b8c98ef9695be7006366e4cd39e12e3e276d2cd6225c5a0b455b8056b91b807
+Private snapshot SHA-256 (uncompressed): 05c6d170b769f4058725b71096afd7d1291a8ae16b5249aa6e5f902fa3d4fb86
