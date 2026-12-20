@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024513169_FOLLOW_voxdavidgarcia_DEBORAHKAHAN1_21f8caf1e01d.txt
+Original SHA-256: d0ef81fc95f93e26f5d155f0b57bc762c6e8a91d5e45e7664094908b6373d023
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @DEBORAHKAHAN1 (ID 1300201440774848512)
+Original observation (UTC): 2026-12-20T02:45:13.169Z
+Verified at (UTC): 2026-12-20T03:15:20.021Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T02:45:24.126Z
+Profile response SHA-256: c86a935f77ac96b83952f54aaf2a969ea6328ce4f8f5200e244951a6e7ecc5d0
+Latest visible post (UTC): 2026-12-19T17:16:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2867
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T03:15:18.857Z to 2026-12-20T03:15:19.256Z, HTTP 200, SHA-256 df6d5bb0b61e234738625cd8cf7a63e7c7fe779279983981fd29ecb0ab2dd2b2
+Page 2: 2026-12-20T03:15:19.266Z to 2026-12-20T03:15:19.707Z, HTTP 200, SHA-256 a404b0846ec8bdd7b3762bf8e380fc499fbe6610c058269df4ec8c86ccc4fb98
+Page 3: 2026-12-20T03:15:19.711Z to 2026-12-20T03:15:20.021Z, HTTP 200, SHA-256 2c422736940cc63939a57f391c50c9ee6ddceee6220164682a15a90cf5c45638
+Private snapshot SHA-256 (uncompressed): 5d3bf111208851dcd49d1c3ff7292e929c46ca69327d953f6b0d13dab00353ba
