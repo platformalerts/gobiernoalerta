@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 170925289_FOLLOW_eajpnv_Ararteko_ea1a382e275c
+Change: FOLLOW (inferred from account IDs)
+Source: @eajpnv (ID 83784273) https://x.com/eajpnv
+Target: @Ararteko (ID 16309790) https://x.com/Ararteko
+X account fields (JSON extract): {"id":"16309790","name":"Ararteko - Defensoría del Pueblo","username":"Ararteko"}
+Observed at (UTC): 2026-12-20T17:09:25.289Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 115
+GET https://api.twitter.com/2/users/83784273/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:48:20.143Z to 2026-12-19T06:48:20.372Z, HTTP 200, SHA-256 1e9491e8bfedaba07134719fd93279c5a9841bad1dbef71c4a4eac7427bf4930
+Private snapshot SHA-256 (uncompressed): cd82b692c552d20e0996f5bfe38997bfde77a3ba4acd81cf5825651e047d46f2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 116
+GET https://api.twitter.com/2/users/83784273/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T17:09:25.047Z to 2026-12-20T17:09:25.289Z, HTTP 200, SHA-256 d21537bf29c90378f0af25b32781fceec9d086392ae3f6557d8203ee0d49c251
+Private snapshot SHA-256 (uncompressed): e75bdffcc90380adcb8e98e200ed9c9c5d466c923940324446b638a94a8f5ac0
