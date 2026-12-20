@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 135231427_FOLLOW_rita_maestre_Alvy_Singer_dfca16922c7d
+Change: FOLLOW (inferred from account IDs)
+Source: @rita_maestre (ID 2495032879) https://x.com/rita_maestre
+Target: @Alvy_Singer (ID 5508822) https://x.com/Alvy_Singer
+X account fields (JSON extract): {"id":"5508822","name":"Pablo Muñoz","username":"Alvy_Singer"}
+Observed at (UTC): 2026-12-20T13:52:31.427Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2542
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T12:39:17.040Z to 2026-12-20T12:39:17.467Z, HTTP 200, SHA-256 ff78f5d60b7f0aefd8cb74a1f114f54064cfe4c9bf35fe726d7196a41a8b9e40
+Page 2: 2026-12-20T12:39:17.471Z to 2026-12-20T12:39:18.113Z, HTTP 200, SHA-256 f0fd8c10cd311f5eacc77f9a3d8be6f05c60f96b3a29b99643c98ea0c1a2122a
+Page 3: 2026-12-20T12:39:18.118Z to 2026-12-20T12:39:18.456Z, HTTP 200, SHA-256 3e6381eccf2feb27d7b3bb3af58e90c00bcd155b3ea299e98b2e7ddeb1212efe
+Private snapshot SHA-256 (uncompressed): 32a0f9a9a9e798337832cbd7866062f7458ade147cb03ba46351b5cf21bc3687
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2543
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T13:52:30.259Z to 2026-12-20T13:52:30.630Z, HTTP 200, SHA-256 b97e7b75f90eb597e3dacb9f347dfdf9f89f1eaabcb383550d1addbc5055b0d3
+Page 2: 2026-12-20T13:52:30.631Z to 2026-12-20T13:52:31.142Z, HTTP 200, SHA-256 2b93e3abebf78d8d88af782537d3d747c019d103df3d51ec41dbfcbf038e12ac
+Page 3: 2026-12-20T13:52:31.144Z to 2026-12-20T13:52:31.427Z, HTTP 200, SHA-256 e6f09a5a3cb141ba0f4913804773531117873c86ef8a989edfd23e4cd13cc08a
+Private snapshot SHA-256 (uncompressed): a2d378dd80eb8920fedc153a14a8a8a04a96d5a6d30a230279f75db99c2cb939
