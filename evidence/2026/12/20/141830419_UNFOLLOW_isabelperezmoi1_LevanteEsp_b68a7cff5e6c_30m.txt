@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141830419_UNFOLLOW_isabelperezmoi1_LevanteEsp_b68a7cff5e6c.txt
+Original SHA-256: 6a8458720ef8325243cd1d8294c49cedb1a4c1cb4d2c3b459a263bc9b7269458
+Change: UNFOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @LevanteEsp (ID 1467957765918371840)
+Original observation (UTC): 2026-12-20T14:18:30.419Z
+Verified at (UTC): 2026-12-20T14:48:39.441Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T14:18:35.357Z
+Profile response SHA-256: b879ea8a2b8554b509b6122e07fb45158fd4599a815ff1dc9d6bc99e213e3f6f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4997
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T14:48:36.717Z to 2026-12-20T14:48:37.409Z, HTTP 200, SHA-256 e7492e7651bb2f76df735fcb7a8fab1f549b3e872eeb6a11bd6d0ec9cf84ce4a
+Page 2: 2026-12-20T14:48:37.413Z to 2026-12-20T14:48:37.936Z, HTTP 200, SHA-256 ce31371e99ea0aff03432913dcec949b06a05422abc4cee72348cc082078ed14
+Page 3: 2026-12-20T14:48:37.946Z to 2026-12-20T14:48:38.376Z, HTTP 200, SHA-256 1bcd69bae84cad803bba44dba6730efa543c0b41cca5210fd60708e0e7baf5fa
+Page 4: 2026-12-20T14:48:38.385Z to 2026-12-20T14:48:38.972Z, HTTP 200, SHA-256 da7328c846c64c9605936b2daf200f91ad1bbf9c27b5efba7b28297452f0bd49
+Page 5: 2026-12-20T14:48:38.983Z to 2026-12-20T14:48:39.441Z, HTTP 200, SHA-256 cc515cabc374ff4b02b7bfe1c187372ed56ffe212d03d876f911ed13083c2e49
+Private snapshot SHA-256 (uncompressed): 88be786204bd0f9e041c716c6afef75ff22b5b3fdae6a92c62f58736f42678e6
