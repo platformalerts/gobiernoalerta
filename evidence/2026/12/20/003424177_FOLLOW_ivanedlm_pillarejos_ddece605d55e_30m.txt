@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003424177_FOLLOW_ivanedlm_pillarejos_ddece605d55e.txt
+Original SHA-256: 45db90f071ac5a3bb89cf6f3cd6e4bd871fa7a7ca04d0bdee4f7fc09fc7ceaa2
+Change: FOLLOW @ivanedlm (ID 48976307) -> @pillarejos (ID 1589307783173791745)
+Original observation (UTC): 2026-12-20T00:34:24.177Z
+Verified at (UTC): 2026-12-20T01:04:27.138Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T00:34:26.791Z
+Profile response SHA-256: ee06cc3071eaeb725f581c46723f2ac575987b35c96533f2f7622fed78071222
+Latest visible post (UTC): 2026-12-20T00:16:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4331
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T01:04:25.251Z to 2026-12-20T01:04:25.620Z, HTTP 200, SHA-256 6032f3d0d21a62b53403755c75ee1eb6b38e1d6849c6038f94b088f6d989d513
+Page 2: 2026-12-20T01:04:25.628Z to 2026-12-20T01:04:26.031Z, HTTP 200, SHA-256 6b7660aa2fc9a0b14a79c0d15acbfcef11266c3482f6c34202138f2f727764e3
+Page 3: 2026-12-20T01:04:26.038Z to 2026-12-20T01:04:26.480Z, HTTP 200, SHA-256 5dc7320d85602c816a60c6cccf02b5b14a0ab1f1b12325a8b2c2ac55200b7f29
+Page 4: 2026-12-20T01:04:26.485Z to 2026-12-20T01:04:26.848Z, HTTP 200, SHA-256 ca9f5914e64a17bb9ec78995625eb221fecab65e0da10f2e1fb44e582381fd2c
+Page 5: 2026-12-20T01:04:26.851Z to 2026-12-20T01:04:27.138Z, HTTP 200, SHA-256 c6750bea382c2dd92cb0607535d341be5ae488450515c58345ea2f0fb3be335e
+Private snapshot SHA-256 (uncompressed): 64873a7cac8f620184e4cb4251d4036a50cf83e7a09beb1ce21abdbbeb0c4d25
