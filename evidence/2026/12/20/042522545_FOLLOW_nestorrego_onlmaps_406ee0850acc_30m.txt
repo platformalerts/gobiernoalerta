@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042522545_FOLLOW_nestorrego_onlmaps_406ee0850acc.txt
+Original SHA-256: 7a5e841e999831be8760dc0297178ae5ac1532562beb6d32072327738f94c1c4
+Change: FOLLOW @nestorrego (ID 435720619) -> @onlmaps (ID 268829174)
+Original observation (UTC): 2026-12-20T04:25:22.545Z
+Verified at (UTC): 2026-12-20T04:55:34.347Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T04:25:32.139Z
+Profile response SHA-256: de9a545b4fd1be2bfc3a7f3ad65da1f8e0c6f885a2ceeb156f26323db44f7ad9
+Latest visible post (UTC): 2026-12-19T20:44:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3237
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T04:55:32.848Z to 2026-12-20T04:55:33.231Z, HTTP 200, SHA-256 549c9c448f9683281e63a489508b7166e4fc0741515747dfbc65dc4b838e78df
+Page 2: 2026-12-20T04:55:33.236Z to 2026-12-20T04:55:33.593Z, HTTP 200, SHA-256 415645dbdb9b5d8da2294105e71edd39289f223ac7dbefc6cf6a7bb8b30343b6
+Page 3: 2026-12-20T04:55:33.595Z to 2026-12-20T04:55:34.082Z, HTTP 200, SHA-256 537320072b259d9f00f79da58c19d62f3df8ee4d4b22ff91c98ce87b6ad47a97
+Page 4: 2026-12-20T04:55:34.086Z to 2026-12-20T04:55:34.347Z, HTTP 200, SHA-256 0510969ae9936960c2e3941eee3eb4d8c2b7d5bc90fce8731c3dbb0754c50e40
+Private snapshot SHA-256 (uncompressed): 4f0bf4ba84bab570d385b458412f81e10a9fd4831f9c40975bacfdde3502d59d
