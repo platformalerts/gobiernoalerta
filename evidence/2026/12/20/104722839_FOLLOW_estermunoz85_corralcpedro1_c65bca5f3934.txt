@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 104722839_FOLLOW_estermunoz85_corralcpedro1_c65bca5f3934
+Change: FOLLOW (inferred from account IDs)
+Source: @estermunoz85 (ID 96952331) https://x.com/estermunoz85
+Target: @corralcpedro1 (ID 2049751779710050304) https://x.com/corralcpedro1
+X account fields (JSON extract): {"id":"2049751779710050304","name":"Pedro Corral","username":"corralcpedro1"}
+Observed at (UTC): 2026-12-20T10:47:22.839Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2895
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T03:53:06.413Z to 2026-12-20T03:53:06.741Z, HTTP 200, SHA-256 2271c0724834ff1628f29cca9c1ddfc2a3b79f5b64dabca0633754c0bfe11920
+Page 2: 2026-12-20T03:53:06.748Z to 2026-12-20T03:53:07.174Z, HTTP 200, SHA-256 1cebc24298ef21205eb5375d92d7bdb282c1d712970eee39d2b2eb4f984098fc
+Page 3: 2026-12-20T03:53:07.177Z to 2026-12-20T03:53:07.617Z, HTTP 200, SHA-256 75f07afdbc33d5e009beb4c3995802e752b9f0d2480ad64e5e6b539300e8c095
+Private snapshot SHA-256 (uncompressed): d20d28eeaa0fdcc98614158618e373cb1b6fb15d018c228f49270a8a4a99903f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2895
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T10:47:21.663Z to 2026-12-20T10:47:22.070Z, HTTP 200, SHA-256 dbf89e8204fc358bd9bd99763b538f81e01902d9d63eb9d3cf49d44dc83951ad
+Page 2: 2026-12-20T10:47:22.074Z to 2026-12-20T10:47:22.429Z, HTTP 200, SHA-256 da065e5c12ecb2fe6718c79b75a60cd4cd72942914126128855814cc66f7a44a
+Page 3: 2026-12-20T10:47:22.435Z to 2026-12-20T10:47:22.839Z, HTTP 200, SHA-256 75f07afdbc33d5e009beb4c3995802e752b9f0d2480ad64e5e6b539300e8c095
+Private snapshot SHA-256 (uncompressed): 2160cd7ca8bb6c21f56b168422ef08780ffd7ecf8e82ffd99f4eadb80f64b39c
