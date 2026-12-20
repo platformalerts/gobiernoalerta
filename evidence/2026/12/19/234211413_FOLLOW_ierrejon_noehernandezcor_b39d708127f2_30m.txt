@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234211413_FOLLOW_ierrejon_noehernandezcor_b39d708127f2.txt
+Original SHA-256: 08594b4e680c5c8feba4b219004b86e93816905dc0fa3373b9f1c08c1a60950a
+Change: FOLLOW @ierrejon (ID 482389606) -> @noehernandezcor (ID 130823205)
+Original observation (UTC): 2026-12-19T23:42:11.413Z
+Verified at (UTC): 2026-12-20T00:12:13.833Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T23:42:21.041Z
+Profile response SHA-256: dbdfdc6fb888f3c40e0d4b52cc29c431192ba20a99392b666165690c43ccab51
+Latest visible post (UTC): 2026-12-19T21:09:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5017
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-20T00:12:11.423Z to 2026-12-20T00:12:11.796Z, HTTP 200, SHA-256 753ac30df59c4330e1b38640aab10db72474b59eb64aef34f88ebbe2ab46b641
+Page 2: 2026-12-20T00:12:11.798Z to 2026-12-20T00:12:12.276Z, HTTP 200, SHA-256 034b5f3e457e0bff6624c69c367448896c56a2be9e37cf87835c159ad1ee4509
+Page 3: 2026-12-20T00:12:12.284Z to 2026-12-20T00:12:12.810Z, HTTP 200, SHA-256 05f0ddda7abb1b674f81ce5104989577358ff8da40a66be27d96120cd713c535
+Page 4: 2026-12-20T00:12:12.815Z to 2026-12-20T00:12:13.160Z, HTTP 200, SHA-256 17d5d599284cac38a9f18e65035a3638f53defca01f1934831c3a6ca3f436924
+Page 5: 2026-12-20T00:12:13.165Z to 2026-12-20T00:12:13.563Z, HTTP 200, SHA-256 67b813fd8721c3f143a5010367084f1b0d57472f2f663909102b82c7a72c9e55
+Page 6: 2026-12-20T00:12:13.567Z to 2026-12-20T00:12:13.833Z, HTTP 200, SHA-256 8ca217238921f8b6fb28b031625018687170e6524ba82a9d4d8d193a26e4ea2a
+Private snapshot SHA-256 (uncompressed): f61f2fc6e2c23ece310b803c57cf7c5289b587b03cc942ad38ac69c2173e1af5
