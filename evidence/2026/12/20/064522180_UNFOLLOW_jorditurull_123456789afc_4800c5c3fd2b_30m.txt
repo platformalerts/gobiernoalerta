@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064522180_UNFOLLOW_jorditurull_123456789afc_4800c5c3fd2b.txt
+Original SHA-256: ece750521cf8c7e2e207cab09320adb2af772c683d88a5c44acfcdf43b4ed680
+Change: UNFOLLOW @jorditurull (ID 1070697151) -> @123456789afc (ID 2426497168)
+Original observation (UTC): 2026-12-20T06:45:22.180Z
+Verified at (UTC): 2026-12-20T07:15:26.613Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T06:45:33.076Z
+Profile response SHA-256: 1a9666864ac27e58fc4a0aa3bbd88c3909eb62acd4f2769ac76f93d9ecf7b6be
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4527
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T07:15:24.863Z to 2026-12-20T07:15:25.180Z, HTTP 200, SHA-256 ca8cb8ce0f8a5fd5adabf020fc4a1174e3583079283ec19bc7575899802901c0
+Page 2: 2026-12-20T07:15:25.184Z to 2026-12-20T07:15:25.698Z, HTTP 200, SHA-256 1be0aa97dc318eeacc34849931702e8d58b640f34e9e502dc636a1811f0edb3f
+Page 3: 2026-12-20T07:15:25.701Z to 2026-12-20T07:15:26.015Z, HTTP 200, SHA-256 29c304978d002a98841d9c17264a3fcca8d2ac9859507df537ddd57f0f8b6ef0
+Page 4: 2026-12-20T07:15:26.020Z to 2026-12-20T07:15:26.342Z, HTTP 200, SHA-256 c7fdbf50cce76d0912aa5e8334599d5064496f5b4562cba08a8615a7dfed43b5
+Page 5: 2026-12-20T07:15:26.346Z to 2026-12-20T07:15:26.613Z, HTTP 200, SHA-256 9b19649d28566cb5d626a02f003b2d8a0f403cd7d616864ff715c94f16c72c42
+Private snapshot SHA-256 (uncompressed): ffd42ea12195520e20492d8cf1a301e2248935941423ae003950a685a68b9f20
