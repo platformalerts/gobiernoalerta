@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 042522545_FOLLOW_nestorrego_onlmaps_406ee0850acc
+Change: FOLLOW (inferred from account IDs)
+Source: @nestorrego (ID 435720619) https://x.com/nestorrego
+Target: @onlmaps (ID 268829174) https://x.com/onlmaps
+X account fields (JSON extract): {"id":"268829174","name":"OnlMaps","username":"onlmaps"}
+Observed at (UTC): 2026-12-20T04:25:22.545Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3236
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T15:02:14.419Z to 2026-12-19T15:02:14.854Z, HTTP 200, SHA-256 655b2bd0e761fa07cc02442c324a6512edb37cf51ad60121ecdcf847298bf469
+Page 2: 2026-12-19T15:02:14.859Z to 2026-12-19T15:02:15.246Z, HTTP 200, SHA-256 851237e84a732df50b0757d6159c5461ce7113d3efecdbc8bffdf8793f388972
+Page 3: 2026-12-19T15:02:15.253Z to 2026-12-19T15:02:15.674Z, HTTP 200, SHA-256 d89df687f469cfda833402a293f4bb8fca9c34961a4d4bd5719805474b5b9030
+Page 4: 2026-12-19T15:02:15.676Z to 2026-12-19T15:02:15.975Z, HTTP 200, SHA-256 f42c864cc4e11dfc9c6dae70c0443760ee013754005a6732fc12dd0cd043ed8e
+Private snapshot SHA-256 (uncompressed): 33322fe91cfb2a1945cbf6ae123871244582d2f81e6bf6fc0ef7f26c4e88701b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3237
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T04:25:21.045Z to 2026-12-20T04:25:21.508Z, HTTP 200, SHA-256 549c9c448f9683281e63a489508b7166e4fc0741515747dfbc65dc4b838e78df
+Page 2: 2026-12-20T04:25:21.511Z to 2026-12-20T04:25:21.926Z, HTTP 200, SHA-256 415645dbdb9b5d8da2294105e71edd39289f223ac7dbefc6cf6a7bb8b30343b6
+Page 3: 2026-12-20T04:25:21.933Z to 2026-12-20T04:25:22.304Z, HTTP 200, SHA-256 537320072b259d9f00f79da58c19d62f3df8ee4d4b22ff91c98ce87b6ad47a97
+Page 4: 2026-12-20T04:25:22.308Z to 2026-12-20T04:25:22.545Z, HTTP 200, SHA-256 0510969ae9936960c2e3941eee3eb4d8c2b7d5bc90fce8731c3dbb0754c50e40
+Private snapshot SHA-256 (uncompressed): 027f5ae50f75e225981dd6532cd456fb2c965c39e1f3cab3b9b372a1d40e5c42
