@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 221411131_FOLLOW_se_comercio_lluisquet_801a0242447c
+Change: FOLLOW (inferred from account IDs)
+Source: @se_comercio (ID 882555609148784640) https://x.com/se_comercio
+Target: @lluisquet (ID 1858771588889403392) https://x.com/lluisquet
+X account fields (JSON extract): {"id":"1858771588889403392","name":"Lluis Quetglas","username":"lluisquet"}
+Observed at (UTC): 2026-12-20T22:14:11.131Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 277
+GET https://api.twitter.com/2/users/882555609148784640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T08:55:08.984Z to 2026-12-20T08:55:09.288Z, HTTP 200, SHA-256 4dd2eb43ab19c84e3c908bc854cb323c981633e97e60c69eaa28f883f942f97e
+Private snapshot SHA-256 (uncompressed): 941f9bc3d9a0c8580af836cf1ba45c379fd6cac60a465e32eada8db483ea4deb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 278
+GET https://api.twitter.com/2/users/882555609148784640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T22:14:10.844Z to 2026-12-20T22:14:11.131Z, HTTP 200, SHA-256 e70390f5a1c7d8ae53191a89d96fb506226322ceab95f40000b9da3ee756eb4b
+Private snapshot SHA-256 (uncompressed): eb122cc3e0949be13c93a91ab1cc5d48637359bdb026a7940f9c753a996089d0
