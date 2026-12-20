@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141830419_FOLLOW_isabelperezmoi1_ANuno_MR_dc712125ace0.txt
+Original SHA-256: c55f69bdf65a68600eebeb2a09107fcbd6647e6d1146df5aa469b054d9aa2162
+Change: FOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @ANuno_MR (ID 801351665546854400)
+Original observation (UTC): 2026-12-20T14:18:30.419Z
+Verified at (UTC): 2026-12-20T14:48:39.441Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T14:18:35.132Z
+Profile response SHA-256: d142e983349f8cb01eaef816a2cab586e5c8850fc5f9f87ffb1c9cb5bddf1906
+Latest visible post (UTC): 2026-12-20T13:25:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4997
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T14:48:36.717Z to 2026-12-20T14:48:37.409Z, HTTP 200, SHA-256 e7492e7651bb2f76df735fcb7a8fab1f549b3e872eeb6a11bd6d0ec9cf84ce4a
+Page 2: 2026-12-20T14:48:37.413Z to 2026-12-20T14:48:37.936Z, HTTP 200, SHA-256 ce31371e99ea0aff03432913dcec949b06a05422abc4cee72348cc082078ed14
+Page 3: 2026-12-20T14:48:37.946Z to 2026-12-20T14:48:38.376Z, HTTP 200, SHA-256 1bcd69bae84cad803bba44dba6730efa543c0b41cca5210fd60708e0e7baf5fa
+Page 4: 2026-12-20T14:48:38.385Z to 2026-12-20T14:48:38.972Z, HTTP 200, SHA-256 da7328c846c64c9605936b2daf200f91ad1bbf9c27b5efba7b28297452f0bd49
+Page 5: 2026-12-20T14:48:38.983Z to 2026-12-20T14:48:39.441Z, HTTP 200, SHA-256 cc515cabc374ff4b02b7bfe1c187372ed56ffe212d03d876f911ed13083c2e49
+Private snapshot SHA-256 (uncompressed): 88be786204bd0f9e041c716c6afef75ff22b5b3fdae6a92c62f58736f42678e6
