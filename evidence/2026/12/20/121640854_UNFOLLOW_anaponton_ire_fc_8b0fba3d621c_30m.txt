@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121640854_UNFOLLOW_anaponton_ire_fc_8b0fba3d621c.txt
+Original SHA-256: c5289f2bfbb0941466664dcd3873e3880eb0272b16f845d45ceb5f0cefa08b40
+Change: UNFOLLOW @anaponton (ID 83093494) -> @ire_fc (ID 3248749954)
+Original observation (UTC): 2026-12-20T12:16:40.854Z
+Verified at (UTC): 2026-12-20T12:46:49.090Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T12:16:44.538Z
+Profile response SHA-256: 964e602b1feb12a3ffa6bc399ac1bb23993658f94d37e3989297dcbf6861ee62
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2378
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T12:46:47.843Z to 2026-12-20T12:46:48.246Z, HTTP 200, SHA-256 d8724006b00b45612ff4ab3e4a1ef384b8d5ddd91593f57ee42bb89046921230
+Page 2: 2026-12-20T12:46:48.248Z to 2026-12-20T12:46:48.803Z, HTTP 200, SHA-256 ac2c86be6337a714932ad580218581ca3f922a6283b3e702fb9141fdf7e4b7a5
+Page 3: 2026-12-20T12:46:48.807Z to 2026-12-20T12:46:49.090Z, HTTP 200, SHA-256 1cc767b22cbca940c0d11470f5bec174cc4f1e283b454c255763ad9becf0a147
+Private snapshot SHA-256 (uncompressed): e9aa4e944d669df054505a8d904e4477c3422e3644cb2b3b70d0b1806f34c10e
