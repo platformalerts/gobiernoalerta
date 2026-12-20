@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054610344_FOLLOW_jc_girauta_CryptoVonDoom_a64f46918ceb.txt
+Original SHA-256: 8c9c1d448bfa1946b19c15fcff69bac8c72b303ddcf7e108952c481320266148
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @CryptoVonDoom (ID 949458210494140416)
+Original observation (UTC): 2026-12-20T05:46:10.344Z
+Verified at (UTC): 2026-12-20T06:16:14.205Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T05:46:19.277Z
+Profile response SHA-256: 802da682a7c86052138d8860f9401481eed97b2d55a8ff139fe1e809d4281ddc
+Latest visible post (UTC): 2026-12-20T05:42:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 916
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T06:16:13.848Z to 2026-12-20T06:16:14.205Z, HTTP 200, SHA-256 ea7c9310c28be8ef70294aa0d9c17716d98c10e9c1ba2c4da160d51ef854889e
+Private snapshot SHA-256 (uncompressed): fe4c6703a146cacaacff7ed464b5854ba332f25667d5df2f954d15c22b6edcdf
