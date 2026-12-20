@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104722839_FOLLOW_estermunoz85_corralcpedro1_c65bca5f3934.txt
+Original SHA-256: cea6adc70e2ccd6067896bcceb8584e77346efc66ea1c4bb8328006fce0a0cf5
+Change: FOLLOW @estermunoz85 (ID 96952331) -> @corralcpedro1 (ID 2049751779710050304)
+Original observation (UTC): 2026-12-20T10:47:22.839Z
+Verified at (UTC): 2026-12-20T11:17:34.181Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T10:47:27.098Z
+Profile response SHA-256: ae6c86dfa7ad927fd7a20c9948136942d1e18fa9927e4f902b5cd095d500c5e4
+Latest visible post (UTC): 2026-12-20T10:37:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2895
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T11:17:32.854Z to 2026-12-20T11:17:33.308Z, HTTP 200, SHA-256 dbf89e8204fc358bd9bd99763b538f81e01902d9d63eb9d3cf49d44dc83951ad
+Page 2: 2026-12-20T11:17:33.312Z to 2026-12-20T11:17:33.785Z, HTTP 200, SHA-256 da065e5c12ecb2fe6718c79b75a60cd4cd72942914126128855814cc66f7a44a
+Page 3: 2026-12-20T11:17:33.789Z to 2026-12-20T11:17:34.181Z, HTTP 200, SHA-256 75f07afdbc33d5e009beb4c3995802e752b9f0d2480ad64e5e6b539300e8c095
+Private snapshot SHA-256 (uncompressed): d99b2aa2445d65361b27f687f9187a37244def68cf04c20b4bf068ae5b69e105
