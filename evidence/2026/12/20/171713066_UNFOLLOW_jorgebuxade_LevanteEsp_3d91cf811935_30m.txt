@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171713066_UNFOLLOW_jorgebuxade_LevanteEsp_3d91cf811935.txt
+Original SHA-256: 5479868b465505caedc8597f4439fa8b408749c23a2c6ec9b59e5624896ab1cc
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @LevanteEsp (ID 1467957765918371840)
+Original observation (UTC): 2026-12-20T17:17:13.066Z
+Verified at (UTC): 2026-12-20T17:47:21.488Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T17:17:17.291Z
+Profile response SHA-256: b879ea8a2b8554b509b6122e07fb45158fd4599a815ff1dc9d6bc99e213e3f6f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6314
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-20T17:47:18.846Z to 2026-12-20T17:47:19.205Z, HTTP 200, SHA-256 978771bd8b5de34e9b2a3b06ab2465f2ac394d8cdea45a899324b9b53d81a9fd
+Page 2: 2026-12-20T17:47:19.208Z to 2026-12-20T17:47:19.606Z, HTTP 200, SHA-256 1e96c532bfd3c8240e6b9ddc8e274c3b8a8250427801db7ba4739bee312eb2db
+Page 3: 2026-12-20T17:47:19.617Z to 2026-12-20T17:47:20.016Z, HTTP 200, SHA-256 12da84a4a6ce511badf0349c20e7c5bbd536bdbe2a52f65f287b9490620860af
+Page 4: 2026-12-20T17:47:20.027Z to 2026-12-20T17:47:20.384Z, HTTP 200, SHA-256 0f25031632bf0277fc7060b2c396fd7534d049afe9df9995b34d26e12a1c153b
+Page 5: 2026-12-20T17:47:20.394Z to 2026-12-20T17:47:20.775Z, HTTP 200, SHA-256 17e65067de02c5a015677f78512aa029cd88941ac739c651dc35708be025363d
+Page 6: 2026-12-20T17:47:20.783Z to 2026-12-20T17:47:21.186Z, HTTP 200, SHA-256 a43a3f2bf66d4bd6812e3b59be7493243848558ae4e8e669d2d41c0c71ec3dd8
+Page 7: 2026-12-20T17:47:21.192Z to 2026-12-20T17:47:21.488Z, HTTP 200, SHA-256 b11035932dc67332f62f2e526f1c7b215e5a23dcb91346d674c795fa5cbaee45
+Private snapshot SHA-256 (uncompressed): 609c0faab7ad12016a0e2e70a37aabfbdb371f3d801abcfc28e164c1bb2830a7
