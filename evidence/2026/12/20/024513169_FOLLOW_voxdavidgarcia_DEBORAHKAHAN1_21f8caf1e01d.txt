@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 024513169_FOLLOW_voxdavidgarcia_DEBORAHKAHAN1_21f8caf1e01d
+Change: FOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @DEBORAHKAHAN1 (ID 1300201440774848512) https://x.com/DEBORAHKAHAN1
+X account fields (JSON extract): {"id":"1300201440774848512","name":"♥︎DEBORAH KAHAN♥︎","username":"DEBORAHKAHAN1"}
+Observed at (UTC): 2026-12-20T02:45:13.169Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2866
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T00:34:05.029Z to 2026-12-19T00:34:05.427Z, HTTP 200, SHA-256 9a6fdd0c7270a2cd8587309f5840b0493c000df3bc9ac101b547492a4953a0fd
+Page 2: 2026-12-19T00:34:05.433Z to 2026-12-19T00:34:05.787Z, HTTP 200, SHA-256 327170b7886630c6da2a73c32a47f15ef85faf5549f89a740ce150cec5505234
+Page 3: 2026-12-19T00:34:05.796Z to 2026-12-19T00:34:06.172Z, HTTP 200, SHA-256 b2971e47cebecf04baaaa2935736251895cce0afc4d0737abbbaf9e08b6ece3f
+Private snapshot SHA-256 (uncompressed): f1fead8a44d6ef8c4dba50a1afd558e8c9537a555a37309d9b0e23fd1b83cf38
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2867
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T02:45:11.969Z to 2026-12-20T02:45:12.394Z, HTTP 200, SHA-256 df6d5bb0b61e234738625cd8cf7a63e7c7fe779279983981fd29ecb0ab2dd2b2
+Page 2: 2026-12-20T02:45:12.398Z to 2026-12-20T02:45:12.788Z, HTTP 200, SHA-256 a404b0846ec8bdd7b3762bf8e380fc499fbe6610c058269df4ec8c86ccc4fb98
+Page 3: 2026-12-20T02:45:12.800Z to 2026-12-20T02:45:13.169Z, HTTP 200, SHA-256 2c422736940cc63939a57f391c50c9ee6ddceee6220164682a15a90cf5c45638
+Private snapshot SHA-256 (uncompressed): 180810eec1077d5a1774105e12885f2ca533e52e00cce0795deb406743754e1d
