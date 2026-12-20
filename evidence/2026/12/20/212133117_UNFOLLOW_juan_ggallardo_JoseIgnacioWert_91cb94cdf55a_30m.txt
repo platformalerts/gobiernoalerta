@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212133117_UNFOLLOW_juan_ggallardo_JoseIgnacioWert_91cb94cdf55a.txt
+Original SHA-256: 8ffa5271c205c03ac2f32d0d00fca03a218b82624b581f9ceb73e7be7899397c
+Change: UNFOLLOW @juan_ggallardo (ID 207116400) -> @JoseIgnacioWert (ID 292873045)
+Original observation (UTC): 2026-12-20T21:21:33.117Z
+Verified at (UTC): 2026-12-20T21:51:41.366Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T21:21:39.060Z
+Profile response SHA-256: 1ae89247b94c1afdcc7fa4e623b9789d2e60cf8fedf5bd02dd4c7c4150a312ed
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3433
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T21:51:39.859Z to 2026-12-20T21:51:40.216Z, HTTP 200, SHA-256 a309eaca3f02229368e7462f791938904dc57d7eff783ebf5448f37bb3cd675c
+Page 2: 2026-12-20T21:51:40.218Z to 2026-12-20T21:51:40.688Z, HTTP 200, SHA-256 34a627fce37f4321b2d0316a0e8db7dc92e7f0411ad249469a9813a5eb27b897
+Page 3: 2026-12-20T21:51:40.695Z to 2026-12-20T21:51:41.082Z, HTTP 200, SHA-256 c84ab253fd4ea22bffb80531a89fcf0dabbd07620eb44008cfd9c9088e58f6ef
+Page 4: 2026-12-20T21:51:41.084Z to 2026-12-20T21:51:41.366Z, HTTP 200, SHA-256 052038caaa21ce64202201e886427d8e9a43aefe61761de356733bcb1e5ed425
+Private snapshot SHA-256 (uncompressed): ec2d5903b41e438e191a9aeaf7c5a9c7e5d2cb07f163d2b6df81dfe8fc6a644d
