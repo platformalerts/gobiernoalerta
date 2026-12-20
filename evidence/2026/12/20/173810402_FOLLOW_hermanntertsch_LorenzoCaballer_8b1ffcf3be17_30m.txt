@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173810402_FOLLOW_hermanntertsch_LorenzoCaballer_8b1ffcf3be17.txt
+Original SHA-256: f38b7855d9d5b3a425a24eaab3f4d1b83e9cec0247101043c178d964112603db
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @LorenzoCaballer (ID 417763290)
+Original observation (UTC): 2026-12-20T17:38:10.402Z
+Verified at (UTC): 2026-12-20T18:08:13.791Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T17:38:15.036Z
+Profile response SHA-256: 7fefc1f3f9ec74709fdf7760fbe2760a445b7c0001d7235552d01ababa26c7b4
+Latest visible post (UTC): 2026-12-20T16:05:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4792
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T18:08:11.849Z to 2026-12-20T18:08:12.229Z, HTTP 200, SHA-256 91a235920cd9bd0aa797103df3a06f4ec4749e72877d8e67e8b4976c3210666f
+Page 2: 2026-12-20T18:08:12.235Z to 2026-12-20T18:08:12.706Z, HTTP 200, SHA-256 91cbff55cab85b7e8a1e59d680d2750ddbc76017115217435f2ac029c6df7595
+Page 3: 2026-12-20T18:08:12.713Z to 2026-12-20T18:08:13.073Z, HTTP 200, SHA-256 614ad102581242faf3718154309b698ab054655c86ae0abf409e93784bacc801
+Page 4: 2026-12-20T18:08:13.079Z to 2026-12-20T18:08:13.430Z, HTTP 200, SHA-256 a972b041f1646209af2d21b63b2fcffb1e58ba43c4fcc565d0ddf49ff4377289
+Page 5: 2026-12-20T18:08:13.433Z to 2026-12-20T18:08:13.791Z, HTTP 200, SHA-256 9c484643b89031bbf6acb3339afdf477279fd7c4916470b915dbdbab9c6bd0f4
+Private snapshot SHA-256 (uncompressed): 896b5582e2f5c8104c32f2aaab199ca0c3a7164d593d672079dd33fc92e20df0
