@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175021189_FOLLOW_teshsidi_Sam_McCandlish_23aaac710af5.txt
+Original SHA-256: 7523b32c5f2b4bcb5485f9da5f161ceb508cf547c900f4cb8a1f5095e4a6951e
+Change: FOLLOW @teshsidi (ID 1266577880) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-20T17:50:21.189Z
+Verified at (UTC): 2026-12-20T18:20:31.278Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T17:50:24.553Z
+Profile response SHA-256: d64b7d5475b7f2c94a01d679de508b093c669d2f5503c1110753d9c82b380d2a
+Latest visible post (UTC): 2026-12-20T03:34:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2910
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T18:20:29.869Z to 2026-12-20T18:20:30.360Z, HTTP 200, SHA-256 fbbd80f831745d5d9c8d9f385dda4051eede57cdccae7133852a2d7a5fc82710
+Page 2: 2026-12-20T18:20:30.363Z to 2026-12-20T18:20:30.839Z, HTTP 200, SHA-256 bcec0f7962037852c6f0383b8ee509e520f00232ea0d6c1a6abe7725d4025deb
+Page 3: 2026-12-20T18:20:30.844Z to 2026-12-20T18:20:31.278Z, HTTP 200, SHA-256 11cfd6826429b60a5f5e8c9d8007afe0bb1975ac8fc6d0cb2413701087e41ead
+Private snapshot SHA-256 (uncompressed): 6865f2acefe1ac9679b03611a764f748e44331675d3f4ba9b5731712b0273949
