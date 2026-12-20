@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102409565_FOLLOW_aitor_esteban_AdrianJMartel_4bb7c3459193.txt
+Original SHA-256: ef74775fd479cfc9b49755aa39d80a8fd53af6c9a3d951835f6de0d4188c8492
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @AdrianJMartel (ID 424531075)
+Original observation (UTC): 2026-12-20T10:24:09.565Z
+Verified at (UTC): 2026-12-20T10:54:19.703Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T10:24:12.037Z
+Profile response SHA-256: 41b4416438a17878e7a4161a0e66dcad271a092a108549c132f74ca2c233c9d5
+Latest visible post (UTC): 2026-12-20T09:53:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1977
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T10:54:18.856Z to 2026-12-20T10:54:19.298Z, HTTP 200, SHA-256 863ffd9532fba224667c8d61d1fd0d5218ae9f96ff1fde2bf00e2a6f5af2b536
+Page 2: 2026-12-20T10:54:19.303Z to 2026-12-20T10:54:19.703Z, HTTP 200, SHA-256 80c8a7c656d73f887ee402f3629efd8ab8c039ad3b63f4ccab4ceab3ebb9ecc9
+Private snapshot SHA-256 (uncompressed): 9e10726dd7fd659d60e2984a9189e57e0cdcd9c47ce3e3292f8aa3a33e7054cd
