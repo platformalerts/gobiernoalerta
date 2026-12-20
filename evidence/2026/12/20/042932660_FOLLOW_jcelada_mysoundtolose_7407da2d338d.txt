@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 042932660_FOLLOW_jcelada_mysoundtolose_7407da2d338d
+Change: FOLLOW (inferred from account IDs)
+Source: @jcelada (ID 49954027) https://x.com/jcelada
+Target: @mysoundtolose (ID 1305045917846908928) https://x.com/mysoundtolose
+X account fields (JSON extract): {"id":"1305045917846908928","name":"ؘ","username":"mysoundtolose"}
+Observed at (UTC): 2026-12-20T04:29:32.660Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2780
+GET https://api.twitter.com/2/users/49954027/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T03:58:19.788Z to 2026-12-19T03:58:20.237Z, HTTP 200, SHA-256 1fc2d8f445bb618a8c90b659951495caa6b8c7075043c9cd501cbeecda1322d2
+Page 2: 2026-12-19T03:58:20.242Z to 2026-12-19T03:58:20.687Z, HTTP 200, SHA-256 ae5eebde090035174654e7d965730ba8ea5ee3eedfbcafe923790f1f11225ca2
+Page 3: 2026-12-19T03:58:20.693Z to 2026-12-19T03:58:21.037Z, HTTP 200, SHA-256 b410b7392fb24f608a1fe4e7ffb51c2cc5bf2a708f521e5767504a17fc134a78
+Private snapshot SHA-256 (uncompressed): db8ff341a8683fb8d753c60301acf3d78113d4ad1aacdcaca0cef5c2f4d26f30
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2781
+GET https://api.twitter.com/2/users/49954027/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T04:29:31.371Z to 2026-12-20T04:29:31.897Z, HTTP 200, SHA-256 1469f2cba5aab6095fb50fe49ca28eda19f6dab247bff247bd1ee49b410fd4ff
+Page 2: 2026-12-20T04:29:31.901Z to 2026-12-20T04:29:32.287Z, HTTP 200, SHA-256 dbab7bb37a167fd923a0ce1cc29123f486adf20e11488733a262d790ab03bc89
+Page 3: 2026-12-20T04:29:32.292Z to 2026-12-20T04:29:32.660Z, HTTP 200, SHA-256 8e8c0b1d3da20e8ea927aa76ef94022088a6556efd22a9f124c58767a23d86ec
+Private snapshot SHA-256 (uncompressed): 6fe3480612a68e231f06946ce6eefb2ac0a64575329349e9f8dcabd980c78b3f
