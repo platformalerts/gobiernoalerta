@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001910747_FOLLOW_adrianbarbon_BarredoDani_bc075f365f8b.txt
+Original SHA-256: f6d3814c1bb2b4467669e075f67ffbc14cac183f1ae119413c37e94fa7b72e8f
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @BarredoDani (ID 2980489209)
+Original observation (UTC): 2026-12-20T00:19:10.747Z
+Verified at (UTC): 2026-12-20T00:49:21.017Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T00:19:13.839Z
+Profile response SHA-256: 0047ee744962a05ed4e1ecdc008aa7fc6e8163bba22d3fc0d47dd7ada08bbbb1
+Latest visible post (UTC): 2026-12-19T23:12:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5139
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-20T00:49:18.848Z to 2026-12-20T00:49:19.182Z, HTTP 200, SHA-256 9d05ad88f8885bdfbdb32e81306bffe609175ca0b1d8d313f7f4334eda5ce929
+Page 2: 2026-12-20T00:49:19.185Z to 2026-12-20T00:49:19.645Z, HTTP 200, SHA-256 4b1679f8fe17dd4e531d60fe019932a70c05cef7572e2ea9258e3298af84efcc
+Page 3: 2026-12-20T00:49:19.651Z to 2026-12-20T00:49:20.044Z, HTTP 200, SHA-256 b15d7adfa74117b24451824c636dce4f9cbcbd96c814cdced475bee7348728f0
+Page 4: 2026-12-20T00:49:20.048Z to 2026-12-20T00:49:20.457Z, HTTP 200, SHA-256 b7919da9eab1b9472a585a4a5639d9588b01aba652a7dbb0af9e35007fbbf64d
+Page 5: 2026-12-20T00:49:20.459Z to 2026-12-20T00:49:20.784Z, HTTP 200, SHA-256 13a63fffb2b14cd6567086400bca2cdc1ae5f61aebe3a613b66ac96804f08856
+Page 6: 2026-12-20T00:49:20.788Z to 2026-12-20T00:49:21.017Z, HTTP 200, SHA-256 38ea598903058939395a8837d720e4a3099f36a23102feaf9c26882b953d3c29
+Private snapshot SHA-256 (uncompressed): d5cdc7a8a3d42fb7610f7efa13efa7a0a812d5e4d0e0362bbb26489ad9b21294
