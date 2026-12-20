@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 175327844_FOLLOW_victorcaminovlc_carolei_leon_ab9e631b9eab
+Change: FOLLOW (inferred from account IDs)
+Source: @victorcaminovlc (ID 295284777) https://x.com/victorcaminovlc
+Target: @carolei_leon (ID 1400077618318393348) https://x.com/carolei_leon
+X account fields (JSON extract): {"id":"1400077618318393348","name":"leon","username":"carolei_leon"}
+Observed at (UTC): 2026-12-20T17:53:27.844Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3616
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T06:43:06.457Z to 2026-12-20T06:43:06.891Z, HTTP 200, SHA-256 87c49fba866ea6201b47b1d85ce95a3c945836792abdd04df0e6d858b614814c
+Page 2: 2026-12-20T06:43:06.896Z to 2026-12-20T06:43:07.317Z, HTTP 200, SHA-256 68e2eac928e42f6b17e9e3c53197c510ac8ccc4ee52dbdfc9b0570f2093d5461
+Page 3: 2026-12-20T06:43:07.323Z to 2026-12-20T06:43:07.780Z, HTTP 200, SHA-256 5007ade5dc8137c3ec892e182ae83965e185d3acd441f658b40922af5c7e883b
+Page 4: 2026-12-20T06:43:07.783Z to 2026-12-20T06:43:08.089Z, HTTP 200, SHA-256 de8cf744289dea36d2ba4a570bac0b921dda03712ed90a4fc33cc928c9eab4c5
+Private snapshot SHA-256 (uncompressed): 11da53e5e22e405688356fbdc04fc2b9415413139a0ef20d3ce740b5daa986c4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3617
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T17:53:26.018Z to 2026-12-20T17:53:26.430Z, HTTP 200, SHA-256 d7a914dc57710f133efecd12fb99f212fbae6b7cb94fda84d5eee85384c80eb1
+Page 2: 2026-12-20T17:53:26.433Z to 2026-12-20T17:53:26.934Z, HTTP 200, SHA-256 c94ad0958b7ae0fd011d4890dbecc92215d882284fec6172a2a41476564942c7
+Page 3: 2026-12-20T17:53:26.937Z to 2026-12-20T17:53:27.358Z, HTTP 200, SHA-256 7f4a783285cb8e0b7a479732e2ce12bb2d226c785990072fdd1d63e2822e95db
+Page 4: 2026-12-20T17:53:27.361Z to 2026-12-20T17:53:27.844Z, HTTP 200, SHA-256 51a67df360c5e9c9f66d96cf883824b73d6ede16374cef391828d06bd4e2aed9
+Private snapshot SHA-256 (uncompressed): 128fca3fb836326a0dbe3d69b98a4484de446e876f1e38abae3ac910eee99041
