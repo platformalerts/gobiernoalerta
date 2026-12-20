@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202533488_FOLLOW_simancasrafael_Ivancica198_eba3ca16cf1c.txt
+Original SHA-256: 83fbdd268cf86c2929815cc3cf73ae8e17544699d7eb8129b6313f148c5ddb9b
+Change: FOLLOW @simancasrafael (ID 402219133) -> @Ivancica198 (ID 2017304425992183808)
+Original observation (UTC): 2026-12-20T20:25:33.488Z
+Verified at (UTC): 2026-12-20T20:55:41.569Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T20:25:35.073Z
+Profile response SHA-256: bc2881ea15f27ebe1d033b510746275d197557fa23aec94f3a56bca32dd82a46
+Latest visible post (UTC): 2026-12-20T15:34:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2423
+GET https://api.twitter.com/2/users/402219133/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T20:55:40.577Z to 2026-12-20T20:55:40.931Z, HTTP 200, SHA-256 5e27368893c353e1389208d06b1fc272ce5cb89a52188206f08528091ebe3401
+Page 2: 2026-12-20T20:55:40.933Z to 2026-12-20T20:55:41.291Z, HTTP 200, SHA-256 198f82252fcc7d0803d70ffa510db78df8e9000be516a8c550806c63445639b7
+Page 3: 2026-12-20T20:55:41.296Z to 2026-12-20T20:55:41.569Z, HTTP 200, SHA-256 a0351eeb17df15b2ed78b0fedab8b33a8b0f2ce954e114a2b9d218e6d3a23f9f
+Private snapshot SHA-256 (uncompressed): e75f6e7aede6df89994a9dee3791c5abe9d6c4493a332ad4b07c1075bbd492ad
