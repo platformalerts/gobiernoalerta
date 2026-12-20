@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182918752_FOLLOW_pilar_alegria_Juanfra_87_b9cba5dd8ca3.txt
+Original SHA-256: 2f9ff636b1c7561502cd47d75ebb26890b9f1e427be9448204993ca05d165350
+Change: FOLLOW @pilar_alegria (ID 399370765) -> @Juanfra_87 (ID 256218292)
+Original observation (UTC): 2026-12-20T18:29:18.752Z
+Verified at (UTC): 2026-12-20T18:59:19.833Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T18:29:26.554Z
+Profile response SHA-256: f0fa73e50d047844200fc7a2c5b3ecad92b26a985ed8d442be7e0019510b09b8
+Latest visible post (UTC): 2026-12-20T16:33:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2263
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T18:59:18.849Z to 2026-12-20T18:59:19.222Z, HTTP 200, SHA-256 cc5385d7c3c635c270719a8c6d732c23012a4eec31ae404a4a649b0d7b868c62
+Page 2: 2026-12-20T18:59:19.226Z to 2026-12-20T18:59:19.566Z, HTTP 200, SHA-256 56f528c501b6654da639f1fa3c9334a29039bfdc8185bdd3a4e70d67edce53d4
+Page 3: 2026-12-20T18:59:19.569Z to 2026-12-20T18:59:19.833Z, HTTP 200, SHA-256 0a4bd43bfd15e9cf603b9f9804a7bd6d694b6e4fd1716eab9d6ea187af27234a
+Private snapshot SHA-256 (uncompressed): 96e8149a42f57f348133e9e43b176fce00f3efb99d8638a019075e18160ed80a
