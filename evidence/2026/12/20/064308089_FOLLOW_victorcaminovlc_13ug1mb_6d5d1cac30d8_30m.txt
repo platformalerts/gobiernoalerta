@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064308089_FOLLOW_victorcaminovlc_13ug1mb_6d5d1cac30d8.txt
+Original SHA-256: 6f9b5d2034e033e7dd4b87e2dc68c859422fd37ba2db8670402699fefeae770f
+Change: FOLLOW @victorcaminovlc (ID 295284777) -> @13ug1mb (ID 1828547307761029120)
+Original observation (UTC): 2026-12-20T06:43:08.089Z
+Verified at (UTC): 2026-12-20T07:13:14.391Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T06:43:11.063Z
+Profile response SHA-256: 6248afd7a05fc6d84d9f0024f88a0907817b0740b5d80d6b26e9d8e437a43ea3
+Latest visible post (UTC): 2026-12-19T21:42:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3616
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T07:13:12.852Z to 2026-12-20T07:13:13.238Z, HTTP 200, SHA-256 87c49fba866ea6201b47b1d85ce95a3c945836792abdd04df0e6d858b614814c
+Page 2: 2026-12-20T07:13:13.244Z to 2026-12-20T07:13:13.706Z, HTTP 200, SHA-256 68e2eac928e42f6b17e9e3c53197c510ac8ccc4ee52dbdfc9b0570f2093d5461
+Page 3: 2026-12-20T07:13:13.712Z to 2026-12-20T07:13:14.087Z, HTTP 200, SHA-256 5007ade5dc8137c3ec892e182ae83965e185d3acd441f658b40922af5c7e883b
+Page 4: 2026-12-20T07:13:14.093Z to 2026-12-20T07:13:14.391Z, HTTP 200, SHA-256 de8cf744289dea36d2ba4a570bac0b921dda03712ed90a4fc33cc928c9eab4c5
+Private snapshot SHA-256 (uncompressed): b979c6dbec895c90310aa29093b4334e90bc20da8337c6e24263d0e37380c340
