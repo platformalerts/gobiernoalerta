@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 054610344_FOLLOW_jc_girauta_CryptoVonDoom_a64f46918ceb
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @CryptoVonDoom (ID 949458210494140416) https://x.com/CryptoVonDoom
+X account fields (JSON extract): {"id":"949458210494140416","name":"VonDoom ☕️","username":"CryptoVonDoom"}
+Observed at (UTC): 2026-12-20T05:46:10.344Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 915
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T18:33:16.682Z to 2026-12-19T18:33:17.041Z, HTTP 200, SHA-256 3a44a592413cc4a1378755801e00f1917900d6a3d437953228b224461c066147
+Private snapshot SHA-256 (uncompressed): 1def47650d2c39774b01938c1597d244d0c352fe9c8f5a25e175ecfd32f6cbf0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 916
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T05:46:09.813Z to 2026-12-20T05:46:10.344Z, HTTP 200, SHA-256 ea7c9310c28be8ef70294aa0d9c17716d98c10e9c1ba2c4da160d51ef854889e
+Private snapshot SHA-256 (uncompressed): bac38440081dd16580ff8112e54cdda28ed9b52b7c14c85a7c369e35411aa207
