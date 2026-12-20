@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 121640854_UNFOLLOW_anaponton_ire_fc_8b0fba3d621c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @anaponton (ID 83093494) https://x.com/anaponton
+Target: @ire_fc (ID 3248749954) https://x.com/ire_fc
+X account fields (JSON extract): {"id":"3248749954","name":"Irene","username":"ire_fc"}
+Observed at (UTC): 2026-12-20T12:16:40.854Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2379
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T00:44:10.017Z to 2026-12-19T00:44:10.380Z, HTTP 200, SHA-256 d8724006b00b45612ff4ab3e4a1ef384b8d5ddd91593f57ee42bb89046921230
+Page 2: 2026-12-19T00:44:10.384Z to 2026-12-19T00:44:10.745Z, HTTP 200, SHA-256 e035b2d618cf5de3b76bcaea501183fa13e4e69f0498357036e7abfff00a664d
+Page 3: 2026-12-19T00:44:10.750Z to 2026-12-19T00:44:11.038Z, HTTP 200, SHA-256 29c546e11e3c3b35c016938191ef3e81148c47e5a576310ab4ace67cec58d13a
+Private snapshot SHA-256 (uncompressed): f34ccf54ec15dcb5d3172d6f4922124e1f006d53755af7c07d2b90e06dbb7285
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2378
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T12:16:39.746Z to 2026-12-20T12:16:40.099Z, HTTP 200, SHA-256 d8724006b00b45612ff4ab3e4a1ef384b8d5ddd91593f57ee42bb89046921230
+Page 2: 2026-12-20T12:16:40.101Z to 2026-12-20T12:16:40.574Z, HTTP 200, SHA-256 ac2c86be6337a714932ad580218581ca3f922a6283b3e702fb9141fdf7e4b7a5
+Page 3: 2026-12-20T12:16:40.576Z to 2026-12-20T12:16:40.854Z, HTTP 200, SHA-256 1cc767b22cbca940c0d11470f5bec174cc4f1e283b454c255763ad9becf0a147
+Private snapshot SHA-256 (uncompressed): 07b69019596c22e66e513eb95a966e845e45ff335666a33634ebf5ff309fa73f
