@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170925289_FOLLOW_eajpnv_Ararteko_ea1a382e275c.txt
+Original SHA-256: 7aa721c5c5c153b2086763d0f049929223aa55ad6abea6e03827db633785aac0
+Change: FOLLOW @eajpnv (ID 83784273) -> @Ararteko (ID 16309790)
+Original observation (UTC): 2026-12-20T17:09:25.289Z
+Verified at (UTC): 2026-12-20T17:39:30.186Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T17:09:26.239Z
+Profile response SHA-256: 4d2325e2acefa78354baea559165f97ca0cfdbf6ccd95c98fa28460c8b321765
+Latest visible post (UTC): 2026-11-21T13:29:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 116
+GET https://api.twitter.com/2/users/83784273/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T17:39:29.946Z to 2026-12-20T17:39:30.186Z, HTTP 200, SHA-256 d21537bf29c90378f0af25b32781fceec9d086392ae3f6557d8203ee0d49c251
+Private snapshot SHA-256 (uncompressed): 179fc20e558f8088772502ea35dd793a2ed66dbad1c7ac9ff1d2655e565c03af
