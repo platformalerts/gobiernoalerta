@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042932660_FOLLOW_jcelada_mysoundtolose_7407da2d338d.txt
+Original SHA-256: d3d450cf810378c89c4831ca94c8b0770e7f2fdb812cc09ad70d67cb77913fc0
+Change: FOLLOW @jcelada (ID 49954027) -> @mysoundtolose (ID 1305045917846908928)
+Original observation (UTC): 2026-12-20T04:29:32.660Z
+Verified at (UTC): 2026-12-20T04:59:34.463Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T04:29:35.044Z
+Profile response SHA-256: aedb2d666accd087d7182de77645e4b6974a07eba7f5ce6004c1994092beb006
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2781
+GET https://api.twitter.com/2/users/49954027/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T04:59:32.914Z to 2026-12-20T04:59:33.468Z, HTTP 200, SHA-256 1469f2cba5aab6095fb50fe49ca28eda19f6dab247bff247bd1ee49b410fd4ff
+Page 2: 2026-12-20T04:59:33.472Z to 2026-12-20T04:59:34.038Z, HTTP 200, SHA-256 dbab7bb37a167fd923a0ce1cc29123f486adf20e11488733a262d790ab03bc89
+Page 3: 2026-12-20T04:59:34.044Z to 2026-12-20T04:59:34.463Z, HTTP 200, SHA-256 8e8c0b1d3da20e8ea927aa76ef94022088a6556efd22a9f124c58767a23d86ec
+Private snapshot SHA-256 (uncompressed): 4e63fad7eb388bf21803deee346e4fcb3e9adc7bd770eb276571b1639adc34fa
