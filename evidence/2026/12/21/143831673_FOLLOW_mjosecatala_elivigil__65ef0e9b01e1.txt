@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 143831673_FOLLOW_mjosecatala_elivigil__65ef0e9b01e1
+Change: FOLLOW (inferred from account IDs)
+Source: @mjosecatala (ID 129861742) https://x.com/mjosecatala
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-21T14:38:31.673Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2327
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T21:52:09.423Z to 2026-12-20T21:52:09.801Z, HTTP 200, SHA-256 77e617abdc8613859e9c26a7f18d4cf9b285e7a4120e3709a5196e40bf83c46e
+Page 2: 2026-12-20T21:52:09.806Z to 2026-12-20T21:52:10.216Z, HTTP 200, SHA-256 4221a6350097037c614217361e65c91c4807be6fb45d45d4132a9b55900ccb0d
+Page 3: 2026-12-20T21:52:10.222Z to 2026-12-20T21:52:10.513Z, HTTP 200, SHA-256 4d81d5e00acc1a55ff303f8145066890a75f1dc7401eac0b16a2cef335ca4272
+Private snapshot SHA-256 (uncompressed): 5e57277bce75b836bcb8fde2ee93f8b96e24f1dc415011677b5b73635f224aa0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2328
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T14:38:30.559Z to 2026-12-21T14:38:30.964Z, HTTP 200, SHA-256 ebf0cc7970c6329329ae73281d15a23e0a106394dccab1f4ea808956ae25f677
+Page 2: 2026-12-21T14:38:30.967Z to 2026-12-21T14:38:31.369Z, HTTP 200, SHA-256 f19df44f4d4420c93eaa892356d1aabfb29ffd44f465369ee2c78fe4d7d99890
+Page 3: 2026-12-21T14:38:31.371Z to 2026-12-21T14:38:31.673Z, HTTP 200, SHA-256 2e8e8cf906778cee04776257aa85979c722a87618fd470bca3187bd9be32acd8
+Private snapshot SHA-256 (uncompressed): 455417a363427e50d8f64753315e05cedd4e7257e210231c26a842dc73d98c6e
