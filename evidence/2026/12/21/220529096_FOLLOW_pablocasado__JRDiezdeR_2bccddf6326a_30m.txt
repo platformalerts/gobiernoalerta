@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220529096_FOLLOW_pablocasado__JRDiezdeR_2bccddf6326a.txt
+Original SHA-256: d84687a2aae75919f2e4fc6ba28bad0db34f91206b3e68ed4b0a283bd3f17e38
+Change: FOLLOW @pablocasado_ (ID 523386042) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-21T22:05:29.096Z
+Verified at (UTC): 2026-12-21T22:35:34.438Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T22:05:33.285Z
+Profile response SHA-256: 954bd5e99b33b578225effd6c7fa2148d3d2be4dbee2ce1470439e024e2c6e53
+Latest visible post (UTC): 2026-12-21T22:03:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6382
+GET https://api.twitter.com/2/users/523386042/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-21T22:35:31.389Z to 2026-12-21T22:35:31.888Z, HTTP 200, SHA-256 a28b0f58028f8b4d0f6e194dedcb2e39f4585f14d853532f98b15a86b831f619
+Page 2: 2026-12-21T22:35:31.893Z to 2026-12-21T22:35:32.300Z, HTTP 200, SHA-256 3496fed1c1abcebb66c4daad31b51261c14088ee4f36443ffffecf3fb964aa67
+Page 3: 2026-12-21T22:35:32.307Z to 2026-12-21T22:35:32.765Z, HTTP 200, SHA-256 385c484d5a5c29c2481b941b3ce5a40500328d52d859d985d6ab142f468aaf41
+Page 4: 2026-12-21T22:35:32.768Z to 2026-12-21T22:35:33.234Z, HTTP 200, SHA-256 f9249eaf68833d38d1f5a9fefdd6b8e6fb862e1bc6b68cb7c4e3040d366c278f
+Page 5: 2026-12-21T22:35:33.237Z to 2026-12-21T22:35:33.651Z, HTTP 200, SHA-256 9cdc92c7970e9b242ee316c2ada924adabbe9a8f3062e97d4f028209881b1634
+Page 6: 2026-12-21T22:35:33.654Z to 2026-12-21T22:35:34.166Z, HTTP 200, SHA-256 dcee14625374b34272705e2eadd8f6dd5cb09c28e019fb8cf1e4e866ff98828b
+Page 7: 2026-12-21T22:35:34.168Z to 2026-12-21T22:35:34.438Z, HTTP 200, SHA-256 6d3b4cde5527641524116cdabed210d629cf19fdba22115514ceaf953786d638
+Private snapshot SHA-256 (uncompressed): 1ef8f0e8381852ee14e352b0e814f8e173b86a6f8c466d1ccb5f48f46c9c027f
