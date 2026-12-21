@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 045210037_FOLLOW_vox_es_NONE2_ON_8c99b90f2ef7
+Change: FOLLOW (inferred from account IDs)
+Source: @vox_es (ID 2201623465) https://x.com/vox_es
+Target: @NONE2_ON (ID 459202451) https://x.com/NONE2_ON
+X account fields (JSON extract): {"id":"459202451","name":"NONE2_,","username":"NONE2_ON"}
+Observed at (UTC): 2026-12-21T04:52:10.037Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1916
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T23:35:18.310Z to 2026-12-19T23:35:18.643Z, HTTP 200, SHA-256 641de6727205d5c05934f34ad60ae34fe71df05a6a7172980c4095c8118a7dc3
+Page 2: 2026-12-19T23:35:18.647Z to 2026-12-19T23:35:19.053Z, HTTP 200, SHA-256 4ff575a5b3654f0ad1a8103b3e9f879462cf6772da2fcada13fab2474b54478d
+Private snapshot SHA-256 (uncompressed): e1c991886256276ad28253831820f1b9813c4d08125275583856683e2f48337c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1916
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T04:52:09.352Z to 2026-12-21T04:52:09.695Z, HTTP 200, SHA-256 b8958daca966ce2d894f84ef717a60fa25ff7aca45b04c58c30890ac34a25094
+Page 2: 2026-12-21T04:52:09.697Z to 2026-12-21T04:52:10.037Z, HTTP 200, SHA-256 4ff575a5b3654f0ad1a8103b3e9f879462cf6772da2fcada13fab2474b54478d
+Private snapshot SHA-256 (uncompressed): 13d2862f5644cc56a920f77a3a05c8314f16523121a330e1aedd1983b539f2cf
