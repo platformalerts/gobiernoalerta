@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130722658_FOLLOW_adrianbarbon_pcnomada_28de83af6360.txt
+Original SHA-256: ce51ccfe1336535e15197f53d850696541d003806b0da2deb97c41b11103ccb1
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @pcnomada (ID 1095913938)
+Original observation (UTC): 2026-12-21T13:07:22.658Z
+Verified at (UTC): 2026-12-21T13:37:30.098Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T13:07:25.146Z
+Profile response SHA-256: d22470d8e353e57cf24f51513dbe36ff9223856632b60fa4899e6fb43db14f41
+Latest visible post (UTC): 2026-12-21T08:57:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5139
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T13:37:27.849Z to 2026-12-21T13:37:28.310Z, HTTP 200, SHA-256 7a7ab4aed1265ec76dfc63196caa44653682be679cffcea5e2e0a70dc30fd845
+Page 2: 2026-12-21T13:37:28.314Z to 2026-12-21T13:37:28.705Z, HTTP 200, SHA-256 dfd73757cec4d3a9393e979381709f0651e056f3d1ccc6287f2faf7970a472b4
+Page 3: 2026-12-21T13:37:28.708Z to 2026-12-21T13:37:29.050Z, HTTP 200, SHA-256 87cd17b6715bfb69140dd8786bd9af27516891e579e1bbbab184cc1081c818e5
+Page 4: 2026-12-21T13:37:29.056Z to 2026-12-21T13:37:29.465Z, HTTP 200, SHA-256 b7919da9eab1b9472a585a4a5639d9588b01aba652a7dbb0af9e35007fbbf64d
+Page 5: 2026-12-21T13:37:29.471Z to 2026-12-21T13:37:29.843Z, HTTP 200, SHA-256 13a63fffb2b14cd6567086400bca2cdc1ae5f61aebe3a613b66ac96804f08856
+Page 6: 2026-12-21T13:37:29.846Z to 2026-12-21T13:37:30.098Z, HTTP 200, SHA-256 38ea598903058939395a8837d720e4a3099f36a23102feaf9c26882b953d3c29
+Private snapshot SHA-256 (uncompressed): de96100c86f38ac608a73defadcf0e1a58266a77ba2f3fc9e3b19b253c670a54
