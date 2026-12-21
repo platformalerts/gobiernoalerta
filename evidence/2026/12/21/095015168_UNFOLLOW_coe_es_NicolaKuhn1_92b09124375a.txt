@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 095015168_UNFOLLOW_coe_es_NicolaKuhn1_92b09124375a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @coe_es (ID 538339179) https://x.com/coe_es
+Target: @NicolaKuhn1 (ID 913209534) https://x.com/NicolaKuhn1
+X account fields (JSON extract): {"id":"913209534","name":"Nicola Kuhn","username":"NicolaKuhn1"}
+Observed at (UTC): 2026-12-21T09:50:15.168Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2184
+GET https://api.twitter.com/2/users/538339179/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T05:18:09.884Z to 2026-12-21T05:18:10.239Z, HTTP 200, SHA-256 9ad6bf528c4cb263bb243914518655411c0727ea2f6cab89544796ed6ef621a9
+Page 2: 2026-12-21T05:18:10.244Z to 2026-12-21T05:18:10.640Z, HTTP 200, SHA-256 ce51342b986e6fbf3b43a56cbc07ea117f8f96345f95e071a7976d6fa21a23b7
+Page 3: 2026-12-21T05:18:10.646Z to 2026-12-21T05:18:10.901Z, HTTP 200, SHA-256 fcc7a50d24b7966a18a795aaa9a57c0248ef2399449136535e07642b8b712f95
+Private snapshot SHA-256 (uncompressed): 81d895490d675738d8f92a0f81ad70607a6e209da77055a4326b6bb023b16dbe
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2183
+GET https://api.twitter.com/2/users/538339179/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T09:50:14.192Z to 2026-12-21T09:50:14.568Z, HTTP 200, SHA-256 9ad6bf528c4cb263bb243914518655411c0727ea2f6cab89544796ed6ef621a9
+Page 2: 2026-12-21T09:50:14.571Z to 2026-12-21T09:50:14.913Z, HTTP 200, SHA-256 8c6308821f153a6128efb1a9c21bf79cf92f230c6b57b08148b162245ca08452
+Page 3: 2026-12-21T09:50:14.916Z to 2026-12-21T09:50:15.168Z, HTTP 200, SHA-256 f628bf67e7cf27be7cafbdabfb0fe585abca7c3e24a3d6b16d28ac59d0ab0fc8
+Private snapshot SHA-256 (uncompressed): 9705d2061451884a370e704a0ef45cfb344d4b22115bcf1abcb78d8f571767c9
