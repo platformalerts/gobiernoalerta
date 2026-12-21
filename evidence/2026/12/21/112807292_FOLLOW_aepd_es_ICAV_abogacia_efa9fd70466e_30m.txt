@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112807292_FOLLOW_aepd_es_ICAV_abogacia_efa9fd70466e.txt
+Original SHA-256: 025a5b875d5f07dbfaeeb761353051646129f61d11af14d4aa2e6b02d27bb8d3
+Change: FOLLOW @aepd_es (ID 955827874346553345) -> @ICAV_abogacia (ID 3805676717)
+Original observation (UTC): 2026-12-21T11:28:07.292Z
+Verified at (UTC): 2026-12-21T11:58:13.183Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T11:28:13.034Z
+Profile response SHA-256: 2846b21f1dd58f7898b9ad2e5a307c798f99113d54feb3ac1a9f5ddaf8161fae
+Latest visible post (UTC): 2026-12-19T10:03:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 485
+GET https://api.twitter.com/2/users/955827874346553345/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T11:58:12.844Z to 2026-12-21T11:58:13.183Z, HTTP 200, SHA-256 2c9e2e6a9b3e94f72e9689eb2d7244f548538cdaa37272f6861fe51e207a6f83
+Private snapshot SHA-256 (uncompressed): 83a963bc28d098cc2660894ade1996ff0c9797cf6fe9fd7399a88438ce51aa6f
