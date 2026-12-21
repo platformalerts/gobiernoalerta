@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043523039_UNFOLLOW_garciapage_samantha___010_d2acfbbea05d.txt
+Original SHA-256: 918bc1ac79eceea62ef89b54bc5add1476a386131179d9e76a5596064d7fba53
+Change: UNFOLLOW @garciapage (ID 162409872) -> @samantha___010 (ID 418972846)
+Original observation (UTC): 2026-12-21T04:35:23.039Z
+Verified at (UTC): 2026-12-21T05:05:25.860Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T04:35:29.477Z
+Profile response SHA-256: 66bf2498180cc802a3ce3eceb96822469171683ba0df542fb39bb1955a284336
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4139
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T05:05:23.980Z to 2026-12-21T05:05:24.407Z, HTTP 200, SHA-256 6e31d85d3db631350c5efd6bca46147822d8ce6cfa9b7f34ba103f65f852d4dd
+Page 2: 2026-12-21T05:05:24.409Z to 2026-12-21T05:05:24.826Z, HTTP 200, SHA-256 4bf7f046513374e96375a9d3d5f8f5de751b9b11c8dc2451811772a645cc8ffb
+Page 3: 2026-12-21T05:05:24.832Z to 2026-12-21T05:05:25.184Z, HTTP 200, SHA-256 b63ccb488ceb60d7da029b4d71bf98b04c928692a27413db17a9f3b5191a4773
+Page 4: 2026-12-21T05:05:25.187Z to 2026-12-21T05:05:25.613Z, HTTP 200, SHA-256 546fbedb0d837912963d63762885490ffad9006dcb818206459ea7c67b241ee7
+Page 5: 2026-12-21T05:05:25.615Z to 2026-12-21T05:05:25.860Z, HTTP 200, SHA-256 f7f055dcefc1d2a419bcb311bf0ee717994f6d4d1bab79ad4e9118ee4961d9ee
+Private snapshot SHA-256 (uncompressed): 3ee26eab144861eac2873ddae29e9fa9853aec9aa5028eaffb3a626813c591f6
