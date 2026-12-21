@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 112807292_FOLLOW_aepd_es_ICAV_abogacia_efa9fd70466e
+Change: FOLLOW (inferred from account IDs)
+Source: @aepd_es (ID 955827874346553345) https://x.com/aepd_es
+Target: @ICAV_abogacia (ID 3805676717) https://x.com/ICAV_abogacia
+X account fields (JSON extract): {"id":"3805676717","name":"ICAV abogacia","username":"ICAV_abogacia"}
+Observed at (UTC): 2026-12-21T11:28:07.292Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 484
+GET https://api.twitter.com/2/users/955827874346553345/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T04:29:29.342Z to 2026-12-20T04:29:29.671Z, HTTP 200, SHA-256 7603e4691f2a2ef4441017345264547ca7f113ee0ee899f41d726fe579c55b6a
+Private snapshot SHA-256 (uncompressed): 928aa30b2760e5177c1ebc8264ca31e896b1286b1db443f2877d4101ac4127d1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 485
+GET https://api.twitter.com/2/users/955827874346553345/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T11:28:07.001Z to 2026-12-21T11:28:07.292Z, HTTP 200, SHA-256 2c9e2e6a9b3e94f72e9689eb2d7244f548538cdaa37272f6861fe51e207a6f83
+Private snapshot SHA-256 (uncompressed): b9699b34decb6e947377002a0aba062a1fdf8df0989ca07467731d00798c5369
