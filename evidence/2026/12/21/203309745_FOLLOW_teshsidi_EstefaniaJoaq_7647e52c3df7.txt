@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 203309745_FOLLOW_teshsidi_EstefaniaJoaq_7647e52c3df7
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @EstefaniaJoaq (ID 3299116330) https://x.com/EstefaniaJoaq
+X account fields (JSON extract): {"id":"3299116330","name":"Joaquín Estefanía","username":"EstefaniaJoaq"}
+Observed at (UTC): 2026-12-21T20:33:09.745Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2910
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T17:50:19.965Z to 2026-12-20T17:50:20.364Z, HTTP 200, SHA-256 fbbd80f831745d5d9c8d9f385dda4051eede57cdccae7133852a2d7a5fc82710
+Page 2: 2026-12-20T17:50:20.368Z to 2026-12-20T17:50:20.788Z, HTTP 200, SHA-256 bcec0f7962037852c6f0383b8ee509e520f00232ea0d6c1a6abe7725d4025deb
+Page 3: 2026-12-20T17:50:20.791Z to 2026-12-20T17:50:21.189Z, HTTP 200, SHA-256 11cfd6826429b60a5f5e8c9d8007afe0bb1975ac8fc6d0cb2413701087e41ead
+Private snapshot SHA-256 (uncompressed): 763d248c71ee0d21d2e7c30bf46d233cec679b7414a712c296e08b676733d82c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2912
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T20:33:08.571Z to 2026-12-21T20:33:08.945Z, HTTP 200, SHA-256 6b23931bff882a6b6b9313d7726769a799efa4a57dc4e412e19a3e9a69f5a477
+Page 2: 2026-12-21T20:33:08.948Z to 2026-12-21T20:33:09.392Z, HTTP 200, SHA-256 ffa6a94e304c09504bf7178b597b272aca3373befc460bd661e7ef2b60e9323e
+Page 3: 2026-12-21T20:33:09.397Z to 2026-12-21T20:33:09.745Z, HTTP 200, SHA-256 ef04fd3605d3562e5381a5e691d94fbdb3954c1230f1b25766ab56048e3432a8
+Private snapshot SHA-256 (uncompressed): 77320bebd229c91a18867fc7a7604057ea19b8ad76f1ed3af51158b3f76f184b
