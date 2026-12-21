@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 121717869_UNFOLLOW_bsemper_jon_mcenroe_72a5bdf20789
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bsemper (ID 1151557338) https://x.com/bsemper
+Target: @jon_mcenroe (ID 9683822) https://x.com/jon_mcenroe
+X account fields (JSON extract): {"id":"9683822","name":"McEnroe","username":"jon_mcenroe"}
+Observed at (UTC): 2026-12-21T12:17:17.869Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2827
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T07:55:48.336Z to 2026-12-21T07:55:48.703Z, HTTP 200, SHA-256 139fcaed748f5aebb8d4e4b74cc2720b9e50118b539c3d280c0bc7df731f9425
+Page 2: 2026-12-21T07:55:48.707Z to 2026-12-21T07:55:49.101Z, HTTP 200, SHA-256 7597104a5678b5237ed90cc52c3ab2eb9b1a45c28aca9abe165702b0807d87d0
+Page 3: 2026-12-21T07:55:49.105Z to 2026-12-21T07:55:49.452Z, HTTP 200, SHA-256 387455231625aa08f1a4284ea25549b71380af222290cb45ccf69d620134eb7f
+Private snapshot SHA-256 (uncompressed): e68d485b3df4a3a6d7157a749636384447138df03437b69c749ca81d0a943ceb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2826
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T12:17:16.389Z to 2026-12-21T12:17:16.896Z, HTTP 200, SHA-256 139fcaed748f5aebb8d4e4b74cc2720b9e50118b539c3d280c0bc7df731f9425
+Page 2: 2026-12-21T12:17:16.897Z to 2026-12-21T12:17:17.440Z, HTTP 200, SHA-256 0647662699b5c9c09d8c35cbd8359a598155e428fa410b4ae7c83f62b03dc3e3
+Page 3: 2026-12-21T12:17:17.446Z to 2026-12-21T12:17:17.869Z, HTTP 200, SHA-256 7fca51db5161a11a4174c852faa7901d795b582b2334eb107d0036bbeeffc0c5
+Private snapshot SHA-256 (uncompressed): 77101ff08fb19d1dbe9d16781513c83a177125d7e904dfc2984bd5f2cef69763
