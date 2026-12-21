@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045210037_UNFOLLOW_vox_es_rebonico_996631f70c17.txt
+Original SHA-256: 4d219c0b6bea5662f01b5c58bc8106e2a17bfe1bb83878346cb280958d7f783d
+Change: UNFOLLOW @vox_es (ID 2201623465) -> @rebonico (ID 1304056048882528258)
+Original observation (UTC): 2026-12-21T04:52:10.037Z
+Verified at (UTC): 2026-12-21T05:22:20.731Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T04:52:17.529Z
+Profile response SHA-256: 23ac199b40f0bcd2ab322e8d4f3d748854e477d499691306a251657b902099cd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1916
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T05:22:19.876Z to 2026-12-21T05:22:20.344Z, HTTP 200, SHA-256 b8958daca966ce2d894f84ef717a60fa25ff7aca45b04c58c30890ac34a25094
+Page 2: 2026-12-21T05:22:20.347Z to 2026-12-21T05:22:20.731Z, HTTP 200, SHA-256 4ff575a5b3654f0ad1a8103b3e9f879462cf6772da2fcada13fab2474b54478d
+Private snapshot SHA-256 (uncompressed): 04f3a29f214c3d4a2c5400e72c248f61b4a5a2c2f24c58ea3fbd372944094ba1
