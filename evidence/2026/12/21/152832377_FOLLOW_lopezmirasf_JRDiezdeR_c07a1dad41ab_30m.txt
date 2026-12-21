@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152832377_FOLLOW_lopezmirasf_JRDiezdeR_c07a1dad41ab.txt
+Original SHA-256: 8fa6c6aa7e9e9d03852682da5bc5435398e230d94bf37a196f12c5be05a8ac51
+Change: FOLLOW @lopezmirasf (ID 252203942) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-21T15:28:32.377Z
+Verified at (UTC): 2026-12-21T15:58:40.663Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T15:28:40.117Z
+Profile response SHA-256: b79bcb15b73902e834509559dcfceab4ef8248ae3d73b615fccc036a63603797
+Latest visible post (UTC): 2026-12-21T14:08:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1908
+GET https://api.twitter.com/2/users/252203942/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T15:58:39.869Z to 2026-12-21T15:58:40.240Z, HTTP 200, SHA-256 35108a605137815e47724dddb3140b252068d11f74be956691477ed5f3bbb6db
+Page 2: 2026-12-21T15:58:40.244Z to 2026-12-21T15:58:40.663Z, HTTP 200, SHA-256 6d82bc666da9b850b3a93b183b861c942c296ff5a3ec142ed6b02fcfb071a8c3
+Private snapshot SHA-256 (uncompressed): 03e829c98e7ae96759aaad74c37cc78be3817667a6a6577e144db0d20f151d5f
