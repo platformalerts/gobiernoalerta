@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221407423_FOLLOW_nunezfeijoo_JRDiezdeR_2f9bc1a8356c.txt
+Original SHA-256: 0c1a617395caafcb1f769eaca579c5b1dc9312e5887cfbb7f59bebcd57488d15
+Change: FOLLOW @nunezfeijoo (ID 579741408) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-21T22:14:07.423Z
+Verified at (UTC): 2026-12-21T22:44:14.038Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T22:14:11.835Z
+Profile response SHA-256: 954bd5e99b33b578225effd6c7fa2148d3d2be4dbee2ce1470439e024e2c6e53
+Latest visible post (UTC): 2026-12-21T22:03:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2312
+GET https://api.twitter.com/2/users/579741408/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T22:44:13.011Z to 2026-12-21T22:44:13.399Z, HTTP 200, SHA-256 5418aa945ff5335648412262c9cbe733fe004b74b701af953b8f44a7f4d47595
+Page 2: 2026-12-21T22:44:13.402Z to 2026-12-21T22:44:13.769Z, HTTP 200, SHA-256 2afb6e7f071f1f25e20a73350e741f15e7022e85f5226085e188c7f0885f6902
+Page 3: 2026-12-21T22:44:13.774Z to 2026-12-21T22:44:14.038Z, HTTP 200, SHA-256 95e6ed156cc06fda8914ae08d26fe121539f8ad6ccf007565f4e437f74b6a637
+Private snapshot SHA-256 (uncompressed): 20244c054392b8474d66ca8c7d0e34a34b8e73d15a9b56addd6188ea00c34be1
