@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162638993_FOLLOW_eva_granados_ProsperidadLab_cc60f0f0975c.txt
+Original SHA-256: c885d000161d08d32db2a42874669b015a9c20cb9435bba4055971a5eac8af36
+Change: FOLLOW @eva_granados (ID 210607838) -> @ProsperidadLab (ID 2108577149992964096)
+Original observation (UTC): 2026-12-21T16:26:38.993Z
+Verified at (UTC): 2026-12-21T16:56:48.338Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T16:26:40.342Z
+Profile response SHA-256: 5708fded3f63c4d2402a4b5b711fe4d4f42b53c05d63d437e19b2d56a870e270
+Latest visible post (UTC): 2026-12-18T15:49:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5807
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T16:56:45.956Z to 2026-12-21T16:56:46.322Z, HTTP 200, SHA-256 b2d831641317e0da23a72ec3596b135219945248bac3ffa263b10bfdd4ac36b7
+Page 2: 2026-12-21T16:56:46.327Z to 2026-12-21T16:56:46.756Z, HTTP 200, SHA-256 449e7a593d12a11640134e6fda6746bdee11075f0e8decd35868ca350ad10e3f
+Page 3: 2026-12-21T16:56:46.760Z to 2026-12-21T16:56:47.169Z, HTTP 200, SHA-256 ca518a1844ddf2d8c41d30e31a2e53ffbac90a9f8ea99f259a6278045bf08dd8
+Page 4: 2026-12-21T16:56:47.174Z to 2026-12-21T16:56:47.587Z, HTTP 200, SHA-256 40931da54c941489772027f10c8ec3f0ae6041336fea5b532504ebf296ee2ed8
+Page 5: 2026-12-21T16:56:47.590Z to 2026-12-21T16:56:47.999Z, HTTP 200, SHA-256 5bc7ed695420a775cb51893ca365b5aa92cd27621d8c52280cb69a62c7d268b1
+Page 6: 2026-12-21T16:56:48.001Z to 2026-12-21T16:56:48.338Z, HTTP 200, SHA-256 cd8a7e4794421bf43127460570ed00b28580434a5dacc9896ecb8e3815b3a451
+Private snapshot SHA-256 (uncompressed): b543789e9bc8342c0f53c207f64546b70732856cb3a942114822be1cb23028af
