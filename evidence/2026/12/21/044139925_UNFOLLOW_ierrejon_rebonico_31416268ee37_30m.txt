@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044139925_UNFOLLOW_ierrejon_rebonico_31416268ee37.txt
+Original SHA-256: fc03c49430ac7c26ec7907554d650cd5661f824648131d0ae7e872ef1d5e6c6a
+Change: UNFOLLOW @ierrejon (ID 482389606) -> @rebonico (ID 1304056048882528258)
+Original observation (UTC): 2026-12-21T04:41:39.925Z
+Verified at (UTC): 2026-12-21T05:11:45.354Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T04:41:50.648Z
+Profile response SHA-256: 23ac199b40f0bcd2ab322e8d4f3d748854e477d499691306a251657b902099cd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5018
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T05:11:42.977Z to 2026-12-21T05:11:43.352Z, HTTP 200, SHA-256 29ebf3b7ee97d1caccdadfeec5d6d94d42e8c583f755fafe2c110e52018c35a5
+Page 2: 2026-12-21T05:11:43.356Z to 2026-12-21T05:11:43.803Z, HTTP 200, SHA-256 195c95925cf1420fe3f6b4d17f41db086fbe078874c6a0d47fba425f9eb99ae0
+Page 3: 2026-12-21T05:11:43.809Z to 2026-12-21T05:11:44.200Z, HTTP 200, SHA-256 b7b3052f3f82da68b941f35e4bed9991b81aed70e36b5965c6e400056ee2ad23
+Page 4: 2026-12-21T05:11:44.204Z to 2026-12-21T05:11:44.610Z, HTTP 200, SHA-256 6629f1d9ef9574b6a973d2c4e26cd5605df1f3946df98559004672092c8e46a9
+Page 5: 2026-12-21T05:11:44.615Z to 2026-12-21T05:11:45.079Z, HTTP 200, SHA-256 bc1da2342786e1e7c3903d9b0b26be7bd020b6f8de9509a1b3f7ac21702f639c
+Page 6: 2026-12-21T05:11:45.087Z to 2026-12-21T05:11:45.354Z, HTTP 200, SHA-256 092337bdd47bb2c7319fdcb9a3391b1ae7cb690c55a1863dccc0ad2f32d8a6cc
+Private snapshot SHA-256 (uncompressed): 23f9d2900bb64cedb865c0da636a9a3d6a1897476c7a41e41cc05e882953a754
