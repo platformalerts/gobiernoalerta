@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202822473_UNFOLLOW_malaga_alphabet_es_2088ad6cd9db.txt
+Original SHA-256: 2d1d753df05ca162eca3424ed9a784adb1fa246d6fff9281cafca87f069a5cb3
+Change: UNFOLLOW @malaga (ID 329315514) -> @alphabet_es (ID 229394441)
+Original observation (UTC): 2026-12-21T20:28:22.473Z
+Verified at (UTC): 2026-12-21T20:58:35.280Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T20:28:30.050Z
+Profile response SHA-256: b0fd375aa92a106828af06cbd5001a98ab2763130a9368613addabb01411345e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5731
+GET https://api.twitter.com/2/users/329315514/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T20:58:32.851Z to 2026-12-21T20:58:33.291Z, HTTP 200, SHA-256 e26558324b486f3b11c2a46752733a88f036e45a3c985ed50832e2221f459e7c
+Page 2: 2026-12-21T20:58:33.295Z to 2026-12-21T20:58:33.804Z, HTTP 200, SHA-256 da41d0c5264a89e499a4d2088dcd44cdb61843f62e91c31a4eec7b541cd13113
+Page 3: 2026-12-21T20:58:33.808Z to 2026-12-21T20:58:34.152Z, HTTP 200, SHA-256 12399c81d46a83b2ff2257d381ac41bcbf9101674acfea460c0608a420ec29b4
+Page 4: 2026-12-21T20:58:34.159Z to 2026-12-21T20:58:34.566Z, HTTP 200, SHA-256 22ac767a5adadd15ee0fa44a95b758c4a78b0d52fe70fc70d2014db7b8052a95
+Page 5: 2026-12-21T20:58:34.569Z to 2026-12-21T20:58:34.925Z, HTTP 200, SHA-256 3d507601c1b462a928897bc3051e29765bb197bfe29cf6f27cd4a69de93f8b74
+Page 6: 2026-12-21T20:58:34.927Z to 2026-12-21T20:58:35.280Z, HTTP 200, SHA-256 e23d60551a4c0a64e71bdb22a0132dd16c869e34cef837bfda9bdf01d1d460e7
+Private snapshot SHA-256 (uncompressed): ba18585e718ff7aa463ff60b3e7d06f9130404adafef00c5239926431d85453c
