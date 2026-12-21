@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084523881_FOLLOW_mertxeaizpurua_AnderGurusa_cd8792c5d381.txt
+Original SHA-256: 68285a4d431ae3e88f6d3d706126f9afc9a0e168bc5ccb0461415e180dfbf9f0
+Change: FOLLOW @mertxeaizpurua (ID 555326714) -> @AnderGurusa (ID 2605981251)
+Original observation (UTC): 2026-12-21T08:45:23.881Z
+Verified at (UTC): 2026-12-21T09:15:31.645Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T08:45:32.035Z
+Profile response SHA-256: 8bb32a129dfea110e22024728532d6fe16ed0b8466ede72f4bbf450c5c2a8e80
+Latest visible post (UTC): 2026-11-01T15:22:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1525
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T09:15:29.850Z to 2026-12-21T09:15:31.363Z, HTTP 200, SHA-256 c78cc7c18304bd59d94243b33047746246bd700993db090b2c044cf2b3d5784a
+Page 2: 2026-12-21T09:15:31.368Z to 2026-12-21T09:15:31.645Z, HTTP 200, SHA-256 27be5dcae7e167a5ce615b48f8a177f7ed3dcab23101422e3620432258d57a2e
+Private snapshot SHA-256 (uncompressed): 3867b17b6f7d5006a216e5ec4faa7d6cff0918fd4c6fb0224284727f1cd74231
