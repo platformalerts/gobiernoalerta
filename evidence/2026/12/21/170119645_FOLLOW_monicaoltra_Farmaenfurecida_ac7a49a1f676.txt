@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 170119645_FOLLOW_monicaoltra_Farmaenfurecida_ac7a49a1f676
+Change: FOLLOW (inferred from account IDs)
+Source: @monicaoltra (ID 197863865) https://x.com/monicaoltra
+Target: @Farmaenfurecida (ID 563971016) https://x.com/Farmaenfurecida
+X account fields (JSON extract): {"id":"563971016","name":"Guille Martín","username":"Farmaenfurecida"}
+Observed at (UTC): 2026-12-21T17:01:19.645Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4353
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T08:57:04.927Z to 2026-12-21T08:57:05.415Z, HTTP 200, SHA-256 97d91f23223841c7f3d8212cf9b04c55fc26bba77b01339508510d43502253a1
+Page 2: 2026-12-21T08:57:05.416Z to 2026-12-21T08:57:05.758Z, HTTP 200, SHA-256 0899e9ba930f1eaa456affa12191069837de49bd997b3b2b77ac3758a2d15235
+Page 3: 2026-12-21T08:57:05.761Z to 2026-12-21T08:57:06.153Z, HTTP 200, SHA-256 391bec375d8e64431319d229ea570f8307b7603eed59187156f0ecd579a28684
+Page 4: 2026-12-21T08:57:06.159Z to 2026-12-21T08:57:06.587Z, HTTP 200, SHA-256 9d7b0dc86690ad012b7d911bde01792fec8d04caf3254c9730dc9519fb3cfde1
+Page 5: 2026-12-21T08:57:06.589Z to 2026-12-21T08:57:06.865Z, HTTP 200, SHA-256 f09899b75413a18ada8216ef62fb73d5df7c61e7bf96e820caee1e9a39373f24
+Private snapshot SHA-256 (uncompressed): a5daaa67f4c192a08b34a9bb3158c9de4d40570084f9172baa085c9b384baff9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4354
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T17:01:17.535Z to 2026-12-21T17:01:18.112Z, HTTP 200, SHA-256 dbf64b833f5166d7c5303240388d304bcfc3f87fceecf1ad1e509fa63219fbc9
+Page 2: 2026-12-21T17:01:18.116Z to 2026-12-21T17:01:18.540Z, HTTP 200, SHA-256 383b58a97a1cf4ac3815c0040c84bfdc94f3efcb6ec3a5afe3a062cb0d940ae5
+Page 3: 2026-12-21T17:01:18.547Z to 2026-12-21T17:01:18.955Z, HTTP 200, SHA-256 7fa1dfa2e59fc61a4327c4380e829020a7c1abc5989787d653a7ad1c3db8b4f7
+Page 4: 2026-12-21T17:01:18.960Z to 2026-12-21T17:01:19.356Z, HTTP 200, SHA-256 1aefcb1dc81378977e3a7979cd8dad61a7bd16efade702477ff23c629ca1ab24
+Page 5: 2026-12-21T17:01:19.358Z to 2026-12-21T17:01:19.645Z, HTTP 200, SHA-256 6f3818b0a221d5ac0e086854017baba4e71da7c2e07a4500684c844d24cf1435
+Private snapshot SHA-256 (uncompressed): ca858329a69d4f6ebf95a9c0a1404de4efedcce8a662883192be7ec9a00262f4
