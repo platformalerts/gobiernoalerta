@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232413974_UNFOLLOW_coalicion_marcfriedrichYL_37de8fd51118.txt
+Original SHA-256: a6c4f829cebade037e3997b0d93e1d20ab3fffb3d45293b197301af9e7f856b6
+Change: UNFOLLOW @coalicion (ID 89543500) -> @marcfriedrichYL (ID 513054351)
+Original observation (UTC): 2026-12-21T23:24:13.974Z
+Verified at (UTC): 2026-12-21T23:54:18.468Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-21T23:24:20.040Z
+Profile response SHA-256: ae1b74a08fe6b407c95d8f0c9767fc8942ad380258ea72469b2b08506c0749c6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1386
+GET https://api.twitter.com/2/users/89543500/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T23:54:17.862Z to 2026-12-21T23:54:18.197Z, HTTP 200, SHA-256 b4514e3e6799ac3f7b88b9e66e7dfe54515ed6ce574459ccb15eecadeb64887e
+Page 2: 2026-12-21T23:54:18.201Z to 2026-12-21T23:54:18.468Z, HTTP 200, SHA-256 6ce293b6a43aded5567ef3ea1ff8a624d2b0706da5a6d105cac55c6276bfc897
+Private snapshot SHA-256 (uncompressed): 737695ce102e2cdccb83add1b9fef17fbddae27578c070291d3820d4fa46290a
