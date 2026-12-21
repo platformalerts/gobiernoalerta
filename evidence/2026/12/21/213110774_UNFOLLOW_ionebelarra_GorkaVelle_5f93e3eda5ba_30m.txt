@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213110774_UNFOLLOW_ionebelarra_GorkaVelle_5f93e3eda5ba.txt
+Original SHA-256: 4e34fa7428c626707d3ecb6159129b3471185b0d09f940f2217b82d0d247e7ac
+Change: UNFOLLOW @ionebelarra (ID 344739325) -> @GorkaVelle (ID 1490463404439527425)
+Original observation (UTC): 2026-12-21T21:31:10.774Z
+Verified at (UTC): 2026-12-21T22:01:21.193Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T21:31:11.499Z
+Profile response SHA-256: 972f54145a078dced4082f47a78aea88ec1a28791268575841ff31fcbaa13bcf
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2895
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T22:01:19.876Z to 2026-12-21T22:01:20.457Z, HTTP 200, SHA-256 f7583542f9788ab8c704414703b9ac9bde2bd555af850e444c76903a4405fcd5
+Page 2: 2026-12-21T22:01:20.459Z to 2026-12-21T22:01:20.808Z, HTTP 200, SHA-256 316237a7d9e3c08815a1e9a55c274c35e97fd3cce095b399726705889c6b8e92
+Page 3: 2026-12-21T22:01:20.817Z to 2026-12-21T22:01:21.193Z, HTTP 200, SHA-256 e13844836d327d8557f687a9b5ef73850b65f23f7b42cf7e82c71444c5186f1e
+Private snapshot SHA-256 (uncompressed): 7756a88468b119aa9a842970f04bcdbff565027817bb277bc835acf4d2707c9c
