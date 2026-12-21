@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025603301_FOLLOW_franciscoigea_luicsi81_ba932cf9a247.txt
+Original SHA-256: abb74951c38e3b5b11e95fad8b44920ce0b3db08dcc0e26964cec4cc72ba5afd
+Change: FOLLOW @franciscoigea (ID 493242970) -> @luicsi81 (ID 251311341)
+Original observation (UTC): 2026-12-21T02:56:03.301Z
+Verified at (UTC): 2026-12-21T03:26:08.257Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T02:56:08.183Z
+Profile response SHA-256: 2dcdea0d210f53957e4ad67d5047f22b79107f16af88e0aec0228bde64cc8209
+Latest visible post (UTC): 2026-12-20T22:35:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2247
+GET https://api.twitter.com/2/users/493242970/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T03:26:07.197Z to 2026-12-21T03:26:07.570Z, HTTP 200, SHA-256 7d0b5b01304ad016f04bda5e160f374e97ac027b0f20f78a4a94d0dc3baacb4b
+Page 2: 2026-12-21T03:26:07.572Z to 2026-12-21T03:26:08.008Z, HTTP 200, SHA-256 17cb097895a57b5fa8413b7c3d1741f5777cf7f3657baec30c98b10d47b68be0
+Page 3: 2026-12-21T03:26:08.010Z to 2026-12-21T03:26:08.257Z, HTTP 200, SHA-256 66c790df3923ccdaaf77345bdc981d5c9dd93cf0f9528d1e0f9ccc7b67d0aed5
+Private snapshot SHA-256 (uncompressed): 91a7efc3d340c3459827502bdd3478811f01f974fec483849ed0dd340d898da4
