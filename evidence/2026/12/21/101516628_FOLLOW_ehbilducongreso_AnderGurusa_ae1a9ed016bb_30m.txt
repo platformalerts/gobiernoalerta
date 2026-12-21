@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101516628_FOLLOW_ehbilducongreso_AnderGurusa_ae1a9ed016bb.txt
+Original SHA-256: fd034f3af8706a3de65f2a6c7e9d7bf365806d7702026af67e12f1f72589b3dd
+Change: FOLLOW @ehbilducongreso (ID 381128084) -> @AnderGurusa (ID 2605981251)
+Original observation (UTC): 2026-12-21T10:15:16.628Z
+Verified at (UTC): 2026-12-21T10:45:20.026Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T10:15:21.491Z
+Profile response SHA-256: 8bb32a129dfea110e22024728532d6fe16ed0b8466ede72f4bbf450c5c2a8e80
+Latest visible post (UTC): 2026-11-01T15:22:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2982
+GET https://api.twitter.com/2/users/381128084/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T10:45:18.888Z to 2026-12-21T10:45:19.285Z, HTTP 200, SHA-256 490535cf6ad7fd29537298cdf6d2e8df1564edb35bcbbca0efbe3aaa2edcb86d
+Page 2: 2026-12-21T10:45:19.286Z to 2026-12-21T10:45:19.634Z, HTTP 200, SHA-256 321c0f33851dfad3811ee5a23cd7b905b6093e41bbb4449e0e5b01e59dbf190c
+Page 3: 2026-12-21T10:45:19.639Z to 2026-12-21T10:45:20.026Z, HTTP 200, SHA-256 e3832b7c599cd6a22f4a2789fd01a880bbb11d0101634419c66c252f8d74098f
+Private snapshot SHA-256 (uncompressed): 4906c40873695ab6e50e59adb64ab0a08afbd7e01223cc50f56d8a71a5c54d1a
