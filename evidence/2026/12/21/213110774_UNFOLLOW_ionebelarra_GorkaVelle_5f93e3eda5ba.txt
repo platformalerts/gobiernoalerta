@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 213110774_UNFOLLOW_ionebelarra_GorkaVelle_5f93e3eda5ba
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ionebelarra (ID 344739325) https://x.com/ionebelarra
+Target: @GorkaVelle (ID 1490463404439527425) https://x.com/GorkaVelle
+X account fields (JSON extract): {"id":"1490463404439527425","name":"Gorka Vellé","username":"GorkaVelle"}
+Observed at (UTC): 2026-12-21T21:31:10.774Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2896
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T00:00:06.988Z to 2026-12-21T00:00:07.394Z, HTTP 200, SHA-256 552c41231e871cd28d7aeadbff00254213b9664abbf9b66d66c2beeb252f13d5
+Page 2: 2026-12-21T00:00:07.400Z to 2026-12-21T00:00:07.777Z, HTTP 200, SHA-256 5489719e7d8c223f9c45c4061ebcc2e7f246b60580d1838eedfb2bd9afbaaba8
+Page 3: 2026-12-21T00:00:07.779Z to 2026-12-21T00:00:08.137Z, HTTP 200, SHA-256 7d1493f24cad781483ba7e94364d05806b5793aa2f05c118d2114bfa8be35cea
+Private snapshot SHA-256 (uncompressed): 47fccbbd84696078bdcbae284042a344f96c6c61e36b9c6497d92dc33e325f63
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2895
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T21:31:09.503Z to 2026-12-21T21:31:09.923Z, HTTP 200, SHA-256 f7583542f9788ab8c704414703b9ac9bde2bd555af850e444c76903a4405fcd5
+Page 2: 2026-12-21T21:31:09.927Z to 2026-12-21T21:31:10.350Z, HTTP 200, SHA-256 316237a7d9e3c08815a1e9a55c274c35e97fd3cce095b399726705889c6b8e92
+Page 3: 2026-12-21T21:31:10.356Z to 2026-12-21T21:31:10.774Z, HTTP 200, SHA-256 e13844836d327d8557f687a9b5ef73850b65f23f7b42cf7e82c71444c5186f1e
+Private snapshot SHA-256 (uncompressed): 62b4f5b4bf4b4101b22a1f177960fff13dd0622171d733df01b579a84b4c222f
