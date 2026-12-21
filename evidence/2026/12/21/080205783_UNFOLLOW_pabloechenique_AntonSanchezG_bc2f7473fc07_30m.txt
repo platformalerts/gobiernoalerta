@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080205783_UNFOLLOW_pabloechenique_AntonSanchezG_bc2f7473fc07.txt
+Original SHA-256: a5568ee530c3bd2fef84c23f0a65c7ada2fe073bb0af7268742ccdcab40c280a
+Change: UNFOLLOW @pabloechenique (ID 25555639) -> @AntonSanchezG (ID 864938768)
+Original observation (UTC): 2026-12-21T08:02:05.783Z
+Verified at (UTC): 2026-12-21T08:32:15.318Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T08:02:11.045Z
+Profile response SHA-256: b593b1d5b1f642b4353adf81ff6a4f068a5bd4fad23b04be5c1945f732754d9b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2681
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T08:32:13.945Z to 2026-12-21T08:32:14.387Z, HTTP 200, SHA-256 2e49c09484190559d8fc3a62e9b3bec6d5897a81b00c592efc9b40470635c5b6
+Page 2: 2026-12-21T08:32:14.389Z to 2026-12-21T08:32:14.775Z, HTTP 200, SHA-256 0ee81f041547f406a99a7718792431b1ecc1be31f4302452a42c6228c60fc27d
+Page 3: 2026-12-21T08:32:14.782Z to 2026-12-21T08:32:15.318Z, HTTP 200, SHA-256 9f5ba82b3e876c012d156bfca143a8b233599555ca6721b2b860376f30aed6f7
+Private snapshot SHA-256 (uncompressed): 78ef3c8214af0db2b7610f82c648a2b841cbc734d0bb26f3f10eecae5d479326
