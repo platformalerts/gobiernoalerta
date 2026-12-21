@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042651918_FOLLOW_hermanntertsch_SuperWi42478714_7459864ad90a.txt
+Original SHA-256: 51f0bbb53a7f118ee98418f6fcebe52935ea32e0bf800f0e85edc85d12eb0238
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @SuperWi42478714 (ID 1328031403364192257)
+Original observation (UTC): 2026-12-21T04:26:51.918Z
+Verified at (UTC): 2026-12-21T04:57:04.173Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T04:26:57.309Z
+Profile response SHA-256: 7ed444b533a5102377926e8ed990fe17ca392d1f6f90843b7507f805c43a68ca
+Latest visible post (UTC): 2026-12-20T22:07:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4794
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T04:57:01.880Z to 2026-12-21T04:57:02.514Z, HTTP 200, SHA-256 26172fcec1e604aee065a36385f4287cdf031bdbf1ff4b877a09d63bb2b4dbc7
+Page 2: 2026-12-21T04:57:02.519Z to 2026-12-21T04:57:02.918Z, HTTP 200, SHA-256 9642dca75b8d2b9a86afa5d022d153dfd95d2253395ff95b318e11c34df0058b
+Page 3: 2026-12-21T04:57:02.921Z to 2026-12-21T04:57:03.424Z, HTTP 200, SHA-256 ec9169ea2f5f13f0385836e051c2f82556db4ccbc80606f8527cb341be71bd8a
+Page 4: 2026-12-21T04:57:03.427Z to 2026-12-21T04:57:03.794Z, HTTP 200, SHA-256 ed548c1734e19f3deff5892a7b9b29febc3f12f5f740860004d5805a5f3d3a50
+Page 5: 2026-12-21T04:57:03.798Z to 2026-12-21T04:57:04.173Z, HTTP 200, SHA-256 0fc7f042e015b4142777e244aedbcdba935ee8551aac5e2687c93e0b003749d7
+Private snapshot SHA-256 (uncompressed): c97e45bb4b18972d406b107764ead995dd2cf0a40fe32d2e06e5211215c027b5
