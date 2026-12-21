@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 211714609_FOLLOW_antartica_et_tiempobrasero_f3c5b8b189d9
+Change: FOLLOW (inferred from account IDs)
+Source: @antartica_et (ID 1978112659) https://x.com/antartica_et
+Target: @tiempobrasero (ID 368282010) https://x.com/tiempobrasero
+X account fields (JSON extract): {"id":"368282010","name":"Tutiempo","username":"tiempobrasero"}
+Observed at (UTC): 2026-12-21T21:17:14.609Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 100
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T07:44:15.684Z to 2026-12-20T07:44:15.952Z, HTTP 200, SHA-256 0f06360e16075ba03dfe3d05f276e9fd0e9131ad0557f9a7e5f0ff1859fb6b06
+Private snapshot SHA-256 (uncompressed): 994faf3439e8787dacb29612fb85a2dc21ff7b990de2ff5ad3ff4b49377b2080
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 101
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T21:17:14.372Z to 2026-12-21T21:17:14.609Z, HTTP 200, SHA-256 da86dd3a69b4dabeead93bcb023195f8466371d50bef2f579bfe6125eb8435d9
+Private snapshot SHA-256 (uncompressed): ba59f626efe446a8b2f6c04ac153a106faf9bc6573d607e086149eb0f8e9d135
