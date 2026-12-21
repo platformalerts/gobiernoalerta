@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170715446_UNFOLLOW_anaponton_reitoruvigo_7cfe1bdddbcf.txt
+Original SHA-256: 280d57fbffba73528fd42333a6ce27c4e8cfb3f6a88e771702f294daa5107cd5
+Change: UNFOLLOW @anaponton (ID 83093494) -> @reitoruvigo (ID 1148921140078882816)
+Original observation (UTC): 2026-12-21T17:07:15.446Z
+Verified at (UTC): 2026-12-21T17:37:24.651Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T17:07:23.799Z
+Profile response SHA-256: 7d2c8afd6329b1e8f543d3c61ac16204812a04c6377ffdd1f284b8b5c12032e9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2377
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T17:37:23.470Z to 2026-12-21T17:37:23.875Z, HTTP 200, SHA-256 cbd02e80bb96cd4115d0bfd01de112091b2bb41cf54188d034a417ef9afb1e5d
+Page 2: 2026-12-21T17:37:23.878Z to 2026-12-21T17:37:24.354Z, HTTP 200, SHA-256 0984526eed77abfe8aac2a228d2fe3701fead04d8a0a6611bb280666bee747c9
+Page 3: 2026-12-21T17:37:24.357Z to 2026-12-21T17:37:24.651Z, HTTP 200, SHA-256 463731ecdd1f1fcdf4dde079f349c42332938d21db0bb6ed587d42ed01854582
+Private snapshot SHA-256 (uncompressed): a2a6b25cce59b73114455ee4f48c0543cc76e5edeffa475d4f45babd190aa799
