@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144219345_FOLLOW_juanbravobaena_elivigil__2206c8a0b19c.txt
+Original SHA-256: cd38d99e857641728bb5d9b379d508ae13a8ccceb76a1f0fbdc1587a932b52e2
+Change: FOLLOW @juanbravobaena (ID 798234114) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T14:42:19.345Z
+Verified at (UTC): 2026-12-21T15:12:27.185Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:42:27.044Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2193
+GET https://api.twitter.com/2/users/798234114/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T15:12:26.106Z to 2026-12-21T15:12:26.505Z, HTTP 200, SHA-256 b14fc4a86ea6c77c0a53082f3c0fd3c06b558b5d2f5a1ba6ae9bb58ec5d7a859
+Page 2: 2026-12-21T15:12:26.508Z to 2026-12-21T15:12:26.902Z, HTTP 200, SHA-256 cc373def81e99158428d4672afe35ba71ac6507b308f5f3b972fc44f22f01fcf
+Page 3: 2026-12-21T15:12:26.906Z to 2026-12-21T15:12:27.185Z, HTTP 200, SHA-256 dda71b0f7ba861198dd42ad7ee729a7baeeb420d9216c2b038f7ba4ec1c5f687
+Private snapshot SHA-256 (uncompressed): ebf8f5a74a49ed9addb973d1b3f33eec8f1b41ac7d0ef6097ee5f10636a2d087
