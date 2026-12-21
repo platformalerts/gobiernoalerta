@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203309745_FOLLOW_teshsidi_elivigil__074dcb176c03.txt
+Original SHA-256: 165da8ee905da45301c22d6e9ecc07b6e7bae4e34c278338cdf6e6ed1254692a
+Change: FOLLOW @teshsidi (ID 1266577880) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T20:33:09.745Z
+Verified at (UTC): 2026-12-21T21:03:18.127Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:33:19.333Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2912
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T21:03:16.854Z to 2026-12-21T21:03:17.218Z, HTTP 200, SHA-256 6b23931bff882a6b6b9313d7726769a799efa4a57dc4e412e19a3e9a69f5a477
+Page 2: 2026-12-21T21:03:17.221Z to 2026-12-21T21:03:17.652Z, HTTP 200, SHA-256 ffa6a94e304c09504bf7178b597b272aca3373befc460bd661e7ef2b60e9323e
+Page 3: 2026-12-21T21:03:17.658Z to 2026-12-21T21:03:18.127Z, HTTP 200, SHA-256 ef04fd3605d3562e5381a5e691d94fbdb3954c1230f1b25766ab56048e3432a8
+Private snapshot SHA-256 (uncompressed): 69750e54cde841131a88ffe6c840209222d2a18ddef59d7e9f02b36f36a77f42
