@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105721116_FOLLOW_serranoalfonso_elivigil__ea83ccde78cf.txt
+Original SHA-256: 90f7a50276349ce12afed6ab49df866f6fd431588015614bc67240b7f0f518a2
+Change: FOLLOW @serranoalfonso (ID 239072447) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T10:57:21.116Z
+Verified at (UTC): 2026-12-21T11:27:30.475Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T10:57:22.064Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1356
+GET https://api.twitter.com/2/users/239072447/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T11:27:29.844Z to 2026-12-21T11:27:30.181Z, HTTP 200, SHA-256 7cf5d4ae01177abe090f9e6d300a327b30f5305911e690dffe48a8c6f9be57c9
+Page 2: 2026-12-21T11:27:30.183Z to 2026-12-21T11:27:30.475Z, HTTP 200, SHA-256 7310b0f669f97ed53bba180ebb884d79e365431cbec7d67c1d312985bb4f5d90
+Private snapshot SHA-256 (uncompressed): 0a6e8384e192362b7db8ba83a2e63835befeb350397448038fa4c26818ee48cd
