@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 160228499_UNFOLLOW_pabloechenique_GorkaVelle_9388dbf5c0d0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pabloechenique (ID 25555639) https://x.com/pabloechenique
+Target: @GorkaVelle (ID 1490463404439527425) https://x.com/GorkaVelle
+X account fields (JSON extract): {"id":"1490463404439527425","name":"Gorka Vellé","username":"GorkaVelle"}
+Observed at (UTC): 2026-12-21T16:02:28.499Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2681
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T10:58:28.483Z to 2026-12-21T10:58:28.834Z, HTTP 200, SHA-256 2e49c09484190559d8fc3a62e9b3bec6d5897a81b00c592efc9b40470635c5b6
+Page 2: 2026-12-21T10:58:28.838Z to 2026-12-21T10:58:29.440Z, HTTP 200, SHA-256 0ee81f041547f406a99a7718792431b1ecc1be31f4302452a42c6228c60fc27d
+Page 3: 2026-12-21T10:58:29.444Z to 2026-12-21T10:58:29.766Z, HTTP 200, SHA-256 9f5ba82b3e876c012d156bfca143a8b233599555ca6721b2b860376f30aed6f7
+Private snapshot SHA-256 (uncompressed): 0a2192b4a28d455d83b991713c6c4ba58b336e1fbe18e47c0928617d17c01880
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2680
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T16:02:27.341Z to 2026-12-21T16:02:27.778Z, HTTP 200, SHA-256 29cb42b8321792c4c0359141f54bde3fedfaf7ea37f4ac6b1dedfba1d42b87c4
+Page 2: 2026-12-21T16:02:27.780Z to 2026-12-21T16:02:28.145Z, HTTP 200, SHA-256 f347d83c5e96b24aad7be3b0048c2d36a1741818688a46c2ac1dc19e1ca97eec
+Page 3: 2026-12-21T16:02:28.148Z to 2026-12-21T16:02:28.499Z, HTTP 200, SHA-256 b105eb4db051a5755e29b95c4a9c1cd6f73f4bbb282005801d117175c377e36a
+Private snapshot SHA-256 (uncompressed): 7b5ebbd5cbf67f3c549a0bde4f8643c2154970acbc43720223583bdbbf950382
