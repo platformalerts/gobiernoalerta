@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 113418524_UNFOLLOW_isidregavin_Quim229005731_37a73e30fae4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @isidregavin (ID 800579120) https://x.com/isidregavin
+Target: @Quim229005731 (ID 1482103593524248577) https://x.com/Quim229005731
+X account fields (JSON extract): {"id":"1482103593524248577","name":"Quim","username":"Quim229005731"}
+Observed at (UTC): 2026-12-21T11:34:18.524Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 504
+GET https://api.twitter.com/2/users/800579120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T10:26:17.002Z to 2026-12-21T10:26:17.266Z, HTTP 200, SHA-256 50e154f07d7f7474be869af594d10e14c469b337e9c514b07cddb3312fa4c09b
+Private snapshot SHA-256 (uncompressed): 63863019a157371570843bbfe952744b5c22fa9201ea558481c2043fda1cb792
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 503
+GET https://api.twitter.com/2/users/800579120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T11:34:18.238Z to 2026-12-21T11:34:18.524Z, HTTP 200, SHA-256 e08dc2bd59dfa77e385694c2089762821ce00491c0ff58dfa628058eed3f9d5d
+Private snapshot SHA-256 (uncompressed): 7fcdc8a34eb62f7a2639a396ce52c2df7d3aee4986e67bc223e0764f964a8d91
