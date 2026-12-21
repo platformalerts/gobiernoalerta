@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153817014_FOLLOW_rita_maestre_WokeUp_News_57f8047af086.txt
+Original SHA-256: 590825d2074cdfe3e49458d5df97bb94531ff069740f84092d9dc344429dc808
+Change: FOLLOW @rita_maestre (ID 2495032879) -> @WokeUp_News (ID 1973818258995204096)
+Original observation (UTC): 2026-12-21T15:38:17.014Z
+Verified at (UTC): 2026-12-21T16:08:28.099Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T15:38:23.526Z
+Profile response SHA-256: b09804dd37223a7e81fbf1567f26b442b6ad2cd9762afdcdb481181e3663506c
+Latest visible post (UTC): 2026-12-21T15:24:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2546
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T16:08:26.842Z to 2026-12-21T16:08:27.326Z, HTTP 200, SHA-256 0735758e99085b897b496f51a3c884efbc715547a7ad2c38832a57a729834dca
+Page 2: 2026-12-21T16:08:27.329Z to 2026-12-21T16:08:27.739Z, HTTP 200, SHA-256 8086281f314570320edeed658bc54b3e7a545695266d3100717f4b39ad2a8637
+Page 3: 2026-12-21T16:08:27.742Z to 2026-12-21T16:08:28.099Z, HTTP 200, SHA-256 b96cb0a910d17ddbe0249deaece1675a0b55554e7cb7aef5c9a3e78dcf24d6ca
+Private snapshot SHA-256 (uncompressed): ac74ea31bc9c48a828356090faf5345f78a600fa7ce4cb4223940b8db55ac41a
