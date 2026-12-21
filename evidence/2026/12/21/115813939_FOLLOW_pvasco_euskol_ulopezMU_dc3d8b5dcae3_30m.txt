@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 115813939_FOLLOW_pvasco_euskol_ulopezMU_dc3d8b5dcae3.txt
+Original SHA-256: 0ba4d15f7d4277f2d27a0afc7aa91e65a7802c2177710061ede79664a3afe197
+Change: FOLLOW @pvasco_euskol (ID 210391689) -> @ulopezMU (ID 3306480839)
+Original observation (UTC): 2026-12-21T11:58:13.939Z
+Verified at (UTC): 2026-12-21T12:28:15.172Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-21T11:58:24.102Z
+Profile response SHA-256: b01c66fb0948df78f94064c375c2ce1c66030bafa154cd77431d32656371a3bc
+Latest visible post (UTC): 2026-02-12T07:15:19Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 446
+GET https://api.twitter.com/2/users/210391689/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T12:28:14.843Z to 2026-12-21T12:28:15.172Z, HTTP 200, SHA-256 884ce95e72252857c839228164e545045794647a7912ff37f5d618c762034e38
+Private snapshot SHA-256 (uncompressed): 36c30a31f3ff896e4c587e7542b91023b0c56f64fb1ddaef719a5989cb1bb097
