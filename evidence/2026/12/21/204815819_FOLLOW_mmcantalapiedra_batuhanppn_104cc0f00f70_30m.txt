@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204815819_FOLLOW_mmcantalapiedra_batuhanppn_104cc0f00f70.txt
+Original SHA-256: e1016c8e8b0e5e0b12a978d33026778a1e327a89186c8f06eea0f0cfc0be48c4
+Change: FOLLOW @mmcantalapiedra (ID 1202914915763269632) -> @batuhanppn (ID 1797534245629431808)
+Original observation (UTC): 2026-12-21T20:48:15.819Z
+Verified at (UTC): 2026-12-21T21:18:20.037Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:48:27.358Z
+Profile response SHA-256: e3cb63505d04761697ac89fce27f60b430d746dc6295237d92fc480727658397
+Latest visible post (UTC): 2026-12-21T17:40:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2719
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T21:18:18.837Z to 2026-12-21T21:18:19.317Z, HTTP 200, SHA-256 493682f29499ed526d38e32bc4d9aaa75f602ea7b6376065d3d70fc9da7f140b
+Page 2: 2026-12-21T21:18:19.320Z to 2026-12-21T21:18:19.693Z, HTTP 200, SHA-256 55aeb7fc0ddad6d56bdd57794ce96ae8ba6fc78b382557f299785e48fcfb17ac
+Page 3: 2026-12-21T21:18:19.699Z to 2026-12-21T21:18:20.037Z, HTTP 200, SHA-256 b28e9f944530b5a3b6e0aa4f5e16e05778e197da647cc2b2991b9805673c335e
+Private snapshot SHA-256 (uncompressed): 91a71c6d8fd952f5728291fba1917c4d14d983ff3888b2a3bfcfd099efd1333a
