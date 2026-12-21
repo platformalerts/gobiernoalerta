@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 094806435_FOLLOW_margaprohens_elivigil__9d3df5216807
+Change: FOLLOW (inferred from account IDs)
+Source: @margaprohens (ID 361322719) https://x.com/margaprohens
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-21T09:48:06.435Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1797
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T22:55:04.339Z to 2026-12-20T22:55:04.732Z, HTTP 200, SHA-256 e5dcdf2afc4aa4053438830f65291e0596e744551cd8168eadfc6cd838e85818
+Page 2: 2026-12-20T22:55:04.737Z to 2026-12-20T22:55:05.107Z, HTTP 200, SHA-256 4faf6444cb3b2ff50c72a69b01a8b52393cf03251c38c6ed4a97ad683c3b82e0
+Private snapshot SHA-256 (uncompressed): cd908941b8a832ae97c0c93292d471daa7188604ccafea109e7761b628cecf90
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1798
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T09:48:05.610Z to 2026-12-21T09:48:06.041Z, HTTP 200, SHA-256 4c5a4094169c236db4a913f215a3329fb24da01d7f81e3a351fdc55cb92a420e
+Page 2: 2026-12-21T09:48:06.045Z to 2026-12-21T09:48:06.435Z, HTTP 200, SHA-256 4986879b441c2ce66faf288441f7c9895948cf959e8cdc74cc5364e85acfe7c1
+Private snapshot SHA-256 (uncompressed): b22699f16a5f5f4f01cee90c4f8a1344a6f24164754fa388152dd4803aa150be
