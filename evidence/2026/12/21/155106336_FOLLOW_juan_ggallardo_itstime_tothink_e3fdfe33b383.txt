@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 155106336_FOLLOW_juan_ggallardo_itstime_tothink_e3fdfe33b383
+Change: FOLLOW (inferred from account IDs)
+Source: @juan_ggallardo (ID 207116400) https://x.com/juan_ggallardo
+Target: @itstime_tothink (ID 1755665425197666304) https://x.com/itstime_tothink
+X account fields (JSON extract): {"id":"1755665425197666304","name":"IT'S TIME TO THINK","username":"itstime_tothink"}
+Observed at (UTC): 2026-12-21T15:51:06.336Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3433
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T21:21:31.575Z to 2026-12-20T21:21:31.964Z, HTTP 200, SHA-256 a309eaca3f02229368e7462f791938904dc57d7eff783ebf5448f37bb3cd675c
+Page 2: 2026-12-20T21:21:31.969Z to 2026-12-20T21:21:32.367Z, HTTP 200, SHA-256 34a627fce37f4321b2d0316a0e8db7dc92e7f0411ad249469a9813a5eb27b897
+Page 3: 2026-12-20T21:21:32.375Z to 2026-12-20T21:21:32.820Z, HTTP 200, SHA-256 c84ab253fd4ea22bffb80531a89fcf0dabbd07620eb44008cfd9c9088e58f6ef
+Page 4: 2026-12-20T21:21:32.823Z to 2026-12-20T21:21:33.117Z, HTTP 200, SHA-256 052038caaa21ce64202201e886427d8e9a43aefe61761de356733bcb1e5ed425
+Private snapshot SHA-256 (uncompressed): 7b4e2bd8adff5eca7c14fff3703e09caf1cc0a36a14b69930f4c83b38b2f4f37
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3434
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T15:51:04.587Z to 2026-12-21T15:51:05.027Z, HTTP 200, SHA-256 a7bd94514d1a2f7adb7d4ad71546f0e5a89937bef61764d620d03d81344969fa
+Page 2: 2026-12-21T15:51:05.036Z to 2026-12-21T15:51:05.505Z, HTTP 200, SHA-256 a5fc2129cd983244d8faaf04f2553a023cd99ab5c2ba719926579a8a6bc1b934
+Page 3: 2026-12-21T15:51:05.511Z to 2026-12-21T15:51:06.020Z, HTTP 200, SHA-256 198b4e99c4667d3297ff30230e936dbf3f880d376fd531e1a7573b859ec2b968
+Page 4: 2026-12-21T15:51:06.026Z to 2026-12-21T15:51:06.336Z, HTTP 200, SHA-256 e6482061ea2820cc945aad1ba83a6f683cde307d3cf8835cbf532bed52bd14c9
+Private snapshot SHA-256 (uncompressed): 875c75bb9bf1e477f828d3d4fc4678ba55517a3566e69f2d470a1f580caecb34
