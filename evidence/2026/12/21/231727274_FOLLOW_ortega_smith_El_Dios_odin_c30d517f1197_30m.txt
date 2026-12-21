@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231727274_FOLLOW_ortega_smith_El_Dios_odin_c30d517f1197.txt
+Original SHA-256: 4342931ebf4d6a8e85b3b61a8fda626e97d9930732ac23a71ac5601cc24e61a1
+Change: FOLLOW @ortega_smith (ID 1118941682) -> @El_Dios_odin (ID 72877043)
+Original observation (UTC): 2026-12-21T23:17:27.274Z
+Verified at (UTC): 2026-12-21T23:47:36.733Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:17:33.399Z
+Profile response SHA-256: 36ad50a7eb0efa9697059462189b9a41721eb3bff75584d793e49cc19165a4be
+Latest visible post (UTC): 2026-12-21T15:28:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T23:47:36.323Z to 2026-12-21T23:47:36.733Z, HTTP 200, SHA-256 2ea279936d36dbe54ace9f1583d8c8baef94663353cd4734075c3b54a289eea4
+Private snapshot SHA-256 (uncompressed): 71c636e9c8c192ddd5d9f6283e234aa348e4ad2e738638d00590fb39a6078e07
