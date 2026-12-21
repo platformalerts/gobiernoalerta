@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143831673_FOLLOW_mjosecatala_elivigil__65ef0e9b01e1.txt
+Original SHA-256: d93b84dff0a8d4727ea54ef025f960cc6333d2693fb0c6c9378ac2e9325b97f2
+Change: FOLLOW @mjosecatala (ID 129861742) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T14:38:31.673Z
+Verified at (UTC): 2026-12-21T15:08:39.190Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:38:40.070Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2328
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T15:08:37.690Z to 2026-12-21T15:08:38.222Z, HTTP 200, SHA-256 ebf0cc7970c6329329ae73281d15a23e0a106394dccab1f4ea808956ae25f677
+Page 2: 2026-12-21T15:08:38.225Z to 2026-12-21T15:08:38.901Z, HTTP 200, SHA-256 f19df44f4d4420c93eaa892356d1aabfb29ffd44f465369ee2c78fe4d7d99890
+Page 3: 2026-12-21T15:08:38.906Z to 2026-12-21T15:08:39.190Z, HTTP 200, SHA-256 2e8e8cf906778cee04776257aa85979c722a87618fd470bca3187bd9be32acd8
+Private snapshot SHA-256 (uncompressed): 84577213619ab282d7df8ee79764ef953fbd742da0b037e25e875ee2d299420a
