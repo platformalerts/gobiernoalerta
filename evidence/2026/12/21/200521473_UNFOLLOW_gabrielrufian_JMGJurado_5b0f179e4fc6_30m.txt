@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200521473_UNFOLLOW_gabrielrufian_JMGJurado_5b0f179e4fc6.txt
+Original SHA-256: ad5ff32cb5ae21844dde47a224d8fd74744b8e2b923c7a83a0dc02b976a8c6a9
+Change: UNFOLLOW @gabrielrufian (ID 2904896141) -> @JMGJurado (ID 1238940698998648837)
+Original observation (UTC): 2026-12-21T20:05:21.473Z
+Verified at (UTC): 2026-12-21T20:35:30.974Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:05:22.851Z
+Profile response SHA-256: 61c4542482d33ad629ed05190cede87a4d8013d0944207837fa4e11c11a70df0
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4886
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T20:35:28.869Z to 2026-12-21T20:35:29.248Z, HTTP 200, SHA-256 654ee7b91433fbf445d125b3b64f256222083fbd2231a0d712ea1f8e9d68545c
+Page 2: 2026-12-21T20:35:29.251Z to 2026-12-21T20:35:29.694Z, HTTP 200, SHA-256 440cbd490b4cc0471dc0e140eca74b2560a3c56328409f937e21d4e3afc88359
+Page 3: 2026-12-21T20:35:29.698Z to 2026-12-21T20:35:30.038Z, HTTP 200, SHA-256 da350ae1d3ca8dc4f728abf43ac347d138807e34e8b89e4683084bc753c79834
+Page 4: 2026-12-21T20:35:30.043Z to 2026-12-21T20:35:30.435Z, HTTP 200, SHA-256 ba36630394c9935ad5fde5980f5b893aa8f69059f1b2d6ffc0b493d7137828ab
+Page 5: 2026-12-21T20:35:30.439Z to 2026-12-21T20:35:30.974Z, HTTP 200, SHA-256 078262b4caecc66d69b1f194b6bc256d5a5287ad50cf434505233e155a7e146f
+Private snapshot SHA-256 (uncompressed): 7462b26538169213af6daee23bdf3b8d3cd3ade6a824b753daa12ee7ed2006ce
