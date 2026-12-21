@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162714107_FOLLOW_jorgebuxade_marcelgascon_7a03b5711f77.txt
+Original SHA-256: a4be609b6075b949ae2aa346faaf659beac8771ea4a01431c841c253d82db43a
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @marcelgascon (ID 1922165791056670720)
+Original observation (UTC): 2026-12-21T16:27:14.107Z
+Verified at (UTC): 2026-12-21T16:57:23.060Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T16:27:24.065Z
+Profile response SHA-256: 9c39b7ef851596237d2b7d1a99ac95c480a86c4f0c774fc417a894750659c9f4
+Latest visible post (UTC): 2026-12-21T14:04:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6316
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-21T16:57:19.856Z to 2026-12-21T16:57:20.361Z, HTTP 200, SHA-256 4a412278bd53b680eff55a8b570e4b9bb88b167250cd33ba4a31571118f2d4eb
+Page 2: 2026-12-21T16:57:20.365Z to 2026-12-21T16:57:20.826Z, HTTP 200, SHA-256 6dbd987684b3d5a8da459562632a718fae3d77c188c439f6fb8908fc69da3a63
+Page 3: 2026-12-21T16:57:20.831Z to 2026-12-21T16:57:21.219Z, HTTP 200, SHA-256 fa27aab98d50dab0d8f64985bb8bcfb52dc3ee6041a46a885289fc12cad5440d
+Page 4: 2026-12-21T16:57:21.224Z to 2026-12-21T16:57:21.616Z, HTTP 200, SHA-256 e9e5ce3d24301f26738de5b1ab27d617b1cf75a0921e9cd120431750a2021233
+Page 5: 2026-12-21T16:57:21.623Z to 2026-12-21T16:57:22.116Z, HTTP 200, SHA-256 08d6f03288dcf657f38b86122e012fab20c4f42261e090fddcd149945db1e885
+Page 6: 2026-12-21T16:57:22.124Z to 2026-12-21T16:57:22.745Z, HTTP 200, SHA-256 df00d1f69db1eec8698b4059ace6c47ed4eacd89fd317a17a381dfed4a205b26
+Page 7: 2026-12-21T16:57:22.751Z to 2026-12-21T16:57:23.060Z, HTTP 200, SHA-256 ff4a1f722176ffc5b2ed215b17a1616bd62d38b92f98f762126424c84c0cede2
+Private snapshot SHA-256 (uncompressed): 47df4f43df7a3e48e780773f3653f883cfaffe3398d149853d82d5aba4ed4d7e
