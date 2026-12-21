@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211714609_FOLLOW_antartica_et_tiempobrasero_f3c5b8b189d9.txt
+Original SHA-256: 1b4786ce9b38d8370c8b80a3baa135e7b53285436ae7e33bf2e56783895b4369
+Change: FOLLOW @antartica_et (ID 1978112659) -> @tiempobrasero (ID 368282010)
+Original observation (UTC): 2026-12-21T21:17:14.609Z
+Verified at (UTC): 2026-12-21T21:47:23.109Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:17:24.141Z
+Profile response SHA-256: a039fdf78f1f0b2a70052718b270dac663b0df22f9843f56eb272d368a00986e
+Latest visible post (UTC): 2026-12-21T20:47:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 101
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T21:47:22.844Z to 2026-12-21T21:47:23.109Z, HTTP 200, SHA-256 da86dd3a69b4dabeead93bcb023195f8466371d50bef2f579bfe6125eb8435d9
+Private snapshot SHA-256 (uncompressed): 77d8767e6cce0d759e8e183a02e4084e74581ad4856df7469b05ec9c6a1c5848
