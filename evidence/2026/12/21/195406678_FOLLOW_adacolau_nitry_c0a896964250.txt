@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 195406678_FOLLOW_adacolau_nitry_c0a896964250
+Change: FOLLOW (inferred from account IDs)
+Source: @adacolau (ID 102095809) https://x.com/adacolau
+Target: @nitry (ID 46130729) https://x.com/nitry
+X account fields (JSON extract): {"id":"46130729","name":"Anna","username":"nitry"}
+Observed at (UTC): 2026-12-21T19:54:06.678Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2069
+GET https://api.twitter.com/2/users/102095809/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T08:28:25.145Z to 2026-12-21T08:28:25.501Z, HTTP 200, SHA-256 3b69b4328adc579eaab69b03deee4743f417b8af93c92978405cad2d39d04785
+Page 2: 2026-12-21T08:28:25.503Z to 2026-12-21T08:28:25.877Z, HTTP 200, SHA-256 4f2f18516f38539294e749e26a7f3716f71326b767446ba88442e2dcfb994026
+Page 3: 2026-12-21T08:28:25.879Z to 2026-12-21T08:28:26.101Z, HTTP 200, SHA-256 73187361ebfb4d16aca5a124eedf52d9085418a281defbfa790efdba3ec2253d
+Private snapshot SHA-256 (uncompressed): d1cbea2b80adcd7eb01f8cbf1962a3e638a762544aac42f837354fc6bbabe3ab
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2070
+GET https://api.twitter.com/2/users/102095809/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T19:54:05.630Z to 2026-12-21T19:54:06.091Z, HTTP 200, SHA-256 3b69b4328adc579eaab69b03deee4743f417b8af93c92978405cad2d39d04785
+Page 2: 2026-12-21T19:54:06.097Z to 2026-12-21T19:54:06.442Z, HTTP 200, SHA-256 6ee8141e02fb2360b0a3d4894ecf54fff6cf38b522d4e036f0317bfda40a2af5
+Page 3: 2026-12-21T19:54:06.445Z to 2026-12-21T19:54:06.678Z, HTTP 200, SHA-256 1aa81996f3d5cf3b84ef75fb56b60477640599f55f89a2c41cfbb5e40f8dc15e
+Private snapshot SHA-256 (uncompressed): 381239d1d4f7b9851a67c58e3031f9d093ace7a8e4b29a916ce9cc76e341d32f
