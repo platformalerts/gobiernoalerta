@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024617012_UNFOLLOW_meerrocio_rebonico_6a8d0e69e9ff
+Change: UNFOLLOW (inferred from account IDs)
+Source: @meerrocio (ID 4525423215) https://x.com/meerrocio
+Target: @rebonico (ID 1304056048882528258) https://x.com/rebonico
+X account fields (JSON extract): {"id":"1304056048882528258","name":"Olmo Blanco","username":"rebonico"}
+Observed at (UTC): 2026-12-21T02:46:17.012Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1950
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T19:26:15.502Z to 2026-12-20T19:26:15.894Z, HTTP 200, SHA-256 8f74f6af57dfca88722c10262a6c9509394a30198866425e672de8fd211fcb63
+Page 2: 2026-12-20T19:26:15.900Z to 2026-12-20T19:26:16.342Z, HTTP 200, SHA-256 ea0846ab0f3917662d44a2d5537239c638dc4993e478745ebbf12dc920351055
+Private snapshot SHA-256 (uncompressed): 072a72004c28f529db7ca91f6bb0a9df7326b017629401ef353cdb6de5dc2e0d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1949
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T02:46:16.223Z to 2026-12-21T02:46:16.624Z, HTTP 200, SHA-256 1cf7c8db256c1317f49a81337d6d57eaec3f2f1de68063fb2bfd1d3a244262b1
+Page 2: 2026-12-21T02:46:16.630Z to 2026-12-21T02:46:17.012Z, HTTP 200, SHA-256 ec03231427028b1b4ef51d9f7f5da88a8c5c1e70501bc700097552fd54d76255
+Private snapshot SHA-256 (uncompressed): 0efd4de5e7acf2a139ec8717843c40e7de82772a140d8e79a782bda3d296e7e3
