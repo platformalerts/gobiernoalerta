@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 170715446_UNFOLLOW_anaponton_reitoruvigo_7cfe1bdddbcf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @anaponton (ID 83093494) https://x.com/anaponton
+Target: @reitoruvigo (ID 1148921140078882816) https://x.com/reitoruvigo
+X account fields (JSON extract): {"id":"1148921140078882816","name":"Manuel Reigosa - Reitor da Universidade de Vigo","username":"reitoruvigo"}
+Observed at (UTC): 2026-12-21T17:07:15.446Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2378
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T12:10:24.187Z to 2026-12-21T12:10:24.701Z, HTTP 200, SHA-256 3bea1360c50de1c3b0f032d863c1bd2d968629d182ef491ee23bd976d8562fac
+Page 2: 2026-12-21T12:10:24.706Z to 2026-12-21T12:10:25.116Z, HTTP 200, SHA-256 ac2c86be6337a714932ad580218581ca3f922a6283b3e702fb9141fdf7e4b7a5
+Page 3: 2026-12-21T12:10:25.121Z to 2026-12-21T12:10:25.464Z, HTTP 200, SHA-256 1cc767b22cbca940c0d11470f5bec174cc4f1e283b454c255763ad9becf0a147
+Private snapshot SHA-256 (uncompressed): c7a698d7462a2e36836510211bebc126a109207ea8f7a3c5f7ff30cf0b357596
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2377
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T17:07:14.328Z to 2026-12-21T17:07:14.729Z, HTTP 200, SHA-256 cbd02e80bb96cd4115d0bfd01de112091b2bb41cf54188d034a417ef9afb1e5d
+Page 2: 2026-12-21T17:07:14.734Z to 2026-12-21T17:07:15.118Z, HTTP 200, SHA-256 0984526eed77abfe8aac2a228d2fe3701fead04d8a0a6611bb280666bee747c9
+Page 3: 2026-12-21T17:07:15.124Z to 2026-12-21T17:07:15.446Z, HTTP 200, SHA-256 463731ecdd1f1fcdf4dde079f349c42332938d21db0bb6ed587d42ed01854582
+Private snapshot SHA-256 (uncompressed): 0436d137d2c857b7eccb6ef08013e4d0381ddd5a619e7cfc69af037814488d3a
