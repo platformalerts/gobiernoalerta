@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 025603301_FOLLOW_franciscoigea_luicsi81_ba932cf9a247
+Change: FOLLOW (inferred from account IDs)
+Source: @franciscoigea (ID 493242970) https://x.com/franciscoigea
+Target: @luicsi81 (ID 251311341) https://x.com/luicsi81
+X account fields (JSON extract): {"id":"251311341","name":"luicsi","username":"luicsi81"}
+Observed at (UTC): 2026-12-21T02:56:03.301Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2246
+GET https://api.twitter.com/2/users/493242970/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T16:26:22.086Z to 2026-12-20T16:26:22.509Z, HTTP 200, SHA-256 5607cf42457402d402ee03b6c91962e87e683288c81fb63962aa0f6cda923623
+Page 2: 2026-12-20T16:26:22.513Z to 2026-12-20T16:26:22.927Z, HTTP 200, SHA-256 ac4a69d4072e8f8367c9d2f2586e41cc6f8654509e05025ea50fb897725e2431
+Page 3: 2026-12-20T16:26:22.932Z to 2026-12-20T16:26:23.203Z, HTTP 200, SHA-256 21db1c7db403017fbc40ac82da268d84534e901aab888ad201963b25cf2e3f48
+Private snapshot SHA-256 (uncompressed): 68781192234b40d2f1778a2faf7b9ea5668971aea134153df0bca5ffd5ce6f93
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2247
+GET https://api.twitter.com/2/users/493242970/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T02:56:01.936Z to 2026-12-21T02:56:02.681Z, HTTP 200, SHA-256 7d0b5b01304ad016f04bda5e160f374e97ac027b0f20f78a4a94d0dc3baacb4b
+Page 2: 2026-12-21T02:56:02.687Z to 2026-12-21T02:56:03.037Z, HTTP 200, SHA-256 17cb097895a57b5fa8413b7c3d1741f5777cf7f3657baec30c98b10d47b68be0
+Page 3: 2026-12-21T02:56:03.040Z to 2026-12-21T02:56:03.301Z, HTTP 200, SHA-256 66c790df3923ccdaaf77345bdc981d5c9dd93cf0f9528d1e0f9ccc7b67d0aed5
+Private snapshot SHA-256 (uncompressed): a44e3424e2bc1bcc75a631290680e7fc802ae8acae42e9fd596e202a4029c045
