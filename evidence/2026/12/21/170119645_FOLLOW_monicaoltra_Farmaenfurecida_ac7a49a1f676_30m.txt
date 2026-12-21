@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170119645_FOLLOW_monicaoltra_Farmaenfurecida_ac7a49a1f676.txt
+Original SHA-256: b938208fbcfd0a58072709ab55655440b9653380458153074b7d575d807cae2e
+Change: FOLLOW @monicaoltra (ID 197863865) -> @Farmaenfurecida (ID 563971016)
+Original observation (UTC): 2026-12-21T17:01:19.645Z
+Verified at (UTC): 2026-12-21T17:31:21.641Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T17:01:21.241Z
+Profile response SHA-256: 7dc9fbce3dc13bc96587ae6effcb9c865cc0bc409ca9b25caa4563bd724893a0
+Latest visible post (UTC): 2026-12-01T03:31:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4354
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T17:31:19.843Z to 2026-12-21T17:31:20.177Z, HTTP 200, SHA-256 dbf64b833f5166d7c5303240388d304bcfc3f87fceecf1ad1e509fa63219fbc9
+Page 2: 2026-12-21T17:31:20.182Z to 2026-12-21T17:31:20.553Z, HTTP 200, SHA-256 383b58a97a1cf4ac3815c0040c84bfdc94f3efcb6ec3a5afe3a062cb0d940ae5
+Page 3: 2026-12-21T17:31:20.556Z to 2026-12-21T17:31:20.992Z, HTTP 200, SHA-256 7fa1dfa2e59fc61a4327c4380e829020a7c1abc5989787d653a7ad1c3db8b4f7
+Page 4: 2026-12-21T17:31:21.001Z to 2026-12-21T17:31:21.355Z, HTTP 200, SHA-256 1aefcb1dc81378977e3a7979cd8dad61a7bd16efade702477ff23c629ca1ab24
+Page 5: 2026-12-21T17:31:21.359Z to 2026-12-21T17:31:21.641Z, HTTP 200, SHA-256 6f3818b0a221d5ac0e086854017baba4e71da7c2e07a4500684c844d24cf1435
+Private snapshot SHA-256 (uncompressed): 1f3dc88816ba4e58e7d3e3c92f383c7d34d760b87d9cafe4706e3f61faedf26c
