@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131212389_FOLLOW__mireiaborras_elivigil__de4d96eef70c.txt
+Original SHA-256: 61ff9c8619c1a9bb2845394b263f862a65f05b8205330a3e3d9d340310ba38b9
+Change: FOLLOW @_mireiaborras (ID 2348453556) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T13:12:12.389Z
+Verified at (UTC): 2026-12-21T13:42:14.570Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T13:12:17.062Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1062
+GET https://api.twitter.com/2/users/2348453556/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T13:42:13.870Z to 2026-12-21T13:42:14.329Z, HTTP 200, SHA-256 fad148f2677917b1879bf82dc93e6aa93fcd0f4decc07ebe44dd452a3d4c6596
+Page 2: 2026-12-21T13:42:14.332Z to 2026-12-21T13:42:14.570Z, HTTP 200, SHA-256 f48a9238d413e959992f9bbc73998b079cca76097fa7112fe24cd5380098842f
+Private snapshot SHA-256 (uncompressed): ff99cf6c7e65cff06184b75fa82f054d87e6d441301bf4e30dc3d288debfd40d
