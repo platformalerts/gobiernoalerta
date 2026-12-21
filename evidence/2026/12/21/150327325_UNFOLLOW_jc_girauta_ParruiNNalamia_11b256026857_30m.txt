@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150327325_UNFOLLOW_jc_girauta_ParruiNNalamia_11b256026857.txt
+Original SHA-256: 8a853d8d221c1eb29842e3e443c36ddfc3ef9742e7e754f8ed0b06bc73770da0
+Change: UNFOLLOW @jc_girauta (ID 1833826504737738752) -> @ParruiNNalamia (ID 1551893587562037250)
+Original observation (UTC): 2026-12-21T15:03:27.325Z
+Verified at (UTC): 2026-12-21T15:33:34.652Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T15:03:28.375Z
+Profile response SHA-256: 8e904f817cfada944ccc711c63711c2134ec7aeabfb8c79ec480bf407dbc26a9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 917
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T15:33:33.852Z to 2026-12-21T15:33:34.652Z, HTTP 200, SHA-256 12dbbcd7295a2cfd07021dbafdd9f24c6dbb4a9bb92d99d1065d586e0b7f58ec
+Private snapshot SHA-256 (uncompressed): 83d301c22f34faecd64e2c8480bf0831531d6656423c0fae32584e191590dc93
