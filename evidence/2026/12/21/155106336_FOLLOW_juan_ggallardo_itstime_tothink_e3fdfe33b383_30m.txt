@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155106336_FOLLOW_juan_ggallardo_itstime_tothink_e3fdfe33b383.txt
+Original SHA-256: 194e23a0e04eff0e5af8e0657af440716556c4169273483634c435dd44d1e30d
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @itstime_tothink (ID 1755665425197666304)
+Original observation (UTC): 2026-12-21T15:51:06.336Z
+Verified at (UTC): 2026-12-21T16:21:15.564Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T15:51:11.324Z
+Profile response SHA-256: 85906998a00de946b1eb78b1f3fc24c07972b5088089ac2f269ba749cba3438b
+Latest visible post (UTC): 2026-11-30T10:10:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3434
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T16:21:13.852Z to 2026-12-21T16:21:14.409Z, HTTP 200, SHA-256 a7bd94514d1a2f7adb7d4ad71546f0e5a89937bef61764d620d03d81344969fa
+Page 2: 2026-12-21T16:21:14.413Z to 2026-12-21T16:21:14.813Z, HTTP 200, SHA-256 a5fc2129cd983244d8faaf04f2553a023cd99ab5c2ba719926579a8a6bc1b934
+Page 3: 2026-12-21T16:21:14.819Z to 2026-12-21T16:21:15.212Z, HTTP 200, SHA-256 198b4e99c4667d3297ff30230e936dbf3f880d376fd531e1a7573b859ec2b968
+Page 4: 2026-12-21T16:21:15.216Z to 2026-12-21T16:21:15.564Z, HTTP 200, SHA-256 e6482061ea2820cc945aad1ba83a6f683cde307d3cf8835cbf532bed52bd14c9
+Private snapshot SHA-256 (uncompressed): 7184db5f8a79e8cf05b923c15e410953400e542d7529734e63de3f1a022c50a7
