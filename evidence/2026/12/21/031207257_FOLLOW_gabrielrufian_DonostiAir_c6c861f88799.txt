@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 031207257_FOLLOW_gabrielrufian_DonostiAir_c6c861f88799
+Change: FOLLOW (inferred from account IDs)
+Source: @gabrielrufian (ID 2904896141) https://x.com/gabrielrufian
+Target: @DonostiAir (ID 1031216078) https://x.com/DonostiAir
+X account fields (JSON extract): {"id":"1031216078","name":"Donosti Aeropuerto","username":"DonostiAir"}
+Observed at (UTC): 2026-12-21T03:12:07.257Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4885
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T15:47:20.459Z to 2026-12-20T15:47:20.957Z, HTTP 200, SHA-256 ffff2dca5b9d82c90cf00fbba28c673b4836543bd35ced10c07fa22d67f24a72
+Page 2: 2026-12-20T15:47:20.961Z to 2026-12-20T15:47:21.337Z, HTTP 200, SHA-256 8032954278cfe1ae7ae8f4eb0e4cfaae8aaae2b60131b5ff61517cbbe2e1a1e6
+Page 3: 2026-12-20T15:47:21.342Z to 2026-12-20T15:47:21.707Z, HTTP 200, SHA-256 0b6a9640940dd7c387783920349e75c7c56775120ab557845c24dab604371a5f
+Page 4: 2026-12-20T15:47:21.711Z to 2026-12-20T15:47:22.136Z, HTTP 200, SHA-256 8be8ed576fa34b34ce89a91b55f9bb7056e7548456d71452959e0b3277f05f85
+Page 5: 2026-12-20T15:47:22.140Z to 2026-12-20T15:47:22.506Z, HTTP 200, SHA-256 35fa0ebe290fb6263dc54698c8489a2b9a02c907feb49b75ce82a9b84a82d1c9
+Private snapshot SHA-256 (uncompressed): a33c771c261e4910076685105d78da72252f02a0b59c65f7fa431ca89056749e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4886
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T03:12:05.138Z to 2026-12-21T03:12:05.486Z, HTTP 200, SHA-256 0ea5657b873c07f7f0ceb328d4ce4e35a869edde5e56a470267da5f82c745958
+Page 2: 2026-12-21T03:12:05.490Z to 2026-12-21T03:12:05.937Z, HTTP 200, SHA-256 440cbd490b4cc0471dc0e140eca74b2560a3c56328409f937e21d4e3afc88359
+Page 3: 2026-12-21T03:12:05.942Z to 2026-12-21T03:12:06.450Z, HTTP 200, SHA-256 da350ae1d3ca8dc4f728abf43ac347d138807e34e8b89e4683084bc753c79834
+Page 4: 2026-12-21T03:12:06.452Z to 2026-12-21T03:12:06.891Z, HTTP 200, SHA-256 ba36630394c9935ad5fde5980f5b893aa8f69059f1b2d6ffc0b493d7137828ab
+Page 5: 2026-12-21T03:12:06.895Z to 2026-12-21T03:12:07.257Z, HTTP 200, SHA-256 078262b4caecc66d69b1f194b6bc256d5a5287ad50cf434505233e155a7e146f
+Private snapshot SHA-256 (uncompressed): dd7a3a2287e74cf0038d5089ee40c2e01983c4eb820a147f8b1d23d05e4ac0e0
