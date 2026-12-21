@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195406678_FOLLOW_adacolau_nitry_c0a896964250.txt
+Original SHA-256: 4e432aea750affc1e2fa0e5df63d3acf3511a83ec29d48f020a629c979ea7449
+Change: FOLLOW @adacolau (ID 102095809) -> @nitry (ID 46130729)
+Original observation (UTC): 2026-12-21T19:54:06.678Z
+Verified at (UTC): 2026-12-21T20:24:16.916Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T19:54:07.141Z
+Profile response SHA-256: c4b959fd208c6ab6e9fa764caa28e2d326e73edc58e8369d671ecf1cca1e0338
+Latest visible post (UTC): 2026-09-09T11:56:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2070
+GET https://api.twitter.com/2/users/102095809/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T20:24:15.837Z to 2026-12-21T20:24:16.273Z, HTTP 200, SHA-256 3b69b4328adc579eaab69b03deee4743f417b8af93c92978405cad2d39d04785
+Page 2: 2026-12-21T20:24:16.276Z to 2026-12-21T20:24:16.658Z, HTTP 200, SHA-256 6ee8141e02fb2360b0a3d4894ecf54fff6cf38b522d4e036f0317bfda40a2af5
+Page 3: 2026-12-21T20:24:16.660Z to 2026-12-21T20:24:16.916Z, HTTP 200, SHA-256 1aa81996f3d5cf3b84ef75fb56b60477640599f55f89a2c41cfbb5e40f8dc15e
+Private snapshot SHA-256 (uncompressed): df03ab3363613cef10b7fe765683b1967e98ba3d56f06cf4a629037ca73aa13e
