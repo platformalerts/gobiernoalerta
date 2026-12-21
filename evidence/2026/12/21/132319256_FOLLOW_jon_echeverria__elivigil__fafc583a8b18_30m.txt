@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132319256_FOLLOW_jon_echeverria__elivigil__fafc583a8b18.txt
+Original SHA-256: 7c2af4207d91145560be09c381f749b8f817b91fa3fb4c7fca9a5341906fbb5b
+Change: FOLLOW @jon_echeverria_ (ID 1184913506522546176) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T13:23:19.256Z
+Verified at (UTC): 2026-12-21T13:53:20.554Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T13:23:27.117Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1109
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T13:53:19.848Z to 2026-12-21T13:53:20.266Z, HTTP 200, SHA-256 0f5a9728d380771d87fc957d7697010e2ed31e5a3ba28fb91be24e9d60bfdad9
+Page 2: 2026-12-21T13:53:20.269Z to 2026-12-21T13:53:20.554Z, HTTP 200, SHA-256 00b8c1ba4588539f89665ce0fc6a168613595afa0aced202187ce22e5274c013
+Private snapshot SHA-256 (uncompressed): 2eab4c0bb1fba946f60d12d80b95c774a49bf91e84662f7f5e9dc352b86edaa6
