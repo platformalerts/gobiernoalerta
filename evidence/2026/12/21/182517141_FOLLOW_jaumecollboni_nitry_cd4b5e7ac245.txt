@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 182517141_FOLLOW_jaumecollboni_nitry_cd4b5e7ac245
+Change: FOLLOW (inferred from account IDs)
+Source: @jaumecollboni (ID 16200585) https://x.com/jaumecollboni
+Target: @nitry (ID 46130729) https://x.com/nitry
+X account fields (JSON extract): {"id":"46130729","name":"Anna","username":"nitry"}
+Observed at (UTC): 2026-12-21T18:25:17.141Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4997
+GET https://api.twitter.com/2/users/16200585/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T08:31:11.279Z to 2026-12-21T08:31:12.015Z, HTTP 200, SHA-256 4f881909d8a13ba2e40ce03509e5f0d38c38140c6588e779ae86c619a0e81657
+Page 2: 2026-12-21T08:31:12.019Z to 2026-12-21T08:31:12.572Z, HTTP 200, SHA-256 913063ccc7ed4ab84bf87ed949c760b267974bd9d3da755e2eef33426d443f00
+Page 3: 2026-12-21T08:31:12.576Z to 2026-12-21T08:31:13.145Z, HTTP 200, SHA-256 0c67287ecb93d0a1aa26b76babe8b4ce65a759dbbf37a7c5125e5e6a76e18862
+Page 4: 2026-12-21T08:31:13.149Z to 2026-12-21T08:31:13.569Z, HTTP 200, SHA-256 e0e5c990fa0f890bca5498e57e84227d6ac72ee257577230d8cc28b04146aac0
+Page 5: 2026-12-21T08:31:13.572Z to 2026-12-21T08:31:13.987Z, HTTP 200, SHA-256 806904e4b3cac71ea97bd1b4849872dc36d8dca5dfeff03c77a0b133ff6f15f2
+Private snapshot SHA-256 (uncompressed): 78744f14e7007654ef199b2ef49d1fc0b103e2de91b79baba24b73cdca3a2f59
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4998
+GET https://api.twitter.com/2/users/16200585/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T18:25:15.310Z to 2026-12-21T18:25:15.670Z, HTTP 200, SHA-256 4f881909d8a13ba2e40ce03509e5f0d38c38140c6588e779ae86c619a0e81657
+Page 2: 2026-12-21T18:25:15.675Z to 2026-12-21T18:25:16.027Z, HTTP 200, SHA-256 913063ccc7ed4ab84bf87ed949c760b267974bd9d3da755e2eef33426d443f00
+Page 3: 2026-12-21T18:25:16.031Z to 2026-12-21T18:25:16.372Z, HTTP 200, SHA-256 0c67287ecb93d0a1aa26b76babe8b4ce65a759dbbf37a7c5125e5e6a76e18862
+Page 4: 2026-12-21T18:25:16.378Z to 2026-12-21T18:25:16.767Z, HTTP 200, SHA-256 e0e5c990fa0f890bca5498e57e84227d6ac72ee257577230d8cc28b04146aac0
+Page 5: 2026-12-21T18:25:16.770Z to 2026-12-21T18:25:17.141Z, HTTP 200, SHA-256 978cad40227540b08aa5c5f3163af9d241d0a89b6129c6b760f5807c4d98b651
+Private snapshot SHA-256 (uncompressed): 540f8dceff92da84f6d6577adff1b32c441c2859512524f7e07c5022a4aa19f9
