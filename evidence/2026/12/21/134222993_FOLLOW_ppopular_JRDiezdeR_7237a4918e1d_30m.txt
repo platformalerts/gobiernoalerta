@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134222993_FOLLOW_ppopular_JRDiezdeR_7237a4918e1d.txt
+Original SHA-256: 81ab6714f732fe89da9ca83bfdcf456a113bc8bd6ec3f4cdf14644fef6974331
+Change: FOLLOW @ppopular (ID 20509689) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-21T13:42:22.993Z
+Verified at (UTC): 2026-12-21T14:12:28.460Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T13:42:25.065Z
+Profile response SHA-256: 5005eea8f1c486448effaf7f252d3188a071cd6b880fffcff616c06666661a9e
+Latest visible post (UTC): 2026-12-21T12:52:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5240
+GET https://api.twitter.com/2/users/20509689/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T14:12:25.848Z to 2026-12-21T14:12:26.270Z, HTTP 200, SHA-256 00840d23d31813ba7bb27df1ca55149cba5937a6756f37c34f1a8c65ea6258b5
+Page 2: 2026-12-21T14:12:26.273Z to 2026-12-21T14:12:26.903Z, HTTP 200, SHA-256 d53c66a84934bfa758a270c90b692d2b392117b64fc4ea854033590d6a581a14
+Page 3: 2026-12-21T14:12:26.909Z to 2026-12-21T14:12:27.347Z, HTTP 200, SHA-256 c3000acbb466707e6d9f10baf7b2b2f230c7d050e9c3ba1d080212eab8c1614e
+Page 4: 2026-12-21T14:12:27.352Z to 2026-12-21T14:12:27.785Z, HTTP 200, SHA-256 c96bb788ae589d9ed07f20147d63d0d38a9da4955502609be31adc8a826b4568
+Page 5: 2026-12-21T14:12:27.789Z to 2026-12-21T14:12:28.148Z, HTTP 200, SHA-256 5f84b047e40069d02537f1945ff8ab4d90d72f4d57c8f879c2bded2728c3fc7c
+Page 6: 2026-12-21T14:12:28.154Z to 2026-12-21T14:12:28.460Z, HTTP 200, SHA-256 f985fee8b9817df99ea907a13fec69ea53b9ae5aaadfbef83364a6ba14cc61e0
+Private snapshot SHA-256 (uncompressed): c7c83da6319f49ef2cec91af33488f80974c36e9b8a1b84d64dfba3b6365dc68
