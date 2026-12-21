@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 080205783_UNFOLLOW_pabloechenique_AntonSanchezG_bc2f7473fc07
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pabloechenique (ID 25555639) https://x.com/pabloechenique
+Target: @AntonSanchezG (ID 864938768) https://x.com/AntonSanchezG
+X account fields (JSON extract): {"id":"864938768","name":"Antón Sánchez García","username":"AntonSanchezG"}
+Observed at (UTC): 2026-12-21T08:02:05.783Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2682
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T22:16:17.038Z to 2026-12-20T22:16:17.464Z, HTTP 200, SHA-256 2e49c09484190559d8fc3a62e9b3bec6d5897a81b00c592efc9b40470635c5b6
+Page 2: 2026-12-20T22:16:17.466Z to 2026-12-20T22:16:17.886Z, HTTP 200, SHA-256 0ee81f041547f406a99a7718792431b1ecc1be31f4302452a42c6228c60fc27d
+Page 3: 2026-12-20T22:16:17.891Z to 2026-12-20T22:16:18.212Z, HTTP 200, SHA-256 d56ddd791eba8d826eb23d3be4275eecbc375b8ee912e275f888c3ffbd88dafc
+Private snapshot SHA-256 (uncompressed): f443563b5192fa7553d282ab1edce5e962ddff9e2c077592d1a9dff8227af2bc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2681
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T08:02:04.609Z to 2026-12-21T08:02:04.997Z, HTTP 200, SHA-256 2e49c09484190559d8fc3a62e9b3bec6d5897a81b00c592efc9b40470635c5b6
+Page 2: 2026-12-21T08:02:05.003Z to 2026-12-21T08:02:05.370Z, HTTP 200, SHA-256 0ee81f041547f406a99a7718792431b1ecc1be31f4302452a42c6228c60fc27d
+Page 3: 2026-12-21T08:02:05.376Z to 2026-12-21T08:02:05.783Z, HTTP 200, SHA-256 9f5ba82b3e876c012d156bfca143a8b233599555ca6721b2b860376f30aed6f7
+Private snapshot SHA-256 (uncompressed): 5fe55f5fab621abdc4e791316380e3590cb4837803acd8b1fa28c14642924600
