@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 230823143_FOLLOW_voxdavidgarcia_andreasotos16_b24991a794f9
+Change: FOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @andreasotos16 (ID 2112478699270340608) https://x.com/andreasotos16
+X account fields (JSON extract): {"id":"2112478699270340608","name":"Andrea Martínez","username":"andreasotos16"}
+Observed at (UTC): 2026-12-21T23:08:23.143Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2866
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T18:31:22.749Z to 2026-12-21T18:31:23.108Z, HTTP 200, SHA-256 26deeae9b1f3de7d88dd9615c8dcb53a276094d3e53f920bedf8ebc0f6ac9adc
+Page 2: 2026-12-21T18:31:23.118Z to 2026-12-21T18:31:23.528Z, HTTP 200, SHA-256 0b77b670ad682969d5f29d928d69d08edda8ea0435fed767c888d88bdafe5525
+Page 3: 2026-12-21T18:31:23.533Z to 2026-12-21T18:31:24.171Z, HTTP 200, SHA-256 7e11524b6712ed98b621873f6827247fbc64085a3c74964c4ee680749246ce29
+Private snapshot SHA-256 (uncompressed): 649b9e695fc57370c5cd4b1fceb6ec1aab165e5d0d164631cbb588667ce03133
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2868
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T23:08:21.966Z to 2026-12-21T23:08:22.345Z, HTTP 200, SHA-256 c497902de55e5034afa27bc72a38041b6ead22568eac39cb6f8cb51a9ee42641
+Page 2: 2026-12-21T23:08:22.351Z to 2026-12-21T23:08:22.801Z, HTTP 200, SHA-256 624d974f7c54ffb00a6ecee94731b56870dee8d7c8f38f4f55300ff5b2e56f0b
+Page 3: 2026-12-21T23:08:22.806Z to 2026-12-21T23:08:23.143Z, HTTP 200, SHA-256 8cabab7a029a8f29cba8318a179c63e46c3ea7ccc0f3d08fee038739980e3400
+Private snapshot SHA-256 (uncompressed): 73effe508c222d86de75a5e322b7767150ab5419187539ed21e4b411792e8431
