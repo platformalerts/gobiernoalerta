@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 185706371_FOLLOW_oskarmatute_AnderGurusa_e19d1321e853
+Change: FOLLOW (inferred from account IDs)
+Source: @oskarmatute (ID 27675374) https://x.com/oskarmatute
+Target: @AnderGurusa (ID 2605981251) https://x.com/AnderGurusa
+X account fields (JSON extract): {"id":"2605981251","name":"Ander Gurusa","username":"AnderGurusa"}
+Observed at (UTC): 2026-12-21T18:57:06.371Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4118
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T03:43:06.250Z to 2026-12-21T03:43:06.707Z, HTTP 200, SHA-256 2fdbecdd998e9d510c6e585f673b7f17a6598a9c21a00352edf65c3f49ac27be
+Page 2: 2026-12-21T03:43:06.710Z to 2026-12-21T03:43:07.118Z, HTTP 200, SHA-256 d81a9ff67df8d3aca5344502dbd0e3cf1fb1eec5d0ac0547adc75a9db427d451
+Page 3: 2026-12-21T03:43:07.121Z to 2026-12-21T03:43:07.478Z, HTTP 200, SHA-256 b60506ea8187b9189a2ca9bc4577c73c88178f6831aad9c8d061bb93829eca43
+Page 4: 2026-12-21T03:43:07.481Z to 2026-12-21T03:43:07.881Z, HTTP 200, SHA-256 d2a8384f3b402101d90ee0c9d9513920f35f0dfff73d8a02a67c39e1dea95581
+Page 5: 2026-12-21T03:43:07.883Z to 2026-12-21T03:43:08.131Z, HTTP 200, SHA-256 745e8cfea802b41fe51cfb848272335ad20c2a4e10329d446a368033458885fd
+Private snapshot SHA-256 (uncompressed): 571a21b409c28517df7d25fc202d611b6ac618c3dd41f01d5b77de91ad488345
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4119
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T18:57:04.365Z to 2026-12-21T18:57:05.012Z, HTTP 200, SHA-256 2fdbecdd998e9d510c6e585f673b7f17a6598a9c21a00352edf65c3f49ac27be
+Page 2: 2026-12-21T18:57:05.015Z to 2026-12-21T18:57:05.343Z, HTTP 200, SHA-256 255979099a1c285f0d357e93592ec7ad4ff1284d2ab99cdeb2ac24a4c9cfdec0
+Page 3: 2026-12-21T18:57:05.346Z to 2026-12-21T18:57:05.760Z, HTTP 200, SHA-256 ad809482319ff9aacfb3e897242403c31684f80cfc650b81f0b3956a7b6a2283
+Page 4: 2026-12-21T18:57:05.762Z to 2026-12-21T18:57:06.117Z, HTTP 200, SHA-256 ce8178cb423c382d0ab9cea40524091b27d88936b565117a127c585a10f7ac37
+Page 5: 2026-12-21T18:57:06.119Z to 2026-12-21T18:57:06.371Z, HTTP 200, SHA-256 8e67a9f155ab6ca3ed44746a0cc5c85bd059f0c9e14a07c8aae7e2c38b787d51
+Private snapshot SHA-256 (uncompressed): beb6095d09ed1b97d72ea3edaaa5451acd4185eb6756be67e36a2accd8ae48d0
