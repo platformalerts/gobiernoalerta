@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143524866_FOLLOW_mmcantalapiedra_JRDiezdeR_373123cf7753.txt
+Original SHA-256: bddadb597c9e0495527879199fb71628e877ef88e8796195113a33b88ec1e248
+Change: FOLLOW @mmcantalapiedra (ID 1202914915763269632) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-21T14:35:24.866Z
+Verified at (UTC): 2026-12-21T15:05:32.923Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:35:35.105Z
+Profile response SHA-256: b79bcb15b73902e834509559dcfceab4ef8248ae3d73b615fccc036a63603797
+Latest visible post (UTC): 2026-12-21T14:08:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2718
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T15:05:31.852Z to 2026-12-21T15:05:32.221Z, HTTP 200, SHA-256 fd16d435091d61b74156abcda317358edf9cd3bc4a19fcfdfeccfbfa2d1ca828
+Page 2: 2026-12-21T15:05:32.224Z to 2026-12-21T15:05:32.584Z, HTTP 200, SHA-256 8a794aead846b13b6a0c859cb237654f5767be9dd6aab397866367603ecbce77
+Page 3: 2026-12-21T15:05:32.590Z to 2026-12-21T15:05:32.923Z, HTTP 200, SHA-256 2605572f400caa317fe905950a00c253232289a236eaef2d129882172974938a
+Private snapshot SHA-256 (uncompressed): e0b240981dbbbeebf350069fa813d5b0de9044ce30cb7465d3e8963b385bb53f
