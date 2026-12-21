@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031207257_FOLLOW_gabrielrufian_DonostiAir_c6c861f88799.txt
+Original SHA-256: 29a208128d21422e40a90bb3dce401afc2adeee740b3677b78c83e27b432ce33
+Change: FOLLOW @gabrielrufian (ID 2904896141) -> @DonostiAir (ID 1031216078)
+Original observation (UTC): 2026-12-21T03:12:07.257Z
+Verified at (UTC): 2026-12-21T03:42:11.051Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T03:12:09.077Z
+Profile response SHA-256: ab08233c26e941e795d07e99b8a8031098a545a0238bd047fe3969ce25ac827e
+Latest visible post (UTC): 2026-12-20T12:38:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4886
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T03:42:08.956Z to 2026-12-21T03:42:09.363Z, HTTP 200, SHA-256 0ea5657b873c07f7f0ceb328d4ce4e35a869edde5e56a470267da5f82c745958
+Page 2: 2026-12-21T03:42:09.367Z to 2026-12-21T03:42:09.728Z, HTTP 200, SHA-256 440cbd490b4cc0471dc0e140eca74b2560a3c56328409f937e21d4e3afc88359
+Page 3: 2026-12-21T03:42:09.734Z to 2026-12-21T03:42:10.140Z, HTTP 200, SHA-256 da350ae1d3ca8dc4f728abf43ac347d138807e34e8b89e4683084bc753c79834
+Page 4: 2026-12-21T03:42:10.148Z to 2026-12-21T03:42:10.735Z, HTTP 200, SHA-256 ba36630394c9935ad5fde5980f5b893aa8f69059f1b2d6ffc0b493d7137828ab
+Page 5: 2026-12-21T03:42:10.739Z to 2026-12-21T03:42:11.051Z, HTTP 200, SHA-256 078262b4caecc66d69b1f194b6bc256d5a5287ad50cf434505233e155a7e146f
+Private snapshot SHA-256 (uncompressed): eb39ff718b874d37615a0bfae03b8aae73e735780f7b6904332b9d327c110cac
