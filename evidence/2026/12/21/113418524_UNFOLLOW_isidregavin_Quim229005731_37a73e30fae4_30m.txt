@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113418524_UNFOLLOW_isidregavin_Quim229005731_37a73e30fae4.txt
+Original SHA-256: 3b4150999c1f7868894d046f744938ed5c8e9bca60fe3a40aa5a6fec1a658362
+Change: UNFOLLOW @isidregavin (ID 800579120) -> @Quim229005731 (ID 1482103593524248577)
+Original observation (UTC): 2026-12-21T11:34:18.524Z
+Verified at (UTC): 2026-12-21T12:04:20.156Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-21T11:34:22.077Z
+Profile response SHA-256: 836a5d7364e08711889d0ca744afd15cea8dba353e76c1b66e00c18d02f1d2e6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 503
+GET https://api.twitter.com/2/users/800579120/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T12:04:19.864Z to 2026-12-21T12:04:20.156Z, HTTP 200, SHA-256 e08dc2bd59dfa77e385694c2089762821ce00491c0ff58dfa628058eed3f9d5d
+Private snapshot SHA-256 (uncompressed): ed5646fcfaf8ec2f3412d73f911f7b2b05fde68e625a8e38e4f59dfd2c47ed54
