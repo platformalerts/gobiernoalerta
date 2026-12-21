@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121717869_UNFOLLOW_bsemper_jon_mcenroe_72a5bdf20789.txt
+Original SHA-256: cd55b4c9cad218175a5027771399344efb60ee6ce154fd4c75915c0aa45c63ff
+Change: UNFOLLOW @bsemper (ID 1151557338) -> @jon_mcenroe (ID 9683822)
+Original observation (UTC): 2026-12-21T12:17:17.869Z
+Verified at (UTC): 2026-12-21T12:47:20.126Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-21T12:17:29.085Z
+Profile response SHA-256: e027b9575323994103dab781a12446ccadb1861c2cfefa31f91b53f7679390ff
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2826
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T12:47:18.846Z to 2026-12-21T12:47:19.256Z, HTTP 200, SHA-256 139fcaed748f5aebb8d4e4b74cc2720b9e50118b539c3d280c0bc7df731f9425
+Page 2: 2026-12-21T12:47:19.260Z to 2026-12-21T12:47:19.736Z, HTTP 200, SHA-256 0647662699b5c9c09d8c35cbd8359a598155e428fa410b4ae7c83f62b03dc3e3
+Page 3: 2026-12-21T12:47:19.741Z to 2026-12-21T12:47:20.126Z, HTTP 200, SHA-256 7fca51db5161a11a4174c852faa7901d795b582b2334eb107d0036bbeeffc0c5
+Private snapshot SHA-256 (uncompressed): 2465b4c64a517c16de859cd83de80d3b67f0941e5f25453d3a6e6b31d22fdda5
