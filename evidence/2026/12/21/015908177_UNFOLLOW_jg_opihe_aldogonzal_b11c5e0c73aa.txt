@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 015908177_UNFOLLOW_jg_opihe_aldogonzal_b11c5e0c73aa
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jg_opihe (ID 985537280) https://x.com/jg_opihe
+Target: @aldogonzal (ID 106912150) https://x.com/aldogonzal
+X account fields (JSON extract): {"id":"106912150","name":"Aldo Gonzalez","username":"aldogonzal"}
+Observed at (UTC): 2026-12-21T01:59:08.177Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1529
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T19:21:10.548Z to 2026-12-20T19:21:10.921Z, HTTP 200, SHA-256 b954add968bd94893a896851e50329ff74b620b812fcc612dfad0933865faecf
+Page 2: 2026-12-20T19:21:10.927Z to 2026-12-20T19:21:11.221Z, HTTP 200, SHA-256 29c71e458908b73067fb29ac5d50bc7d25dfd50f6a4da6efbf31198b6586c602
+Private snapshot SHA-256 (uncompressed): 841e6248a514bbe3dbfaeccde0b189fe7377ad3fae8d805f5355e6b4e5190180
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1528
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T01:59:07.476Z to 2026-12-21T01:59:07.899Z, HTTP 200, SHA-256 c96a82e0f3c29d3bb2b7e2007155c3205236a70ce49da759f46ae74f76246cf1
+Page 2: 2026-12-21T01:59:07.904Z to 2026-12-21T01:59:08.177Z, HTTP 200, SHA-256 56c028fd6c81b18069e3d6d72c0e6ff681371a55dd6abb44a599664eed2be856
+Private snapshot SHA-256 (uncompressed): 7cbca46d78d6c658ef0e594bb4373b2fa8b4a884589ad81fe8bb7d7201048010
