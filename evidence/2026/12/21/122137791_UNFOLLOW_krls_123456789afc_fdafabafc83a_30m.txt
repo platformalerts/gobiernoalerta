@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122137791_UNFOLLOW_krls_123456789afc_fdafabafc83a.txt
+Original SHA-256: 856e397c1f37fa206a13d8185a61203ed30f05ce44e44cb7796768cd862d5636
+Change: UNFOLLOW @krls (ID 11611502) -> @123456789afc (ID 2426497168)
+Original observation (UTC): 2026-12-21T12:21:37.791Z
+Verified at (UTC): 2026-12-21T12:51:43.072Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T12:21:48.118Z
+Profile response SHA-256: 1a9666864ac27e58fc4a0aa3bbd88c3909eb62acd4f2769ac76f93d9ecf7b6be
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5899
+GET https://api.twitter.com/2/users/11611502/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T12:51:40.332Z to 2026-12-21T12:51:40.866Z, HTTP 200, SHA-256 153f48c936551ff3be37abf98bb226b33c97ce0c1fc063510fac393247bc7f6a
+Page 2: 2026-12-21T12:51:40.869Z to 2026-12-21T12:51:41.269Z, HTTP 200, SHA-256 ad74d0a492923d0f7ddd9d532a8a7d887d11d7e59613cf91974d880518325e48
+Page 3: 2026-12-21T12:51:41.275Z to 2026-12-21T12:51:41.744Z, HTTP 200, SHA-256 a445a925c8c1d8fcf6d50ef108188b7c93d734e2395765417c39c024c30e74ac
+Page 4: 2026-12-21T12:51:41.748Z to 2026-12-21T12:51:42.231Z, HTTP 200, SHA-256 b6532d94661e2669f2d2f9ca22ab21b71fb4d12b2eb3d09d47d72edaac82d058
+Page 5: 2026-12-21T12:51:42.233Z to 2026-12-21T12:51:42.587Z, HTTP 200, SHA-256 0e8fcaf46ac7c4c2fb2b8ed63565d7cdd4626c75518622207cecb92901f99361
+Page 6: 2026-12-21T12:51:42.591Z to 2026-12-21T12:51:43.072Z, HTTP 200, SHA-256 228ba36529c8dc73f9778af09f992ab5919c66005c30d42d4be27c0da53f967f
+Private snapshot SHA-256 (uncompressed): 0a1a92b07b1202e3cb8cb64cb7365581ed735f69e3009fe01818d5dec023ea78
