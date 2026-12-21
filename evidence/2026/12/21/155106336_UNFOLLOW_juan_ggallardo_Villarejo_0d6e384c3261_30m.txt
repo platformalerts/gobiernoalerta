@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155106336_UNFOLLOW_juan_ggallardo_Villarejo_0d6e384c3261.txt
+Original SHA-256: 9ea49f3e386557fa208dfe8dc40ba6af4a094067b5c29840b1caeb70d70ea185
+Change: UNFOLLOW @juan_ggallardo (ID 207116400) -> @Villarejo (ID 31401611)
+Original observation (UTC): 2026-12-21T15:51:06.336Z
+Verified at (UTC): 2026-12-21T16:21:15.564Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T15:51:11.968Z
+Profile response SHA-256: c25f4a877223861c6800481cbcd253e24185baa034895f9eeca0d9f3045a7565
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3434
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T16:21:13.852Z to 2026-12-21T16:21:14.409Z, HTTP 200, SHA-256 a7bd94514d1a2f7adb7d4ad71546f0e5a89937bef61764d620d03d81344969fa
+Page 2: 2026-12-21T16:21:14.413Z to 2026-12-21T16:21:14.813Z, HTTP 200, SHA-256 a5fc2129cd983244d8faaf04f2553a023cd99ab5c2ba719926579a8a6bc1b934
+Page 3: 2026-12-21T16:21:14.819Z to 2026-12-21T16:21:15.212Z, HTTP 200, SHA-256 198b4e99c4667d3297ff30230e936dbf3f880d376fd531e1a7573b859ec2b968
+Page 4: 2026-12-21T16:21:15.216Z to 2026-12-21T16:21:15.564Z, HTTP 200, SHA-256 e6482061ea2820cc945aad1ba83a6f683cde307d3cf8835cbf532bed52bd14c9
+Private snapshot SHA-256 (uncompressed): 7184db5f8a79e8cf05b923c15e410953400e542d7529734e63de3f1a022c50a7
