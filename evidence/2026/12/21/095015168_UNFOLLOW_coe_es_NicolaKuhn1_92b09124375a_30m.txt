@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095015168_UNFOLLOW_coe_es_NicolaKuhn1_92b09124375a.txt
+Original SHA-256: b80d26fe26f7fa9084be8d8998b59ee86fcc67a21ca3342d12244306dd7081bf
+Change: UNFOLLOW @coe_es (ID 538339179) -> @NicolaKuhn1 (ID 913209534)
+Original observation (UTC): 2026-12-21T09:50:15.168Z
+Verified at (UTC): 2026-12-21T10:20:24.940Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T09:50:21.063Z
+Profile response SHA-256: c85d29f5c08ae44d89c3022c867153da7b8b65f604583ff77e5c859120a98a62
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2183
+GET https://api.twitter.com/2/users/538339179/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T10:20:23.867Z to 2026-12-21T10:20:24.285Z, HTTP 200, SHA-256 9ad6bf528c4cb263bb243914518655411c0727ea2f6cab89544796ed6ef621a9
+Page 2: 2026-12-21T10:20:24.287Z to 2026-12-21T10:20:24.672Z, HTTP 200, SHA-256 8c6308821f153a6128efb1a9c21bf79cf92f230c6b57b08148b162245ca08452
+Page 3: 2026-12-21T10:20:24.675Z to 2026-12-21T10:20:24.940Z, HTTP 200, SHA-256 f628bf67e7cf27be7cafbdabfb0fe585abca7c3e24a3d6b16d28ac59d0ab0fc8
+Private snapshot SHA-256 (uncompressed): 593b73caf50735d97b63ac7355a25c2fcd1d95b04efd7e2bf65b7e8dc985e6db
