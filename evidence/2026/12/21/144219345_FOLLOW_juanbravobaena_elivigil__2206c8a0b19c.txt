@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 144219345_FOLLOW_juanbravobaena_elivigil__2206c8a0b19c
+Change: FOLLOW (inferred from account IDs)
+Source: @juanbravobaena (ID 798234114) https://x.com/juanbravobaena
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-21T14:42:19.345Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2192
+GET https://api.twitter.com/2/users/798234114/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T06:41:21.275Z to 2026-12-21T06:41:21.670Z, HTTP 200, SHA-256 35e20a3b830059457b9834fd512beee88dcf9319d51066d8d0191562496d6d0b
+Page 2: 2026-12-21T06:41:21.675Z to 2026-12-21T06:41:22.123Z, HTTP 200, SHA-256 400f4a0f37b416aa4b3ce27201b35f4da117fd234d237844ee4873a7d87bc2af
+Page 3: 2026-12-21T06:41:22.128Z to 2026-12-21T06:41:22.437Z, HTTP 200, SHA-256 d1dab92e38023206e4c424de9277b3944e1938211f89cdc7e2c3cce44353e402
+Private snapshot SHA-256 (uncompressed): 112916cec97561925b68fabf6fa615e961ac787ca09ae0122783f6792a452c68
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2193
+GET https://api.twitter.com/2/users/798234114/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T14:42:18.277Z to 2026-12-21T14:42:18.706Z, HTTP 200, SHA-256 b14fc4a86ea6c77c0a53082f3c0fd3c06b558b5d2f5a1ba6ae9bb58ec5d7a859
+Page 2: 2026-12-21T14:42:18.707Z to 2026-12-21T14:42:19.067Z, HTTP 200, SHA-256 cc373def81e99158428d4672afe35ba71ac6507b308f5f3b972fc44f22f01fcf
+Page 3: 2026-12-21T14:42:19.075Z to 2026-12-21T14:42:19.345Z, HTTP 200, SHA-256 dda71b0f7ba861198dd42ad7ee729a7baeeb420d9216c2b038f7ba4ec1c5f687
+Private snapshot SHA-256 (uncompressed): 90c41e17774d042431e879ae7aaf69078526695a8811b18adcd9ce1938363d18
