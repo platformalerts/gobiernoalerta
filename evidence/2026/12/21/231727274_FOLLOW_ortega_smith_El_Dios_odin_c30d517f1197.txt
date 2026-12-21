@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 231727274_FOLLOW_ortega_smith_El_Dios_odin_c30d517f1197
+Change: FOLLOW (inferred from account IDs)
+Source: @ortega_smith (ID 1118941682) https://x.com/ortega_smith
+Target: @El_Dios_odin (ID 72877043) https://x.com/El_Dios_odin
+X account fields (JSON extract): {"id":"72877043","name":"El Discrepante","username":"El_Dios_odin"}
+Observed at (UTC): 2026-12-21T23:17:27.274Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 719
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T07:46:55.587Z to 2026-12-21T07:46:55.920Z, HTTP 200, SHA-256 26e84588e7c536da543d32cc847e41aa5ad90a820541444983b09b31ccec6c5f
+Private snapshot SHA-256 (uncompressed): f3bc15521ec90e4dde8ad581338be9bfaa9c260d3a303abb11b1eccee2e94c38
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T23:17:26.903Z to 2026-12-21T23:17:27.274Z, HTTP 200, SHA-256 2ea279936d36dbe54ace9f1583d8c8baef94663353cd4734075c3b54a289eea4
+Private snapshot SHA-256 (uncompressed): eabd2bf3ed6d9459fe9cf76d0f5d00d56238da4c7b94ca6ff98c38b8df61c6ca
