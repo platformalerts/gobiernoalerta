@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 085125581_FOLLOW_jon_echeverria__MurcianoJapo_d75c452a17e4
+Change: FOLLOW (inferred from account IDs)
+Source: @jon_echeverria_ (ID 1184913506522546176) https://x.com/jon_echeverria_
+Target: @MurcianoJapo (ID 1505431463671566338) https://x.com/MurcianoJapo
+X account fields (JSON extract): {"id":"1505431463671566338","name":"Anita Pastor Respect Account","username":"MurcianoJapo"}
+Observed at (UTC): 2026-12-21T08:51:25.581Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1107
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T09:26:11.370Z to 2026-12-20T09:26:11.718Z, HTTP 200, SHA-256 12c75e69d756618fe05dccd3949c6c78469b5f179bb5907215d89f9c6ede6679
+Page 2: 2026-12-20T09:26:11.724Z to 2026-12-20T09:26:11.971Z, HTTP 200, SHA-256 8d769c2466430c15022339ecdd33a7e22c4abb1f6b56cfdd9c0e93a79a3b4899
+Private snapshot SHA-256 (uncompressed): bf0343efbc5126c78c00d833750edd7d9a6a670e87382a31b4a424ced4225059
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1108
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T08:51:24.952Z to 2026-12-21T08:51:25.325Z, HTTP 200, SHA-256 0f5a9728d380771d87fc957d7697010e2ed31e5a3ba28fb91be24e9d60bfdad9
+Page 2: 2026-12-21T08:51:25.327Z to 2026-12-21T08:51:25.581Z, HTTP 200, SHA-256 aeb0406a58a1398df6c18a019ab0c7c4e92bc55bbe4b250f957ede6345d33da0
+Private snapshot SHA-256 (uncompressed): 4b112cd6b1fef37557012766f36650a5f4c3e3123d759e7f4e2f2fab0e047117
