@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 153817014_FOLLOW_rita_maestre_WokeUp_News_57f8047af086
+Change: FOLLOW (inferred from account IDs)
+Source: @rita_maestre (ID 2495032879) https://x.com/rita_maestre
+Target: @WokeUp_News (ID 1973818258995204096) https://x.com/WokeUp_News
+X account fields (JSON extract): {"id":"1973818258995204096","name":"WOKEUP","username":"WokeUp_News"}
+Observed at (UTC): 2026-12-21T15:38:17.014Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2543
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T16:27:26.021Z to 2026-12-20T16:27:26.489Z, HTTP 200, SHA-256 b97e7b75f90eb597e3dacb9f347dfdf9f89f1eaabcb383550d1addbc5055b0d3
+Page 2: 2026-12-20T16:27:26.493Z to 2026-12-20T16:27:26.920Z, HTTP 200, SHA-256 2b93e3abebf78d8d88af782537d3d747c019d103df3d51ec41dbfcbf038e12ac
+Page 3: 2026-12-20T16:27:26.924Z to 2026-12-20T16:27:27.255Z, HTTP 200, SHA-256 e6f09a5a3cb141ba0f4913804773531117873c86ef8a989edfd23e4cd13cc08a
+Private snapshot SHA-256 (uncompressed): 6a8466dfb1b6ce60a204602a1e4b3476e78e7ac4635b1e1054850c7dfad6048e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2546
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T15:38:15.779Z to 2026-12-21T15:38:16.205Z, HTTP 200, SHA-256 0735758e99085b897b496f51a3c884efbc715547a7ad2c38832a57a729834dca
+Page 2: 2026-12-21T15:38:16.210Z to 2026-12-21T15:38:16.670Z, HTTP 200, SHA-256 8086281f314570320edeed658bc54b3e7a545695266d3100717f4b39ad2a8637
+Page 3: 2026-12-21T15:38:16.678Z to 2026-12-21T15:38:17.014Z, HTTP 200, SHA-256 b96cb0a910d17ddbe0249deaece1675a0b55554e7cb7aef5c9a3e78dcf24d6ca
+Private snapshot SHA-256 (uncompressed): 1b5d5c4e82466dadcb6c233181761c83df2fda0962e5d0cfbc0cf1bdf58976ea
