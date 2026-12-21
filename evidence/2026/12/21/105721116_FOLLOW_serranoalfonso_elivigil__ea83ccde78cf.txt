@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 105721116_FOLLOW_serranoalfonso_elivigil__ea83ccde78cf
+Change: FOLLOW (inferred from account IDs)
+Source: @serranoalfonso (ID 239072447) https://x.com/serranoalfonso
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-21T10:57:21.116Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1355
+GET https://api.twitter.com/2/users/239072447/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T02:30:45.280Z to 2026-12-21T02:30:45.601Z, HTTP 200, SHA-256 2fc32cfdd9640d275626f7e10575bb46f2df1af9e6be6833be9bf673052b0e73
+Page 2: 2026-12-21T02:30:45.606Z to 2026-12-21T02:30:45.874Z, HTTP 200, SHA-256 10617e3bdc24930bb4685d427ebbd412da8bcc4c22599f15f715344b3afc9db1
+Private snapshot SHA-256 (uncompressed): eb27babe9536a1b2a682d2a4ac266c84af198a23fb82287e79641d88090552ce
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1356
+GET https://api.twitter.com/2/users/239072447/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T10:57:20.433Z to 2026-12-21T10:57:20.831Z, HTTP 200, SHA-256 7cf5d4ae01177abe090f9e6d300a327b30f5305911e690dffe48a8c6f9be57c9
+Page 2: 2026-12-21T10:57:20.835Z to 2026-12-21T10:57:21.116Z, HTTP 200, SHA-256 7310b0f669f97ed53bba180ebb884d79e365431cbec7d67c1d312985bb4f5d90
+Private snapshot SHA-256 (uncompressed): 5356de04a05d127c0b6760776d98d9c1a2802c6ad829645812bee2d16efcc1df
