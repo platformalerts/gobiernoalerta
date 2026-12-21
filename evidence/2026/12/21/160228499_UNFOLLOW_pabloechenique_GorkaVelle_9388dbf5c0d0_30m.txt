@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160228499_UNFOLLOW_pabloechenique_GorkaVelle_9388dbf5c0d0.txt
+Original SHA-256: 6ce2466e4971b986f00788ad05c3fd88e4c155b187e4bad04f59c5941abb247a
+Change: UNFOLLOW @pabloechenique (ID 25555639) -> @GorkaVelle (ID 1490463404439527425)
+Original observation (UTC): 2026-12-21T16:02:28.499Z
+Verified at (UTC): 2026-12-21T16:32:31.098Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T16:02:29.210Z
+Profile response SHA-256: 972f54145a078dced4082f47a78aea88ec1a28791268575841ff31fcbaa13bcf
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2680
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T16:32:29.840Z to 2026-12-21T16:32:30.237Z, HTTP 200, SHA-256 29cb42b8321792c4c0359141f54bde3fedfaf7ea37f4ac6b1dedfba1d42b87c4
+Page 2: 2026-12-21T16:32:30.240Z to 2026-12-21T16:32:30.757Z, HTTP 200, SHA-256 f347d83c5e96b24aad7be3b0048c2d36a1741818688a46c2ac1dc19e1ca97eec
+Page 3: 2026-12-21T16:32:30.763Z to 2026-12-21T16:32:31.098Z, HTTP 200, SHA-256 b105eb4db051a5755e29b95c4a9c1cd6f73f4bbb282005801d117175c377e36a
+Private snapshot SHA-256 (uncompressed): 4ebf7072e6f82fc407cbdb4edf6bdcdb5135ca79e9e551519cf3606cfd947680
