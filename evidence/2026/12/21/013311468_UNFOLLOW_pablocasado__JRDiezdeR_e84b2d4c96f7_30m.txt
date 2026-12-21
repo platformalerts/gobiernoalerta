@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013311468_UNFOLLOW_pablocasado__JRDiezdeR_e84b2d4c96f7.txt
+Original SHA-256: b1d6b36dae2e97daaa5fff6c7c6fe8000fe5911be57412b7ca122abb19dc67b8
+Change: UNFOLLOW @pablocasado_ (ID 523386042) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-21T01:33:11.468Z
+Verified at (UTC): 2026-12-21T02:03:14.658Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T01:33:20.026Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6380
+GET https://api.twitter.com/2/users/523386042/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-21T02:03:11.856Z to 2026-12-21T02:03:12.443Z, HTTP 200, SHA-256 a272624aee7f9977196c6ff9ac7e5d4bb589876c995cdcb244928ad5bac15507
+Page 2: 2026-12-21T02:03:12.445Z to 2026-12-21T02:03:12.805Z, HTTP 200, SHA-256 06e86cce3d539258f88fd0484041eec1d19a3f8af6e8257de659ccaedd72e3a8
+Page 3: 2026-12-21T02:03:12.808Z to 2026-12-21T02:03:13.220Z, HTTP 200, SHA-256 07e3a1b41655867fb31687407713a177a643264135102da87d2510d0c0d055e3
+Page 4: 2026-12-21T02:03:13.223Z to 2026-12-21T02:03:13.531Z, HTTP 200, SHA-256 ac5a0f527cbb40eccbd384050160467c45a417afc29bdcb1cccefb018cef5ab9
+Page 5: 2026-12-21T02:03:13.534Z to 2026-12-21T02:03:13.903Z, HTTP 200, SHA-256 e2aed225fa2992808c62ded9bef07d671cbcf0a86d81b91aaf0ff40eb57c4efe
+Page 6: 2026-12-21T02:03:13.906Z to 2026-12-21T02:03:14.318Z, HTTP 200, SHA-256 40b9b5d33c84cd0db8521d17b0dbf91104c8e83cb6e4a7faaf16e76dbea875d9
+Page 7: 2026-12-21T02:03:14.325Z to 2026-12-21T02:03:14.658Z, HTTP 200, SHA-256 0dc8c8c906483b53233429b8b7d623d7f7b75c2b167377cfc3321f9e26ef4fcd
+Private snapshot SHA-256 (uncompressed): 9ae9da42a517416263d1d425e25c16fc39341fd0092098a2c19b772b3cb6879b
