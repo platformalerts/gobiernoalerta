@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202238264_FOLLOW_eliasbendodo_elivigil__be193fd9a09b.txt
+Original SHA-256: 23be2977ae424a416e98c70e1a5e6916ba93b5ab10d0d22b2c2e91118526dbfa
+Change: FOLLOW @eliasbendodo (ID 172378536) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T20:22:38.264Z
+Verified at (UTC): 2026-12-21T20:52:45.144Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:22:47.803Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7404
+GET https://api.twitter.com/2/users/172378536/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-21T20:52:41.604Z to 2026-12-21T20:52:42.133Z, HTTP 200, SHA-256 b6ecbb17ebb357dcc01119fdd9529b23f0a01496490f8a6109d9fb6a423f4ba8
+Page 2: 2026-12-21T20:52:42.138Z to 2026-12-21T20:52:42.542Z, HTTP 200, SHA-256 a37c09c81597c8df0115ff193ca1f4ba518c00bb963110ec95f8a5fc62a90c17
+Page 3: 2026-12-21T20:52:42.549Z to 2026-12-21T20:52:43.072Z, HTTP 200, SHA-256 ca8bb338770198cda940b1dd44fd10375b975b9dfc9a399695982839b2454dec
+Page 4: 2026-12-21T20:52:43.077Z to 2026-12-21T20:52:43.442Z, HTTP 200, SHA-256 03cf65bb898c93cb574bf54ba7084ac174d287ae3264a9b6a419097efe8da7d9
+Page 5: 2026-12-21T20:52:43.448Z to 2026-12-21T20:52:43.895Z, HTTP 200, SHA-256 b078834b568e5e1c7b72a49b5b685450fd434762a9435407465d247c54809a08
+Page 6: 2026-12-21T20:52:43.900Z to 2026-12-21T20:52:44.338Z, HTTP 200, SHA-256 993a75b115748099cbd0c806b602009f973d40d4ddc0d23cf88208d7e7c45a6f
+Page 7: 2026-12-21T20:52:44.342Z to 2026-12-21T20:52:44.834Z, HTTP 200, SHA-256 74e93c552af62f3df77e32a12e79a4fd0fa35270572e2a670b45167dd8187743
+Page 8: 2026-12-21T20:52:44.838Z to 2026-12-21T20:52:45.144Z, HTTP 200, SHA-256 7418e0103dc5bef71fbe4e85048b1915a7a35d8eb85f830218478476fac1f5ee
+Private snapshot SHA-256 (uncompressed): 8c5b66f0b3347e96e24b4af78dff17c31a9bbe13e1e2779f656440a5f036a44a
