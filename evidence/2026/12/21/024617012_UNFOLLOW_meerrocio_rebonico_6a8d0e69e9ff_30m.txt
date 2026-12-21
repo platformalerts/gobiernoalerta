@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024617012_UNFOLLOW_meerrocio_rebonico_6a8d0e69e9ff.txt
+Original SHA-256: 0d6f3e27fc32fce97abd364eb86a857a39cce924e2cd8ce9e64f40f301ac5e20
+Change: UNFOLLOW @meerrocio (ID 4525423215) -> @rebonico (ID 1304056048882528258)
+Original observation (UTC): 2026-12-21T02:46:17.012Z
+Verified at (UTC): 2026-12-21T03:16:28.564Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T02:46:23.010Z
+Profile response SHA-256: 23ac199b40f0bcd2ab322e8d4f3d748854e477d499691306a251657b902099cd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1949
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T03:16:27.844Z to 2026-12-21T03:16:28.206Z, HTTP 200, SHA-256 1cf7c8db256c1317f49a81337d6d57eaec3f2f1de68063fb2bfd1d3a244262b1
+Page 2: 2026-12-21T03:16:28.209Z to 2026-12-21T03:16:28.564Z, HTTP 200, SHA-256 ec03231427028b1b4ef51d9f7f5da88a8c5c1e70501bc700097552fd54d76255
+Private snapshot SHA-256 (uncompressed): c6aee1e7f94fb03159f9fc0ae06fe105e8d0796419e6734e988f55c6266429b8
