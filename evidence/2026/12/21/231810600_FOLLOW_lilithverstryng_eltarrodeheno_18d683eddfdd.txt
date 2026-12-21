@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 231810600_FOLLOW_lilithverstryng_eltarrodeheno_18d683eddfdd
+Change: FOLLOW (inferred from account IDs)
+Source: @lilithverstryng (ID 4355812876) https://x.com/lilithverstryng
+Target: @eltarrodeheno (ID 1123499446032056320) https://x.com/eltarrodeheno
+X account fields (JSON extract): {"id":"1123499446032056320","name":"El Tarro de Heno","username":"eltarrodeheno"}
+Observed at (UTC): 2026-12-21T23:18:10.600Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1651
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T20:03:20.513Z to 2026-12-21T20:03:20.835Z, HTTP 200, SHA-256 a4eeb1b932e34467c8eb4d79411ed7c0924253437cc465376cd164514159e585
+Page 2: 2026-12-21T20:03:20.837Z to 2026-12-21T20:03:21.161Z, HTTP 200, SHA-256 f6ee8c6845ad56b544a147c0d856194ed200da849bd94f5e3ed5909b1bead369
+Private snapshot SHA-256 (uncompressed): a536250e32e59b8b1657f3e3fa7702e12e1cbc85ff61b9873b5e3395ba529bbc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1652
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T23:18:09.904Z to 2026-12-21T23:18:10.274Z, HTTP 200, SHA-256 adb51208c6530ada668db16e8865bba6ba0fc85ae2f74ce4039f2ad2f9461f1d
+Page 2: 2026-12-21T23:18:10.279Z to 2026-12-21T23:18:10.600Z, HTTP 200, SHA-256 c2f5ef36a98e85876a9cfbcf91b411551b946f14d4efb93097d23d10723121fc
+Private snapshot SHA-256 (uncompressed): e17faa7a15344026dacf99f2b19643e4c8e9737fe9761d9d1fc40c114870b1c4
