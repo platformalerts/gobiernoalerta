@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 204815819_FOLLOW_mmcantalapiedra_batuhanppn_104cc0f00f70
+Change: FOLLOW (inferred from account IDs)
+Source: @mmcantalapiedra (ID 1202914915763269632) https://x.com/mmcantalapiedra
+Target: @batuhanppn (ID 1797534245629431808) https://x.com/batuhanppn
+X account fields (JSON extract): {"id":"1797534245629431808","name":"Batuhan","username":"batuhanppn"}
+Observed at (UTC): 2026-12-21T20:48:15.819Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2718
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T14:35:23.750Z to 2026-12-21T14:35:24.148Z, HTTP 200, SHA-256 fd16d435091d61b74156abcda317358edf9cd3bc4a19fcfdfeccfbfa2d1ca828
+Page 2: 2026-12-21T14:35:24.152Z to 2026-12-21T14:35:24.511Z, HTTP 200, SHA-256 8a794aead846b13b6a0c859cb237654f5767be9dd6aab397866367603ecbce77
+Page 3: 2026-12-21T14:35:24.518Z to 2026-12-21T14:35:24.866Z, HTTP 200, SHA-256 2605572f400caa317fe905950a00c253232289a236eaef2d129882172974938a
+Private snapshot SHA-256 (uncompressed): 783fba34ffda8da43a68a589965367c370e70ab9bb4e907511e3e09ec8b9e8a3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2719
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T20:48:14.620Z to 2026-12-21T20:48:15.091Z, HTTP 200, SHA-256 493682f29499ed526d38e32bc4d9aaa75f602ea7b6376065d3d70fc9da7f140b
+Page 2: 2026-12-21T20:48:15.093Z to 2026-12-21T20:48:15.464Z, HTTP 200, SHA-256 55aeb7fc0ddad6d56bdd57794ce96ae8ba6fc78b382557f299785e48fcfb17ac
+Page 3: 2026-12-21T20:48:15.468Z to 2026-12-21T20:48:15.819Z, HTTP 200, SHA-256 b28e9f944530b5a3b6e0aa4f5e16e05778e197da647cc2b2991b9805673c335e
+Private snapshot SHA-256 (uncompressed): ff88645a86d51482a2cebf19f418cd4c87af0c1f57098a1702ad9b0ca833faed
