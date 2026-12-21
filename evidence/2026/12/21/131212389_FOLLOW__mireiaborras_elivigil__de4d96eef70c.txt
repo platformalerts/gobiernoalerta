@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 131212389_FOLLOW__mireiaborras_elivigil__de4d96eef70c
+Change: FOLLOW (inferred from account IDs)
+Source: @_mireiaborras (ID 2348453556) https://x.com/_mireiaborras
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-21T13:12:12.389Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1061
+GET https://api.twitter.com/2/users/2348453556/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T04:56:46.430Z to 2026-12-21T04:56:46.789Z, HTTP 200, SHA-256 cdc27cfeb1c2c1cfdc15d759b62b6e2f7e3dc47e8efe06e88cd3cfc4ce0e1a4e
+Page 2: 2026-12-21T04:56:46.794Z to 2026-12-21T04:56:47.020Z, HTTP 200, SHA-256 c066d20914d5af8fbcf2978e957365575ce9a0d8c9261c8731a55b85de95c7b5
+Private snapshot SHA-256 (uncompressed): db61bfa4d82ff4510a25cd1e37143355ff9b36a3bbdd512e9bd1617de3d852cb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1062
+GET https://api.twitter.com/2/users/2348453556/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T13:12:11.767Z to 2026-12-21T13:12:12.160Z, HTTP 200, SHA-256 fad148f2677917b1879bf82dc93e6aa93fcd0f4decc07ebe44dd452a3d4c6596
+Page 2: 2026-12-21T13:12:12.162Z to 2026-12-21T13:12:12.389Z, HTTP 200, SHA-256 f48a9238d413e959992f9bbc73998b079cca76097fa7112fe24cd5380098842f
+Private snapshot SHA-256 (uncompressed): 4140a58dfad5383cc7f7a7960a24b065c5e98ec18a9d497bd9b9dff095ad4e3f
