@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 055214707_UNFOLLOW_gppopular_JRDiezdeR_d28358cef1aa
+Change: UNFOLLOW (inferred from account IDs)
+Source: @gppopular (ID 121803322) https://x.com/gppopular
+Target: @JRDiezdeR (ID 435251614) https://x.com/JRDiezdeR
+X account fields (JSON extract): {"id":"435251614","name":"JR Díez de Revenga 🇪🇸","username":"JRDiezdeR"}
+Observed at (UTC): 2026-12-21T05:52:14.707Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 978
+GET https://api.twitter.com/2/users/121803322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T01:08:19.633Z to 2026-12-20T01:08:19.964Z, HTTP 200, SHA-256 e3182ad22f12e1b9317f61d718d899c6ba104f8f9ead1af0a74586b52f01f598
+Private snapshot SHA-256 (uncompressed): 6cad019ab1dfb097d3b52537f2596ab87cdc18a15321cfc4aee20404d9a343e8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 977
+GET https://api.twitter.com/2/users/121803322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T05:52:14.353Z to 2026-12-21T05:52:14.707Z, HTTP 200, SHA-256 f1ef3948690ee8cd7eeb5a85b827d8d0125228b8d9ee73fd0e209e8e615b913c
+Private snapshot SHA-256 (uncompressed): 0c893d28b9743c899a5154f35ad2dac9ef9f9f446b901746b0e9ede4275d83ba
