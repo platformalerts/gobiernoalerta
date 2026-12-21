@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055214707_UNFOLLOW_gppopular_JRDiezdeR_d28358cef1aa.txt
+Original SHA-256: 6aa8c531aa1b88aa2e6386f626d52cf78c8d914be3a8c90623e147d4da232a21
+Change: UNFOLLOW @gppopular (ID 121803322) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-21T05:52:14.707Z
+Verified at (UTC): 2026-12-21T06:22:24.886Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T05:52:18.192Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 977
+GET https://api.twitter.com/2/users/121803322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T06:22:20.855Z to 2026-12-21T06:22:24.886Z, HTTP 200, SHA-256 f1ef3948690ee8cd7eeb5a85b827d8d0125228b8d9ee73fd0e209e8e615b913c
+Private snapshot SHA-256 (uncompressed): 0cafd2a195ed6e63be773588fd6e21c522a4f933a895dd1f195227c628452ac3
