@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111007313_FOLLOW_vicente_mompo__elivigil__fb23aaa32fe7.txt
+Original SHA-256: 599f343159260d3d248657ef62dfff5efe35d69336a52317f1695e7017d59661
+Change: FOLLOW @vicente_mompo_ (ID 1977848810) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T11:10:07.313Z
+Verified at (UTC): 2026-12-21T11:40:08.351Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T11:10:14.061Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1746
+GET https://api.twitter.com/2/users/1977848810/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T11:40:07.509Z to 2026-12-21T11:40:07.940Z, HTTP 200, SHA-256 f2e3a01f66ada14a1e7351564a425bbda3afc9d482c04648aeaa37aefda1e81f
+Page 2: 2026-12-21T11:40:07.944Z to 2026-12-21T11:40:08.351Z, HTTP 200, SHA-256 365d5c57680fa7873a6a4ae27a510394088bd511c715917fb443c03c7dea1e8d
+Private snapshot SHA-256 (uncompressed): 3ff36141184954637a9dfcc00658dc5a877293d721a71b9e39d1a7ec81c8798c
