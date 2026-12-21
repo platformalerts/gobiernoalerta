@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230823143_FOLLOW_voxdavidgarcia_andreasotos16_b24991a794f9.txt
+Original SHA-256: 358c070afba5e9ae45fa20e716438ffd4ff6a3de546ecb8eb0fa57a2062fa6a9
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @andreasotos16 (ID 2112478699270340608)
+Original observation (UTC): 2026-12-21T23:08:23.143Z
+Verified at (UTC): 2026-12-21T23:38:32.688Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:08:30.348Z
+Profile response SHA-256: 839bfd9aaf6622bde0e1957118c10ed48ca581822747f33a467b9b163c05c0fa
+Latest visible post (UTC): 2026-12-21T17:37:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2868
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T23:38:31.411Z to 2026-12-21T23:38:31.798Z, HTTP 200, SHA-256 c497902de55e5034afa27bc72a38041b6ead22568eac39cb6f8cb51a9ee42641
+Page 2: 2026-12-21T23:38:31.801Z to 2026-12-21T23:38:32.197Z, HTTP 200, SHA-256 624d974f7c54ffb00a6ecee94731b56870dee8d7c8f38f4f55300ff5b2e56f0b
+Page 3: 2026-12-21T23:38:32.206Z to 2026-12-21T23:38:32.688Z, HTTP 200, SHA-256 8cabab7a029a8f29cba8318a179c63e46c3ea7ccc0f3d08fee038739980e3400
+Private snapshot SHA-256 (uncompressed): 12625610c62edd4590894d4ad897bad49f4f0b77137ccea85bb8d957a2e18aca
