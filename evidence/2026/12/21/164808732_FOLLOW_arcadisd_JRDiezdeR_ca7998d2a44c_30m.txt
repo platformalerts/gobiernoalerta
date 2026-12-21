@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164808732_FOLLOW_arcadisd_JRDiezdeR_ca7998d2a44c.txt
+Original SHA-256: 3cb7a98f0f7be876314094773dae6e4aa7e6b832626553f1979adca59260c73b
+Change: FOLLOW @arcadisd (ID 631938963) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-21T16:48:08.732Z
+Verified at (UTC): 2026-12-21T17:18:10.283Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T16:48:13.304Z
+Profile response SHA-256: b79bcb15b73902e834509559dcfceab4ef8248ae3d73b615fccc036a63603797
+Latest visible post (UTC): 2026-12-21T14:08:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1631
+GET https://api.twitter.com/2/users/631938963/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T17:18:09.483Z to 2026-12-21T17:18:09.898Z, HTTP 200, SHA-256 03a99412aacd27522207eb4bab9245989c93f2301b02f13417cb0dcc19e42e87
+Page 2: 2026-12-21T17:18:09.903Z to 2026-12-21T17:18:10.283Z, HTTP 200, SHA-256 a08a14f185e1d5f8340fcbbadac521d5822fa7feb79279ae3c719031f34b157e
+Private snapshot SHA-256 (uncompressed): 3d62542dfc9eee8c752cd6749c7340ea1fe73fd2c2910e1b8b4354d4060a9112
