@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121236667_FOLLOW_bea_fanjul_elivigil__1a99c40a4e54.txt
+Original SHA-256: 8a81dcfe2fdabecc5a1711c27ad6e46f1735addbffac81fcf4587ca87f5744ab
+Change: FOLLOW @bea_fanjul (ID 320145391) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T12:12:36.667Z
+Verified at (UTC): 2026-12-21T12:42:40.623Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T12:12:46.851Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1969
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T12:42:39.855Z to 2026-12-21T12:42:40.225Z, HTTP 200, SHA-256 24c12e250c1975861ea2f9462a42edfa4bdc8a8422a742ab030aae3c5642e343
+Page 2: 2026-12-21T12:42:40.227Z to 2026-12-21T12:42:40.623Z, HTTP 200, SHA-256 554ce73f072aba94bde34a65c639e4334000150f4b5bd1fa6fcf291fffadb355
+Private snapshot SHA-256 (uncompressed): f7232a1ee6e65a15f70f98b91b94f92b54ed425c2c1db26cf9fcc72122f93df4
