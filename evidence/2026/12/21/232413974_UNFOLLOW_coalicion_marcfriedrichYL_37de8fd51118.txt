@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 232413974_UNFOLLOW_coalicion_marcfriedrichYL_37de8fd51118
+Change: UNFOLLOW (inferred from account IDs)
+Source: @coalicion (ID 89543500) https://x.com/coalicion
+Target: @marcfriedrichYL (ID 513054351) https://x.com/marcfriedrichYL
+X account fields (JSON extract): {"id":"513054351","name":"Marc Friedrich","username":"marcfriedrichYL"}
+Observed at (UTC): 2026-12-21T23:24:13.974Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1387
+GET https://api.twitter.com/2/users/89543500/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T18:41:20.926Z to 2026-12-21T18:41:21.348Z, HTTP 200, SHA-256 737e69f5e15c3597e56038c6a566928eeb6a0564507ce91627f71c10f18b4441
+Page 2: 2026-12-21T18:41:21.350Z to 2026-12-21T18:41:21.617Z, HTTP 200, SHA-256 eba79e85d3563a0904a1df826975f3198928c4b672b33f3a9a4c1917992baa8d
+Private snapshot SHA-256 (uncompressed): c465c3fd1a85a3030ec3e2e15a3fd0dc9b18075fb05f0d181c7efeb902883537
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1386
+GET https://api.twitter.com/2/users/89543500/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T23:24:13.290Z to 2026-12-21T23:24:13.654Z, HTTP 200, SHA-256 b4514e3e6799ac3f7b88b9e66e7dfe54515ed6ce574459ccb15eecadeb64887e
+Page 2: 2026-12-21T23:24:13.659Z to 2026-12-21T23:24:13.974Z, HTTP 200, SHA-256 6ce293b6a43aded5567ef3ea1ff8a624d2b0706da5a6d105cac55c6276bfc897
+Private snapshot SHA-256 (uncompressed): 75813dfd2d77c65bc0b8e13cdd85cd47038ec1a6d264f83a828cd720ad191a86
