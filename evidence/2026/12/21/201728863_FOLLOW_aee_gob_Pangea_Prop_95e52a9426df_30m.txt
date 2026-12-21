@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201728863_FOLLOW_aee_gob_Pangea_Prop_95e52a9426df.txt
+Original SHA-256: f1ae5cfc7a286af888421f99f426b4d694504ca8889651110500af55813e6e23
+Change: FOLLOW @aee_gob (ID 1666370460802490371) -> @Pangea_Prop (ID 968587858549399552)
+Original observation (UTC): 2026-12-21T20:17:28.863Z
+Verified at (UTC): 2026-12-21T20:47:33.117Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T20:17:39.333Z
+Profile response SHA-256: 3dc2f8e9537143346ee3bc87082747ce61cac6b5578059b321d7c90c11ecdd24
+Latest visible post (UTC): 2026-11-04T13:05:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 151
+GET https://api.twitter.com/2/users/1666370460802490371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:47:32.844Z to 2026-12-21T20:47:33.117Z, HTTP 200, SHA-256 bd159276ac0c94d3622bdd2dbcbc344df856711f8e88eb56aad027690355db39
+Private snapshot SHA-256 (uncompressed): 30d42624576dd6b496792481c897a01673141ca088f8c07e846a960ff27fd86c
