@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 143524866_FOLLOW_mmcantalapiedra_JRDiezdeR_373123cf7753
+Change: FOLLOW (inferred from account IDs)
+Source: @mmcantalapiedra (ID 1202914915763269632) https://x.com/mmcantalapiedra
+Target: @JRDiezdeR (ID 435251614) https://x.com/JRDiezdeR
+X account fields (JSON extract): {"id":"435251614","name":"JR Díez de Revenga 🇪🇸","username":"JRDiezdeR"}
+Observed at (UTC): 2026-12-21T14:35:24.866Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2716
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T21:55:09.390Z to 2026-12-20T21:55:09.793Z, HTTP 200, SHA-256 fa33503835e431823de42e49674ded8eb6c25ac93c8a0ef757730aeaf7c37c55
+Page 2: 2026-12-20T21:55:09.795Z to 2026-12-20T21:55:10.194Z, HTTP 200, SHA-256 da70fd85408b09c0694d333fb2f3dcdc6508a27f0163534e3052f825c9c64a50
+Page 3: 2026-12-20T21:55:10.202Z to 2026-12-20T21:55:10.524Z, HTTP 200, SHA-256 85d254a581c4c0eccba86310ff0848ff4a5d07bd5e32bd7323ee63904e67c310
+Private snapshot SHA-256 (uncompressed): 077d43445589db926873d7117a3cbbcbca92d8597d78925ae78aea69fa946fa6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2718
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T14:35:23.750Z to 2026-12-21T14:35:24.148Z, HTTP 200, SHA-256 fd16d435091d61b74156abcda317358edf9cd3bc4a19fcfdfeccfbfa2d1ca828
+Page 2: 2026-12-21T14:35:24.152Z to 2026-12-21T14:35:24.511Z, HTTP 200, SHA-256 8a794aead846b13b6a0c859cb237654f5767be9dd6aab397866367603ecbce77
+Page 3: 2026-12-21T14:35:24.518Z to 2026-12-21T14:35:24.866Z, HTTP 200, SHA-256 2605572f400caa317fe905950a00c253232289a236eaef2d129882172974938a
+Private snapshot SHA-256 (uncompressed): 783fba34ffda8da43a68a589965367c370e70ab9bb4e907511e3e09ec8b9e8a3
