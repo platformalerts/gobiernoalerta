@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172614589_FOLLOW_ivanedlm_elivigil__5eaf6e8ba73b.txt
+Original SHA-256: d9c407054b2cb59ba780309939a123369dc48747c6b3556ed1ddd226cfb9a87b
+Change: FOLLOW @ivanedlm (ID 48976307) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-21T17:26:14.589Z
+Verified at (UTC): 2026-12-21T17:56:24.923Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T17:26:18.959Z
+Profile response SHA-256: 9f5a2f405837172bb71faa546ae15ee6b50543c8eeee7aa30c75e55b968ac758
+Latest visible post (UTC): 2026-12-17T12:02:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4332
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T17:56:22.853Z to 2026-12-21T17:56:23.337Z, HTTP 200, SHA-256 cb676363c7f3bb90f02990d018d1f23f1c71299dc88c638330e482e578bfbc32
+Page 2: 2026-12-21T17:56:23.339Z to 2026-12-21T17:56:23.740Z, HTTP 200, SHA-256 208ab88eb582837a6ca991d5657ba1adfeda6618d08acca0717e2fd354c9b9cf
+Page 3: 2026-12-21T17:56:23.747Z to 2026-12-21T17:56:24.184Z, HTTP 200, SHA-256 ee8fe9bd7f8a617e346d7a84ceb4851a0547bf5bd0bd8c4bc612787f3c6c7a39
+Page 4: 2026-12-21T17:56:24.191Z to 2026-12-21T17:56:24.645Z, HTTP 200, SHA-256 5ab83febc77cceae4ab345ecdf14b3b2c6eb81f6948c87ad07c8ebef9aaf6f9b
+Page 5: 2026-12-21T17:56:24.648Z to 2026-12-21T17:56:24.923Z, HTTP 200, SHA-256 4e2f4854012fbc9c80c76494d5c8269cb5c66bf29cfa8787e8e59e4207e8631f
+Private snapshot SHA-256 (uncompressed): f1f9eb609f7ee7b43f93253c09bb52441c734e811f3c892de33619a7019115f2
