@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 184411567_FOLLOW_inap_es_irezugasti_c18c0c48e14d
+Change: FOLLOW (inferred from account IDs)
+Source: @inap_es (ID 255984883) https://x.com/inap_es
+Target: @irezugasti (ID 1191065291050102785) https://x.com/irezugasti
+X account fields (JSON extract): {"id":"1191065291050102785","name":"Zugasti","username":"irezugasti"}
+Observed at (UTC): 2026-12-21T18:44:11.567Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 365
+GET https://api.twitter.com/2/users/255984883/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T15:06:18.602Z to 2026-12-21T15:06:18.895Z, HTTP 200, SHA-256 3852026adce8ce610865c8fc01b021ffeeefef4f3b272e6e9e1c8e904d42b9a4
+Private snapshot SHA-256 (uncompressed): 31b283024f2e430715554f506d4917bf615c401534341ac12e94989360a961ea
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 366
+GET https://api.twitter.com/2/users/255984883/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T18:44:11.297Z to 2026-12-21T18:44:11.567Z, HTTP 200, SHA-256 561b7e029c201b785e60cc561d8165f06cad95d8d5d8a619de46180aa12acf9f
+Private snapshot SHA-256 (uncompressed): e35973b6764f92183f392b36d7747363a452a5b4f97fa7d51212ab4d5943c685
