@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163105393_FOLLOW_ppsenado_JRDiezdeR_94bac44f263c.txt
+Original SHA-256: a6fbfe4a30677401aeaf185bb685ddc91e3e01d9e60f6990b2f36bc59d2a20a6
+Change: FOLLOW @ppsenado (ID 930142746752552960) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-21T16:31:05.393Z
+Verified at (UTC): 2026-12-21T17:01:10.165Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T16:31:09.598Z
+Profile response SHA-256: b79bcb15b73902e834509559dcfceab4ef8248ae3d73b615fccc036a63603797
+Latest visible post (UTC): 2026-12-21T14:08:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1036
+GET https://api.twitter.com/2/users/930142746752552960/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T17:01:09.374Z to 2026-12-21T17:01:09.912Z, HTTP 200, SHA-256 b767e8926d2864127c0a45acf9fb493a081b6a7d475cf556f4abeceb8e391660
+Page 2: 2026-12-21T17:01:09.915Z to 2026-12-21T17:01:10.165Z, HTTP 200, SHA-256 b0422c8f580cb1246b0e3190b1955f7a6b1c10d85004db5ee04e72f65f25805c
+Private snapshot SHA-256 (uncompressed): b9ce930851355dc5b3f876253365b0fae14975789f3727fd932adb32c03bed90
