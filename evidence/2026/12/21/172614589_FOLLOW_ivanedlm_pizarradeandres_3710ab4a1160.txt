@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 172614589_FOLLOW_ivanedlm_pizarradeandres_3710ab4a1160
+Change: FOLLOW (inferred from account IDs)
+Source: @ivanedlm (ID 48976307) https://x.com/ivanedlm
+Target: @pizarradeandres (ID 1518265467164626946) https://x.com/pizarradeandres
+X account fields (JSON extract): {"id":"1518265467164626946","name":"La Pizarra de Andrés","username":"pizarradeandres"}
+Observed at (UTC): 2026-12-21T17:26:14.589Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4330
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T06:43:34.180Z to 2026-12-21T06:43:34.572Z, HTTP 200, SHA-256 39a18e03f93ae0824ba089fc8ce641679b0a3d6f6a55360285c0ff7d7efab9df
+Page 2: 2026-12-21T06:43:34.574Z to 2026-12-21T06:43:34.953Z, HTTP 200, SHA-256 dde11bd2a52f336041f412b719e426a2daabf5961e7ab5b8441ad5d6f91f5811
+Page 3: 2026-12-21T06:43:34.956Z to 2026-12-21T06:43:35.381Z, HTTP 200, SHA-256 53a57de3361a81b67358daded69f11df71a70c660ac754961124555e39ea3744
+Page 4: 2026-12-21T06:43:35.386Z to 2026-12-21T06:43:35.735Z, HTTP 200, SHA-256 917204274356f6629f17ddb5d97eca3f5f0303ee80aa0d827ebebddb5b11fa05
+Page 5: 2026-12-21T06:43:35.738Z to 2026-12-21T06:43:35.987Z, HTTP 200, SHA-256 e44406348b0ef23f8d098f4c101a9462965bee21f9959a116edf81985ae3d607
+Private snapshot SHA-256 (uncompressed): c1ca26f141de6483abf79983d9a5a787cde870a9588555789fdcc56f1a39b973
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4332
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T17:26:12.607Z to 2026-12-21T17:26:13.018Z, HTTP 200, SHA-256 cb676363c7f3bb90f02990d018d1f23f1c71299dc88c638330e482e578bfbc32
+Page 2: 2026-12-21T17:26:13.023Z to 2026-12-21T17:26:13.475Z, HTTP 200, SHA-256 208ab88eb582837a6ca991d5657ba1adfeda6618d08acca0717e2fd354c9b9cf
+Page 3: 2026-12-21T17:26:13.481Z to 2026-12-21T17:26:13.888Z, HTTP 200, SHA-256 ee8fe9bd7f8a617e346d7a84ceb4851a0547bf5bd0bd8c4bc612787f3c6c7a39
+Page 4: 2026-12-21T17:26:13.893Z to 2026-12-21T17:26:14.290Z, HTTP 200, SHA-256 5ab83febc77cceae4ab345ecdf14b3b2c6eb81f6948c87ad07c8ebef9aaf6f9b
+Page 5: 2026-12-21T17:26:14.294Z to 2026-12-21T17:26:14.589Z, HTTP 200, SHA-256 4e2f4854012fbc9c80c76494d5c8269cb5c66bf29cfa8787e8e59e4207e8631f
+Private snapshot SHA-256 (uncompressed): 9feb5a0a834530a88540df0182611bd86a2f407deae6295e09fd06ebc8a3f1c0
