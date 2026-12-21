@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 201728863_FOLLOW_aee_gob_Pangea_Prop_95e52a9426df
+Change: FOLLOW (inferred from account IDs)
+Source: @aee_gob (ID 1666370460802490371) https://x.com/aee_gob
+Target: @Pangea_Prop (ID 968587858549399552) https://x.com/Pangea_Prop
+X account fields (JSON extract): {"id":"968587858549399552","name":"Pangea Propulsion","username":"Pangea_Prop"}
+Observed at (UTC): 2026-12-21T20:17:28.863Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 150
+GET https://api.twitter.com/2/users/1666370460802490371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T04:57:24.448Z to 2026-12-21T04:57:24.739Z, HTTP 200, SHA-256 034d3406a78080fa212395247a5fd9735feac8a5f8cbe00c2d9912279b3ad4dd
+Private snapshot SHA-256 (uncompressed): 7e05f2a1d5e254bb0c8b3dffbc3e66931e55d9444838ab19105b35e2679736fc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 151
+GET https://api.twitter.com/2/users/1666370460802490371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T20:17:28.578Z to 2026-12-21T20:17:28.863Z, HTTP 200, SHA-256 bd159276ac0c94d3622bdd2dbcbc344df856711f8e88eb56aad027690355db39
+Private snapshot SHA-256 (uncompressed): 4e595d9d7967310b03831a156c0d72f2d92a40e439abe517f809a198e262637e
