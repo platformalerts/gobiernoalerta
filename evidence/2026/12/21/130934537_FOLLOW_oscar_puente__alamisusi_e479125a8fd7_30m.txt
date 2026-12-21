@@ -1,0 +1,33 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130934537_FOLLOW_oscar_puente__alamisusi_e479125a8fd7.txt
+Original SHA-256: 562e3430637c5ab911633f30db03e9815910e4bcbe773ec9a24e0d3a1f2f619c
+Change: FOLLOW @oscar_puente_ (ID 215792549) -> @alamisusi (ID 411072728)
+Original observation (UTC): 2026-12-21T13:09:34.537Z
+Verified at (UTC): 2026-12-21T13:39:43.941Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T13:09:36.256Z
+Profile response SHA-256: d93fe153349d2d5602c3170f9c61e8158dd2976c5ad3c7a9fb1474499fe54a18
+Latest visible post (UTC): 2026-12-21T09:51:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 9542
+GET https://api.twitter.com/2/users/215792549/following?max_results=1000
+Pages: 10 (no further token)
+Page 1: 2026-12-21T13:39:39.846Z to 2026-12-21T13:39:40.211Z, HTTP 200, SHA-256 8b32fcbb266241ec4d967a0cb8fa6002855c1805a1a78719cd54c4dc9cb4f23b
+Page 2: 2026-12-21T13:39:40.214Z to 2026-12-21T13:39:40.683Z, HTTP 200, SHA-256 3de9362efd8f8a8c4bafa27dd48b108d8a9d6e32887ec4c229fc8d30a5582a79
+Page 3: 2026-12-21T13:39:40.689Z to 2026-12-21T13:39:41.077Z, HTTP 200, SHA-256 bd8a42d53b619968eba3097f05df069aeb220cba66871a2900f76ec793fce9e1
+Page 4: 2026-12-21T13:39:41.080Z to 2026-12-21T13:39:41.472Z, HTTP 200, SHA-256 70dc4bea1da988bd86280627836eadd3d75af22ccb551dfb3d5cc5950a7b9a20
+Page 5: 2026-12-21T13:39:41.479Z to 2026-12-21T13:39:41.904Z, HTTP 200, SHA-256 fd105ecd2e75f67fd69f727d9b8836d6c2db751df4600ef37b01aef47f9ed2d8
+Page 6: 2026-12-21T13:39:41.910Z to 2026-12-21T13:39:42.324Z, HTTP 200, SHA-256 42cb6f73f088e8c3870739e6efbab85a33de22d548f7c5fe9f928e98d52a2b02
+Page 7: 2026-12-21T13:39:42.328Z to 2026-12-21T13:39:42.773Z, HTTP 200, SHA-256 4c337cd22a9ca1cd03cbdb0777cfbf2e4b2f8aebea3634dbe3bdba1520c7fc39
+Page 8: 2026-12-21T13:39:42.777Z to 2026-12-21T13:39:43.197Z, HTTP 200, SHA-256 3bfc5fd4c826220555fc876e6a7fd90944cdb2203d5da6efe5d168c4b54e65db
+Page 9: 2026-12-21T13:39:43.201Z to 2026-12-21T13:39:43.586Z, HTTP 200, SHA-256 16861040c6f1fc73aa6b0b0aacb1656e298cdd327d8bf53805eba1e99e91263f
+Page 10: 2026-12-21T13:39:43.587Z to 2026-12-21T13:39:43.941Z, HTTP 200, SHA-256 ac4b218b7d35ef497c2630d0ee963a1114a8579fae1f1557fce6cc720d207cf5
+Private snapshot SHA-256 (uncompressed): 872359b2e5470cc8172c394c3d119d51d5facbefbde6b41ec3b76f893ccb42b7
