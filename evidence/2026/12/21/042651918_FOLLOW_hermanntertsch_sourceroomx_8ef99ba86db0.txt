@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 042651918_FOLLOW_hermanntertsch_sourceroomx_8ef99ba86db0
+Change: FOLLOW (inferred from account IDs)
+Source: @hermanntertsch (ID 257332880) https://x.com/hermanntertsch
+Target: @sourceroomx (ID 2124164729027317760) https://x.com/sourceroomx
+X account fields (JSON extract): {"id":"2124164729027317760","name":"Source Room","username":"sourceroomx"}
+Observed at (UTC): 2026-12-21T04:26:51.918Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4792
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T22:12:20.775Z to 2026-12-20T22:12:21.160Z, HTTP 200, SHA-256 91a235920cd9bd0aa797103df3a06f4ec4749e72877d8e67e8b4976c3210666f
+Page 2: 2026-12-20T22:12:21.166Z to 2026-12-20T22:12:21.531Z, HTTP 200, SHA-256 91cbff55cab85b7e8a1e59d680d2750ddbc76017115217435f2ac029c6df7595
+Page 3: 2026-12-20T22:12:21.539Z to 2026-12-20T22:12:21.930Z, HTTP 200, SHA-256 614ad102581242faf3718154309b698ab054655c86ae0abf409e93784bacc801
+Page 4: 2026-12-20T22:12:21.935Z to 2026-12-20T22:12:22.598Z, HTTP 200, SHA-256 a972b041f1646209af2d21b63b2fcffb1e58ba43c4fcc565d0ddf49ff4377289
+Page 5: 2026-12-20T22:12:22.602Z to 2026-12-20T22:12:22.935Z, HTTP 200, SHA-256 9c484643b89031bbf6acb3339afdf477279fd7c4916470b915dbdbab9c6bd0f4
+Private snapshot SHA-256 (uncompressed): a7e54f98d6b01e3a75799efb487db74a41a00c5d057f9d1221c3bb62be18d2fc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4794
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T04:26:49.848Z to 2026-12-21T04:26:50.332Z, HTTP 200, SHA-256 26172fcec1e604aee065a36385f4287cdf031bdbf1ff4b877a09d63bb2b4dbc7
+Page 2: 2026-12-21T04:26:50.337Z to 2026-12-21T04:26:50.745Z, HTTP 200, SHA-256 9642dca75b8d2b9a86afa5d022d153dfd95d2253395ff95b318e11c34df0058b
+Page 3: 2026-12-21T04:26:50.752Z to 2026-12-21T04:26:51.118Z, HTTP 200, SHA-256 ec9169ea2f5f13f0385836e051c2f82556db4ccbc80606f8527cb341be71bd8a
+Page 4: 2026-12-21T04:26:51.120Z to 2026-12-21T04:26:51.513Z, HTTP 200, SHA-256 ed548c1734e19f3deff5892a7b9b29febc3f12f5f740860004d5805a5f3d3a50
+Page 5: 2026-12-21T04:26:51.517Z to 2026-12-21T04:26:51.918Z, HTTP 200, SHA-256 0fc7f042e015b4142777e244aedbcdba935ee8551aac5e2687c93e0b003749d7
+Private snapshot SHA-256 (uncompressed): a5e7b1da9b02cb185adfa48b0cc21157bc7b77b41dc86d8f7ba3dd175b35e0d1
