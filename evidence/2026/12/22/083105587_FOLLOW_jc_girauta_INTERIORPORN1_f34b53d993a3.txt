@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 083105587_FOLLOW_jc_girauta_INTERIORPORN1_f34b53d993a3
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @INTERIORPORN1 (ID 1248652254925774848) https://x.com/INTERIORPORN1
+X account fields (JSON extract): {"id":"1248652254925774848","name":"INTERIOR PORN","username":"INTERIORPORN1"}
+Observed at (UTC): 2026-12-22T08:31:05.587Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 918
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T00:44:59.432Z to 2026-12-22T00:44:59.840Z, HTTP 200, SHA-256 abf843c635e096569ce7b2d0bf96185a5ce10b9b01b3904693b86f95b8555880
+Private snapshot SHA-256 (uncompressed): 62f9e495aed0d61103ad7839eda8de96c7bf68f6da07057876c28eec901e72eb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 919
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:31:05.248Z to 2026-12-22T08:31:05.587Z, HTTP 200, SHA-256 6bd9414411cb276a8beb98fa68319bfc1021a665266e3e34230658c39d619d83
+Private snapshot SHA-256 (uncompressed): e32b3259d12f5cf53ee864faf4de0c18862e076fc4c1c2c107f4317a9326e665
