@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174734713_UNFOLLOW_jse_org_JLRiegoLuque_6737c9c1f966.txt
+Original SHA-256: f4b226c611ef0b067fae3b2472cb774c96859d2bffc078325b0623c6a24306e7
+Change: UNFOLLOW @jse_org (ID 93033748) -> @JLRiegoLuque (ID 317035801)
+Original observation (UTC): 2026-12-22T17:47:34.713Z
+Verified at (UTC): 2026-12-22T18:17:45.932Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T17:47:42.067Z
+Profile response SHA-256: 66fb58041d8dfc35167d43f2a70b2b34f3cdc94c50cd3cc10a05d3bda3c58113
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2652
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T18:17:44.881Z to 2026-12-22T18:17:45.245Z, HTTP 200, SHA-256 633d418b62176643ccea52c4909f3a13d8553d962d05e7abbb9755019ed0e918
+Page 2: 2026-12-22T18:17:45.248Z to 2026-12-22T18:17:45.583Z, HTTP 200, SHA-256 02524e44f0d81f21d5bfe0221140bfb8e41412cb4b5ada6138b866bc203430dd
+Page 3: 2026-12-22T18:17:45.589Z to 2026-12-22T18:17:45.932Z, HTTP 200, SHA-256 c5b2716bbb74dde9d7d8ef065d5afc3698f7dfb82df4d588cd74a8eb64370f92
+Private snapshot SHA-256 (uncompressed): 2efd597fb1aeba6ba8d1fff1558728bf824d427e2e833afae5b6415ce488efa8
