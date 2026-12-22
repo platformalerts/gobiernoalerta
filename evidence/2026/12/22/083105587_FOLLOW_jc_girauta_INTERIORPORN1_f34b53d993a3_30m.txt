@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083105587_FOLLOW_jc_girauta_INTERIORPORN1_f34b53d993a3.txt
+Original SHA-256: 611f3e36530ae07e7e06897f1613b31480b84815d48ad85f6c9f57a4e906ba27
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @INTERIORPORN1 (ID 1248652254925774848)
+Original observation (UTC): 2026-12-22T08:31:05.587Z
+Verified at (UTC): 2026-12-22T09:01:07.639Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:31:10.086Z
+Profile response SHA-256: 38be0028f5d30d7af02e2701487b24a3ff049f0019e317ab2af62d79344366f9
+Latest visible post (UTC): 2026-12-22T06:37:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 919
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T09:01:07.280Z to 2026-12-22T09:01:07.639Z, HTTP 200, SHA-256 6bd9414411cb276a8beb98fa68319bfc1021a665266e3e34230658c39d619d83
+Private snapshot SHA-256 (uncompressed): f5df5dbbe60859f529bda49695695aa94f092f978c3de5094f5ba4441e0284ac
