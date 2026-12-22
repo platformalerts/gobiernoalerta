@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121930488_UNFOLLOW_jorgebuxade_Jorgee111223_e538f7d349a0.txt
+Original SHA-256: 042c7c2b918cee1c09e67af7b41c696ccb35801cbe22da6f1fb52339ce06125f
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @Jorgee111223 (ID 2084932079066742784)
+Original observation (UTC): 2026-12-22T12:19:30.488Z
+Verified at (UTC): 2026-12-22T12:49:33.504Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T12:19:36.148Z
+Profile response SHA-256: 3cedbecaa4f8f84c4be00d1f5cd2c53a352fbc993ca809007864efd4b4508dad
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6318
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-22T12:49:30.862Z to 2026-12-22T12:49:31.254Z, HTTP 200, SHA-256 ae8642126aa4d6c454a68d7a43d0640b95f33be020e63382c2be7394135b9f95
+Page 2: 2026-12-22T12:49:31.257Z to 2026-12-22T12:49:31.628Z, HTTP 200, SHA-256 5239aab42b3934bbd04c3e30db8dd3c9d3443b0b18198810dd0ac3893b5ed45f
+Page 3: 2026-12-22T12:49:31.638Z to 2026-12-22T12:49:32.023Z, HTTP 200, SHA-256 6435c91c4ce61360a1039b3447b47d64eccde0452b5e944492efb47056520436
+Page 4: 2026-12-22T12:49:32.028Z to 2026-12-22T12:49:32.353Z, HTTP 200, SHA-256 80429889c197ca363e8705f5ed1e72edca19840fbbfcb0a6b6d783f64924f18b
+Page 5: 2026-12-22T12:49:32.362Z to 2026-12-22T12:49:32.780Z, HTTP 200, SHA-256 06e56178545558032a1c47f997b66f9ccb8e50d24bdf398c72232a4c9514fe26
+Page 6: 2026-12-22T12:49:32.788Z to 2026-12-22T12:49:33.205Z, HTTP 200, SHA-256 5b435fe94405c4dd346d8464869b6272907da1376bb901a79786d318be49d849
+Page 7: 2026-12-22T12:49:33.212Z to 2026-12-22T12:49:33.504Z, HTTP 200, SHA-256 154b0461ace2b3efee8dca7efdb7be09f10b8611be1966aa26229422fdc0ff0c
+Private snapshot SHA-256 (uncompressed): e2937056a370e4d3bf153e4ddb33f406706a3eee7b18848f37de7a37ccf37a08
