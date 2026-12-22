@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170718651_UNFOLLOW_gobmapa_EUAtlantic_00ebe99bc250.txt
+Original SHA-256: 0a95472bafd14d69100d78b64b939139b42f6cd93a7928ac5def6b55dcedcd7f
+Change: UNFOLLOW @gobmapa (ID 280425258) -> @EUAtlantic (ID 2811296941)
+Original observation (UTC): 2026-12-22T17:07:18.651Z
+Verified at (UTC): 2026-12-22T17:37:23.713Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T17:07:24.295Z
+Profile response SHA-256: 26f3d3e9f595f6c65da1d4a933868c76332e5b9f5cff629413618977621412ad
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1467
+GET https://api.twitter.com/2/users/280425258/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T17:37:22.850Z to 2026-12-22T17:37:23.388Z, HTTP 200, SHA-256 91e5e056a465f7e5f374e9f10897c243f27da9d95de81af5ddfe681a6fc935e0
+Page 2: 2026-12-22T17:37:23.391Z to 2026-12-22T17:37:23.713Z, HTTP 200, SHA-256 1dc5a1ed1d7e445f89a3782e1b959580db84b2bdb6d3f9fbcea83641d95e25b6
+Private snapshot SHA-256 (uncompressed): 4eed3e44d32b349dbf57b57d5b520cfc942fe57740528924c464e7a46173f385
