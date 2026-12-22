@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 233633819_FOLLOW_madrid_bcarabante_dbd842a61699
+Change: FOLLOW (inferred from account IDs)
+Source: @madrid (ID 816178) https://x.com/madrid
+Target: @bcarabante (ID 262337416) https://x.com/bcarabante
+X account fields (JSON extract): {"id":"262337416","name":"Borja Carabante","username":"bcarabante"}
+Observed at (UTC): 2026-12-22T23:36:33.819Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 163
+GET https://api.twitter.com/2/users/816178/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T05:58:23.515Z to 2026-12-22T05:58:23.768Z, HTTP 200, SHA-256 95425a9274b56c1d6c6c70e7e92493725be69e85dafa4f65b4dca7e8c8b51f37
+Private snapshot SHA-256 (uncompressed): 92eecb12518bbde4bbb1bc46aaa326a95f230507aecacdf497b74b2279967fad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 164
+GET https://api.twitter.com/2/users/816178/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T23:36:33.549Z to 2026-12-22T23:36:33.819Z, HTTP 200, SHA-256 9364e612b6356c44a6403a40a80b2c8586c321ea60a56570b3e7eff8c2fce315
+Private snapshot SHA-256 (uncompressed): 407ccaf1c37f3c1c81a04869be46e74129bf45864d99ffe58342c5f2b9ef0229
