@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 124322179_FOLLOW_teresaribera_Matxistometro_450ebc2b2e58
+Change: FOLLOW (inferred from account IDs)
+Source: @teresaribera (ID 442932958) https://x.com/teresaribera
+Target: @Matxistometro (ID 1183084939979448320) https://x.com/Matxistometro
+X account fields (JSON extract): {"id":"1183084939979448320","name":"Matxistómetro","username":"Matxistometro"}
+Observed at (UTC): 2026-12-22T12:43:22.179Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1906
+GET https://api.twitter.com/2/users/442932958/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T01:38:09.009Z to 2026-12-22T01:38:09.400Z, HTTP 200, SHA-256 46c9284e7344d5302260ba506108f2a95395fe4d76164142a79dc56481e0eaf2
+Page 2: 2026-12-22T01:38:09.402Z to 2026-12-22T01:38:09.926Z, HTTP 200, SHA-256 803788617059a221c6c542d5e13c72179a31958b4f3b994313856785ec3f68b1
+Private snapshot SHA-256 (uncompressed): cb573c4dcdda7cdb616eb9a05b192fc826277f83ccefb14bfdef4771dcf967a6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1907
+GET https://api.twitter.com/2/users/442932958/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T12:43:21.315Z to 2026-12-22T12:43:21.738Z, HTTP 200, SHA-256 bf3e76908ec6b92c187a87c60dc43b7f8e87104f76976d3d9df27239d4b56c16
+Page 2: 2026-12-22T12:43:21.741Z to 2026-12-22T12:43:22.179Z, HTTP 200, SHA-256 13fe8bb46abc63f522f704985bcabde50a3e79d74ae110db1433d0cab900d735
+Private snapshot SHA-256 (uncompressed): 1674c3e37b60cc5c0e5d896edbf422363fe0e32f3a2850dd95e771d200cbc5af
