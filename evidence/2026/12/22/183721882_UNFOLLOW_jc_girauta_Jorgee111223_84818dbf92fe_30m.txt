@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183721882_UNFOLLOW_jc_girauta_Jorgee111223_84818dbf92fe.txt
+Original SHA-256: cfba75df2307feedc83838a81b23ed8975f50c9ba53c1c78f66871e1852cb20e
+Change: UNFOLLOW @jc_girauta (ID 1833826504737738752) -> @Jorgee111223 (ID 2084932079066742784)
+Original observation (UTC): 2026-12-22T18:37:21.882Z
+Verified at (UTC): 2026-12-22T19:07:32.564Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T18:37:33.584Z
+Profile response SHA-256: 3cedbecaa4f8f84c4be00d1f5cd2c53a352fbc993ca809007864efd4b4508dad
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 920
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T19:07:32.190Z to 2026-12-22T19:07:32.564Z, HTTP 200, SHA-256 caf2b8e9da1e870b0b6e0a5157a44498fa241651d30a7b842e878a5e58b9e3c7
+Private snapshot SHA-256 (uncompressed): 3b70ba3849573adb73c51622c753a8a6d238f7473d0276ce2955774a748d8599
