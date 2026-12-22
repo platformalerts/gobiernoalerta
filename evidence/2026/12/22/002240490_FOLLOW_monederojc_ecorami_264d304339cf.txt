@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 002240490_FOLLOW_monederojc_ecorami_264d304339cf
+Change: FOLLOW (inferred from account IDs)
+Source: @monederojc (ID 108670198) https://x.com/monederojc
+Target: @ecorami (ID 2321128483) https://x.com/ecorami
+X account fields (JSON extract): {"id":"2321128483","name":"Mr Rami","username":"ecorami"}
+Observed at (UTC): 2026-12-22T00:22:40.490Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T11:51:08.597Z to 2026-12-21T11:51:08.974Z, HTTP 200, SHA-256 da9e84dfad2ae52dc690fe274a57679de4d2fc1312e54ea022e248d1b57c41c2
+Page 2: 2026-12-21T11:51:08.976Z to 2026-12-21T11:51:09.288Z, HTTP 200, SHA-256 c9396c5c3968d95c00c34959890c1d58d5c385987ead050358fb06ae5f48c115
+Private snapshot SHA-256 (uncompressed): 3b750f3d4e18e60ac15d687cf2c27984e857838cdf85fd51ba90e306e007486f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1725
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T00:22:39.732Z to 2026-12-22T00:22:40.098Z, HTTP 200, SHA-256 77dba22a925e1e9046b6e95bde48b4a04e48a780fab70c309cc57b094b191185
+Page 2: 2026-12-22T00:22:40.099Z to 2026-12-22T00:22:40.490Z, HTTP 200, SHA-256 930b16fefdb6832dbdbdc90920357bbbd50b7b9fd5cef37679f2183820e738bb
+Private snapshot SHA-256 (uncompressed): 1c162840dda87a7a93eb3dc8208fc78ab15a1b3dc58c488156482b47f9d92a08
