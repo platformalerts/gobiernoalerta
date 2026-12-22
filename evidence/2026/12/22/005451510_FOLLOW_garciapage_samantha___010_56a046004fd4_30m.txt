@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005451510_FOLLOW_garciapage_samantha___010_56a046004fd4.txt
+Original SHA-256: beb35d967b2013a3bd5c6b4aed2515366139f6a7324db9f2f968617e956c04cb
+Change: FOLLOW @garciapage (ID 162409872) -> @samantha___010 (ID 418972846)
+Original observation (UTC): 2026-12-22T00:54:51.510Z
+Verified at (UTC): 2026-12-22T01:25:01.483Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T00:55:00.066Z
+Profile response SHA-256: 9a773c3f394ab3df94042797ce811e6b901e6e2435b3277bc67738fe1b06b175
+Latest visible post (UTC): 2026-12-20T17:34:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4140
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T01:24:59.856Z to 2026-12-22T01:25:00.181Z, HTTP 200, SHA-256 6e31d85d3db631350c5efd6bca46147822d8ce6cfa9b7f34ba103f65f852d4dd
+Page 2: 2026-12-22T01:25:00.183Z to 2026-12-22T01:25:00.530Z, HTTP 200, SHA-256 4bf7f046513374e96375a9d3d5f8f5de751b9b11c8dc2451811772a645cc8ffb
+Page 3: 2026-12-22T01:25:00.539Z to 2026-12-22T01:25:00.868Z, HTTP 200, SHA-256 370655917d1c28b26f8f460b7937e3f658356f40513a4c175542f090240cb3b0
+Page 4: 2026-12-22T01:25:00.874Z to 2026-12-22T01:25:01.217Z, HTTP 200, SHA-256 696ab7c2d5c0f7286b3ee5d0ad206bd9f097d3ba6626214ceb5582562b4d7b78
+Page 5: 2026-12-22T01:25:01.218Z to 2026-12-22T01:25:01.483Z, HTTP 200, SHA-256 ed110be0c5da8bd098a86ef039d47e5ff32cb1daff2984c56630de910dfec285
+Private snapshot SHA-256 (uncompressed): b7b4019ddc64d9cbf08882c09283b40a728b37f19c6fdb550f365544bc8d607d
