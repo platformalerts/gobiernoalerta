@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195308187_UNFOLLOW_susanadiaz_JLRiegoLuque_741b1927d520.txt
+Original SHA-256: c470bc6ff34457762408406a00d85856672f74240b2b59c13e32bf4da8734477
+Change: UNFOLLOW @susanadiaz (ID 911000017) -> @JLRiegoLuque (ID 317035801)
+Original observation (UTC): 2026-12-22T19:53:08.187Z
+Verified at (UTC): 2026-12-22T20:23:15.077Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T19:53:14.046Z
+Profile response SHA-256: 66fb58041d8dfc35167d43f2a70b2b34f3cdc94c50cd3cc10a05d3bda3c58113
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2191
+GET https://api.twitter.com/2/users/911000017/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T20:23:13.874Z to 2026-12-22T20:23:14.366Z, HTTP 200, SHA-256 a1e3213a655f7f6f177e12a0e31bbb15ec08b6d37acdfe5cfd8e0eaeeb05f856
+Page 2: 2026-12-22T20:23:14.371Z to 2026-12-22T20:23:14.780Z, HTTP 200, SHA-256 a826b60822f538f0a8f2c1e9f2ba2d3194167d9092252a4c4d0268f644a1a5cd
+Page 3: 2026-12-22T20:23:14.784Z to 2026-12-22T20:23:15.077Z, HTTP 200, SHA-256 bc540a3581111416d95f452b06098131a4a931274219a2d8df88ca7800ca34de
+Private snapshot SHA-256 (uncompressed): 70dcc401891d6ceae4bcf18e24c4f01a6304a2bef3f62c65b5c6a97df090a0e4
