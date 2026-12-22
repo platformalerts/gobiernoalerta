@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225310466_UNFOLLOW_socialistesval_teletipa_d5cc4af6dc5b.txt
+Original SHA-256: d6d8add3b05bb6abbd3f13b09ccb9d19b2122211db3556b421021eac3189304d
+Change: UNFOLLOW @socialistesval (ID 38458062) -> @teletipa (ID 27528421)
+Original observation (UTC): 2026-12-22T22:53:10.466Z
+Verified at (UTC): 2026-12-22T23:23:19.614Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-22T22:53:16.690Z
+Profile response SHA-256: ebada565b7f05c58430eb7a92e2f67a4b16c5b0bc7dbab4bdc33419e241e4976
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1607
+GET https://api.twitter.com/2/users/38458062/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T23:23:18.862Z to 2026-12-22T23:23:19.314Z, HTTP 200, SHA-256 d58f044b414648369760eabed2c09385849c4d0c5409d9ac868616819e41bd4c
+Page 2: 2026-12-22T23:23:19.316Z to 2026-12-22T23:23:19.614Z, HTTP 200, SHA-256 cc2b68c3dd86ef1c27362a9b5943caa3737b926c63cb6a02d718ed162c149efe
+Private snapshot SHA-256 (uncompressed): 72e29c2cbb4920f21ba3057dc64580ed8985816a6e69293329ff32e8e5eeda7e
