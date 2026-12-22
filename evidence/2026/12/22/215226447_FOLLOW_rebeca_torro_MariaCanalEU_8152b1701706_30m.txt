@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215226447_FOLLOW_rebeca_torro_MariaCanalEU_8152b1701706.txt
+Original SHA-256: 30d8d7f5a5aee6f7b2196d7a677dfa004446e2263ee0aa55f36dcf13bf95e691
+Change: FOLLOW @rebeca_torro (ID 98963212) -> @MariaCanalEU (ID 1769002770797895680)
+Original observation (UTC): 2026-12-22T21:52:26.447Z
+Verified at (UTC): 2026-12-22T22:22:37.877Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T21:52:31.175Z
+Profile response SHA-256: ba907f2b0b63476a21f2d5f24dd0968e92d30d95d63ff1ac15e2c667cf31c0ff
+Latest visible post (UTC): 2026-12-22T15:44:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4736
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T22:22:35.850Z to 2026-12-22T22:22:36.243Z, HTTP 200, SHA-256 9c2ba9ff443bf8c0399597a9935c636a17eed25fa69ed45e99c180fff444ff07
+Page 2: 2026-12-22T22:22:36.245Z to 2026-12-22T22:22:36.673Z, HTTP 200, SHA-256 ed277788080c39ed22d3160f90272196c99eb2e98c0b6e482920ef95e8c4b35b
+Page 3: 2026-12-22T22:22:36.679Z to 2026-12-22T22:22:37.107Z, HTTP 200, SHA-256 4d45caa93b87b9dfca8fc75d5c67c55aafffe20c6405cae87478040f6d2c82ef
+Page 4: 2026-12-22T22:22:37.109Z to 2026-12-22T22:22:37.520Z, HTTP 200, SHA-256 7139c3571d2e12d4bdf331dbe669bc4fc9dcbe8c3049b7caaffe19bbe24b32ef
+Page 5: 2026-12-22T22:22:37.524Z to 2026-12-22T22:22:37.877Z, HTTP 200, SHA-256 c032075842ff493b02e59c2a9845cf536d95348f5db922cb11f86410ae2b93db
+Private snapshot SHA-256 (uncompressed): 36f33c7292aa7f99d93f4b65b363bcc7ae24d54643368f0d03cd13ee7ae5761f
