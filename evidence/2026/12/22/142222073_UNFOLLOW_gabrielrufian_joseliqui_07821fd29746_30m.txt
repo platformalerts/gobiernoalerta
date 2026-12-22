@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142222073_UNFOLLOW_gabrielrufian_joseliqui_07821fd29746.txt
+Original SHA-256: b7d8dd143424b98cc0798dbed121ad3170f7f5e319cbc36bdf13545a5b7c91da
+Change: UNFOLLOW @gabrielrufian (ID 2904896141) -> @joseliqui (ID 761474130)
+Original observation (UTC): 2026-12-22T14:22:22.073Z
+Verified at (UTC): 2026-12-22T14:52:25.177Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T14:22:26.044Z
+Profile response SHA-256: 596bd1c3b72dc294da3d97588f83e627276ab954e6cc9da7d78a5c4fd75c5b90
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4885
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T14:52:22.977Z to 2026-12-22T14:52:23.564Z, HTTP 200, SHA-256 42e0d5d0375d1aa26fb0bb0ad36e4cbd53f1dc6d0c33e6416a16e6531f1634b7
+Page 2: 2026-12-22T14:52:23.567Z to 2026-12-22T14:52:23.949Z, HTTP 200, SHA-256 440cbd490b4cc0471dc0e140eca74b2560a3c56328409f937e21d4e3afc88359
+Page 3: 2026-12-22T14:52:23.956Z to 2026-12-22T14:52:24.468Z, HTTP 200, SHA-256 d938058264ce4160308253fd7d6b9696bead0f4a6e36d45d9701a82b0b50333e
+Page 4: 2026-12-22T14:52:24.469Z to 2026-12-22T14:52:24.818Z, HTTP 200, SHA-256 8be8ed576fa34b34ce89a91b55f9bb7056e7548456d71452959e0b3277f05f85
+Page 5: 2026-12-22T14:52:24.823Z to 2026-12-22T14:52:25.177Z, HTTP 200, SHA-256 35fa0ebe290fb6263dc54698c8489a2b9a02c907feb49b75ce82a9b84a82d1c9
+Private snapshot SHA-256 (uncompressed): 41ea6239f0388913cbe226176b7aac30b9c2b597d51198c6724dfee61b2009fd
