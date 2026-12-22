@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 154508764_FOLLOW_gpscongreso_Anabelmateos_a9deb0df0f22
+Change: FOLLOW (inferred from account IDs)
+Source: @gpscongreso (ID 522108784) https://x.com/gpscongreso
+Target: @Anabelmateos (ID 99113900) https://x.com/Anabelmateos
+X account fields (JSON extract): {"id":"99113900","name":"Anabel Mateos","username":"Anabelmateos"}
+Observed at (UTC): 2026-12-22T15:45:08.764Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1597
+GET https://api.twitter.com/2/users/522108784/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T08:46:21.623Z to 2026-12-22T08:46:22.063Z, HTTP 200, SHA-256 822ff03c4b3c4876b79202d70c321731f4b742cc7c0893dea77d1bdc42d0993c
+Page 2: 2026-12-22T08:46:22.068Z to 2026-12-22T08:46:22.408Z, HTTP 200, SHA-256 d9ac7d933a2f602b37f9b8d696e7669273d0224607663a59b3de0d65891af2f2
+Private snapshot SHA-256 (uncompressed): d02c0d910730e99ed29b42d5e96d888d9f9d0af31aaeea69cd928d8662ddb78e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1598
+GET https://api.twitter.com/2/users/522108784/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T15:45:07.735Z to 2026-12-22T15:45:08.256Z, HTTP 200, SHA-256 6c9b8d60b5bfd3c4950a3433dbc6e3946a090d5e9db359021c41e4badd52b406
+Page 2: 2026-12-22T15:45:08.261Z to 2026-12-22T15:45:08.764Z, HTTP 200, SHA-256 ac37c6d383b18e0cda135cf8f115dfee456bc3b56e40115c2575e568ff74432d
+Private snapshot SHA-256 (uncompressed): aeb32d86d8abd1e2b121b10242bb82ef8c51498415153301585cce34e12095cc
