@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 190520645_FOLLOW_adrianvl1982_ppfernandoperez_7181e3be6349
+Change: FOLLOW (inferred from account IDs)
+Source: @adrianvl1982 (ID 763382833) https://x.com/adrianvl1982
+Target: @ppfernandoperez (ID 3289733345) https://x.com/ppfernandoperez
+X account fields (JSON extract): {"id":"3289733345","name":"Fernando Pérez","username":"ppfernandoperez"}
+Observed at (UTC): 2026-12-22T19:05:20.645Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1418
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T10:22:14.983Z to 2026-12-22T10:22:15.385Z, HTTP 200, SHA-256 21ba1e93d615b571dc82507afa51ac4f74da4fc869ebc9710a716ef9d93c68ef
+Page 2: 2026-12-22T10:22:15.386Z to 2026-12-22T10:22:15.689Z, HTTP 200, SHA-256 aa2c55fe5051d079a4b73ed511629bd9b5d0a077ca12d3cd3d04892a23bc1167
+Private snapshot SHA-256 (uncompressed): d348f5d146efcc59bbc993863cdfeab309b961e045f317ad731a854fda6b1627
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1419
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T19:05:19.948Z to 2026-12-22T19:05:20.332Z, HTTP 200, SHA-256 3b62aa13b3d0d2ca1d0fd81a5a14c5c4afe81a3d7674f5b258610b8723249f10
+Page 2: 2026-12-22T19:05:20.334Z to 2026-12-22T19:05:20.645Z, HTTP 200, SHA-256 bbeb8c63f2e75fac0b3005e214e8dfe0e1cafe7e7110829e761f92cf0b2da02d
+Private snapshot SHA-256 (uncompressed): 9f6854a41371b0221d925bcc0d5252919d313f80549d1213a607434c891dc595
