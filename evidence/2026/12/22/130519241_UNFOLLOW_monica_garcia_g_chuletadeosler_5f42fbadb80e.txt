@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 130519241_UNFOLLOW_monica_garcia_g_chuletadeosler_5f42fbadb80e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @monica_garcia_g (ID 561857372) https://x.com/monica_garcia_g
+Target: @chuletadeosler (ID 2978554595) https://x.com/chuletadeosler
+X account fields (JSON extract): {"id":"2978554595","name":"La chuleta de Osler 🇵🇪🇵🇸","username":"chuletadeosler"}
+Observed at (UTC): 2026-12-22T13:05:19.241Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3245
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T14:56:18.573Z to 2026-12-21T14:56:18.985Z, HTTP 200, SHA-256 f6323c6b0d9a7e859b662ef4737e062cf02c2a2a739032e0b3656f99cae1834d
+Page 2: 2026-12-21T14:56:18.989Z to 2026-12-21T14:56:19.384Z, HTTP 200, SHA-256 aeb7851766cad6dd30e705342fdd6aa8b9887c7ad70ae117b093a3e988995e0e
+Page 3: 2026-12-21T14:56:19.390Z to 2026-12-21T14:56:19.801Z, HTTP 200, SHA-256 3f1d16359d3e328b1f5fc3a593db6a83570ec7de49031d6e055a8d47f2d4785b
+Page 4: 2026-12-21T14:56:19.805Z to 2026-12-21T14:56:20.069Z, HTTP 200, SHA-256 c9b51d9b070172bb6689b02ff16010cb9a45ea8f8577abdbf39c2a0e59c57ed5
+Private snapshot SHA-256 (uncompressed): efd63be4751b6927a2874d67dbd0fcf668408bfbeb28c1ec8f18929b82e3f261
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3244
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T13:05:17.377Z to 2026-12-22T13:05:17.753Z, HTTP 200, SHA-256 f6323c6b0d9a7e859b662ef4737e062cf02c2a2a739032e0b3656f99cae1834d
+Page 2: 2026-12-22T13:05:17.759Z to 2026-12-22T13:05:18.384Z, HTTP 200, SHA-256 f3f9e84658366e0af56d7ec646b194c00b289928ed4c4f7ee82596c1259a443f
+Page 3: 2026-12-22T13:05:18.390Z to 2026-12-22T13:05:18.946Z, HTTP 200, SHA-256 f11da32bec44f0ec6c4c905636af5cadf0e506503c883c10b37ae15121a7534d
+Page 4: 2026-12-22T13:05:18.948Z to 2026-12-22T13:05:19.241Z, HTTP 200, SHA-256 dde731169d74cd415f4556030c9a1b008101acb0fb9bf6c432865a2da3ed3432
+Private snapshot SHA-256 (uncompressed): 90bd1cebfb17508924ff22eca102c530f0791af64db8a3f33d1a5f5f859d4008
