@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130816884_FOLLOW_bea_fanjul_marcorunz99_8a2f94a591da.txt
+Original SHA-256: 07f3141cdda8b5ffd34c5fbb262c73eded34e5226aa33e009d710802089e4f77
+Change: FOLLOW @bea_fanjul (ID 320145391) -> @marcorunz99 (ID 2155526521)
+Original observation (UTC): 2026-12-22T13:08:16.884Z
+Verified at (UTC): 2026-12-22T13:38:26.703Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T13:08:24.041Z
+Profile response SHA-256: 8440bdf17e1d2e4408085dde45b960328a6564f6cc9674f91d19a388a8a07026
+Latest visible post (UTC): 2026-12-21T22:43:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1970
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T13:38:25.845Z to 2026-12-22T13:38:26.263Z, HTTP 200, SHA-256 24c12e250c1975861ea2f9462a42edfa4bdc8a8422a742ab030aae3c5642e343
+Page 2: 2026-12-22T13:38:26.266Z to 2026-12-22T13:38:26.703Z, HTTP 200, SHA-256 afb03bd2139292ab3ad1c13bbbee4d54cbbd61b053484465988d956c29e30390
+Private snapshot SHA-256 (uncompressed): f2685a9533f3c23bec9deec4d5759a097fe5378be8f3728104f982b812ceb347
