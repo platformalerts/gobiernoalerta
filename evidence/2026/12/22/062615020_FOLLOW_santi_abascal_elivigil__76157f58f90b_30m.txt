@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062615020_FOLLOW_santi_abascal_elivigil__76157f58f90b.txt
+Original SHA-256: 4c57a914ff3ed37e3b53d047549e9878fcbec51619a5bc56d88213d44f70d875
+Change: FOLLOW @santi_abascal (ID 260788584) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-22T06:26:15.020Z
+Verified at (UTC): 2026-12-22T06:56:20.621Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T06:26:17.366Z
+Profile response SHA-256: 5554030c7da7a5d2ab63b1b4a8f06e4dec688bad40959df68ed85b08a7ad887d
+Latest visible post (UTC): 2026-12-21T23:24:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4446
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T06:56:18.498Z to 2026-12-22T06:56:18.865Z, HTTP 200, SHA-256 b5e06bbac53b8c5ad7294386ca14cccbcb14d85499c2ddfa95b2d876780165db
+Page 2: 2026-12-22T06:56:18.870Z to 2026-12-22T06:56:19.346Z, HTTP 200, SHA-256 bda163cd4d3fa6c16908adbdc086556c87cd95629e2bf6774c1d7ea99d10be88
+Page 3: 2026-12-22T06:56:19.353Z to 2026-12-22T06:56:19.815Z, HTTP 200, SHA-256 ec8df5ad9f4c191e06eff261f7306dcf1b56db4765b12d535b86659b4d7ded58
+Page 4: 2026-12-22T06:56:19.820Z to 2026-12-22T06:56:20.201Z, HTTP 200, SHA-256 5894be3909f6fc4d15252cdb4f1395defab9f17df85488cb5410b85f1e5cc4f5
+Page 5: 2026-12-22T06:56:20.204Z to 2026-12-22T06:56:20.621Z, HTTP 200, SHA-256 bb81302ec23078a5abba3d86f20a5b32b9d88e676c19b15fcf9dedaae2ade510
+Private snapshot SHA-256 (uncompressed): 74eb9ef8661f300d61f36c0e159dc899bff93b3b93d2e84472792b3d93ab543e
