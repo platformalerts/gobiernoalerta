@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 060009493_FOLLOW_imbrodamelilla_porai88271478_63c98e8e1718
+Change: FOLLOW (inferred from account IDs)
+Source: @imbrodamelilla (ID 274008249) https://x.com/imbrodamelilla
+Target: @porai88271478 (ID 1273615947753050114) https://x.com/porai88271478
+X account fields (JSON extract): {"id":"1273615947753050114","name":"Epic Moment Daily","username":"porai88271478"}
+Observed at (UTC): 2026-12-22T06:00:09.493Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 369
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T06:56:15.667Z to 2026-12-21T06:56:15.951Z, HTTP 200, SHA-256 9afcb3ccdd3ec047a2525ce36b34d71f87fbb836f22b66cf84c6d222652c8f08
+Private snapshot SHA-256 (uncompressed): 9841cf255b19ee60f0784b34e49250f4adcf13c9326d3169be887e717f678303
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 370
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:00:09.212Z to 2026-12-22T06:00:09.493Z, HTTP 200, SHA-256 4ddbb82f0cbc57d95214271e143f7171395ad15c5c6db175074a83976f0174cf
+Private snapshot SHA-256 (uncompressed): 7d44c8a324b5eb862721839fb5489f3d941edb89fe918b8542e00539b472b159
