@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 170718651_UNFOLLOW_gobmapa_EUAtlantic_00ebe99bc250
+Change: UNFOLLOW (inferred from account IDs)
+Source: @gobmapa (ID 280425258) https://x.com/gobmapa
+Target: @EUAtlantic (ID 2811296941) https://x.com/EUAtlantic
+X account fields (JSON extract): {"id":"2811296941","name":"EU Atlantic Strategy","username":"EUAtlantic"}
+Observed at (UTC): 2026-12-22T17:07:18.651Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1468
+GET https://api.twitter.com/2/users/280425258/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T10:30:06.982Z to 2026-12-22T10:30:07.478Z, HTTP 200, SHA-256 576a1de2379fa31a62620fa8231752b9710dd6bd25899fe4b84e1fdc7fcb18f3
+Page 2: 2026-12-22T10:30:07.481Z to 2026-12-22T10:30:07.887Z, HTTP 200, SHA-256 9dc85ff8c093766ed84a722990fea55d3a69a222aaa37261d21d8ed1e6f71ab1
+Private snapshot SHA-256 (uncompressed): f5cee202f767b837ea57b2554e93aa0bb6cd3aa72a7c9a45b05318b118451c3c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1467
+GET https://api.twitter.com/2/users/280425258/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T17:07:17.921Z to 2026-12-22T17:07:18.346Z, HTTP 200, SHA-256 91e5e056a465f7e5f374e9f10897c243f27da9d95de81af5ddfe681a6fc935e0
+Page 2: 2026-12-22T17:07:18.348Z to 2026-12-22T17:07:18.651Z, HTTP 200, SHA-256 1dc5a1ed1d7e445f89a3782e1b959580db84b2bdb6d3f9fbcea83641d95e25b6
+Private snapshot SHA-256 (uncompressed): 43b2a6bbfabe15af4919832ee279ce49f507e2661af41cebcb78a2755c06f5ba
