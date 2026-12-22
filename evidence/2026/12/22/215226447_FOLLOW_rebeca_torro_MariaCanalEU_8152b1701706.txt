@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 215226447_FOLLOW_rebeca_torro_MariaCanalEU_8152b1701706
+Change: FOLLOW (inferred from account IDs)
+Source: @rebeca_torro (ID 98963212) https://x.com/rebeca_torro
+Target: @MariaCanalEU (ID 1769002770797895680) https://x.com/MariaCanalEU
+X account fields (JSON extract): {"id":"1769002770797895680","name":"MCanalFontcubertaEU","username":"MariaCanalEU"}
+Observed at (UTC): 2026-12-22T21:52:26.447Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4735
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T17:28:05.438Z to 2026-12-22T17:28:05.900Z, HTTP 200, SHA-256 5848d93e0692be452c27c74a60eaab6c1e496e46dde4adb1f7c75c560f137bab
+Page 2: 2026-12-22T17:28:05.903Z to 2026-12-22T17:28:06.263Z, HTTP 200, SHA-256 a039bb48f0bd49d30e660816be9ee0e09becce6c5ee7442b5f3fd9a35c418b8b
+Page 3: 2026-12-22T17:28:06.266Z to 2026-12-22T17:28:06.921Z, HTTP 200, SHA-256 391763a23cbe60f83d8e64c07ab9d72a83cedac6ef048b1c4163a6bbc8aa4d3c
+Page 4: 2026-12-22T17:28:06.925Z to 2026-12-22T17:28:07.315Z, HTTP 200, SHA-256 66b998371a5192cd7fbf98514d985f8d9d7d134e88bd3d7f281549924171c06a
+Page 5: 2026-12-22T17:28:07.320Z to 2026-12-22T17:28:07.668Z, HTTP 200, SHA-256 eca559c5954c01fa20101d7e587424d35ccbf3dff5eaa7202a1788e58c873c84
+Private snapshot SHA-256 (uncompressed): 11706ac0287010e17e51e548c0ea706692d909adaf51b548658b97b2d4462493
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4736
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T21:52:24.632Z to 2026-12-22T21:52:24.985Z, HTTP 200, SHA-256 9c2ba9ff443bf8c0399597a9935c636a17eed25fa69ed45e99c180fff444ff07
+Page 2: 2026-12-22T21:52:24.987Z to 2026-12-22T21:52:25.317Z, HTTP 200, SHA-256 ed277788080c39ed22d3160f90272196c99eb2e98c0b6e482920ef95e8c4b35b
+Page 3: 2026-12-22T21:52:25.320Z to 2026-12-22T21:52:25.671Z, HTTP 200, SHA-256 4d45caa93b87b9dfca8fc75d5c67c55aafffe20c6405cae87478040f6d2c82ef
+Page 4: 2026-12-22T21:52:25.676Z to 2026-12-22T21:52:26.031Z, HTTP 200, SHA-256 7139c3571d2e12d4bdf331dbe669bc4fc9dcbe8c3049b7caaffe19bbe24b32ef
+Page 5: 2026-12-22T21:52:26.035Z to 2026-12-22T21:52:26.447Z, HTTP 200, SHA-256 c032075842ff493b02e59c2a9845cf536d95348f5db922cb11f86410ae2b93db
+Private snapshot SHA-256 (uncompressed): 14feb408aa62aeea01f27553c7d4928c8661384fe498d8f79e04c5ab45cb8ef4
