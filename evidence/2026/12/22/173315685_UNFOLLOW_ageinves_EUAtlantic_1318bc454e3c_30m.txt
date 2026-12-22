@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173315685_UNFOLLOW_ageinves_EUAtlantic_1318bc454e3c.txt
+Original SHA-256: de689ef55a2fa4a2a6a12d4bb76366abd3280529fb541384c9bd5ad545508444
+Change: UNFOLLOW @ageinves (ID 192981712) -> @EUAtlantic (ID 2811296941)
+Original observation (UTC): 2026-12-22T17:33:15.685Z
+Verified at (UTC): 2026-12-22T18:03:23.552Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T17:33:23.936Z
+Profile response SHA-256: 26f3d3e9f595f6c65da1d4a933868c76332e5b9f5cff629413618977621412ad
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1104
+GET https://api.twitter.com/2/users/192981712/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T18:03:22.851Z to 2026-12-22T18:03:23.265Z, HTTP 200, SHA-256 7c0123b345075899313de63ff19c248e66208b4e2e12f3a627457682423123d3
+Page 2: 2026-12-22T18:03:23.268Z to 2026-12-22T18:03:23.552Z, HTTP 200, SHA-256 e564088291007740b3cb51a84548a07c4e920d406c134757322699e4fde0e070
+Private snapshot SHA-256 (uncompressed): 86cca65448b88a530321f9e0277e97b8a4323ac4aabc376312514f7b12c135a9
