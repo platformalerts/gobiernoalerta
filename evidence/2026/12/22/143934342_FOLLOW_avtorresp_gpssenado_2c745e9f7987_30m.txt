@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143934342_FOLLOW_avtorresp_gpssenado_2c745e9f7987.txt
+Original SHA-256: 7e235877272d7b649f5d1adb3f27db82ead24549f220663714ddeeab31ddf4d5
+Change: FOLLOW @avtorresp (ID 484049273) -> @gpssenado (ID 20690104)
+Original observation (UTC): 2026-12-22T14:39:34.342Z
+Verified at (UTC): 2026-12-22T15:09:39.649Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T14:39:37.361Z
+Profile response SHA-256: e39bb73aea5f113b78bb6726e681c9239d111061e0a6a2323d97af95c3ac8160
+Latest visible post (UTC): 2026-12-22T10:46:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1711
+GET https://api.twitter.com/2/users/484049273/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T15:09:38.948Z to 2026-12-22T15:09:39.299Z, HTTP 200, SHA-256 0c85db563fac23590a87c932dd9e34cc6f37e377745b8c1e567202a19e61380a
+Page 2: 2026-12-22T15:09:39.301Z to 2026-12-22T15:09:39.649Z, HTTP 200, SHA-256 1c559cdbc6139fc75d8da97cf88ee8e5bce2920d6673e01d98d20b1c4ca5c27a
+Private snapshot SHA-256 (uncompressed): 450b3e278620e06877da5cb39ae93a19c1bda06017fdf2901791f51bcf596808
