@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121930488_FOLLOW_jorgebuxade_juandimc_20b70676df2d.txt
+Original SHA-256: ab6038393c515ba4a411787578b73a877f0c43db6f4f9ad16f921534b0736912
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @juandimc (ID 164179219)
+Original observation (UTC): 2026-12-22T12:19:30.488Z
+Verified at (UTC): 2026-12-22T12:49:33.504Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T12:19:35.903Z
+Profile response SHA-256: cd6012b5ae5ec003d9b5084b6a95c7487acd4b2ccb23348b160fa17128e2f063
+Latest visible post (UTC): 2026-12-22T11:20:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6318
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-22T12:49:30.862Z to 2026-12-22T12:49:31.254Z, HTTP 200, SHA-256 ae8642126aa4d6c454a68d7a43d0640b95f33be020e63382c2be7394135b9f95
+Page 2: 2026-12-22T12:49:31.257Z to 2026-12-22T12:49:31.628Z, HTTP 200, SHA-256 5239aab42b3934bbd04c3e30db8dd3c9d3443b0b18198810dd0ac3893b5ed45f
+Page 3: 2026-12-22T12:49:31.638Z to 2026-12-22T12:49:32.023Z, HTTP 200, SHA-256 6435c91c4ce61360a1039b3447b47d64eccde0452b5e944492efb47056520436
+Page 4: 2026-12-22T12:49:32.028Z to 2026-12-22T12:49:32.353Z, HTTP 200, SHA-256 80429889c197ca363e8705f5ed1e72edca19840fbbfcb0a6b6d783f64924f18b
+Page 5: 2026-12-22T12:49:32.362Z to 2026-12-22T12:49:32.780Z, HTTP 200, SHA-256 06e56178545558032a1c47f997b66f9ccb8e50d24bdf398c72232a4c9514fe26
+Page 6: 2026-12-22T12:49:32.788Z to 2026-12-22T12:49:33.205Z, HTTP 200, SHA-256 5b435fe94405c4dd346d8464869b6272907da1376bb901a79786d318be49d849
+Page 7: 2026-12-22T12:49:33.212Z to 2026-12-22T12:49:33.504Z, HTTP 200, SHA-256 154b0461ace2b3efee8dca7efdb7be09f10b8611be1966aa26229422fdc0ff0c
+Private snapshot SHA-256 (uncompressed): e2937056a370e4d3bf153e4ddb33f406706a3eee7b18848f37de7a37ccf37a08
