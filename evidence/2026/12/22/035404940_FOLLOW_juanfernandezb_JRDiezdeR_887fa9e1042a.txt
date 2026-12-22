@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 035404940_FOLLOW_juanfernandezb_JRDiezdeR_887fa9e1042a
+Change: FOLLOW (inferred from account IDs)
+Source: @juanfernandezb (ID 186380974) https://x.com/juanfernandezb
+Target: @JRDiezdeR (ID 435251614) https://x.com/JRDiezdeR
+X account fields (JSON extract): {"id":"435251614","name":"JR Díez de Revenga 🇪🇸","username":"JRDiezdeR"}
+Observed at (UTC): 2026-12-22T03:54:04.940Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1309
+GET https://api.twitter.com/2/users/186380974/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T07:25:38.656Z to 2026-12-21T07:25:38.993Z, HTTP 200, SHA-256 8c03d6f89a1e5db66123009b34392a21d056b91f268c5c11980f8a514d5b8ef4
+Page 2: 2026-12-21T07:25:38.996Z to 2026-12-21T07:25:39.259Z, HTTP 200, SHA-256 dde95f1a676f8b85c405e9236b1f0264c912d064042c8df5e9ed6a7a1c91ace9
+Private snapshot SHA-256 (uncompressed): 573ea2b74faf9532e86e47e313d9d2265395e63e68c796be2c82bc581fe307b7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1310
+GET https://api.twitter.com/2/users/186380974/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T03:54:04.246Z to 2026-12-22T03:54:04.657Z, HTTP 200, SHA-256 be52d1587821d699b6c8021028efa6d87a14bb30b1b4b64bc58ed9046cfc92df
+Page 2: 2026-12-22T03:54:04.660Z to 2026-12-22T03:54:04.940Z, HTTP 200, SHA-256 7c40d2bf121f63705c80bf20043e934789a75993364dd5230f6a83375c7a535a
+Private snapshot SHA-256 (uncompressed): e06cbe6f29729a5a5433fa1267039a813e5ae210455cf32cbddc3666a26b6fcf
