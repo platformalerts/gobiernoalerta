@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231322658_FOLLOW_eva_granados_emollick_7c7785d3aeb2.txt
+Original SHA-256: 44e2daabb5fbb7af13dd768bc5a38696ba83b13137d0104a022d79bf5b98433c
+Change: FOLLOW @eva_granados (ID 210607838) -> @emollick (ID 39125788)
+Original observation (UTC): 2026-12-22T23:13:22.658Z
+Verified at (UTC): 2026-12-22T23:43:30.242Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T23:13:24.455Z
+Profile response SHA-256: 6ce7f3210915abe09ea0b21391f73ffa7253110e0f880a3bab31233caa256939
+Latest visible post (UTC): 2026-12-22T19:07:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5810
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T23:43:27.879Z to 2026-12-22T23:43:28.231Z, HTTP 200, SHA-256 b95535888b99e162889bf37b26df2ecf1c31746e0be32efaf953175d3c86e1e4
+Page 2: 2026-12-22T23:43:28.233Z to 2026-12-22T23:43:28.644Z, HTTP 200, SHA-256 0d24add2f1c4bd1110df61cf7e02cef699862224af292148741c7e332e7ec541
+Page 3: 2026-12-22T23:43:28.649Z to 2026-12-22T23:43:29.060Z, HTTP 200, SHA-256 e11d5535b9ea75c05ec648e2bf972178727c45150f6ce7c294444e5c335db7bf
+Page 4: 2026-12-22T23:43:29.062Z to 2026-12-22T23:43:29.422Z, HTTP 200, SHA-256 451e94d0105cfc976834fa88a9304fc2a2a2b7d40a875467ea8d009c16ea0207
+Page 5: 2026-12-22T23:43:29.425Z to 2026-12-22T23:43:29.797Z, HTTP 200, SHA-256 4af6473330dbd9f043f9a7ab3f26a3abee6baad01f4a69691f71ec54a97b60d7
+Page 6: 2026-12-22T23:43:29.800Z to 2026-12-22T23:43:30.242Z, HTTP 200, SHA-256 81cd38310a6c264e7e7fca1c05ee023c069d322282fd3807f866b94a205d2b59
+Private snapshot SHA-256 (uncompressed): 3e666cbdc5546c6f3a3e1e0e664647dc073593ccc3b8e67d801519065a3ad8d8
