@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035404940_FOLLOW_juanfernandezb_JRDiezdeR_887fa9e1042a.txt
+Original SHA-256: 2a786c22e5dd23a61af514879a08dab38a09045962879f022c64b40a15034d22
+Change: FOLLOW @juanfernandezb (ID 186380974) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-22T03:54:04.940Z
+Verified at (UTC): 2026-12-22T04:24:14.719Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T03:54:15.256Z
+Profile response SHA-256: 954bd5e99b33b578225effd6c7fa2148d3d2be4dbee2ce1470439e024e2c6e53
+Latest visible post (UTC): 2026-12-21T22:03:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1310
+GET https://api.twitter.com/2/users/186380974/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T04:24:13.930Z to 2026-12-22T04:24:14.419Z, HTTP 200, SHA-256 be52d1587821d699b6c8021028efa6d87a14bb30b1b4b64bc58ed9046cfc92df
+Page 2: 2026-12-22T04:24:14.421Z to 2026-12-22T04:24:14.719Z, HTTP 200, SHA-256 7c40d2bf121f63705c80bf20043e934789a75993364dd5230f6a83375c7a535a
+Private snapshot SHA-256 (uncompressed): a0dd4fa92c946631dc3ec489f828aa51555fc070c7667c09ced2b009903f9d3b
