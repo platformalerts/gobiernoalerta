@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 190813568_FOLLOW_teshsidi_lmeghbouna_9abbad695586
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @lmeghbouna (ID 1322608825506168833) https://x.com/lmeghbouna
+X account fields (JSON extract): {"id":"1322608825506168833","name":"Yasmine, no Yasmina","username":"lmeghbouna"}
+Observed at (UTC): 2026-12-22T19:08:13.568Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2912
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T14:58:12.676Z to 2026-12-22T14:58:13.108Z, HTTP 200, SHA-256 6b23931bff882a6b6b9313d7726769a799efa4a57dc4e412e19a3e9a69f5a477
+Page 2: 2026-12-22T14:58:13.111Z to 2026-12-22T14:58:13.534Z, HTTP 200, SHA-256 d3c7950b5777d7d8f2f3e8c2307a3b0f162dc5156cf7edb7e2e50b9ef57f8f4b
+Page 3: 2026-12-22T14:58:13.541Z to 2026-12-22T14:58:13.977Z, HTTP 200, SHA-256 ef04fd3605d3562e5381a5e691d94fbdb3954c1230f1b25766ab56048e3432a8
+Private snapshot SHA-256 (uncompressed): 7024512f2983de75e49df405bf734e72b435fcc4e9c1699b60142044f9901ace
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2914
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T19:08:12.297Z to 2026-12-22T19:08:12.679Z, HTTP 200, SHA-256 112773099852db67ea27bd4e45d0041937a1c5a68a73301a37989c0a50e93312
+Page 2: 2026-12-22T19:08:12.682Z to 2026-12-22T19:08:13.108Z, HTTP 200, SHA-256 24c454c72d35161ab1533be8670d026f01d857d78d99e64bc00ae92e55cff92e
+Page 3: 2026-12-22T19:08:13.112Z to 2026-12-22T19:08:13.568Z, HTTP 200, SHA-256 0592e8d71179868bed9c94ea38e5447433c2174bb2e2fe3203b5f78cef3e867e
+Private snapshot SHA-256 (uncompressed): 573a689a78e218089859c746098e09e7eea49e86fd0fc8c8147a0d55ea0d2630
