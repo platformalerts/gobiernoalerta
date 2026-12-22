@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092808230_FOLLOW_victorcaminovlc_elivigil__fb6122aa40fa.txt
+Original SHA-256: c88050b96027659a3bfb98e17d92c4a1af23e3f6cc1eb3cddf205f4df2372e4b
+Change: FOLLOW @victorcaminovlc (ID 295284777) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-22T09:28:08.230Z
+Verified at (UTC): 2026-12-22T09:58:19.524Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T09:28:16.481Z
+Profile response SHA-256: 5554030c7da7a5d2ab63b1b4a8f06e4dec688bad40959df68ed85b08a7ad887d
+Latest visible post (UTC): 2026-12-21T23:24:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3619
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T09:58:17.849Z to 2026-12-22T09:58:18.186Z, HTTP 200, SHA-256 6448c598bbe9d432fc6f4e2db47cd951963fea16e54a2dc8cfce19141d3374b2
+Page 2: 2026-12-22T09:58:18.188Z to 2026-12-22T09:58:18.634Z, HTTP 200, SHA-256 17d57da5d806e90d6a4973c38dd4cb48b5a46453f253bf24a979a7962facbabc
+Page 3: 2026-12-22T09:58:18.639Z to 2026-12-22T09:58:19.156Z, HTTP 200, SHA-256 364017eee9ccfa7cf2b27dbfbe7f97dfa0f270f79695bb73c04b0734c9bb958a
+Page 4: 2026-12-22T09:58:19.160Z to 2026-12-22T09:58:19.524Z, HTTP 200, SHA-256 90f3e8545629368f35d25aff0cb3ba9e4d9df6466f52cf5317cb226a56a4e261
+Private snapshot SHA-256 (uncompressed): 942bc97f08b08edc2cffe0f46ab11f2bda523945d8a9b06d7bf7f0687506ac2d
