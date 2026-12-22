@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154820935_UNFOLLOW_fondosue_esp_WestMedStrat_82bdc6712cbd.txt
+Original SHA-256: 60ccfa0ddce44835978981c2cd50ce5b0111d43b583701db6caf9b1a0418d4d1
+Change: UNFOLLOW @fondosue_esp (ID 1423562291010838528) -> @WestMedStrat (ID 4873999283)
+Original observation (UTC): 2026-12-22T15:48:20.935Z
+Verified at (UTC): 2026-12-22T16:18:28.176Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T15:48:29.570Z
+Profile response SHA-256: 0cd9ff64ae4191512dbfe068d9ed99901e9856f823016c4a394482bb770b7767
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 338
+GET https://api.twitter.com/2/users/1423562291010838528/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T16:18:27.879Z to 2026-12-22T16:18:28.176Z, HTTP 200, SHA-256 70cebc189404805cd7e85ed4f7bbe32f70e9730caa6aa38bd4e017b1424bf833
+Private snapshot SHA-256 (uncompressed): b4bf85634c2032421276bc44a0b551a5b5f59febeb485a8dc41017b2f806c00c
