@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 183721882_FOLLOW_jc_girauta_BirmajerOk_9a56a15c37c2
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @BirmajerOk (ID 1478876409812684800) https://x.com/BirmajerOk
+X account fields (JSON extract): {"id":"1478876409812684800","name":"Marcelo Birmajer","username":"BirmajerOk"}
+Observed at (UTC): 2026-12-22T18:37:21.882Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 919
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:31:05.248Z to 2026-12-22T08:31:05.587Z, HTTP 200, SHA-256 6bd9414411cb276a8beb98fa68319bfc1021a665266e3e34230658c39d619d83
+Private snapshot SHA-256 (uncompressed): e32b3259d12f5cf53ee864faf4de0c18862e076fc4c1c2c107f4317a9326e665
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 920
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T18:37:21.492Z to 2026-12-22T18:37:21.882Z, HTTP 200, SHA-256 caf2b8e9da1e870b0b6e0a5157a44498fa241651d30a7b842e878a5e58b9e3c7
+Private snapshot SHA-256 (uncompressed): a7259ac17edce6c6fda352c28401e371aedbe0f74caff5ac265ebd3dffe209e8
