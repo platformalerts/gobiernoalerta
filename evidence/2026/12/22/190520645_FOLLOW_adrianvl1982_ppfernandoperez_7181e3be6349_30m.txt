@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190520645_FOLLOW_adrianvl1982_ppfernandoperez_7181e3be6349.txt
+Original SHA-256: 31ee020b0686962e5c8d1a811f9eaaeb15f07129e3874c6eaadd9b2d8f1840cd
+Change: FOLLOW @adrianvl1982 (ID 763382833) -> @ppfernandoperez (ID 3289733345)
+Original observation (UTC): 2026-12-22T19:05:20.645Z
+Verified at (UTC): 2026-12-22T19:35:22.516Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-22T19:05:24.575Z
+Profile response SHA-256: 677217d266c32a0639b16e3a2740a9e09b768a60253b02108ac470f162372b0b
+Latest visible post (UTC): 2025-07-08T18:32:21Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1419
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T19:35:21.796Z to 2026-12-22T19:35:22.187Z, HTTP 200, SHA-256 3b62aa13b3d0d2ca1d0fd81a5a14c5c4afe81a3d7674f5b258610b8723249f10
+Page 2: 2026-12-22T19:35:22.189Z to 2026-12-22T19:35:22.516Z, HTTP 200, SHA-256 bbeb8c63f2e75fac0b3005e214e8dfe0e1cafe7e7110829e761f92cf0b2da02d
+Private snapshot SHA-256 (uncompressed): 83b22fa7667daec42ac7929e08fec3926c8fe566b9d46d5524077bfe67eb235f
