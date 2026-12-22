@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 062615020_FOLLOW_santi_abascal_elivigil__76157f58f90b
+Change: FOLLOW (inferred from account IDs)
+Source: @santi_abascal (ID 260788584) https://x.com/santi_abascal
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-22T06:26:15.020Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4445
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T07:58:19.040Z to 2026-12-21T07:58:19.356Z, HTTP 200, SHA-256 77fc8244b966a190c2bfd0a5efcdf0ac100e5074e763e75c4d2a36bf29856dda
+Page 2: 2026-12-21T07:58:19.358Z to 2026-12-21T07:58:19.716Z, HTTP 200, SHA-256 e897ec18f118766c1b47802afbf3a958634af347ee17da8a57e7273c7c39fe3e
+Page 3: 2026-12-21T07:58:19.719Z to 2026-12-21T07:58:20.120Z, HTTP 200, SHA-256 a7b8e5fe4cb3948af076556c96c513cdfe4870a4ef4100d92cdab1cbf11fc934
+Page 4: 2026-12-21T07:58:20.123Z to 2026-12-21T07:58:20.520Z, HTTP 200, SHA-256 53721f452b0ecc86124a2d5cd8d9d1f346eb0a64cb8d41338e3565c166816e70
+Page 5: 2026-12-21T07:58:20.522Z to 2026-12-21T07:58:20.802Z, HTTP 200, SHA-256 9e2a78c8337d963153830f604eba0c4aad457181df1fdc0c5a27a40e335b4481
+Private snapshot SHA-256 (uncompressed): 0c31ece27700b96f7d77f1836f9acfef2ddbf03bbf5d48a868c3ea01ad6c6160
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4446
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T06:26:13.007Z to 2026-12-22T06:26:13.363Z, HTTP 200, SHA-256 b5e06bbac53b8c5ad7294386ca14cccbcb14d85499c2ddfa95b2d876780165db
+Page 2: 2026-12-22T06:26:13.369Z to 2026-12-22T06:26:13.733Z, HTTP 200, SHA-256 bda163cd4d3fa6c16908adbdc086556c87cd95629e2bf6774c1d7ea99d10be88
+Page 3: 2026-12-22T06:26:13.742Z to 2026-12-22T06:26:14.384Z, HTTP 200, SHA-256 ec8df5ad9f4c191e06eff261f7306dcf1b56db4765b12d535b86659b4d7ded58
+Page 4: 2026-12-22T06:26:14.388Z to 2026-12-22T06:26:14.754Z, HTTP 200, SHA-256 5894be3909f6fc4d15252cdb4f1395defab9f17df85488cb5410b85f1e5cc4f5
+Page 5: 2026-12-22T06:26:14.760Z to 2026-12-22T06:26:15.020Z, HTTP 200, SHA-256 bb81302ec23078a5abba3d86f20a5b32b9d88e676c19b15fcf9dedaae2ade510
+Private snapshot SHA-256 (uncompressed): 42cfd91a378a2618b75036d21c7d755076c1d3c3c0437dd8ef86255283708962
