@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073410196_FOLLOW_eva_granados_DocenteCunado_0ac0430477eb.txt
+Original SHA-256: 5e2522b86b1ac2fc34bfdd63383c787000a5a66b1f87603dd23cc025f9a37d09
+Change: FOLLOW @eva_granados (ID 210607838) -> @DocenteCunado (ID 711638538958348289)
+Original observation (UTC): 2026-12-22T07:34:10.196Z
+Verified at (UTC): 2026-12-22T08:04:18.391Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T07:34:18.719Z
+Profile response SHA-256: fa990e0a886b1349ac0f40469c24ae404872cfde7c88c4e8b76f94118bb4fe70
+Latest visible post (UTC): 2026-12-21T22:09:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5808
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T08:04:15.958Z to 2026-12-22T08:04:16.361Z, HTTP 200, SHA-256 56f108c722ec56e16c1f87fbcdcff7e89dfe5c4ed1b0f0009cb36d8be2149ca4
+Page 2: 2026-12-22T08:04:16.365Z to 2026-12-22T08:04:16.779Z, HTTP 200, SHA-256 06b5c00dbe1b957d22d63dc51b6f9ea83459703e1a31a266f2f607083c887f87
+Page 3: 2026-12-22T08:04:16.787Z to 2026-12-22T08:04:17.138Z, HTTP 200, SHA-256 8bba3b68ef70010c585a81be330306d503f4224bb587ce942acc9f725a15c423
+Page 4: 2026-12-22T08:04:17.142Z to 2026-12-22T08:04:17.671Z, HTTP 200, SHA-256 5f9d44a170c68b629fb5b2261579f6ab18dd4a9945635efff13eab6de544d787
+Page 5: 2026-12-22T08:04:17.678Z to 2026-12-22T08:04:18.048Z, HTTP 200, SHA-256 3575af6028a284a145fedbb2d2bd3d8160408b662fb654b26d15edfceb63953e
+Page 6: 2026-12-22T08:04:18.052Z to 2026-12-22T08:04:18.391Z, HTTP 200, SHA-256 d5d1a29ac3843b9af25f957f78f5a9ab3d5ee4e7806c07813e6fb8f698114713
+Private snapshot SHA-256 (uncompressed): 0bd67285063cec67bd093752c1b1c1c19e3afa1174a51074d24abf6afc94eff7
