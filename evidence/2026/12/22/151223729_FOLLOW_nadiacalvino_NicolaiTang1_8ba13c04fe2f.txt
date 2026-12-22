@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 151223729_FOLLOW_nadiacalvino_NicolaiTang1_8ba13c04fe2f
+Change: FOLLOW (inferred from account IDs)
+Source: @nadiacalvino (ID 602263392) https://x.com/nadiacalvino
+Target: @NicolaiTang1 (ID 1775104090969649152) https://x.com/NicolaiTang1
+X account fields (JSON extract): {"id":"1775104090969649152","name":"Nicolai Tangen","username":"NicolaiTang1"}
+Observed at (UTC): 2026-12-22T15:12:23.729Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1303
+GET https://api.twitter.com/2/users/602263392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T04:45:11.957Z to 2026-12-22T04:45:12.384Z, HTTP 200, SHA-256 66a2269e5f232b9efb84262707683659fca4a2a57872d64b9952f897cab0c06d
+Page 2: 2026-12-22T04:45:12.387Z to 2026-12-22T04:45:12.635Z, HTTP 200, SHA-256 16f567836ed57e93f5857e10be336e4259f532eb9b0bfcaf95fc271072f14b39
+Private snapshot SHA-256 (uncompressed): 586d449dec49e761369279d048dfbc095d110ae2e82e9d7eae03b0abf75deeea
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1304
+GET https://api.twitter.com/2/users/602263392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T15:12:23.047Z to 2026-12-22T15:12:23.438Z, HTTP 200, SHA-256 654d7335027c8b76f4cd6f475e30d4cf26ac0b63d1f830e82dcf7552787a9225
+Page 2: 2026-12-22T15:12:23.442Z to 2026-12-22T15:12:23.729Z, HTTP 200, SHA-256 b24fcfa32ff6db06211b78369216776a01fe21d4f4f94de2de5bd3abb3cadcb5
+Private snapshot SHA-256 (uncompressed): a431c37f21862356dfd9c60f078022652228d6b0fc44e3a8e282d5baa1021b88
