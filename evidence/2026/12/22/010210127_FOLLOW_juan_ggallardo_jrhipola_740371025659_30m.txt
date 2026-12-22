@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010210127_FOLLOW_juan_ggallardo_jrhipola_740371025659.txt
+Original SHA-256: b7b68a4dddd0307b9d4856e48757d9b49140bf9332bb78fd4b1a78a5423ad46d
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @jrhipola (ID 1518939046436814848)
+Original observation (UTC): 2026-12-22T01:02:10.127Z
+Verified at (UTC): 2026-12-22T01:32:16.491Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T01:02:12.100Z
+Profile response SHA-256: 30f05542a9de1917d150e86eff38e1a59fd9a149e2b44638f25d7df3e6cbc4e4
+Latest visible post (UTC): 2026-12-21T16:19:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T01:32:14.850Z to 2026-12-22T01:32:15.323Z, HTTP 200, SHA-256 2281720c502875d4bec671e009dcfc25add3aafdba8c2dea1cf7b4694136d20e
+Page 2: 2026-12-22T01:32:15.326Z to 2026-12-22T01:32:15.706Z, HTTP 200, SHA-256 e3fa1baed802fb44e5476b0d827add2cc25d90b9c84b7f7d4f149d06bcbb4904
+Page 3: 2026-12-22T01:32:15.713Z to 2026-12-22T01:32:16.222Z, HTTP 200, SHA-256 e8acd3436c89925b20751845b1465b913dbe2c8d118ca31951c6acb5dd04d8b4
+Page 4: 2026-12-22T01:32:16.228Z to 2026-12-22T01:32:16.491Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): e25130d887a517df55d8e195c5453a70c26e412fefb724f0cc1881b6f409cd8e
