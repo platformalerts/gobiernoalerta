@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154508764_FOLLOW_gpscongreso_Anabelmateos_a9deb0df0f22.txt
+Original SHA-256: c0b5d0f3b72ab10be39df6a9a4e6ac203ac7a02d7ed0b0a8ce3d8b036380e909
+Change: FOLLOW @gpscongreso (ID 522108784) -> @Anabelmateos (ID 99113900)
+Original observation (UTC): 2026-12-22T15:45:08.764Z
+Verified at (UTC): 2026-12-22T16:15:11.965Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T15:45:12.056Z
+Profile response SHA-256: 1f64c140a0709805c9557477f9790f03b3af89ce853bb83a3f40bb665995bca2
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1598
+GET https://api.twitter.com/2/users/522108784/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T16:15:11.310Z to 2026-12-22T16:15:11.655Z, HTTP 200, SHA-256 6c9b8d60b5bfd3c4950a3433dbc6e3946a090d5e9db359021c41e4badd52b406
+Page 2: 2026-12-22T16:15:11.658Z to 2026-12-22T16:15:11.965Z, HTTP 200, SHA-256 ac37c6d383b18e0cda135cf8f115dfee456bc3b56e40115c2575e568ff74432d
+Private snapshot SHA-256 (uncompressed): f8c8398624c19d4cc27eb4fe2e64c9a7cf5dc45bb3507f9f8616e5eb0ef3741c
