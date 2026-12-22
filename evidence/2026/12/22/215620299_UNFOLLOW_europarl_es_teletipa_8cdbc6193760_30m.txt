@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215620299_UNFOLLOW_europarl_es_teletipa_8cdbc6193760.txt
+Original SHA-256: 81f6425fc80df9088e653fe52acfc525dd1a18f506affb14326104aa204331f2
+Change: UNFOLLOW @europarl_es (ID 36626651) -> @teletipa (ID 27528421)
+Original observation (UTC): 2026-12-22T21:56:20.299Z
+Verified at (UTC): 2026-12-22T22:26:25.981Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-22T21:56:27.064Z
+Profile response SHA-256: ebada565b7f05c58430eb7a92e2f67a4b16c5b0bc7dbab4bdc33419e241e4976
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3446
+GET https://api.twitter.com/2/users/36626651/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T22:26:24.377Z to 2026-12-22T22:26:24.836Z, HTTP 200, SHA-256 7a655254484f19143571f2fb507837101b5bfa44054244d5d7147d2a095715b5
+Page 2: 2026-12-22T22:26:24.839Z to 2026-12-22T22:26:25.186Z, HTTP 200, SHA-256 d5f410678b01b04235ac523cbb0a830e2eb0cfca43f5fe51bbfdd74050bee53c
+Page 3: 2026-12-22T22:26:25.193Z to 2026-12-22T22:26:25.583Z, HTTP 200, SHA-256 e22f1b0258dfd2e40c8b6a6ed3cbdd5a6a54b862c107b10508f6bdfb1d3b86c2
+Page 4: 2026-12-22T22:26:25.586Z to 2026-12-22T22:26:25.981Z, HTTP 200, SHA-256 3247091600ad10827f2e9a0a405da5e3deecfbde29be1bc584f7f5dd97d1d4d7
+Private snapshot SHA-256 (uncompressed): 6f5ae7a9da21640ecdf8f841f80e7f875d56d994a9827c62b4069d70e9a892f1
