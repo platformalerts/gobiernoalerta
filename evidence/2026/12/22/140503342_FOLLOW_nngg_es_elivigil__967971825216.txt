@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 140503342_FOLLOW_nngg_es_elivigil__967971825216
+Change: FOLLOW (inferred from account IDs)
+Source: @nngg_es (ID 109286281) https://x.com/nngg_es
+Target: @elivigil_ (ID 1380447652794470400) https://x.com/elivigil_
+X account fields (JSON extract): {"id":"1380447652794470400","name":"elivigil","username":"elivigil_"}
+Observed at (UTC): 2026-12-22T14:05:03.342Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2034
+GET https://api.twitter.com/2/users/109286281/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T07:15:04.774Z to 2026-12-21T07:15:05.148Z, HTTP 200, SHA-256 7230beaa505ddfa1d0f948ef29d4c28a67c7cb1e77553055929324e37dca7d14
+Page 2: 2026-12-21T07:15:05.152Z to 2026-12-21T07:15:05.545Z, HTTP 200, SHA-256 09832ed6e2063454d5b2040557b78a0942d9ab5f05905ce83eda3c2f4c7e066b
+Page 3: 2026-12-21T07:15:05.547Z to 2026-12-21T07:15:05.774Z, HTTP 200, SHA-256 d700d7af82cd720177dca9cb9668d5eb0697a2dc67f5f2992489e2394320a325
+Private snapshot SHA-256 (uncompressed): 755ef4afdb66e5885257b0944c3c0ce66315a6c3976e261e717267fbaede1ebf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2035
+GET https://api.twitter.com/2/users/109286281/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T14:04:12.676Z to 2026-12-22T14:04:43.220Z, HTTP 200, SHA-256 9eaeec7cfd40996443ef0db796d20a3d978793f17dc5a77c76d6077b89fd2f43
+Page 2: 2026-12-22T14:04:43.222Z to 2026-12-22T14:05:03.120Z, HTTP 200, SHA-256 0aa662b8de00282d73312a7342318ed777bce1eefe8ad132827bbed11df00998
+Page 3: 2026-12-22T14:05:03.122Z to 2026-12-22T14:05:03.342Z, HTTP 200, SHA-256 ee94d21a73df31caaea936537339cfcc3601de5ad937552725e2e97e8be69d57
+Private snapshot SHA-256 (uncompressed): 9a5ca3aa2d94b432652c1b8c668fd89181db5f959443109fd8d181aa55d7359b
