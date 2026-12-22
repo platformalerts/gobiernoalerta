@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142524765_UNFOLLOW_malaga_EUSmartCities_c3ceaed8c14e.txt
+Original SHA-256: efc487c979ecb298c21ae52a1735afbef650c62bc85727a3d834cb4d4fae5a25
+Change: UNFOLLOW @malaga (ID 329315514) -> @EUSmartCities (ID 436518985)
+Original observation (UTC): 2026-12-22T14:25:24.765Z
+Verified at (UTC): 2026-12-22T14:55:30.912Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T14:25:30.256Z
+Profile response SHA-256: 75b40458cd031572d80d20bf93c8ead0e04935d17958bdb6f5bb3c4fc95d0d57
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5730
+GET https://api.twitter.com/2/users/329315514/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T14:55:27.849Z to 2026-12-22T14:55:28.390Z, HTTP 200, SHA-256 e26558324b486f3b11c2a46752733a88f036e45a3c985ed50832e2221f459e7c
+Page 2: 2026-12-22T14:55:28.394Z to 2026-12-22T14:55:29.108Z, HTTP 200, SHA-256 76b9ccc025a1219c2132041c09f1c432dc752b286fbf66e242ee441086ed92e6
+Page 3: 2026-12-22T14:55:29.113Z to 2026-12-22T14:55:29.689Z, HTTP 200, SHA-256 b11fbd90ea5cb2b64a4fa0b268374e70b346af253e54ab705d49fde3f9a964a4
+Page 4: 2026-12-22T14:55:29.693Z to 2026-12-22T14:55:30.136Z, HTTP 200, SHA-256 eca96e27dba7e86628445d926d33902984cc0f41af93c9be998c24127c8b79d5
+Page 5: 2026-12-22T14:55:30.140Z to 2026-12-22T14:55:30.552Z, HTTP 200, SHA-256 1af1926db092b15fd9be1d7c35f630c441d9eca5d9d62778029c3a59102fd053
+Page 6: 2026-12-22T14:55:30.560Z to 2026-12-22T14:55:30.912Z, HTTP 200, SHA-256 20c3fed5dfae614ded0272f7287ad1bca32773e96430bb3a2b141773511e4cef
+Private snapshot SHA-256 (uncompressed): 8b9718b8e0d1c6c7acbd03f166db9f2a9403fbb4b4d077cbd195f5e8e1bf185c
