@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 215620299_UNFOLLOW_europarl_es_teletipa_8cdbc6193760
+Change: UNFOLLOW (inferred from account IDs)
+Source: @europarl_es (ID 36626651) https://x.com/europarl_es
+Target: @teletipa (ID 27528421) https://x.com/teletipa
+X account fields (JSON extract): {"id":"27528421","name":"Desirée García","username":"teletipa"}
+Observed at (UTC): 2026-12-22T21:56:20.299Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3447
+GET https://api.twitter.com/2/users/36626651/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T10:39:15.954Z to 2026-12-22T10:39:16.398Z, HTTP 200, SHA-256 7a655254484f19143571f2fb507837101b5bfa44054244d5d7147d2a095715b5
+Page 2: 2026-12-22T10:39:16.402Z to 2026-12-22T10:39:16.785Z, HTTP 200, SHA-256 1804f9920526c4d2536d8961c0f296d6b79fbabe00e38d9fb374ce598545df06
+Page 3: 2026-12-22T10:39:16.789Z to 2026-12-22T10:39:17.172Z, HTTP 200, SHA-256 f66bb09a7b90287420ebb6668b33422442a0edb015a13348b1563965b239205a
+Page 4: 2026-12-22T10:39:17.174Z to 2026-12-22T10:39:17.498Z, HTTP 200, SHA-256 43bb7f8ceaf12fbe1ef706f21142a1735b37b7f2dfe22368220cd828b17eab4d
+Private snapshot SHA-256 (uncompressed): ff6daa055f0cbc5e7f0f0287841855c3d561de6206a51dda05b8fcdf73e7fc36
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3446
+GET https://api.twitter.com/2/users/36626651/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T21:56:18.612Z to 2026-12-22T21:56:18.983Z, HTTP 200, SHA-256 7a655254484f19143571f2fb507837101b5bfa44054244d5d7147d2a095715b5
+Page 2: 2026-12-22T21:56:18.987Z to 2026-12-22T21:56:19.508Z, HTTP 200, SHA-256 d5f410678b01b04235ac523cbb0a830e2eb0cfca43f5fe51bbfdd74050bee53c
+Page 3: 2026-12-22T21:56:19.510Z to 2026-12-22T21:56:19.953Z, HTTP 200, SHA-256 e22f1b0258dfd2e40c8b6a6ed3cbdd5a6a54b862c107b10508f6bdfb1d3b86c2
+Page 4: 2026-12-22T21:56:19.955Z to 2026-12-22T21:56:20.299Z, HTTP 200, SHA-256 3247091600ad10827f2e9a0a405da5e3deecfbde29be1bc584f7f5dd97d1d4d7
+Private snapshot SHA-256 (uncompressed): 8d8ec19d4a9e67fb095e489459c392a79fdaff22a4d6982c770ac5ddc33c4f21
