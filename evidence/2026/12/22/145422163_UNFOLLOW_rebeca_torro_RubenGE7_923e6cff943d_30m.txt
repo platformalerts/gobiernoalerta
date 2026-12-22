@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145422163_UNFOLLOW_rebeca_torro_RubenGE7_923e6cff943d.txt
+Original SHA-256: 3f60cd477bb2b92ea778b5091c80eda9d29d4c29fe79893a035db3329ce4e859
+Change: UNFOLLOW @rebeca_torro (ID 98963212) -> @RubenGE7 (ID 706881908)
+Original observation (UTC): 2026-12-22T14:54:22.163Z
+Verified at (UTC): 2026-12-22T15:24:32.685Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T14:54:24.055Z
+Profile response SHA-256: bab9197fd58500a4c55bfcdc38b5f004f94b1180e0bc00edff36bf146712c9d5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4735
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T15:24:30.801Z to 2026-12-22T15:24:31.219Z, HTTP 200, SHA-256 5848d93e0692be452c27c74a60eaab6c1e496e46dde4adb1f7c75c560f137bab
+Page 2: 2026-12-22T15:24:31.221Z to 2026-12-22T15:24:31.663Z, HTTP 200, SHA-256 a039bb48f0bd49d30e660816be9ee0e09becce6c5ee7442b5f3fd9a35c418b8b
+Page 3: 2026-12-22T15:24:31.667Z to 2026-12-22T15:24:32.013Z, HTTP 200, SHA-256 391763a23cbe60f83d8e64c07ab9d72a83cedac6ef048b1c4163a6bbc8aa4d3c
+Page 4: 2026-12-22T15:24:32.017Z to 2026-12-22T15:24:32.380Z, HTTP 200, SHA-256 66b998371a5192cd7fbf98514d985f8d9d7d134e88bd3d7f281549924171c06a
+Page 5: 2026-12-22T15:24:32.382Z to 2026-12-22T15:24:32.685Z, HTTP 200, SHA-256 eca559c5954c01fa20101d7e587424d35ccbf3dff5eaa7202a1788e58c873c84
+Private snapshot SHA-256 (uncompressed): 33b6e93d0bea2a190465b0cc1fb72303a5da8b08395c90bf0395982d2c4d5205
