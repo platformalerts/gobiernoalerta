@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 174631951_UNFOLLOW_oskarmatute_Urbinaga_c115e6bfabc1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @oskarmatute (ID 27675374) https://x.com/oskarmatute
+Target: @Urbinaga (ID 14721724) https://x.com/Urbinaga
+X account fields (JSON extract): {"id":"14721724","name":"Urbinaga","username":"Urbinaga"}
+Observed at (UTC): 2026-12-22T17:46:31.951Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4118
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T11:17:16.491Z to 2026-12-22T11:17:16.844Z, HTTP 200, SHA-256 2fdbecdd998e9d510c6e585f673b7f17a6598a9c21a00352edf65c3f49ac27be
+Page 2: 2026-12-22T11:17:16.847Z to 2026-12-22T11:17:17.236Z, HTTP 200, SHA-256 d81a9ff67df8d3aca5344502dbd0e3cf1fb1eec5d0ac0547adc75a9db427d451
+Page 3: 2026-12-22T11:17:17.240Z to 2026-12-22T11:17:17.569Z, HTTP 200, SHA-256 b60506ea8187b9189a2ca9bc4577c73c88178f6831aad9c8d061bb93829eca43
+Page 4: 2026-12-22T11:17:17.571Z to 2026-12-22T11:17:17.930Z, HTTP 200, SHA-256 babba0cbbec5c3d49c1d16ac22084a9e412e51526fc4cbd57e9f459dabeda4bc
+Page 5: 2026-12-22T11:17:17.935Z to 2026-12-22T11:17:18.220Z, HTTP 200, SHA-256 745e8cfea802b41fe51cfb848272335ad20c2a4e10329d446a368033458885fd
+Private snapshot SHA-256 (uncompressed): d44bcf15e58b65f0a57d251f1eb7f315928f5bd977d0d3bccb9a25262dc3462a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4117
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T17:46:29.867Z to 2026-12-22T17:46:30.288Z, HTTP 200, SHA-256 2fdbecdd998e9d510c6e585f673b7f17a6598a9c21a00352edf65c3f49ac27be
+Page 2: 2026-12-22T17:46:30.293Z to 2026-12-22T17:46:30.795Z, HTTP 200, SHA-256 d81a9ff67df8d3aca5344502dbd0e3cf1fb1eec5d0ac0547adc75a9db427d451
+Page 3: 2026-12-22T17:46:30.797Z to 2026-12-22T17:46:31.336Z, HTTP 200, SHA-256 c1d8cb9e1f57ee813e6ac35794884a652ece2aae9156880bfdaef5431e7c7d32
+Page 4: 2026-12-22T17:46:31.340Z to 2026-12-22T17:46:31.694Z, HTTP 200, SHA-256 3be7d485161332f4b1603142da741762526726e3d7199e887e837aaf67d3c903
+Page 5: 2026-12-22T17:46:31.696Z to 2026-12-22T17:46:31.951Z, HTTP 200, SHA-256 daf3f67c9bdbe03f464eb95afcc5cf3ef47edf8259005cedc31093f8d4d53be4
+Private snapshot SHA-256 (uncompressed): f3e711b7f102044309eab6ac6396c5ca3196a87736ea4e9e2b1b5cf3fc10db49
