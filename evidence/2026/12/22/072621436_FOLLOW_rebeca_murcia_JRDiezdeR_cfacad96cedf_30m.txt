@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072621436_FOLLOW_rebeca_murcia_JRDiezdeR_cfacad96cedf.txt
+Original SHA-256: f760a11599a05a369ebadb1a323f0a1ce51fb8174b65cfd44c9d2e045ab50efc
+Change: FOLLOW @rebeca_murcia (ID 3324579407) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-22T07:26:21.436Z
+Verified at (UTC): 2026-12-22T07:56:28.739Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T07:26:21.831Z
+Profile response SHA-256: 954bd5e99b33b578225effd6c7fa2148d3d2be4dbee2ce1470439e024e2c6e53
+Latest visible post (UTC): 2026-12-21T22:03:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1845
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T07:56:27.883Z to 2026-12-22T07:56:28.419Z, HTTP 200, SHA-256 df4c401982c7ad6261b12c85fb03c317fbda49f3467d6fc73219c0d36e4a12ce
+Page 2: 2026-12-22T07:56:28.422Z to 2026-12-22T07:56:28.739Z, HTTP 200, SHA-256 e98d7db6f5d526ecb2c0d644212cd8194613c3154f4bf81590386c03ddc654f2
+Private snapshot SHA-256 (uncompressed): 870f4d72f8e13ff1d7c7c244d7a226788a9b0717d7519dd264a2c89b7aa0a91c
