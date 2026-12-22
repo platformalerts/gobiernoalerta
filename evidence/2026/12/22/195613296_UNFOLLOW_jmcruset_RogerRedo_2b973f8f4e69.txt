@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 195613296_UNFOLLOW_jmcruset_RogerRedo_2b973f8f4e69
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jmcruset (ID 894032443) https://x.com/jmcruset
+Target: @RogerRedo (ID 908306013006295040) https://x.com/RogerRedo
+X account fields (JSON extract): {"id":"908306013006295040","name":"Roger","username":"RogerRedo"}
+Observed at (UTC): 2026-12-22T19:56:13.296Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3567
+GET https://api.twitter.com/2/users/894032443/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T12:52:22.053Z to 2026-12-22T12:52:22.507Z, HTTP 200, SHA-256 d24658fb9845e19d59ec1fd95b974c8a9fcd0855ac29876503712f47d346f895
+Page 2: 2026-12-22T12:52:22.512Z to 2026-12-22T12:52:23.244Z, HTTP 200, SHA-256 673b4235e5baa8890ffddc374b3c793e376151304459109afcf83ce3920ef8f5
+Page 3: 2026-12-22T12:52:23.247Z to 2026-12-22T12:52:23.769Z, HTTP 200, SHA-256 513dfd8b1cb0f97a9eb6df5533cf0951b690d76a16087574cbaf31480317ed6e
+Page 4: 2026-12-22T12:52:23.778Z to 2026-12-22T12:52:24.203Z, HTTP 200, SHA-256 df96f84bba22648759eceea216dd47b130c5e719d6be3260ee94af09c88a9b7d
+Private snapshot SHA-256 (uncompressed): 3997c7211c29a77172c25a55dea96427ea0c4af65ef017a7e89a9ce0abd1559d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3566
+GET https://api.twitter.com/2/users/894032443/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T19:56:11.630Z to 2026-12-22T19:56:12.108Z, HTTP 200, SHA-256 1d66feb4f0a9907724b000bf626933ceee8a6da631ebd25be5bf577a336b24e4
+Page 2: 2026-12-22T19:56:12.110Z to 2026-12-22T19:56:12.460Z, HTTP 200, SHA-256 242b02722244d7970be7a9e27925cd1ea4c40e3196758675e6c0702d2f6fb4e5
+Page 3: 2026-12-22T19:56:12.466Z to 2026-12-22T19:56:13.000Z, HTTP 200, SHA-256 2c43785bcdb5bc428d8c1d7f62e87d082a868e42d3b0f3df32aeaf1354c0258b
+Page 4: 2026-12-22T19:56:13.005Z to 2026-12-22T19:56:13.296Z, HTTP 200, SHA-256 ce03c5cd8c6a68fc61a06ace82307bcd0e6ddd20dfe21580e8e5b453861e4ae5
+Private snapshot SHA-256 (uncompressed): b9c0ae89c94ce8fb97b2c0101f172a47552fcf036967d3f548953eda9d63f81f
