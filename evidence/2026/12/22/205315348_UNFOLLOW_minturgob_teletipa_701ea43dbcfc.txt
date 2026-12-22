@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 205315348_UNFOLLOW_minturgob_teletipa_701ea43dbcfc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @minturgob (ID 148375390) https://x.com/minturgob
+Target: @teletipa (ID 27528421) https://x.com/teletipa
+X account fields (JSON extract): {"id":"27528421","name":"Desirée García","username":"teletipa"}
+Observed at (UTC): 2026-12-22T20:53:15.348Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1661
+GET https://api.twitter.com/2/users/148375390/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T19:34:04.747Z to 2026-12-22T19:34:05.291Z, HTTP 200, SHA-256 a2d808055eea8465be4155627bd8529e8c7d417400600248821c6fdb60a8f663
+Page 2: 2026-12-22T19:34:05.296Z to 2026-12-22T19:34:05.674Z, HTTP 200, SHA-256 e67db4f027ea1e7b9e1b46e3dc631d128390abe06199009ae6df4b480c34fca6
+Private snapshot SHA-256 (uncompressed): 794cab4974df6bcaa9c93acf133985b67fce24d2307427ea29f32a473e977ae7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1660
+GET https://api.twitter.com/2/users/148375390/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T20:53:14.639Z to 2026-12-22T20:53:15.021Z, HTTP 200, SHA-256 8dbf83eeeaf1c8297cedcc6b4f06dacfb9de1bbceea8b14bf9521e4e38cece4d
+Page 2: 2026-12-22T20:53:15.025Z to 2026-12-22T20:53:15.348Z, HTTP 200, SHA-256 bd4d13afdcab6131f1e41158754c8a3855a437f152a4b6e171f10076050c2391
+Private snapshot SHA-256 (uncompressed): d0608445c556a4bcf323fad64310b21422cf4a2b0fdfe3441a34bc5ad131e28f
