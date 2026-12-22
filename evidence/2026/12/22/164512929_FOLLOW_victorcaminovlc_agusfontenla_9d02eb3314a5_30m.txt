@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164512929_FOLLOW_victorcaminovlc_agusfontenla_9d02eb3314a5.txt
+Original SHA-256: b3b7fad983f046efb563f318cdda7eb87bd87406986557ed57b4eb05545a5d27
+Change: FOLLOW @victorcaminovlc (ID 295284777) -> @agusfontenla (ID 163320155)
+Original observation (UTC): 2026-12-22T16:45:12.929Z
+Verified at (UTC): 2026-12-22T17:15:22.463Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T16:45:21.795Z
+Profile response SHA-256: 474b46bfa94f9380caa661b2ffecbcb568b8e3b4ac5cbaa61b08c32543751c1b
+Latest visible post (UTC): 2026-11-25T20:59:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3621
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T17:15:20.886Z to 2026-12-22T17:15:21.374Z, HTTP 200, SHA-256 bd4a289c3fa49cad7b039bbbf25ce36a6f56faffd57eb401a605f8d11ff47cee
+Page 2: 2026-12-22T17:15:21.380Z to 2026-12-22T17:15:21.714Z, HTTP 200, SHA-256 2ee89235cc3fbc5214a3f7c5948d304d88805be4e41c47be35154fd3cea6e796
+Page 3: 2026-12-22T17:15:21.717Z to 2026-12-22T17:15:22.119Z, HTTP 200, SHA-256 1f9b09678119cec5a58678522595750005529e8226c54ad348d93a4c756ad9ab
+Page 4: 2026-12-22T17:15:22.122Z to 2026-12-22T17:15:22.463Z, HTTP 200, SHA-256 f0436d7e01927975694c3f637d690e79e82e925b40238ccd515f6b935e79ed0d
+Private snapshot SHA-256 (uncompressed): 29286922ab4a172c75cefe5d67fd5a5b8793417410f32e5e2015a5b943970c23
