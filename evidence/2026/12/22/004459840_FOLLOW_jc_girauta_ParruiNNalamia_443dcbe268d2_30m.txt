@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004459840_FOLLOW_jc_girauta_ParruiNNalamia_443dcbe268d2.txt
+Original SHA-256: af28074ac76d962d18a6acd15d5085c3d71d36d98ce337c51bcd863cf7ac9ff7
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @ParruiNNalamia (ID 1551893587562037250)
+Original observation (UTC): 2026-12-22T00:44:59.840Z
+Verified at (UTC): 2026-12-22T01:15:09.521Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T00:45:08.072Z
+Profile response SHA-256: cf8151d6e60e899f47fb8840393e3dab88d0aebe226feefcc059662134091a01
+Latest visible post (UTC): 2026-12-21T21:00:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 918
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:15:08.989Z to 2026-12-22T01:15:09.521Z, HTTP 200, SHA-256 abf843c635e096569ce7b2d0bf96185a5ce10b9b01b3904693b86f95b8555880
+Private snapshot SHA-256 (uncompressed): 588902fa3777eccaa26a45ac46a1c9b6856107fd931620a4d9d1d3ff3c83d703
