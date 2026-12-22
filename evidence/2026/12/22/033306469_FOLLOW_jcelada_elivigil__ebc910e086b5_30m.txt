@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033306469_FOLLOW_jcelada_elivigil__ebc910e086b5.txt
+Original SHA-256: 9f4126d51042ac7c2aa5ba4c47472ef13a7d6ace4807e0fa63faad49fa8922e6
+Change: FOLLOW @jcelada (ID 49954027) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-22T03:33:06.469Z
+Verified at (UTC): 2026-12-22T04:03:11.507Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T03:33:19.084Z
+Profile response SHA-256: 5554030c7da7a5d2ab63b1b4a8f06e4dec688bad40959df68ed85b08a7ad887d
+Latest visible post (UTC): 2026-12-21T23:24:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2782
+GET https://api.twitter.com/2/users/49954027/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T04:03:10.363Z to 2026-12-22T04:03:10.706Z, HTTP 200, SHA-256 ce1370f8c93ea99e3be2c0381d98f7519e316463484801829cdfa218a6b36668
+Page 2: 2026-12-22T04:03:10.709Z to 2026-12-22T04:03:11.157Z, HTTP 200, SHA-256 dec7dc78ef63142790b1298cb5e20c005e05b2f66da0b5509e1f6dde3063684b
+Page 3: 2026-12-22T04:03:11.161Z to 2026-12-22T04:03:11.507Z, HTTP 200, SHA-256 1b8c98ef9695be7006366e4cd39e12e3e276d2cd6225c5a0b455b8056b91b807
+Private snapshot SHA-256 (uncompressed): 62f1307912f0ccfff0655a138b5e8994e6da69987d8c1abfc9744d4e50388cfb
