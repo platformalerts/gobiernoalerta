@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220315561_UNFOLLOW_pabloechenique_alemvelasco__7bc3710531c8.txt
+Original SHA-256: 9ca30bd66b02c8c88a0fd031ba28711db31ce2f869c6aee34629dcb85fc95148
+Change: UNFOLLOW @pabloechenique (ID 25555639) -> @alemvelasco_ (ID 1614615011292233733)
+Original observation (UTC): 2026-12-22T22:03:15.561Z
+Verified at (UTC): 2026-12-22T22:33:20.978Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-22T22:03:19.041Z
+Profile response SHA-256: b5ebe699c52804e46f085fbc354c5f140ed5d4c0f80059b519a0908d48a22e43
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2679
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:33:19.883Z to 2026-12-22T22:33:20.298Z, HTTP 200, SHA-256 789243e5ccb1f9863d54344db47cdfcb9cf65be0976cce56cd1600c85125e84d
+Page 2: 2026-12-22T22:33:20.301Z to 2026-12-22T22:33:20.678Z, HTTP 200, SHA-256 17177f70746670e07aeaeb79b04d7184f519e957b06dc9d4ad77e11d40c571a0
+Page 3: 2026-12-22T22:33:20.683Z to 2026-12-22T22:33:20.978Z, HTTP 200, SHA-256 2ef49ae827657570e2ee70c69dc39f84b0e52a164d525bf2e4c860bb278a35f1
+Private snapshot SHA-256 (uncompressed): 026dc36751e2230efb84007ccfe1dd2be7cb19f54b8e44b518eacc062c19991e
