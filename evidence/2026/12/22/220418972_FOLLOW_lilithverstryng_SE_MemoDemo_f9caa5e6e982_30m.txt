@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220418972_FOLLOW_lilithverstryng_SE_MemoDemo_f9caa5e6e982.txt
+Original SHA-256: f2c3baadb59d3533700d3aae7825b3e3ae42022a32f32f3c0952602c11298cd0
+Change: FOLLOW @lilithverstryng (ID 4355812876) -> @SE_MemoDemo (ID 1285122141390856195)
+Original observation (UTC): 2026-12-22T22:04:18.972Z
+Verified at (UTC): 2026-12-22T22:34:25.154Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:04:24.302Z
+Profile response SHA-256: 58a854999e397190ac8abcc043d676b40e78cb968902a7e94aa295f3fb18d204
+Latest visible post (UTC): 2026-12-22T12:02:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1653
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T22:34:24.457Z to 2026-12-22T22:34:24.811Z, HTTP 200, SHA-256 604a7feb9a40d86ceadc54c30ff06063f8e76ec783b1f13bb49496beda2f422d
+Page 2: 2026-12-22T22:34:24.813Z to 2026-12-22T22:34:25.154Z, HTTP 200, SHA-256 231eff66dcc4fcf837b18a0a737161af968b8ec6350ea18e93d2ce967f07e66a
+Private snapshot SHA-256 (uncompressed): 05fb4596387dc6e84682e462f354c62ba0b4da8a692b1063ac1ec1d64da565f7
