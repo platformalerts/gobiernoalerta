@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173416985_FOLLOW_inap_es_irezugasti_a54485818756.txt
+Original SHA-256: bd3555611daee54965dce4f714bdf0584b7ad28d3b09590c68f18edffbfb58f0
+Change: FOLLOW @inap_es (ID 255984883) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-22T17:34:16.985Z
+Verified at (UTC): 2026-12-22T18:04:19.758Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T17:34:18.041Z
+Profile response SHA-256: 07836170d2bd9df243d21a6142091033f124de60f26e081710c57c307255e8b6
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 366
+GET https://api.twitter.com/2/users/255984883/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T18:04:19.433Z to 2026-12-22T18:04:19.758Z, HTTP 200, SHA-256 561b7e029c201b785e60cc561d8165f06cad95d8d5d8a619de46180aa12acf9f
+Private snapshot SHA-256 (uncompressed): 7256bb17fedc9f3327047ed2e6d5911a90a0a7bfe4f34da779b06587f82107f7
