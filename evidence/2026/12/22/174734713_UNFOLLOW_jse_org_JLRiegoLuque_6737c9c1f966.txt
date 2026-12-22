@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 174734713_UNFOLLOW_jse_org_JLRiegoLuque_6737c9c1f966
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jse_org (ID 93033748) https://x.com/jse_org
+Target: @JLRiegoLuque (ID 317035801) https://x.com/JLRiegoLuque
+X account fields (JSON extract): {"id":"317035801","name":"José Luis Riego","username":"JLRiegoLuque"}
+Observed at (UTC): 2026-12-22T17:47:34.713Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2653
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T05:40:19.256Z to 2026-12-22T05:40:19.727Z, HTTP 200, SHA-256 642f3c5a3194249a21d781e96fc55bba4ea2925b268ddd03955ec535d1a2cc63
+Page 2: 2026-12-22T05:40:19.730Z to 2026-12-22T05:40:20.122Z, HTTP 200, SHA-256 0f989b718f32ab321cfa479ce484029914969532fc2d37bb8cf66a3fd74869ef
+Page 3: 2026-12-22T05:40:20.127Z to 2026-12-22T05:40:20.471Z, HTTP 200, SHA-256 6bbe96f14bed6c8b7e58a4ae7e13a756273892a3d59d2bac258a0e94d3debd06
+Private snapshot SHA-256 (uncompressed): 2f43ca5dba9b600c0c057dcf02599ea1af1d613dffe6864bae4a7812ac4d833e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2652
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T17:47:33.191Z to 2026-12-22T17:47:33.868Z, HTTP 200, SHA-256 633d418b62176643ccea52c4909f3a13d8553d962d05e7abbb9755019ed0e918
+Page 2: 2026-12-22T17:47:33.871Z to 2026-12-22T17:47:34.343Z, HTTP 200, SHA-256 02524e44f0d81f21d5bfe0221140bfb8e41412cb4b5ada6138b866bc203430dd
+Page 3: 2026-12-22T17:47:34.345Z to 2026-12-22T17:47:34.713Z, HTTP 200, SHA-256 c5b2716bbb74dde9d7d8ef065d5afc3698f7dfb82df4d588cd74a8eb64370f92
+Private snapshot SHA-256 (uncompressed): 75dd14175c0d9d0ad8c6822ecc9e193a5f9fa620303eed03699518231e0f41b0
