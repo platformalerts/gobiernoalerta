@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184630243_FOLLOW_coe_es_nicolakuhn00_795fbe39ec05.txt
+Original SHA-256: 736f9c326fe8742a1996430014552f37a3fbf895ae7e2459776bd12058df0827
+Change: FOLLOW @coe_es (ID 538339179) -> @nicolakuhn00 (ID 913209534)
+Original observation (UTC): 2026-12-22T18:46:30.243Z
+Verified at (UTC): 2026-12-22T19:16:35.954Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-22T18:46:32.059Z
+Profile response SHA-256: 75f5218100771136b0cee42de2436f3d171d664169336525354272fa295b1e6a
+Latest visible post (UTC): 2026-03-27T16:56:47Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2184
+GET https://api.twitter.com/2/users/538339179/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T19:16:34.864Z to 2026-12-22T19:16:35.269Z, HTTP 200, SHA-256 9ad6bf528c4cb263bb243914518655411c0727ea2f6cab89544796ed6ef621a9
+Page 2: 2026-12-22T19:16:35.271Z to 2026-12-22T19:16:35.686Z, HTTP 200, SHA-256 90e38950f5acc2773cbe1657418d3234f56803f89a4819ad8b9aebe4369259ad
+Page 3: 2026-12-22T19:16:35.689Z to 2026-12-22T19:16:35.954Z, HTTP 200, SHA-256 fcc7a50d24b7966a18a795aaa9a57c0248ef2399449136535e07642b8b712f95
+Private snapshot SHA-256 (uncompressed): e29c04c467f4551078a6c47c7a7a89e517d5f603512f12e99171fd95b91f4b8b
