@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 220418972_FOLLOW_lilithverstryng_SE_MemoDemo_f9caa5e6e982
+Change: FOLLOW (inferred from account IDs)
+Source: @lilithverstryng (ID 4355812876) https://x.com/lilithverstryng
+Target: @SE_MemoDemo (ID 1285122141390856195) https://x.com/SE_MemoDemo
+X account fields (JSON extract): {"id":"1285122141390856195","name":"Secretaría de Estado de Memoria Democrática","username":"SE_MemoDemo"}
+Observed at (UTC): 2026-12-22T22:04:18.972Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1652
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T19:42:15.660Z to 2026-12-22T19:42:16.099Z, HTTP 200, SHA-256 adb51208c6530ada668db16e8865bba6ba0fc85ae2f74ce4039f2ad2f9461f1d
+Page 2: 2026-12-22T19:42:16.101Z to 2026-12-22T19:42:16.499Z, HTTP 200, SHA-256 c2f5ef36a98e85876a9cfbcf91b411551b946f14d4efb93097d23d10723121fc
+Private snapshot SHA-256 (uncompressed): 911c0ccfbb3daf808510455bc976b68ce6ba75d704319029b2ecfad249004e6b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1653
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T22:04:17.762Z to 2026-12-22T22:04:18.186Z, HTTP 200, SHA-256 604a7feb9a40d86ceadc54c30ff06063f8e76ec783b1f13bb49496beda2f422d
+Page 2: 2026-12-22T22:04:18.189Z to 2026-12-22T22:04:18.972Z, HTTP 200, SHA-256 231eff66dcc4fcf837b18a0a737161af968b8ec6350ea18e93d2ce967f07e66a
+Private snapshot SHA-256 (uncompressed): 777c9ce3abce03b79c84e96e274d8cc27ce714c18308b29b9a4b85822d742353
