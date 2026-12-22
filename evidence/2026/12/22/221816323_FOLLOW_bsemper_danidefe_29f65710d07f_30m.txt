@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221816323_FOLLOW_bsemper_danidefe_29f65710d07f.txt
+Original SHA-256: 0d43814c81ab1ad8d0523c4a3525db035c4d9be9e0f4715d655dc109ab4f6929
+Change: FOLLOW @bsemper (ID 1151557338) -> @danidefe (ID 540754626)
+Original observation (UTC): 2026-12-22T22:18:16.323Z
+Verified at (UTC): 2026-12-22T22:48:26.009Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:18:37.956Z
+Profile response SHA-256: 22b547c5760965f62648ee4d632a0a4c75e26d5be0e97f416b76ac2f106630a8
+Latest visible post (UTC): 2026-12-21T21:32:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2827
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:48:24.844Z to 2026-12-22T22:48:25.222Z, HTTP 200, SHA-256 6844a67c09d9b0ce31f4cbc27a7bbee29f6ee7062cb0376479cf54f40cea4149
+Page 2: 2026-12-22T22:48:25.225Z to 2026-12-22T22:48:25.624Z, HTTP 200, SHA-256 0d74f272833030f42240d169107049c061171c25e7417f204b64aa88012275ec
+Page 3: 2026-12-22T22:48:25.627Z to 2026-12-22T22:48:26.009Z, HTTP 200, SHA-256 387455231625aa08f1a4284ea25549b71380af222290cb45ccf69d620134eb7f
+Private snapshot SHA-256 (uncompressed): d1a9cd46c29e2d574fa076817a049b95e790786a186c88b114802070330c1914
