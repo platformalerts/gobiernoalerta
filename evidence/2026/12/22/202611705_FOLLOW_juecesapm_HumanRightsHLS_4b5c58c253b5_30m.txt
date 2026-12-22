@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202611705_FOLLOW_juecesapm_HumanRightsHLS_4b5c58c253b5.txt
+Original SHA-256: 87829d2fbaabc320e0c2904f525fb8c133a0cd9fbdb29d31924267f845afcd38
+Change: FOLLOW @juecesapm (ID 2392695583) -> @HumanRightsHLS (ID 22498322)
+Original observation (UTC): 2026-12-22T20:26:11.705Z
+Verified at (UTC): 2026-12-22T20:56:17.899Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-22T20:26:21.710Z
+Profile response SHA-256: e6e7f136eb8e81605098abf82c362007df9a8d264126b8d728d5b0a8d86fefeb
+Latest visible post (UTC): 2024-12-17T17:28:00Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4835
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T20:56:15.845Z to 2026-12-22T20:56:16.293Z, HTTP 200, SHA-256 d447567ec8b14f22bb832f9fb5e578e9f67d09ce1bfc9125bdccf7c68ea2ecaa
+Page 2: 2026-12-22T20:56:16.296Z to 2026-12-22T20:56:16.732Z, HTTP 200, SHA-256 8f675324bf96e39e54984ef7dc57542e0120d3913a681f833de63f53a69a702a
+Page 3: 2026-12-22T20:56:16.736Z to 2026-12-22T20:56:17.154Z, HTTP 200, SHA-256 8b92e162e72fd73c7dab52321fd111ce7a1c27168d9b8975b810f825ba12c61f
+Page 4: 2026-12-22T20:56:17.157Z to 2026-12-22T20:56:17.514Z, HTTP 200, SHA-256 377e6632200c2ebda5fa88a18fa5240ab725fae2a0e632bf439f042bde2808bb
+Page 5: 2026-12-22T20:56:17.519Z to 2026-12-22T20:56:17.899Z, HTTP 200, SHA-256 c56b8cb161ba3c2ecd9e68a98bfd03d841bf412269cc803b9b1f3ec4d5efcb1b
+Private snapshot SHA-256 (uncompressed): fff853277aa2d1f3b0f6bb6b0ac368ed849b5c1c178db37cd6fe1982782bf8cd
