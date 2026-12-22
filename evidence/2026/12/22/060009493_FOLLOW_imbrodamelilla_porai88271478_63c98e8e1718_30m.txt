@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060009493_FOLLOW_imbrodamelilla_porai88271478_63c98e8e1718.txt
+Original SHA-256: 646541be82dba15b7a9a73cf325749857abc22b9c4b5419f69acf514ede8a4da
+Change: FOLLOW @imbrodamelilla (ID 274008249) -> @porai88271478 (ID 1273615947753050114)
+Original observation (UTC): 2026-12-22T06:00:09.493Z
+Verified at (UTC): 2026-12-22T06:30:12.211Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T06:00:17.118Z
+Profile response SHA-256: cb82b099019ed6b4498d02b1c160615320c6a9ce18fae4bf9dec95a6babeb081
+Latest visible post (UTC): 2026-12-22T05:14:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 370
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:30:11.869Z to 2026-12-22T06:30:12.211Z, HTTP 200, SHA-256 4ddbb82f0cbc57d95214271e143f7171395ad15c5c6db175074a83976f0174cf
+Private snapshot SHA-256 (uncompressed): 429016e6310b948bbfa80be42cbdb25c2eb4daf2d21d577f3df41579059058fb
