@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 202611705_FOLLOW_juecesapm_HumanRightsHLS_4b5c58c253b5
+Change: FOLLOW (inferred from account IDs)
+Source: @juecesapm (ID 2392695583) https://x.com/juecesapm
+Target: @HumanRightsHLS (ID 22498322) https://x.com/HumanRightsHLS
+X account fields (JSON extract): {"id":"22498322","name":"Human Rights Program @ Harvard Law","username":"HumanRightsHLS"}
+Observed at (UTC): 2026-12-22T20:26:11.705Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4834
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T11:53:35.347Z to 2026-12-22T11:53:35.786Z, HTTP 200, SHA-256 d447567ec8b14f22bb832f9fb5e578e9f67d09ce1bfc9125bdccf7c68ea2ecaa
+Page 2: 2026-12-22T11:53:35.788Z to 2026-12-22T11:53:36.140Z, HTTP 200, SHA-256 8f675324bf96e39e54984ef7dc57542e0120d3913a681f833de63f53a69a702a
+Page 3: 2026-12-22T11:53:36.143Z to 2026-12-22T11:53:36.582Z, HTTP 200, SHA-256 5d98bfc93141d8596013af3abb25f66bfc2f713a95b3f61923b6f078d8fb33b0
+Page 4: 2026-12-22T11:53:36.585Z to 2026-12-22T11:53:36.941Z, HTTP 200, SHA-256 c1c882cce6c3055e2550f32d5f7def291bb5fb16a56e115997994438bac23d56
+Page 5: 2026-12-22T11:53:36.943Z to 2026-12-22T11:53:37.283Z, HTTP 200, SHA-256 ac50272fafb0b91afc695fa6803b4f269fe993c92f55604d3005de96f160c46b
+Private snapshot SHA-256 (uncompressed): 3c6e14b9b494aa5e0f5403d5abdfc9cde0a9f30a8438145b727cc2f2bcec2175
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4835
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T20:26:09.525Z to 2026-12-22T20:26:10.186Z, HTTP 200, SHA-256 d447567ec8b14f22bb832f9fb5e578e9f67d09ce1bfc9125bdccf7c68ea2ecaa
+Page 2: 2026-12-22T20:26:10.191Z to 2026-12-22T20:26:10.584Z, HTTP 200, SHA-256 8f675324bf96e39e54984ef7dc57542e0120d3913a681f833de63f53a69a702a
+Page 3: 2026-12-22T20:26:10.589Z to 2026-12-22T20:26:10.986Z, HTTP 200, SHA-256 8b92e162e72fd73c7dab52321fd111ce7a1c27168d9b8975b810f825ba12c61f
+Page 4: 2026-12-22T20:26:10.992Z to 2026-12-22T20:26:11.343Z, HTTP 200, SHA-256 377e6632200c2ebda5fa88a18fa5240ab725fae2a0e632bf439f042bde2808bb
+Page 5: 2026-12-22T20:26:11.349Z to 2026-12-22T20:26:11.705Z, HTTP 200, SHA-256 c56b8cb161ba3c2ecd9e68a98bfd03d841bf412269cc803b9b1f3ec4d5efcb1b
+Private snapshot SHA-256 (uncompressed): 2165ecc0c0ef1efc176456ee3bcfd68c351d30308dd2855d55e63c5f4e50e2fa
