@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205315348_UNFOLLOW_minturgob_teletipa_701ea43dbcfc.txt
+Original SHA-256: 1e7456fd599b457d4de1660503c66321922abcc0b58eead5517b3d7f4e999f7d
+Change: UNFOLLOW @minturgob (ID 148375390) -> @teletipa (ID 27528421)
+Original observation (UTC): 2026-12-22T20:53:15.348Z
+Verified at (UTC): 2026-12-22T21:23:25.832Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-22T20:53:21.075Z
+Profile response SHA-256: ebada565b7f05c58430eb7a92e2f67a4b16c5b0bc7dbab4bdc33419e241e4976
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1660
+GET https://api.twitter.com/2/users/148375390/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T21:23:24.853Z to 2026-12-22T21:23:25.400Z, HTTP 200, SHA-256 8dbf83eeeaf1c8297cedcc6b4f06dacfb9de1bbceea8b14bf9521e4e38cece4d
+Page 2: 2026-12-22T21:23:25.404Z to 2026-12-22T21:23:25.832Z, HTTP 200, SHA-256 bd4d13afdcab6131f1e41158754c8a3855a437f152a4b6e171f10076050c2391
+Private snapshot SHA-256 (uncompressed): 3148a265c48ddbd518f20fe17b37734f8018f43aa639ebdcc2e7e544310ad879
