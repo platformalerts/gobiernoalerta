@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153321295_UNFOLLOW_andaluciajunta_JLRiegoLuque_91b677d9616a.txt
+Original SHA-256: 7d01fc685d2b9a15d4e4a90ca259fddeb6166350a7b0643d4a17120cf7b4dd56
+Change: UNFOLLOW @andaluciajunta (ID 384257137) -> @JLRiegoLuque (ID 317035801)
+Original observation (UTC): 2026-12-22T15:33:21.295Z
+Verified at (UTC): 2026-12-22T16:03:32.720Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T15:33:23.255Z
+Profile response SHA-256: 66fb58041d8dfc35167d43f2a70b2b34f3cdc94c50cd3cc10a05d3bda3c58113
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3682
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T16:03:31.257Z to 2026-12-22T16:03:31.605Z, HTTP 200, SHA-256 87c6893c0f5da4c8ab376d38359794c4e0dfeffa0c1606fce3dc1e7b81cd8ef3
+Page 2: 2026-12-22T16:03:31.610Z to 2026-12-22T16:03:32.029Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-22T16:03:32.031Z to 2026-12-22T16:03:32.429Z, HTTP 200, SHA-256 621364dc1e137c1efe2e7b235adcd6076f473350d1a14f916a2d408c4cf53e86
+Page 4: 2026-12-22T16:03:32.434Z to 2026-12-22T16:03:32.720Z, HTTP 200, SHA-256 130f1fe9914cb25e17199cadae0dabfb3582031a732c5576af25f2083122835a
+Private snapshot SHA-256 (uncompressed): 4c0b62e5b1e8c72c5e9a985f899dd8b5b504d11d6005c9cbaa3288bbb0fe9583
