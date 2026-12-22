@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130519241_UNFOLLOW_monica_garcia_g_chuletadeosler_5f42fbadb80e.txt
+Original SHA-256: f4785c507bca11fc3af472bf7c5429f2085de3d1d567af70ff091d88c57d289f
+Change: UNFOLLOW @monica_garcia_g (ID 561857372) -> @chuletadeosler (ID 2978554595)
+Original observation (UTC): 2026-12-22T13:05:19.241Z
+Verified at (UTC): 2026-12-22T13:35:29.445Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T13:05:21.129Z
+Profile response SHA-256: 10f044aa1438268286d916a8e08f825194ab42e340174d6e4a905f83c16233b1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3244
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T13:35:27.964Z to 2026-12-22T13:35:28.365Z, HTTP 200, SHA-256 f6323c6b0d9a7e859b662ef4737e062cf02c2a2a739032e0b3656f99cae1834d
+Page 2: 2026-12-22T13:35:28.368Z to 2026-12-22T13:35:28.824Z, HTTP 200, SHA-256 f3f9e84658366e0af56d7ec646b194c00b289928ed4c4f7ee82596c1259a443f
+Page 3: 2026-12-22T13:35:28.826Z to 2026-12-22T13:35:29.187Z, HTTP 200, SHA-256 f11da32bec44f0ec6c4c905636af5cadf0e506503c883c10b37ae15121a7534d
+Page 4: 2026-12-22T13:35:29.192Z to 2026-12-22T13:35:29.445Z, HTTP 200, SHA-256 dde731169d74cd415f4556030c9a1b008101acb0fb9bf6c432865a2da3ed3432
+Private snapshot SHA-256 (uncompressed): 46a9ae8ef7efacb2c5189c339e8dd4bb857aff4d1424edc81856b54933951ebc
