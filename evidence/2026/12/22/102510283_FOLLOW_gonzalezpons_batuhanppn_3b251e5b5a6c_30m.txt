@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102510283_FOLLOW_gonzalezpons_batuhanppn_3b251e5b5a6c.txt
+Original SHA-256: 8e4eeae373c0a337aaab2df5a71a6002084a25b0e9d70148c411c36113c81fca
+Change: FOLLOW @gonzalezpons (ID 106231214) -> @batuhanppn (ID 1797534245629431808)
+Original observation (UTC): 2026-12-22T10:25:10.283Z
+Verified at (UTC): 2026-12-22T10:55:15.755Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T10:25:14.334Z
+Profile response SHA-256: e3cb63505d04761697ac89fce27f60b430d746dc6295237d92fc480727658397
+Latest visible post (UTC): 2026-12-21T17:40:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5525
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T10:55:13.342Z to 2026-12-22T10:55:13.686Z, HTTP 200, SHA-256 555b9f578e8d03a13f0da79eb7d72390fe128e0e32a0cc0b90991ac9a6d45922
+Page 2: 2026-12-22T10:55:13.689Z to 2026-12-22T10:55:14.043Z, HTTP 200, SHA-256 f6c974c0e795ac96669d5c7d3ed20728aec5dc7f370ea362321b4317f274cb77
+Page 3: 2026-12-22T10:55:14.048Z to 2026-12-22T10:55:14.447Z, HTTP 200, SHA-256 995ec07877ca4486df89e6565a48fa7fbc7c9968d4c75fef1e73a2670fdefbb9
+Page 4: 2026-12-22T10:55:14.455Z to 2026-12-22T10:55:14.820Z, HTTP 200, SHA-256 189c99f29327dd903c1ff11e06acf40785107baf2901345eb5e64f6444451652
+Page 5: 2026-12-22T10:55:14.821Z to 2026-12-22T10:55:15.362Z, HTTP 200, SHA-256 2a12e3e94840ac6abdcf4421fe7517f252528db5d3af83d9645b3bfa025d9eb1
+Page 6: 2026-12-22T10:55:15.363Z to 2026-12-22T10:55:15.755Z, HTTP 200, SHA-256 848cac17371fe6f647364c2a31b62ea956daecab048d7a573c2e32e35f629775
+Private snapshot SHA-256 (uncompressed): 20e39a3fc9038e129471b013ea694b97f7436520126ac600692ea1937ad58d32
