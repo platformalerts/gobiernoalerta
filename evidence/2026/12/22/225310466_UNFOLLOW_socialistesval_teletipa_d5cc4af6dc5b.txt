@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 225310466_UNFOLLOW_socialistesval_teletipa_d5cc4af6dc5b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @socialistesval (ID 38458062) https://x.com/socialistesval
+Target: @teletipa (ID 27528421) https://x.com/teletipa
+X account fields (JSON extract): {"id":"27528421","name":"Desirée García","username":"teletipa"}
+Observed at (UTC): 2026-12-22T22:53:10.466Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1608
+GET https://api.twitter.com/2/users/38458062/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T11:19:13.350Z to 2026-12-22T11:19:13.760Z, HTTP 200, SHA-256 d58f044b414648369760eabed2c09385849c4d0c5409d9ac868616819e41bd4c
+Page 2: 2026-12-22T11:19:13.765Z to 2026-12-22T11:19:14.149Z, HTTP 200, SHA-256 2464d735ca8788119217c0f11ccd2b78c75efefbd2bb20e084884bce2a5d5995
+Private snapshot SHA-256 (uncompressed): 89a3bf802f6ebd6d53cfd3189afd8c1b185e05e6acbbe95f05de8dde42949291
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1607
+GET https://api.twitter.com/2/users/38458062/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T22:53:09.775Z to 2026-12-22T22:53:10.146Z, HTTP 200, SHA-256 d58f044b414648369760eabed2c09385849c4d0c5409d9ac868616819e41bd4c
+Page 2: 2026-12-22T22:53:10.149Z to 2026-12-22T22:53:10.466Z, HTTP 200, SHA-256 cc2b68c3dd86ef1c27362a9b5943caa3737b926c63cb6a02d718ed162c149efe
+Private snapshot SHA-256 (uncompressed): f283a0a650921cd2343b78eb6373f57e628116f307910ece1ed8b421299aed80
