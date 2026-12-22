@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 174326720_UNFOLLOW_ehbilducongreso_AnderGurusa_5874b2ae8664
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ehbilducongreso (ID 381128084) https://x.com/ehbilducongreso
+Target: @AnderGurusa (ID 2605981251) https://x.com/AnderGurusa
+X account fields (JSON extract): {"id":"2605981251","name":"Ander Gurusa","username":"AnderGurusa"}
+Observed at (UTC): 2026-12-22T17:43:26.720Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2982
+GET https://api.twitter.com/2/users/381128084/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T18:36:11.688Z to 2026-12-21T18:36:12.137Z, HTTP 200, SHA-256 490535cf6ad7fd29537298cdf6d2e8df1564edb35bcbbca0efbe3aaa2edcb86d
+Page 2: 2026-12-21T18:36:12.139Z to 2026-12-21T18:36:12.563Z, HTTP 200, SHA-256 321c0f33851dfad3811ee5a23cd7b905b6093e41bbb4449e0e5b01e59dbf190c
+Page 3: 2026-12-21T18:36:12.567Z to 2026-12-21T18:36:12.918Z, HTTP 200, SHA-256 e3832b7c599cd6a22f4a2789fd01a880bbb11d0101634419c66c252f8d74098f
+Private snapshot SHA-256 (uncompressed): 81fcc8a43ec402321f6c56e40a780193007bd183895cfa4b0455c2b31455deab
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2981
+GET https://api.twitter.com/2/users/381128084/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T17:43:25.351Z to 2026-12-22T17:43:25.848Z, HTTP 200, SHA-256 490535cf6ad7fd29537298cdf6d2e8df1564edb35bcbbca0efbe3aaa2edcb86d
+Page 2: 2026-12-22T17:43:25.851Z to 2026-12-22T17:43:26.221Z, HTTP 200, SHA-256 9976f0edece4bcc6a070d388c74062e9f6006a85092478be1dd87a1dd75444f2
+Page 3: 2026-12-22T17:43:26.223Z to 2026-12-22T17:43:26.720Z, HTTP 200, SHA-256 a0441a62271941f1f2c52f363f9f26e6cc67f1ca740d8e968b388e6946afabd0
+Private snapshot SHA-256 (uncompressed): 8d968430b43072564e10d27ca097c4def6780959d1678d09a5df5cbf97735160
