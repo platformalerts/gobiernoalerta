@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084417609_FOLLOW_ortega_smith_disidente87_898873d096d6.txt
+Original SHA-256: 39ca00f725dcdab8e93d1b63362d99b15f0006a166975846d26beb50372a2dbb
+Change: FOLLOW @ortega_smith (ID 1118941682) -> @disidente87 (ID 470426747)
+Original observation (UTC): 2026-12-22T08:44:17.609Z
+Verified at (UTC): 2026-12-22T09:14:26.187Z
+Elapsed seconds: 1809
+Result: not confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:44:27.349Z
+Profile response SHA-256: 1b4f9d81224a70f24f5f99b413557eb4be8139e31f85da51c41bea74ee04bd1d
+Latest visible post (UTC): 2026-12-13T02:37:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T09:14:25.849Z to 2026-12-22T09:14:26.187Z, HTTP 200, SHA-256 2ea279936d36dbe54ace9f1583d8c8baef94663353cd4734075c3b54a289eea4
+Private snapshot SHA-256 (uncompressed): 83785f2937c3f1a04c456268d672a39c140cb77caf1c7ca3c96010200d8402bb
