@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 143934342_FOLLOW_avtorresp_gpssenado_2c745e9f7987
+Change: FOLLOW (inferred from account IDs)
+Source: @avtorresp (ID 484049273) https://x.com/avtorresp
+Target: @gpssenado (ID 20690104) https://x.com/gpssenado
+X account fields (JSON extract): {"id":"20690104","name":"PSOE SENADO","username":"gpssenado"}
+Observed at (UTC): 2026-12-22T14:39:34.342Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1710
+GET https://api.twitter.com/2/users/484049273/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T13:09:21.987Z to 2026-12-22T13:09:22.398Z, HTTP 200, SHA-256 19a7019850cabf6d4c642d56f428188a77c64c1c11b05ef9782945f81eac282a
+Page 2: 2026-12-22T13:09:22.406Z to 2026-12-22T13:09:22.722Z, HTTP 200, SHA-256 60ec81b14c2f71c0bbb301afa6f0beb7bba3ae0ee736a84d21c4d24f0fa4ccb1
+Private snapshot SHA-256 (uncompressed): 3e2c037a103d2ec0c8b59ecacc65b921a48c87fcc13abc6514dbbf088b7b9ccf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1711
+GET https://api.twitter.com/2/users/484049273/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T14:39:33.575Z to 2026-12-22T14:39:33.972Z, HTTP 200, SHA-256 0c85db563fac23590a87c932dd9e34cc6f37e377745b8c1e567202a19e61380a
+Page 2: 2026-12-22T14:39:33.973Z to 2026-12-22T14:39:34.342Z, HTTP 200, SHA-256 1c559cdbc6139fc75d8da97cf88ee8e5bce2920d6673e01d98d20b1c4ca5c27a
+Private snapshot SHA-256 (uncompressed): 37c49f4b3ff4343565fcf4dc072d5b3a1504133165a53462773c162b28cbcea3
