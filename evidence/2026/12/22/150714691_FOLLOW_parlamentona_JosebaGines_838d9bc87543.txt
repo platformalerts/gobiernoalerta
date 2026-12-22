@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 150714691_FOLLOW_parlamentona_JosebaGines_838d9bc87543
+Change: FOLLOW (inferred from account IDs)
+Source: @parlamentona (ID 47294804) https://x.com/parlamentona
+Target: @JosebaGines (ID 371371287) https://x.com/JosebaGines
+X account fields (JSON extract): {"id":"371371287","name":"Joseba Ginés","username":"JosebaGines"}
+Observed at (UTC): 2026-12-22T15:07:14.691Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 524
+GET https://api.twitter.com/2/users/47294804/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:29:13.101Z to 2026-12-22T06:29:13.363Z, HTTP 200, SHA-256 d2b700b054d89dc0ffca09c45ecc5392486278a36f2f41f45d4e7f7faddc0ead
+Private snapshot SHA-256 (uncompressed): 9d70fd0b0f0def533cc9e8a2e771cbd63243bef3e20373b050ae617d4b438003
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 525
+GET https://api.twitter.com/2/users/47294804/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T15:07:14.396Z to 2026-12-22T15:07:14.691Z, HTTP 200, SHA-256 df116704b773880ff024f21077e7aaca9ab929e915a1a209fb6473be4c1d8ef5
+Private snapshot SHA-256 (uncompressed): e2ff950be4d6275b3f71cb6d472a8d4461b66489a889ba85f3eedd285705874f
