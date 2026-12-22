@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002240490_FOLLOW_monederojc_ecorami_264d304339cf.txt
+Original SHA-256: a7ac6fa8729ff40046c9a1954304b26b35643b987918ba6cef8d24348a8c929b
+Change: FOLLOW @monederojc (ID 108670198) -> @ecorami (ID 2321128483)
+Original observation (UTC): 2026-12-22T00:22:40.490Z
+Verified at (UTC): 2026-12-22T00:52:50.512Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T00:22:51.774Z
+Profile response SHA-256: 5bfa97e9ed355e120816186c90f9578ce2fcf3d65007c1b24073503e2fd9677f
+Latest visible post (UTC): 2026-12-21T22:03:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1725
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T00:52:49.852Z to 2026-12-22T00:52:50.163Z, HTTP 200, SHA-256 77dba22a925e1e9046b6e95bde48b4a04e48a780fab70c309cc57b094b191185
+Page 2: 2026-12-22T00:52:50.166Z to 2026-12-22T00:52:50.512Z, HTTP 200, SHA-256 930b16fefdb6832dbdbdc90920357bbbd50b7b9fd5cef37679f2183820e738bb
+Private snapshot SHA-256 (uncompressed): 29814d5f84a2efd9f72f7bc0394f8214e7363418cd171281b13ff9afe3e6561a
