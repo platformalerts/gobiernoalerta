@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151223729_FOLLOW_nadiacalvino_NicolaiTang1_8ba13c04fe2f.txt
+Original SHA-256: 1eb9157e7c359cfb228b9ac9f121121f1af9c87eed8c4d507726e1a267c30e87
+Change: FOLLOW @nadiacalvino (ID 602263392) -> @NicolaiTang1 (ID 1775104090969649152)
+Original observation (UTC): 2026-12-22T15:12:23.729Z
+Verified at (UTC): 2026-12-22T15:42:28.854Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T15:12:32.302Z
+Profile response SHA-256: a5fa0e303557531084dcabf780dc35e2454c2f6c6560155aecb09b593c782e7b
+Latest visible post (UTC): 2026-12-16T07:04:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1304
+GET https://api.twitter.com/2/users/602263392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T15:42:28.036Z to 2026-12-22T15:42:28.479Z, HTTP 200, SHA-256 654d7335027c8b76f4cd6f475e30d4cf26ac0b63d1f830e82dcf7552787a9225
+Page 2: 2026-12-22T15:42:28.482Z to 2026-12-22T15:42:28.854Z, HTTP 200, SHA-256 b24fcfa32ff6db06211b78369216776a01fe21d4f4f94de2de5bd3abb3cadcb5
+Private snapshot SHA-256 (uncompressed): 2f1081abdec9cfaffd47e4c041a0f3deab224a937722a12020acdd855b880d0c
