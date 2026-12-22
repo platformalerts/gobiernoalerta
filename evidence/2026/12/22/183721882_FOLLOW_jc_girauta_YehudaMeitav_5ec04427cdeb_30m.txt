@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183721882_FOLLOW_jc_girauta_YehudaMeitav_5ec04427cdeb.txt
+Original SHA-256: d635b07e6a2aa2e8f7f7d7f730d4260a62fbf7fc85fd27394afc4915eee24c09
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @YehudaMeitav (ID 1968260234721509376)
+Original observation (UTC): 2026-12-22T18:37:21.882Z
+Verified at (UTC): 2026-12-22T19:07:32.564Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T18:37:33.341Z
+Profile response SHA-256: 9e359e7b046d730536a22aafb8a20b24b81ca805bb53f93dd8e6b74a1cafe99b
+Latest visible post (UTC): 2026-12-22T03:21:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 920
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T19:07:32.190Z to 2026-12-22T19:07:32.564Z, HTTP 200, SHA-256 caf2b8e9da1e870b0b6e0a5157a44498fa241651d30a7b842e878a5e58b9e3c7
+Private snapshot SHA-256 (uncompressed): 3b70ba3849573adb73c51622c753a8a6d238f7473d0276ce2955774a748d8599
