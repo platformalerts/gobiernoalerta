@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102122394_FOLLOW_begonavillacis_vaviol_8e06c1a6db7a.txt
+Original SHA-256: f90169eda56ebf19cc8cee06f595b69c05906e07f0ca794e6bcfa0e72aa1709e
+Change: FOLLOW @begonavillacis (ID 2765834914) -> @vaviol (ID 383803744)
+Original observation (UTC): 2026-12-22T10:21:22.394Z
+Verified at (UTC): 2026-12-22T10:51:26.861Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T10:21:27.049Z
+Profile response SHA-256: 1758c587b038e10a462a153beac10121bb41480fa03db8921115072b3cb6d2ba
+Latest visible post (UTC): 2026-12-22T09:07:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2009
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T10:51:25.956Z to 2026-12-22T10:51:26.293Z, HTTP 200, SHA-256 bfd7de358e8b85b2821732852974685e47cd8ea07b47102d88234215070b2a45
+Page 2: 2026-12-22T10:51:26.295Z to 2026-12-22T10:51:26.641Z, HTTP 200, SHA-256 0b8bb6520272ae569d8e7319e6b537b7125f948b22509178558b82c95ff102a3
+Page 3: 2026-12-22T10:51:26.643Z to 2026-12-22T10:51:26.861Z, HTTP 200, SHA-256 51d1cd29d99992d7fa6ace1fba960c9e23f7b42a511ce4c79a77b4a9a12b4b76
+Private snapshot SHA-256 (uncompressed): 94eb0e85140e8726871264ca2cad5d51b74b2240d82613648d482afc83f6dfd9
