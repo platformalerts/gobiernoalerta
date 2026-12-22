@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 130816884_FOLLOW_bea_fanjul_marcorunz99_8a2f94a591da
+Change: FOLLOW (inferred from account IDs)
+Source: @bea_fanjul (ID 320145391) https://x.com/bea_fanjul
+Target: @marcorunz99 (ID 2155526521) https://x.com/marcorunz99
+X account fields (JSON extract): {"id":"2155526521","name":"animeroschan","username":"marcorunz99"}
+Observed at (UTC): 2026-12-22T13:08:16.884Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1969
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T22:15:05.505Z to 2026-12-21T22:15:05.985Z, HTTP 200, SHA-256 24c12e250c1975861ea2f9462a42edfa4bdc8a8422a742ab030aae3c5642e343
+Page 2: 2026-12-21T22:15:05.988Z to 2026-12-21T22:15:06.417Z, HTTP 200, SHA-256 554ce73f072aba94bde34a65c639e4334000150f4b5bd1fa6fcf291fffadb355
+Private snapshot SHA-256 (uncompressed): 7a0fe808263132983cdc9a174b470279bfd7030cfc967810008e25e4836814f8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1970
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T13:08:16.053Z to 2026-12-22T13:08:16.412Z, HTTP 200, SHA-256 24c12e250c1975861ea2f9462a42edfa4bdc8a8422a742ab030aae3c5642e343
+Page 2: 2026-12-22T13:08:16.413Z to 2026-12-22T13:08:16.884Z, HTTP 200, SHA-256 afb03bd2139292ab3ad1c13bbbee4d54cbbd61b053484465988d956c29e30390
+Private snapshot SHA-256 (uncompressed): 5a3405413a341811132fd208f5cc6cd874c49bb213a5d451c963bd5766f23022
