@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 221816323_FOLLOW_bsemper_danidefe_29f65710d07f
+Change: FOLLOW (inferred from account IDs)
+Source: @bsemper (ID 1151557338) https://x.com/bsemper
+Target: @danidefe (ID 540754626) https://x.com/danidefe
+X account fields (JSON extract): {"id":"540754626","name":"Dani de Fernando","username":"danidefe"}
+Observed at (UTC): 2026-12-22T22:18:16.323Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2826
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T17:22:20.645Z to 2026-12-22T17:22:21.032Z, HTTP 200, SHA-256 139fcaed748f5aebb8d4e4b74cc2720b9e50118b539c3d280c0bc7df731f9425
+Page 2: 2026-12-22T17:22:21.034Z to 2026-12-22T17:22:21.530Z, HTTP 200, SHA-256 0647662699b5c9c09d8c35cbd8359a598155e428fa410b4ae7c83f62b03dc3e3
+Page 3: 2026-12-22T17:22:21.534Z to 2026-12-22T17:22:21.985Z, HTTP 200, SHA-256 7fca51db5161a11a4174c852faa7901d795b582b2334eb107d0036bbeeffc0c5
+Private snapshot SHA-256 (uncompressed): 39240cc20121b623a3a284b2b827ab1eed4c952e1838f64e1186fc668cccb879
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2827
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:18:15.212Z to 2026-12-22T22:18:15.566Z, HTTP 200, SHA-256 6844a67c09d9b0ce31f4cbc27a7bbee29f6ee7062cb0376479cf54f40cea4149
+Page 2: 2026-12-22T22:18:15.568Z to 2026-12-22T22:18:15.917Z, HTTP 200, SHA-256 0d74f272833030f42240d169107049c061171c25e7417f204b64aa88012275ec
+Page 3: 2026-12-22T22:18:15.918Z to 2026-12-22T22:18:16.323Z, HTTP 200, SHA-256 387455231625aa08f1a4284ea25549b71380af222290cb45ccf69d620134eb7f
+Private snapshot SHA-256 (uncompressed): bdd84960374342e221814f2033ab2c3f65251ef360781c57d2780efddd238301
