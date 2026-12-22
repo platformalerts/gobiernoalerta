@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190813568_FOLLOW_teshsidi_lmeghbouna_9abbad695586.txt
+Original SHA-256: 82f7f7ba8ad6d18e778661ed3587d43690cb6661475ffd982f475ae3c709d7a7
+Change: FOLLOW @teshsidi (ID 1266577880) -> @lmeghbouna (ID 1322608825506168833)
+Original observation (UTC): 2026-12-22T19:08:13.568Z
+Verified at (UTC): 2026-12-22T19:38:18.023Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T19:08:16.342Z
+Profile response SHA-256: fa45a72f19baed282b1c35c2e1dccfa937b2efe1dc808f2d51ebd0f33a31e99b
+Latest visible post (UTC): 2026-12-22T16:43:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2913
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T19:38:16.856Z to 2026-12-22T19:38:17.234Z, HTTP 200, SHA-256 112773099852db67ea27bd4e45d0041937a1c5a68a73301a37989c0a50e93312
+Page 2: 2026-12-22T19:38:17.236Z to 2026-12-22T19:38:17.642Z, HTTP 200, SHA-256 316485ec723cb8406b1665545397126f9fcbcee562bc02a852740e007ad73706
+Page 3: 2026-12-22T19:38:17.649Z to 2026-12-22T19:38:18.023Z, HTTP 200, SHA-256 4fdf7a63112c0389ad88192b56edc0788ce28dee4a535349a3d08fa0d82e1037
+Private snapshot SHA-256 (uncompressed): a174e13538638512ef501b05637f5e96ecb38b41b91cec70b39baf629930fb48
