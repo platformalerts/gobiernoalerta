@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205924451_FOLLOW_ierrejon_jimmycarr_7c7de55286fa.txt
+Original SHA-256: 1c68520f235ab9a59acc59f1be4c4f4a4a09dd7c3805105f855424706585b75a
+Change: FOLLOW @ierrejon (ID 482389606) -> @jimmycarr (ID 17020962)
+Original observation (UTC): 2026-12-22T20:59:24.451Z
+Verified at (UTC): 2026-12-22T21:29:28.213Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T20:59:35.365Z
+Profile response SHA-256: 7b29b8f70b0af4cc7774ebcdfe563bc1d452cd7a3fe78f1dc24647ecc43bb4a1
+Latest visible post (UTC): 2026-12-22T20:00:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5018
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T21:29:25.844Z to 2026-12-22T21:29:26.236Z, HTTP 200, SHA-256 961d0158c6d9a20ede4b6508548d5b7ae771a9c3ff5599779b6fc5c5e3df1c88
+Page 2: 2026-12-22T21:29:26.240Z to 2026-12-22T21:29:26.677Z, HTTP 200, SHA-256 4d608dd858c965c0c1eb5306b6ddfeb16b74f5314b070411deba9a4e7d0487c6
+Page 3: 2026-12-22T21:29:26.683Z to 2026-12-22T21:29:27.079Z, HTTP 200, SHA-256 2665e9974ba5818cae47c0af379b0c455057301701a522db3ac079d8dcd93c2b
+Page 4: 2026-12-22T21:29:27.083Z to 2026-12-22T21:29:27.589Z, HTTP 200, SHA-256 21b6005d66b3949f23944e98ca45a59a02fae2b3ec37103b391987efc7315aaf
+Page 5: 2026-12-22T21:29:27.592Z to 2026-12-22T21:29:27.972Z, HTTP 200, SHA-256 461162c7501f077b51c6c03b9ede9142126a342044184dc0761b35419f6206df
+Page 6: 2026-12-22T21:29:27.975Z to 2026-12-22T21:29:28.213Z, HTTP 200, SHA-256 092337bdd47bb2c7319fdcb9a3391b1ae7cb690c55a1863dccc0ad2f32d8a6cc
+Private snapshot SHA-256 (uncompressed): 151dc094302831f8152ac4a80de8a12ff04e6512ed7a746d8ea90f67e1ac5c66
