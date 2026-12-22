@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072518190_FOLLOW_ppmadrid_elivigil__4ecf06e5b79d.txt
+Original SHA-256: 6c7cd2a4ab7fbfdf089ebde397a98227ddf0423f3a73aa0f3b70cba9b6c61809
+Change: FOLLOW @ppmadrid (ID 18979745) -> @elivigil_ (ID 1380447652794470400)
+Original observation (UTC): 2026-12-22T07:25:18.190Z
+Verified at (UTC): 2026-12-22T07:55:22.487Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T07:25:27.352Z
+Profile response SHA-256: 5554030c7da7a5d2ab63b1b4a8f06e4dec688bad40959df68ed85b08a7ad887d
+Latest visible post (UTC): 2026-12-21T23:24:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6129
+GET https://api.twitter.com/2/users/18979745/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-22T07:55:19.852Z to 2026-12-22T07:55:20.335Z, HTTP 200, SHA-256 66ff16176f29159ebea3909ed3f4d32e439848ffb70eab78fe38ca16ce6c8058
+Page 2: 2026-12-22T07:55:20.338Z to 2026-12-22T07:55:20.757Z, HTTP 200, SHA-256 f4086f754fd3afa5d383f03ec98b62271d4a1fccde3b05c16fad240ad5f0bc6c
+Page 3: 2026-12-22T07:55:20.760Z to 2026-12-22T07:55:21.118Z, HTTP 200, SHA-256 cc4cec5165d904aa325667bec96676e88dd48bed20d22df64b40245ac7946ffc
+Page 4: 2026-12-22T07:55:21.120Z to 2026-12-22T07:55:21.466Z, HTTP 200, SHA-256 0425ba0f259a652491e28f3d9f9fcf8e0380b1240bedf03731b48e18befdce5a
+Page 5: 2026-12-22T07:55:21.468Z to 2026-12-22T07:55:21.864Z, HTTP 200, SHA-256 a42f7c8385e4916fa2af2712bd6b2c8f1ff1ba67584694c9a9b6fc877350bf40
+Page 6: 2026-12-22T07:55:21.868Z to 2026-12-22T07:55:22.219Z, HTTP 200, SHA-256 1f1da7ca19f3ff65c88048604badcbaee3b695688049d01279d9fb1103b8cdfa
+Page 7: 2026-12-22T07:55:22.223Z to 2026-12-22T07:55:22.487Z, HTTP 200, SHA-256 dbb7d434aecaa53c741328863146cd019861860ba09cd044acb782b4ef5cbf06
+Private snapshot SHA-256 (uncompressed): 54693e189b1c28b1dbf68e0d2105ee95875b9b0ff8f66c024856fb131f39cc74
