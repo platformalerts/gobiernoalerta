@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221816323_UNFOLLOW_bsemper_mag9303_c6b4bc4f2723.txt
+Original SHA-256: 20e4df6a4030f47ae04043be31d2cf2b0d2c80b7730b6e8135ab84c50e6c6663
+Change: UNFOLLOW @bsemper (ID 1151557338) -> @mag9303 (ID 270022825)
+Original observation (UTC): 2026-12-22T22:18:16.323Z
+Verified at (UTC): 2026-12-22T22:48:26.009Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T22:18:38.391Z
+Profile response SHA-256: aa8d9d39fe1a83f402f48c40719ae8a79a41fdc80d832ab5888e722c2c271612
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2827
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:48:24.844Z to 2026-12-22T22:48:25.222Z, HTTP 200, SHA-256 6844a67c09d9b0ce31f4cbc27a7bbee29f6ee7062cb0376479cf54f40cea4149
+Page 2: 2026-12-22T22:48:25.225Z to 2026-12-22T22:48:25.624Z, HTTP 200, SHA-256 0d74f272833030f42240d169107049c061171c25e7417f204b64aa88012275ec
+Page 3: 2026-12-22T22:48:25.627Z to 2026-12-22T22:48:26.009Z, HTTP 200, SHA-256 387455231625aa08f1a4284ea25549b71380af222290cb45ccf69d620134eb7f
+Private snapshot SHA-256 (uncompressed): d1a9cd46c29e2d574fa076817a049b95e790786a186c88b114802070330c1914
