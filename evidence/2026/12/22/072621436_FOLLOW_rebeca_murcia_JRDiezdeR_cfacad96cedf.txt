@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 072621436_FOLLOW_rebeca_murcia_JRDiezdeR_cfacad96cedf
+Change: FOLLOW (inferred from account IDs)
+Source: @rebeca_murcia (ID 3324579407) https://x.com/rebeca_murcia
+Target: @JRDiezdeR (ID 435251614) https://x.com/JRDiezdeR
+X account fields (JSON extract): {"id":"435251614","name":"JR Díez de Revenga 🇪🇸","username":"JRDiezdeR"}
+Observed at (UTC): 2026-12-22T07:26:21.436Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1844
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T11:19:16.381Z to 2026-12-21T11:19:16.719Z, HTTP 200, SHA-256 df4c401982c7ad6261b12c85fb03c317fbda49f3467d6fc73219c0d36e4a12ce
+Page 2: 2026-12-21T11:19:16.722Z to 2026-12-21T11:19:17.142Z, HTTP 200, SHA-256 f0a56534387e979b7ee8a9544270f65ccd3c173853d078af871137dc853ff30a
+Private snapshot SHA-256 (uncompressed): 752cebb0e67c8d4d7f4408e53225b312aebf4bddf5c8f4c81bf13007dff76235
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1845
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T07:26:20.688Z to 2026-12-22T07:26:21.029Z, HTTP 200, SHA-256 df4c401982c7ad6261b12c85fb03c317fbda49f3467d6fc73219c0d36e4a12ce
+Page 2: 2026-12-22T07:26:21.034Z to 2026-12-22T07:26:21.436Z, HTTP 200, SHA-256 e98d7db6f5d526ecb2c0d644212cd8194613c3154f4bf81590386c03ddc654f2
+Private snapshot SHA-256 (uncompressed): 79254a7f677bb25866a63bc4aba88fb763deb9d09705fbd51d0d86bed9057d11
