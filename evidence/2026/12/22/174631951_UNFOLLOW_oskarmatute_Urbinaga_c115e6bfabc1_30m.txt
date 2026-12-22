@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174631951_UNFOLLOW_oskarmatute_Urbinaga_c115e6bfabc1.txt
+Original SHA-256: dd34d657dd4aefc557bf996dbc6318b873ca712fcaff841620c9c3f18bcee432
+Change: UNFOLLOW @oskarmatute (ID 27675374) -> @Urbinaga (ID 14721724)
+Original observation (UTC): 2026-12-22T17:46:31.951Z
+Verified at (UTC): 2026-12-22T18:16:40.001Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-22T17:46:37.641Z
+Profile response SHA-256: ac410bcce9652f1ab67bfaca3fe9a0e43ed83434fb672c5fadebadb97a842267
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4117
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T18:16:37.972Z to 2026-12-22T18:16:38.544Z, HTTP 200, SHA-256 2fdbecdd998e9d510c6e585f673b7f17a6598a9c21a00352edf65c3f49ac27be
+Page 2: 2026-12-22T18:16:38.546Z to 2026-12-22T18:16:38.891Z, HTTP 200, SHA-256 d81a9ff67df8d3aca5344502dbd0e3cf1fb1eec5d0ac0547adc75a9db427d451
+Page 3: 2026-12-22T18:16:38.894Z to 2026-12-22T18:16:39.279Z, HTTP 200, SHA-256 c1d8cb9e1f57ee813e6ac35794884a652ece2aae9156880bfdaef5431e7c7d32
+Page 4: 2026-12-22T18:16:39.282Z to 2026-12-22T18:16:39.741Z, HTTP 200, SHA-256 3be7d485161332f4b1603142da741762526726e3d7199e887e837aaf67d3c903
+Page 5: 2026-12-22T18:16:39.745Z to 2026-12-22T18:16:40.001Z, HTTP 200, SHA-256 daf3f67c9bdbe03f464eb95afcc5cf3ef47edf8259005cedc31093f8d4d53be4
+Private snapshot SHA-256 (uncompressed): be3e86c480104e7c70273112f7cf365a0dd781f5efa8a491620fb8a508f4aa80
