@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 173315685_UNFOLLOW_ageinves_EUAtlantic_1318bc454e3c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ageinves (ID 192981712) https://x.com/ageinves
+Target: @EUAtlantic (ID 2811296941) https://x.com/EUAtlantic
+X account fields (JSON extract): {"id":"2811296941","name":"EU Atlantic Strategy","username":"EUAtlantic"}
+Observed at (UTC): 2026-12-22T17:33:15.685Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1105
+GET https://api.twitter.com/2/users/192981712/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T02:09:37.570Z to 2026-12-22T02:09:38.003Z, HTTP 200, SHA-256 7d341461000ca52a885e987b3efe8de60fdc405592830ca70df5a9e3dcab29c7
+Page 2: 2026-12-22T02:09:38.005Z to 2026-12-22T02:09:38.230Z, HTTP 200, SHA-256 f3f387821eb84fb498bef332312bbe1f4ee43909c60184cf5d074b413c9d93eb
+Private snapshot SHA-256 (uncompressed): ce6c2867e41a8b125a5890d32b3d2f00bf4440d1fc7cfb59655eb40a6136a7b8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1104
+GET https://api.twitter.com/2/users/192981712/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T17:33:15.016Z to 2026-12-22T17:33:15.426Z, HTTP 200, SHA-256 7c0123b345075899313de63ff19c248e66208b4e2e12f3a627457682423123d3
+Page 2: 2026-12-22T17:33:15.431Z to 2026-12-22T17:33:15.685Z, HTTP 200, SHA-256 e564088291007740b3cb51a84548a07c4e920d406c134757322699e4fde0e070
+Private snapshot SHA-256 (uncompressed): b19e26354ad3cba3370a6f5126b12610e87118943a11be87183a85f70581d86d
