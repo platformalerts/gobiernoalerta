@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124322179_FOLLOW_teresaribera_Matxistometro_450ebc2b2e58.txt
+Original SHA-256: a73d7f2388b02f75ff1937c442f3aa6cc40db6cee187d8d623390c4cc3257995
+Change: FOLLOW @teresaribera (ID 442932958) -> @Matxistometro (ID 1183084939979448320)
+Original observation (UTC): 2026-12-22T12:43:22.179Z
+Verified at (UTC): 2026-12-22T13:13:28.672Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T12:43:24.143Z
+Profile response SHA-256: 2de9f428329ba67ae9289cc4bfabea08f18812b7dba7da94944927e1254ddf6b
+Latest visible post (UTC): 2026-12-22T07:53:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1907
+GET https://api.twitter.com/2/users/442932958/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T13:13:27.853Z to 2026-12-22T13:13:28.265Z, HTTP 200, SHA-256 bf3e76908ec6b92c187a87c60dc43b7f8e87104f76976d3d9df27239d4b56c16
+Page 2: 2026-12-22T13:13:28.270Z to 2026-12-22T13:13:28.672Z, HTTP 200, SHA-256 13fe8bb46abc63f522f704985bcabde50a3e79d74ae110db1433d0cab900d735
+Private snapshot SHA-256 (uncompressed): 2db85e91dc209ba02bcafdae3e98438edf9c57435504eb7ce4323226c2efc13e
