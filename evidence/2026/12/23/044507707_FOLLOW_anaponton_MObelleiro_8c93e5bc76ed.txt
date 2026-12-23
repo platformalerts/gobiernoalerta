@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 044507707_FOLLOW_anaponton_MObelleiro_8c93e5bc76ed
+Change: FOLLOW (inferred from account IDs)
+Source: @anaponton (ID 83093494) https://x.com/anaponton
+Target: @MObelleiro (ID 254252442) https://x.com/MObelleiro
+X account fields (JSON extract): {"id":"254252442","name":"María Obelleiro","username":"MObelleiro"}
+Observed at (UTC): 2026-12-23T04:45:07.707Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2377
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T10:05:22.391Z to 2026-12-22T10:05:22.852Z, HTTP 200, SHA-256 cbd02e80bb96cd4115d0bfd01de112091b2bb41cf54188d034a417ef9afb1e5d
+Page 2: 2026-12-22T10:05:22.854Z to 2026-12-22T10:05:23.213Z, HTTP 200, SHA-256 0984526eed77abfe8aac2a228d2fe3701fead04d8a0a6611bb280666bee747c9
+Page 3: 2026-12-22T10:05:23.218Z to 2026-12-22T10:05:23.473Z, HTTP 200, SHA-256 463731ecdd1f1fcdf4dde079f349c42332938d21db0bb6ed587d42ed01854582
+Private snapshot SHA-256 (uncompressed): dc4339c448af94ceced89b27527029f88b2eccd779e2cbad14b16916a497def2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2378
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T04:45:06.573Z to 2026-12-23T04:45:06.932Z, HTTP 200, SHA-256 cbd02e80bb96cd4115d0bfd01de112091b2bb41cf54188d034a417ef9afb1e5d
+Page 2: 2026-12-23T04:45:06.938Z to 2026-12-23T04:45:07.428Z, HTTP 200, SHA-256 0984526eed77abfe8aac2a228d2fe3701fead04d8a0a6611bb280666bee747c9
+Page 3: 2026-12-23T04:45:07.431Z to 2026-12-23T04:45:07.707Z, HTTP 200, SHA-256 ce872513810e38e6b00dcf88dffd51549b621c3c8fe7971cd0790f5050ce8837
+Private snapshot SHA-256 (uncompressed): c1c907aa95098059f858f889c896b1dd3d7b8fdebc127fde7d4ee67ecec5029a
