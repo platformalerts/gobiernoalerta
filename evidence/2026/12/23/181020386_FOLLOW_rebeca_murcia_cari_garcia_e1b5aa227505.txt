@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 181020386_FOLLOW_rebeca_murcia_cari_garcia_e1b5aa227505
+Change: FOLLOW (inferred from account IDs)
+Source: @rebeca_murcia (ID 3324579407) https://x.com/rebeca_murcia
+Target: @cari_garcia (ID 89136017) https://x.com/cari_garcia
+X account fields (JSON extract): {"id":"89136017","name":"Cari García Martínez","username":"cari_garcia"}
+Observed at (UTC): 2026-12-23T18:10:20.386Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1845
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T11:04:22.356Z to 2026-12-23T11:04:22.832Z, HTTP 200, SHA-256 7f44e4977bbaa3b4223fd607aa086621214b6b0e974fa7d8aba4e49f6ec484cb
+Page 2: 2026-12-23T11:04:22.834Z to 2026-12-23T11:04:23.241Z, HTTP 200, SHA-256 99f2d68654faef5e8aee90d854e0ac8a0a96d341e900bd102c34f718aa290e78
+Private snapshot SHA-256 (uncompressed): 16e864a02cbd0f86d675c661fbd9fbb0485005420c08a5e317bab298d23410f4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1846
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T18:10:19.598Z to 2026-12-23T18:10:19.970Z, HTTP 200, SHA-256 d5d98d75142f01a3a22599a091f5d5c89c730697de988b6f74698a809a47e97d
+Page 2: 2026-12-23T18:10:19.975Z to 2026-12-23T18:10:20.386Z, HTTP 200, SHA-256 b0720f814f98d22c6b9398879400572e963e9874c0c0a34aa0dae89937bc7185
+Private snapshot SHA-256 (uncompressed): 13d70b7b8001553c63e4d3d7c52fc716275169a076e9be5a1bbdff1d512ecd76
