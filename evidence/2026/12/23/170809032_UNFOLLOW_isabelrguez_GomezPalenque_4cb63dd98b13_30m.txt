@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170809032_UNFOLLOW_isabelrguez_GomezPalenque_4cb63dd98b13.txt
+Original SHA-256: 7cf2305166ea1f0cf0e77809131ddaaa8e01be6e78c7f0b85a29094bde7eabb9
+Change: UNFOLLOW @isabelrguez (ID 140862366) -> @GomezPalenque (ID 1164176437735251968)
+Original observation (UTC): 2026-12-23T17:08:09.032Z
+Verified at (UTC): 2026-12-23T17:38:20.884Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T17:08:16.075Z
+Profile response SHA-256: 2d2a8a0b55beceba76da4460a6a95ad6d4445fe51853fce5e7f6592056f31bd3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2034
+GET https://api.twitter.com/2/users/140862366/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T17:38:19.842Z to 2026-12-23T17:38:20.261Z, HTTP 200, SHA-256 df5cecd34e59ebefdf5b701f92a7f5fbb9cd63e989d0c5a8c59faf74046e9a32
+Page 2: 2026-12-23T17:38:20.263Z to 2026-12-23T17:38:20.658Z, HTTP 200, SHA-256 5e99d22c6a8131ec53dd1831ac3c6a1740838e7b08cc6210c0bc86ba395f858c
+Page 3: 2026-12-23T17:38:20.663Z to 2026-12-23T17:38:20.884Z, HTTP 200, SHA-256 b69c3d4378caa9ab7de7b6bdb956a03639951d7d05bdf58c3c13a4c9a8538439
+Private snapshot SHA-256 (uncompressed): 66c2c2e2fe6a101944932b66d48c3776ce301a59b41974e7aca4ae6cee94649e
