@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200021298_FOLLOW_nestorrego_ServosGaliza_8eb93f2b6731.txt
+Original SHA-256: 405f12e46ace1ccd3a3e281d7e4a5b45d6d80b3ee8447c77b0f21d5f920a4e42
+Change: FOLLOW @nestorrego (ID 435720619) -> @ServosGaliza (ID 930919676766539776)
+Original observation (UTC): 2026-12-23T20:00:21.298Z
+Verified at (UTC): 2026-12-23T20:30:31.266Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T20:00:31.032Z
+Profile response SHA-256: 2f4798bca5707285f83a410355ecf84b3aec903daecd9bed90c73a0eae6dca24
+Latest visible post (UTC): 2026-12-23T18:06:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3239
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T20:30:29.853Z to 2026-12-23T20:30:30.202Z, HTTP 200, SHA-256 ebb3d73ac2cd6a9a3b8c5ca518d9c4260fae832409dda86f8f2264be88617e69
+Page 2: 2026-12-23T20:30:30.204Z to 2026-12-23T20:30:30.550Z, HTTP 200, SHA-256 d16179a01be4d31a3d92d70c0fdc11b2db4dc482c300736ff440864f015b71c0
+Page 3: 2026-12-23T20:30:30.558Z to 2026-12-23T20:30:30.949Z, HTTP 200, SHA-256 5bbdb3272a047b81d6e7bf233deef77be378c8ac6ceefad1acbb2d00f29106b4
+Page 4: 2026-12-23T20:30:30.953Z to 2026-12-23T20:30:31.266Z, HTTP 200, SHA-256 cf5690c05b9e701044415b5b1cf92a71bd8da55aa40ce1b7af8e0d9b36891f5a
+Private snapshot SHA-256 (uncompressed): 8318ca5b1a0b751a2e24b05206314ac698eb6bd31a409dd0ed8560dec9bc64ec
