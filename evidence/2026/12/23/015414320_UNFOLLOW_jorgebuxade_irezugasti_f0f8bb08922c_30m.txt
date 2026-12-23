@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015414320_UNFOLLOW_jorgebuxade_irezugasti_f0f8bb08922c.txt
+Original SHA-256: 25b7b1b4f58d976a982fc9f257974e9f26c38ea0c9b0b0471fdded6a557499da
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-23T01:54:14.320Z
+Verified at (UTC): 2026-12-23T02:24:22.980Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T01:54:15.844Z
+Profile response SHA-256: 65df435fe2940dbbc4017fb6d126bec6f240a7469c5d9f5bf92bfaaaf30ddb21
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6321
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-23T02:24:19.988Z to 2026-12-23T02:24:20.382Z, HTTP 200, SHA-256 809a3090a1ad6212a10ed53bc92db3ad1f5effb7263d461efe10891297c088ba
+Page 2: 2026-12-23T02:24:20.388Z to 2026-12-23T02:24:20.762Z, HTTP 200, SHA-256 c4a785f3a4d58bc9bff9cc8e63c00b03b1df364d116d74086d4765207aac55dd
+Page 3: 2026-12-23T02:24:20.768Z to 2026-12-23T02:24:21.239Z, HTTP 200, SHA-256 e36abe3ae643c0776c69ca868e307362e97a92411d68491c66af8291fcc3376d
+Page 4: 2026-12-23T02:24:21.252Z to 2026-12-23T02:24:21.918Z, HTTP 200, SHA-256 7bea9522bd479f4dd35d19b92a51f035221f8f0a006e77d8f0d4a3b2f7bc8eaf
+Page 5: 2026-12-23T02:24:21.927Z to 2026-12-23T02:24:22.290Z, HTTP 200, SHA-256 69625161c5b5c76fcf068bf77ad938f8fb5ca9a3ee04a4f879f4bf02693bc223
+Page 6: 2026-12-23T02:24:22.296Z to 2026-12-23T02:24:22.711Z, HTTP 200, SHA-256 82131ccbd98491f8536ce755d9ea46cd86f5d47226f59d3f292c9045f397329b
+Page 7: 2026-12-23T02:24:22.715Z to 2026-12-23T02:24:22.980Z, HTTP 200, SHA-256 4e7c28ddc129d159a766f979c243833cf83c1c9bb066441089b05ae41c05e9d8
+Private snapshot SHA-256 (uncompressed): f103c4ecabe298a9e498624be879a2197ef7b1071c0fb8198184b9117a5bcdfa
