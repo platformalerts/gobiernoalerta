@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190517244_UNFOLLOW_juan_ggallardo_nayaradlatorre_0abb923a2eae.txt
+Original SHA-256: ee9cbb2ad1260aeb0b6caf76fa1bd3eb91842e2b54defb129c35b652d78a31f1
+Change: UNFOLLOW @juan_ggallardo (ID 207116400) -> @nayaradlatorre (ID 1683445392149475331)
+Original observation (UTC): 2026-12-23T19:05:17.244Z
+Verified at (UTC): 2026-12-23T19:35:22.739Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T19:05:19.049Z
+Profile response SHA-256: c4c04a437ce104d2b4d83dffbd49a0ddedefeede25227e7b95abb29ad761d27a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3434
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T19:35:20.854Z to 2026-12-23T19:35:21.380Z, HTTP 200, SHA-256 cf48994b7b2c2606105a940b3dc9555c854a77af27571fcf7689aae32187fa7d
+Page 2: 2026-12-23T19:35:21.382Z to 2026-12-23T19:35:21.901Z, HTTP 200, SHA-256 da58106b8f3f427cd9a7e561f3587e7b2a8cfbb265b1daf3309304901658155a
+Page 3: 2026-12-23T19:35:21.908Z to 2026-12-23T19:35:22.413Z, HTTP 200, SHA-256 198b4e99c4667d3297ff30230e936dbf3f880d376fd531e1a7573b859ec2b968
+Page 4: 2026-12-23T19:35:22.419Z to 2026-12-23T19:35:22.739Z, HTTP 200, SHA-256 e6482061ea2820cc945aad1ba83a6f683cde307d3cf8835cbf532bed52bd14c9
+Private snapshot SHA-256 (uncompressed): 4bed5365f0dfd7acdbd3aea83f97fc50402b7c801a626364da53c813d0f49585
