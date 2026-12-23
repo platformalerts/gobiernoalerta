@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012109389_FOLLOW_imbrodamelilla_Recuenco_2b7bc96563d3.txt
+Original SHA-256: 8fffc3e9f4524f0e1dff9ba713de2ec308bb35e6df0652b167d9c6b6c2212ff5
+Change: FOLLOW @imbrodamelilla (ID 274008249) -> @Recuenco (ID 7154412)
+Original observation (UTC): 2026-12-23T01:21:09.389Z
+Verified at (UTC): 2026-12-23T01:51:13.133Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T01:21:19.312Z
+Profile response SHA-256: 126251c42b2c8f1a86df9b9c634b6d05286328c83408666dad74214e117da1f2
+Latest visible post (UTC): 2026-12-22T21:41:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 372
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T01:51:12.869Z to 2026-12-23T01:51:13.133Z, HTTP 200, SHA-256 df1568546fb95fa5937b74c4cbdaa1170557e21cbe8fb73de29ffa51d9641f17
+Private snapshot SHA-256 (uncompressed): c235931fa4aae99214b87999a7d5d9ab96596dfca37fb711b03f3e528e91a120
