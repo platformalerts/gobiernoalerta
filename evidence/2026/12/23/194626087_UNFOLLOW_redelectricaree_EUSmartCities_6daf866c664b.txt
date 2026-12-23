@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 194626087_UNFOLLOW_redelectricaree_EUSmartCities_6daf866c664b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @redelectricaree (ID 90877970) https://x.com/redelectricaree
+Target: @EUSmartCities (ID 436518985) https://x.com/EUSmartCities
+X account fields (JSON extract): {"id":"436518985","name":"Smart Cities Marketplace","username":"EUSmartCities"}
+Observed at (UTC): 2026-12-23T19:46:26.087Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1128
+GET https://api.twitter.com/2/users/90877970/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T07:54:22.915Z to 2026-12-22T07:54:23.238Z, HTTP 200, SHA-256 54f49bd7167ecc741c7b16a9e25abb89e8766ce92699c8612e7610c2ba2c923f
+Page 2: 2026-12-22T07:54:23.240Z to 2026-12-22T07:54:23.484Z, HTTP 200, SHA-256 c6d36b2ab7b9b83e650cd513bdf39f7f64ed33d70bf29968f9a6dbaaeceeabb9
+Private snapshot SHA-256 (uncompressed): 058912356b822506a2cd773dd811db67a88a1b6682a4d3c460bfee5bab41c579
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1127
+GET https://api.twitter.com/2/users/90877970/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T19:46:25.393Z to 2026-12-23T19:46:25.815Z, HTTP 200, SHA-256 1a18a1cab8ef6075f5ae36af27938d34a33242a31e925b0581ea10a73e91e21d
+Page 2: 2026-12-23T19:46:25.818Z to 2026-12-23T19:46:26.087Z, HTTP 200, SHA-256 3266382f61665d7348078c78a66416b2b4fe1e6484caf6eb638daf21fdb91aff
+Private snapshot SHA-256 (uncompressed): 516723e265f150bacb4b34d9a1d7cc0086c2c3eaa6a83927bf2361ce9b8986d4
