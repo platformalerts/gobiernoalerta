@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022658437_UNFOLLOW_joaquimboschgra_alemvelasco__fe41823affe6.txt
+Original SHA-256: 931ff067e6f6620f90866d4e0e95f375e2e7b2c01946d2d6e5f5dab50c6363a2
+Change: UNFOLLOW @joaquimboschgra (ID 337016752) -> @alemvelasco_ (ID 1614615011292233733)
+Original observation (UTC): 2026-12-23T02:26:58.437Z
+Verified at (UTC): 2026-12-23T02:57:02.246Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T02:27:09.784Z
+Profile response SHA-256: b5ebe699c52804e46f085fbc354c5f140ed5d4c0f80059b519a0908d48a22e43
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2568
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T02:57:00.862Z to 2026-12-23T02:57:01.432Z, HTTP 200, SHA-256 9b0593d9cf026f42c5bc8117a0f0afebc71922aa167148f728c716921c883fa8
+Page 2: 2026-12-23T02:57:01.434Z to 2026-12-23T02:57:01.879Z, HTTP 200, SHA-256 cbfd8aa72b975bd3491ce203157edd6a4cb365bdf8f0913c84d0c4c12d95373f
+Page 3: 2026-12-23T02:57:01.882Z to 2026-12-23T02:57:02.246Z, HTTP 200, SHA-256 7402b863c64ed2176cf553dec7374e21e5cc30bb9f565f516cc9407c5818bc1b
+Private snapshot SHA-256 (uncompressed): 91c2e690cba108910d65f77c274cbdbd4137084c5596baf00685546f57f86084
