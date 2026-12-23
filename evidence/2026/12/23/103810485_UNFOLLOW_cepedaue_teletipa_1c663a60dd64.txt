@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 103810485_UNFOLLOW_cepedaue_teletipa_1c663a60dd64
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cepedaue (ID 912313223155736576) https://x.com/cepedaue
+Target: @teletipa (ID 27528421) https://x.com/teletipa
+X account fields (JSON extract): {"id":"27528421","name":"Desirée García","username":"teletipa"}
+Observed at (UTC): 2026-12-23T10:38:10.485Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1195
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T18:17:05.537Z to 2026-12-22T18:17:06.092Z, HTTP 200, SHA-256 c46dc666ff36bd6aa1fea17cf5ad0647e0b6dda99c1e7220536795343c673e97
+Page 2: 2026-12-22T18:17:06.095Z to 2026-12-22T18:17:06.359Z, HTTP 200, SHA-256 9e67d846b32cdd47b97e35edbcd2fac8d926e27d3df799866a4179526b4e7555
+Private snapshot SHA-256 (uncompressed): 66e603b8d4ab00bbfcdaffc6ba90cddc80d0b3ddd1690cc41ea8f16f0795fbb5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1194
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T10:38:09.781Z to 2026-12-23T10:38:10.134Z, HTTP 200, SHA-256 e47b866cf9b29170e4f7b40978096df6b2bbef0485c3dab30747fd39bace25c7
+Page 2: 2026-12-23T10:38:10.137Z to 2026-12-23T10:38:10.485Z, HTTP 200, SHA-256 0fd661be8824bf9e4866ef705ef9ae6acf4238ee32b90c310958dd0d02d21350
+Private snapshot SHA-256 (uncompressed): 97e7449402f36f3ae8b9384ff64366de79b498e789dd818971de1799fa0f7e63
