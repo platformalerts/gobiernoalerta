@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090408163_FOLLOW_par_gal_MObelleiro_a046555cf641.txt
+Original SHA-256: dae16bbcfa99fb96b49c819bf7cf3ca3ba6454e1c675ed12fbc108add53b878a
+Change: FOLLOW @par_gal (ID 70669082) -> @MObelleiro (ID 254252442)
+Original observation (UTC): 2026-12-23T09:04:08.163Z
+Verified at (UTC): 2026-12-23T09:34:18.120Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T09:04:09.456Z
+Profile response SHA-256: 34766c8e86652b12a1b3cc5cfddb0c96972322a541e0736bbcd319224d7256ca
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 492
+GET https://api.twitter.com/2/users/70669082/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:34:17.838Z to 2026-12-23T09:34:18.120Z, HTTP 200, SHA-256 f2051f43970b31f0d1e95dac66ab3073bbe9d31a2e486654a71f9041ad3d3e5c
+Private snapshot SHA-256 (uncompressed): 7f1b8697ea11b871d011aee707b7da65f340614f4c7dbf1046163f58952f3ac9
