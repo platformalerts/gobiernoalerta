@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005151846_UNFOLLOW_dipualicante_adriajaencuenca_07b102cf6795.txt
+Original SHA-256: d47954a8a2a9ddd9f30b2a4b1800ee9873b75a2168686d2deda7b19decc31148
+Change: UNFOLLOW @dipualicante (ID 335377188) -> @adriajaencuenca (ID 781568384370634752)
+Original observation (UTC): 2026-12-23T00:51:51.846Z
+Verified at (UTC): 2026-12-23T01:21:54.897Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T00:51:57.871Z
+Profile response SHA-256: ff39a8a54fc7c9692be2c9fd78631c29d50a67c20140b883befa4c3c1941f79a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4992
+GET https://api.twitter.com/2/users/335377188/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T01:21:52.842Z to 2026-12-23T01:21:53.204Z, HTTP 200, SHA-256 13d1845c281beea2aea10dcd3420394c7a9cb98b7a2b315fa3aaa82b05e9a535
+Page 2: 2026-12-23T01:21:53.207Z to 2026-12-23T01:21:53.626Z, HTTP 200, SHA-256 384830fa853e65a42d91162be0a061b8df83538e50bd8b491bd34f88efdbb727
+Page 3: 2026-12-23T01:21:53.629Z to 2026-12-23T01:21:53.982Z, HTTP 200, SHA-256 495d975f5b204b245cd5f060c4ed2e77907195f20c7a2879c12b9afed1dd09fd
+Page 4: 2026-12-23T01:21:53.985Z to 2026-12-23T01:21:54.520Z, HTTP 200, SHA-256 6bdc7101f436933b3e83ab7091732047ec1b2bfbf5ed5bfe82b15170d2fb4719
+Page 5: 2026-12-23T01:21:54.522Z to 2026-12-23T01:21:54.897Z, HTTP 200, SHA-256 cf7f021085a5bee24691840ad0e2f66e1f1859c11aef1dd52f0cbd43c8c73983
+Private snapshot SHA-256 (uncompressed): 7713d346dfdc0071ae1e69d419f772892f1619df52746fed69055a9be25f14f5
