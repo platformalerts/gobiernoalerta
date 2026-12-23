@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181020386_FOLLOW_rebeca_murcia_cari_garcia_e1b5aa227505.txt
+Original SHA-256: 3cc19b78bd1ccf89e52254229b6e9ed1055d73853488b87fb06fe28b820b033f
+Change: FOLLOW @rebeca_murcia (ID 3324579407) -> @cari_garcia (ID 89136017)
+Original observation (UTC): 2026-12-23T18:10:20.386Z
+Verified at (UTC): 2026-12-23T18:40:30.514Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-23T18:10:24.092Z
+Profile response SHA-256: 7c3ed20e7e4c2892f631130323de6b0ba15a3eb79dd46e0d18fa2708b13dad84
+Latest visible post (UTC): 2026-01-29T13:31:00Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1846
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T18:40:29.838Z to 2026-12-23T18:40:30.166Z, HTTP 200, SHA-256 d5d98d75142f01a3a22599a091f5d5c89c730697de988b6f74698a809a47e97d
+Page 2: 2026-12-23T18:40:30.168Z to 2026-12-23T18:40:30.514Z, HTTP 200, SHA-256 b0720f814f98d22c6b9398879400572e963e9874c0c0a34aa0dae89937bc7185
+Private snapshot SHA-256 (uncompressed): f22ae892fa0d6572082b0fbb7ebe1206d417afd91e833e548bbe42d9a9f845a8
