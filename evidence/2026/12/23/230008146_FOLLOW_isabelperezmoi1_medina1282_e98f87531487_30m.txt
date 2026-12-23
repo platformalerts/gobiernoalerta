@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230008146_FOLLOW_isabelperezmoi1_medina1282_e98f87531487.txt
+Original SHA-256: 1a1923477ee40a94d88200cb86d6d45837f464fb5694abea9a6738ef660403be
+Change: FOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @medina1282 (ID 135495503)
+Original observation (UTC): 2026-12-23T23:00:08.146Z
+Verified at (UTC): 2026-12-23T23:30:16.928Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T23:00:14.486Z
+Profile response SHA-256: fa95f0b66bbec4df7305474107c6b6d4b228337180f90eb939e4fd0f80e5905c
+Latest visible post (UTC): 2026-12-23T15:45:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4999
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T23:30:14.844Z to 2026-12-23T23:30:15.258Z, HTTP 200, SHA-256 be1dc405855c61d41723354fece4f6869f6baf60afb8b06672e8aef7728fe911
+Page 2: 2026-12-23T23:30:15.261Z to 2026-12-23T23:30:15.650Z, HTTP 200, SHA-256 bcc4062876e66f0d0410fcdc0e17fc58d49ef4e1af2a06f385d30991cac1fa08
+Page 3: 2026-12-23T23:30:15.663Z to 2026-12-23T23:30:16.090Z, HTTP 200, SHA-256 b07ac29be3db437d4598d20ca94c3c8afe9cba045639124449008c584401df53
+Page 4: 2026-12-23T23:30:16.098Z to 2026-12-23T23:30:16.581Z, HTTP 200, SHA-256 654fb7334ec10b8145153ab5b22308aeaeb2a32598d3b12d04cd8a4a93b1a96a
+Page 5: 2026-12-23T23:30:16.591Z to 2026-12-23T23:30:16.928Z, HTTP 200, SHA-256 ce0a263b5b2deebd002265261354d401dcb49ae19f5081a8502a2e499d3e8285
+Private snapshot SHA-256 (uncompressed): ea9416ce418f4d2d743c5682a4fdf82c11f71565c4d66621b566678301dfe398
