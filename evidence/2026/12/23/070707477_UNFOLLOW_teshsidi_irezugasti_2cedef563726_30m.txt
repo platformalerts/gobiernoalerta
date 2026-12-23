@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070707477_UNFOLLOW_teshsidi_irezugasti_2cedef563726.txt
+Original SHA-256: d59d3847e53c814945a4e50657469371a879eecba1db842ab466f516a722aa02
+Change: UNFOLLOW @teshsidi (ID 1266577880) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-23T07:07:07.477Z
+Verified at (UTC): 2026-12-23T07:37:09.842Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T07:07:09.150Z
+Profile response SHA-256: 65df435fe2940dbbc4017fb6d126bec6f240a7469c5d9f5bf92bfaaaf30ddb21
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2913
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T07:37:08.715Z to 2026-12-23T07:37:09.109Z, HTTP 200, SHA-256 45b51417e09b48d73721f581ac0fa86aad10fd2d7d1ba297a67fcf49be2a5d36
+Page 2: 2026-12-23T07:37:09.112Z to 2026-12-23T07:37:09.484Z, HTTP 200, SHA-256 316485ec723cb8406b1665545397126f9fcbcee562bc02a852740e007ad73706
+Page 3: 2026-12-23T07:37:09.487Z to 2026-12-23T07:37:09.842Z, HTTP 200, SHA-256 4fdf7a63112c0389ad88192b56edc0788ce28dee4a535349a3d08fa0d82e1037
+Private snapshot SHA-256 (uncompressed): 4b14fc67755157298f5dda2bd5dd92d1bdc957f47a5999349065aafc4c466651
