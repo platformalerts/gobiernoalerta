@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 033759833_UNFOLLOW_ionebelarra_alemvelasco__708bbf06e8eb
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ionebelarra (ID 344739325) https://x.com/ionebelarra
+Target: @alemvelasco_ (ID 1614615011292233733) https://x.com/alemvelasco_
+X account fields (JSON extract): {"id":"1614615011292233733","name":"alemvelasco_","username":"alemvelasco_"}
+Observed at (UTC): 2026-12-23T03:37:59.833Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2895
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T21:11:08.922Z to 2026-12-22T21:11:09.446Z, HTTP 200, SHA-256 f7583542f9788ab8c704414703b9ac9bde2bd555af850e444c76903a4405fcd5
+Page 2: 2026-12-22T21:11:09.454Z to 2026-12-22T21:11:09.808Z, HTTP 200, SHA-256 316237a7d9e3c08815a1e9a55c274c35e97fd3cce095b399726705889c6b8e92
+Page 3: 2026-12-22T21:11:09.811Z to 2026-12-22T21:11:10.153Z, HTTP 200, SHA-256 e13844836d327d8557f687a9b5ef73850b65f23f7b42cf7e82c71444c5186f1e
+Private snapshot SHA-256 (uncompressed): c8b8e3df3104de8d328a637ecd5dafee201e89f199cb2782f219606ad57fe3b7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2894
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T03:37:58.467Z to 2026-12-23T03:37:58.974Z, HTTP 200, SHA-256 02107aa394d99cfe704804d77763607b10d60b95f0b2163f7078e7976d63a81b
+Page 2: 2026-12-23T03:37:58.979Z to 2026-12-23T03:37:59.437Z, HTTP 200, SHA-256 e6e8b1ac7a094a20da1bfe23cf91ca5ddf8ce9be35915ea5e16dc424b94dd9d3
+Page 3: 2026-12-23T03:37:59.440Z to 2026-12-23T03:37:59.833Z, HTTP 200, SHA-256 583fca71d36e0003a963068b4be60f85b3492058d23d855c88b9838e09ac7ea2
+Private snapshot SHA-256 (uncompressed): 0613aecf21912ed6cc1ef7ff64bc7d7aabc5541df8ceb5a7b88f3b548de72800
