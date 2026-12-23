@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 211412418_UNFOLLOW_mitecogob_GomezPalenque_5211f3d88c58
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mitecogob (ID 1005028594136092673) https://x.com/mitecogob
+Target: @GomezPalenque (ID 1164176437735251968) https://x.com/GomezPalenque
+X account fields (JSON extract): {"id":"1164176437735251968","name":"Marta Gómez Palenque","username":"GomezPalenque"}
+Observed at (UTC): 2026-12-23T21:14:12.418Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 473
+GET https://api.twitter.com/2/users/1005028594136092673/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T16:04:17.615Z to 2026-12-23T16:04:17.908Z, HTTP 200, SHA-256 426c1052c1c5972aa24284afa9edb3075beda009842e7f8c24b7118e6d7a6c62
+Private snapshot SHA-256 (uncompressed): 159665adda9a467d8cd00332305ef45b457b8a8ffc7e123f03e8f17cce0a27f5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 472
+GET https://api.twitter.com/2/users/1005028594136092673/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T21:14:12.129Z to 2026-12-23T21:14:12.418Z, HTTP 200, SHA-256 fdc9461bcbb501ccf00e7d138852319584544281d2b5e7dd32bca6be4c88ab27
+Private snapshot SHA-256 (uncompressed): 695218d9d00af21f94df365244a1514e5fbb86dd3aebbfb537abbdf087dcabf4
