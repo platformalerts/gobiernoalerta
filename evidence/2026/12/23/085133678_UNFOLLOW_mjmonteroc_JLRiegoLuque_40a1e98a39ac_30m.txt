@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085133678_UNFOLLOW_mjmonteroc_JLRiegoLuque_40a1e98a39ac.txt
+Original SHA-256: 114f2afdc7611942a670e0e5f9599b30502d9685f356f9d883db6425b98b6fc9
+Change: UNFOLLOW @mjmonteroc (ID 310187114) -> @JLRiegoLuque (ID 317035801)
+Original observation (UTC): 2026-12-23T08:51:33.678Z
+Verified at (UTC): 2026-12-23T09:21:34.842Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T08:51:39.218Z
+Profile response SHA-256: 66fb58041d8dfc35167d43f2a70b2b34f3cdc94c50cd3cc10a05d3bda3c58113
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 569
+GET https://api.twitter.com/2/users/310187114/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:21:34.511Z to 2026-12-23T09:21:34.842Z, HTTP 200, SHA-256 21b8a5b9d6c43b767171bcfbf2d999942da266e09d217b485b1b4563b77e3be6
+Private snapshot SHA-256 (uncompressed): a9c3f95b771e0e1f7567577f8875ed34e5d9a7f4f4cbf657e44581a138278b40
