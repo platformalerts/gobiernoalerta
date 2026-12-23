@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 150023305_UNFOLLOW_jc_girauta_NONE2_ON_7ab1dfe4a626
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @NONE2_ON (ID 459202451) https://x.com/NONE2_ON
+X account fields (JSON extract): {"id":"459202451","name":"NONE2_,","username":"NONE2_ON"}
+Observed at (UTC): 2026-12-23T15:00:23.305Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 921
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:40:12.549Z to 2026-12-23T12:40:12.905Z, HTTP 200, SHA-256 2dbc812478c45dc8131c93b18c2ecdddd98b8cd1fda04c467285f933c8c12a8f
+Private snapshot SHA-256 (uncompressed): 44957675e0efc96948583c1018129812225a527f866de4ccf7df3edd0fa33321
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 920
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T15:00:22.892Z to 2026-12-23T15:00:23.305Z, HTTP 200, SHA-256 1327e7649748f0e5c8c616368e4d5371687f96c4fafc191a07bc3402a27442f7
+Private snapshot SHA-256 (uncompressed): 4ee349bba32e0df89279889d6f2f5b61e761c7da57a05380f37a8da25a267614
