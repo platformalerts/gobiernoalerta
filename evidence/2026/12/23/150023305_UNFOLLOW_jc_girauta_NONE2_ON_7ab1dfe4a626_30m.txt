@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150023305_UNFOLLOW_jc_girauta_NONE2_ON_7ab1dfe4a626.txt
+Original SHA-256: 87c2cd0a800e8271e261eddf8d25cdd924c93bfe91b80a6a46d8bd602592d13a
+Change: UNFOLLOW @jc_girauta (ID 1833826504737738752) -> @NONE2_ON (ID 459202451)
+Original observation (UTC): 2026-12-23T15:00:23.305Z
+Verified at (UTC): 2026-12-23T15:30:32.286Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T15:00:30.109Z
+Profile response SHA-256: 3cfd55b6d7f46e1297ad2b8f20233000e25ab3cffa0f3ba240c1752d2b313fc1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 920
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T15:30:31.854Z to 2026-12-23T15:30:32.286Z, HTTP 200, SHA-256 edc747eb4f5b745cc232307950f518f3a34ebc4b1e24948421edfe5a1ac0a364
+Private snapshot SHA-256 (uncompressed): 4ec4ac244aeebcf48126fd5cdf9598dfc77440d5554bf2cb4f68bcb0d14780ed
