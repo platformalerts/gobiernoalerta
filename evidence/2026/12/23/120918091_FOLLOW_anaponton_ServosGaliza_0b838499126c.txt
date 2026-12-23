@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 120918091_FOLLOW_anaponton_ServosGaliza_0b838499126c
+Change: FOLLOW (inferred from account IDs)
+Source: @anaponton (ID 83093494) https://x.com/anaponton
+Target: @ServosGaliza (ID 930919676766539776) https://x.com/ServosGaliza
+X account fields (JSON extract): {"id":"930919676766539776","name":"꩜","username":"ServosGaliza"}
+Observed at (UTC): 2026-12-23T12:09:18.091Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2378
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T04:45:06.573Z to 2026-12-23T04:45:06.932Z, HTTP 200, SHA-256 cbd02e80bb96cd4115d0bfd01de112091b2bb41cf54188d034a417ef9afb1e5d
+Page 2: 2026-12-23T04:45:06.938Z to 2026-12-23T04:45:07.428Z, HTTP 200, SHA-256 0984526eed77abfe8aac2a228d2fe3701fead04d8a0a6611bb280666bee747c9
+Page 3: 2026-12-23T04:45:07.431Z to 2026-12-23T04:45:07.707Z, HTTP 200, SHA-256 ce872513810e38e6b00dcf88dffd51549b621c3c8fe7971cd0790f5050ce8837
+Private snapshot SHA-256 (uncompressed): c1c907aa95098059f858f889c896b1dd3d7b8fdebc127fde7d4ee67ecec5029a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2379
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T12:09:16.989Z to 2026-12-23T12:09:17.393Z, HTTP 200, SHA-256 a31b75c177aff6e11e4752d52c6ad62adbea9341fd694031ed05166b06137ed4
+Page 2: 2026-12-23T12:09:17.396Z to 2026-12-23T12:09:17.831Z, HTTP 200, SHA-256 f51993991b0d92389c2dce64a956df5c4812e2adcc49d40ca04c6c82faf7046d
+Page 3: 2026-12-23T12:09:17.833Z to 2026-12-23T12:09:18.091Z, HTTP 200, SHA-256 8f223013e8ac0370896d66d0e66f614985f89db0a280c3da879a97f1b8e7d6c1
+Private snapshot SHA-256 (uncompressed): 14a8b5638638da47aa2954b331eed1bc229057d58fc5602eaa36b5ae8cb2d721
