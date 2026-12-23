@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 124012905_FOLLOW_jc_girauta_AlbertoAsarta_2a055f9bbae2
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @AlbertoAsarta (ID 1248714317421326339) https://x.com/AlbertoAsarta
+X account fields (JSON extract): {"id":"1248714317421326339","name":"Alberto Asarta","username":"AlbertoAsarta"}
+Observed at (UTC): 2026-12-23T12:40:12.905Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 920
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T08:26:12.836Z to 2026-12-23T08:26:13.383Z, HTTP 200, SHA-256 caf2b8e9da1e870b0b6e0a5157a44498fa241651d30a7b842e878a5e58b9e3c7
+Private snapshot SHA-256 (uncompressed): 3adc73fa2e79dcbeb43ceb80cbe76bff74c6d80229f3028dfb4ee37918a6d720
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 921
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:40:12.549Z to 2026-12-23T12:40:12.905Z, HTTP 200, SHA-256 2dbc812478c45dc8131c93b18c2ecdddd98b8cd1fda04c467285f933c8c12a8f
+Private snapshot SHA-256 (uncompressed): 44957675e0efc96948583c1018129812225a527f866de4ccf7df3edd0fa33321
