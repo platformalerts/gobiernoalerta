@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 070707477_UNFOLLOW_teshsidi_irezugasti_2cedef563726
+Change: UNFOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @irezugasti (ID 1191065291050102785) https://x.com/irezugasti
+X account fields (JSON extract): {"id":"1191065291050102785","name":"Zugasti","username":"irezugasti"}
+Observed at (UTC): 2026-12-23T07:07:07.477Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2914
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T19:08:12.297Z to 2026-12-22T19:08:12.679Z, HTTP 200, SHA-256 112773099852db67ea27bd4e45d0041937a1c5a68a73301a37989c0a50e93312
+Page 2: 2026-12-22T19:08:12.682Z to 2026-12-22T19:08:13.108Z, HTTP 200, SHA-256 24c454c72d35161ab1533be8670d026f01d857d78d99e64bc00ae92e55cff92e
+Page 3: 2026-12-22T19:08:13.112Z to 2026-12-22T19:08:13.568Z, HTTP 200, SHA-256 0592e8d71179868bed9c94ea38e5447433c2174bb2e2fe3203b5f78cef3e867e
+Private snapshot SHA-256 (uncompressed): 573a689a78e218089859c746098e09e7eea49e86fd0fc8c8147a0d55ea0d2630
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2913
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T07:07:06.086Z to 2026-12-23T07:07:06.647Z, HTTP 200, SHA-256 45b51417e09b48d73721f581ac0fa86aad10fd2d7d1ba297a67fcf49be2a5d36
+Page 2: 2026-12-23T07:07:06.652Z to 2026-12-23T07:07:06.996Z, HTTP 200, SHA-256 316485ec723cb8406b1665545397126f9fcbcee562bc02a852740e007ad73706
+Page 3: 2026-12-23T07:07:07.002Z to 2026-12-23T07:07:07.477Z, HTTP 200, SHA-256 4fdf7a63112c0389ad88192b56edc0788ce28dee4a535349a3d08fa0d82e1037
+Private snapshot SHA-256 (uncompressed): d351a4037d03956c6fab5f68eabce30fb61c56da9a5db7bdf5113c05e4dabdf6
