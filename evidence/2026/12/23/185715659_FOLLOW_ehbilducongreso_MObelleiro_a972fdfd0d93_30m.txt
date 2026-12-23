@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185715659_FOLLOW_ehbilducongreso_MObelleiro_a972fdfd0d93.txt
+Original SHA-256: ba4229ddfcc36d6d5b41f40fca82dadda898419eda0fe11fa43b85115b7b1555
+Change: FOLLOW @ehbilducongreso (ID 381128084) -> @MObelleiro (ID 254252442)
+Original observation (UTC): 2026-12-23T18:57:15.659Z
+Verified at (UTC): 2026-12-23T19:27:24.351Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T18:57:17.050Z
+Profile response SHA-256: 34766c8e86652b12a1b3cc5cfddb0c96972322a541e0736bbcd319224d7256ca
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2982
+GET https://api.twitter.com/2/users/381128084/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T19:27:23.156Z to 2026-12-23T19:27:23.554Z, HTTP 200, SHA-256 15028fb8f84ef98f74453e756989c60b930e7444f82a83b16d5fc5890dabe97e
+Page 2: 2026-12-23T19:27:23.557Z to 2026-12-23T19:27:23.981Z, HTTP 200, SHA-256 e2b1dc70ea6f2dfd4ec0662cba959cdbcba54cc1435d5a76b5f47c1fd3fb1a33
+Page 3: 2026-12-23T19:27:23.983Z to 2026-12-23T19:27:24.351Z, HTTP 200, SHA-256 e3832b7c599cd6a22f4a2789fd01a880bbb11d0101634419c66c252f8d74098f
+Private snapshot SHA-256 (uncompressed): 1d18f5d660943da54542b7dbbe674b3b5a2964748070f8cd529e9111182c8e99
