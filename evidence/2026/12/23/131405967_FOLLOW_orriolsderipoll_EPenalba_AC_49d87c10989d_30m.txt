@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131405967_FOLLOW_orriolsderipoll_EPenalba_AC_49d87c10989d.txt
+Original SHA-256: d8a71fd053219ed75ae948596372f6479e275ad4b569377838bb5fc6ab92e96e
+Change: FOLLOW @orriolsderipoll (ID 1727894954) -> @EPenalba_AC (ID 2120277029408911361)
+Original observation (UTC): 2026-12-23T13:14:05.967Z
+Verified at (UTC): 2026-12-23T13:44:13.125Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T13:14:12.048Z
+Profile response SHA-256: bdcfa5dc11c9c9122a5aad6f1bc971d2c9bd8c02af64614820d60135f8739bb3
+Latest visible post (UTC): 2026-12-22T08:10:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 423
+GET https://api.twitter.com/2/users/1727894954/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T13:44:12.845Z to 2026-12-23T13:44:13.125Z, HTTP 200, SHA-256 01fa62e438608128b21e3ba0c904f28718099a93ef16b37b8d63d9b5f4ecfe5f
+Private snapshot SHA-256 (uncompressed): 7ccb67e10104ccadddfd23525a3341cec34dc8e67fa52718081f7b01df674671
