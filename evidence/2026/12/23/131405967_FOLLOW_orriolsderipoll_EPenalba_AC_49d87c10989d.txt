@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 131405967_FOLLOW_orriolsderipoll_EPenalba_AC_49d87c10989d
+Change: FOLLOW (inferred from account IDs)
+Source: @orriolsderipoll (ID 1727894954) https://x.com/orriolsderipoll
+Target: @EPenalba_AC (ID 2120277029408911361) https://x.com/EPenalba_AC
+X account fields (JSON extract): {"id":"2120277029408911361","name":"Eva Penalba Serra","username":"EPenalba_AC"}
+Observed at (UTC): 2026-12-23T13:14:05.967Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 422
+GET https://api.twitter.com/2/users/1727894954/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T14:06:11.699Z to 2026-12-22T14:06:24.152Z, HTTP 200, SHA-256 d5a60b7bb26e9a52a286badac6114bca675285a0d450325ca3a122ee56141afb
+Private snapshot SHA-256 (uncompressed): 51ecce17deea95d8d789f5597adac23cf9e79497cce1f5f6f2967de852f14524
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 423
+GET https://api.twitter.com/2/users/1727894954/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T13:14:05.668Z to 2026-12-23T13:14:05.967Z, HTTP 200, SHA-256 01fa62e438608128b21e3ba0c904f28718099a93ef16b37b8d63d9b5f4ecfe5f
+Private snapshot SHA-256 (uncompressed): da66401ed633b1a36819f726ac5a9f833baaefdfbb8823da2148a1905c3db2f4
