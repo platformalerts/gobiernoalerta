@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 031411219_UNFOLLOW_aguedamico_alemvelasco__a59984e8a0be
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aguedamico (ID 1112316392) https://x.com/aguedamico
+Target: @alemvelasco_ (ID 1614615011292233733) https://x.com/alemvelasco_
+X account fields (JSON extract): {"id":"1614615011292233733","name":"alemvelasco_","username":"alemvelasco_"}
+Observed at (UTC): 2026-12-23T03:14:11.219Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1773
+GET https://api.twitter.com/2/users/1112316392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T11:47:10.964Z to 2026-12-22T11:47:11.375Z, HTTP 200, SHA-256 192123a929c6cec8dcf5f0e40938d45fd742d3cfa377e939fd39e8f5d1e32b61
+Page 2: 2026-12-22T11:47:11.378Z to 2026-12-22T11:47:11.707Z, HTTP 200, SHA-256 49c01275262d15d912db183992d66a028e056b80c4d83f9ae6e0c7b5a5ae2ac8
+Private snapshot SHA-256 (uncompressed): c32ec6fdaf02dc9446500c43a77b94ce7d3d0175798ab04a6be2f8be737804f9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1772
+GET https://api.twitter.com/2/users/1112316392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T03:14:10.343Z to 2026-12-23T03:14:10.869Z, HTTP 200, SHA-256 8c0b6a37c53efbb4c30e6bce79651bb4a6d178b410543dd8631947dab3c40ae0
+Page 2: 2026-12-23T03:14:10.872Z to 2026-12-23T03:14:11.219Z, HTTP 200, SHA-256 393ee1327a077984729ad7f53de5efdd4dff06ed6532993de878f00f8e8dfb0e
+Private snapshot SHA-256 (uncompressed): 8669ecbeafcc7d806deb3fa24639c087108da4d8012aa4cb289b52208831e677
