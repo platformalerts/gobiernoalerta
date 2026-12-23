@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102814365_FOLLOW_mertxeaizpurua_MObelleiro_57948d9c6a38.txt
+Original SHA-256: 351a49698c92739331965ae041c91785a5df9f99c1caa3dda48328a8cc9c9113
+Change: FOLLOW @mertxeaizpurua (ID 555326714) -> @MObelleiro (ID 254252442)
+Original observation (UTC): 2026-12-23T10:28:14.365Z
+Verified at (UTC): 2026-12-23T10:58:19.736Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T10:28:17.048Z
+Profile response SHA-256: 34766c8e86652b12a1b3cc5cfddb0c96972322a541e0736bbcd319224d7256ca
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1525
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T10:58:18.859Z to 2026-12-23T10:58:19.362Z, HTTP 200, SHA-256 26ab2ea0dc42d28e42e7b979eec579eada31a40330c053be1ef62e5587f0f259
+Page 2: 2026-12-23T10:58:19.365Z to 2026-12-23T10:58:19.736Z, HTTP 200, SHA-256 04d9297e9f5fe8971959cd156a00e05e1299151fe64832f6d18610f4f3eebea2
+Private snapshot SHA-256 (uncompressed): a565fdcab3a92b7581d8af719ae30a17390147c22ef0df55924154e8341e1fec
