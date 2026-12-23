@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074621355_UNFOLLOW_compromis_teletipa_59aa5b631ba3.txt
+Original SHA-256: 2e01ae04a728954c24840672c1cab89b3fa5d3707b0b4a75f557a23b69377a6b
+Change: UNFOLLOW @compromis (ID 148867925) -> @teletipa (ID 27528421)
+Original observation (UTC): 2026-12-23T07:46:21.355Z
+Verified at (UTC): 2026-12-23T08:16:32.738Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T07:46:31.789Z
+Profile response SHA-256: ebada565b7f05c58430eb7a92e2f67a4b16c5b0bc7dbab4bdc33419e241e4976
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4666
+GET https://api.twitter.com/2/users/148867925/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T08:16:30.874Z to 2026-12-23T08:16:31.241Z, HTTP 200, SHA-256 398c5d8f55429462ff00fcdf7858c1434bb83f7b7372f086b0158b2ab772e2e4
+Page 2: 2026-12-23T08:16:31.243Z to 2026-12-23T08:16:31.627Z, HTTP 200, SHA-256 f25c9d249265b8e4f1f9facf6030e2f4712c06ed5e570a6bab0a2bceb3436cb4
+Page 3: 2026-12-23T08:16:31.630Z to 2026-12-23T08:16:32.014Z, HTTP 200, SHA-256 2874dbb34079d851cbe9625a7309439861cf0d97c6feaf0345fbc20bdd20d1c3
+Page 4: 2026-12-23T08:16:32.018Z to 2026-12-23T08:16:32.392Z, HTTP 200, SHA-256 746efa3a482ec6940ed25bab05fe7f5f564c3d74bf4c5ad5cfd0f49d7f8f75b9
+Page 5: 2026-12-23T08:16:32.396Z to 2026-12-23T08:16:32.738Z, HTTP 200, SHA-256 4636dad5a4ff60b52d0ab1b13fd0bbf9edf5d7146d09a2c90c0e20a1d632329a
+Private snapshot SHA-256 (uncompressed): d9188c56792b044a2c9d8d54673ee6f0f92853094df99a6eeb036bba73377bca
