@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 170809032_UNFOLLOW_isabelrguez_GomezPalenque_4cb63dd98b13
+Change: UNFOLLOW (inferred from account IDs)
+Source: @isabelrguez (ID 140862366) https://x.com/isabelrguez
+Target: @GomezPalenque (ID 1164176437735251968) https://x.com/GomezPalenque
+X account fields (JSON extract): {"id":"1164176437735251968","name":"Marta Gómez Palenque","username":"GomezPalenque"}
+Observed at (UTC): 2026-12-23T17:08:09.032Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2035
+GET https://api.twitter.com/2/users/140862366/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T23:23:04.147Z to 2026-12-22T23:23:04.506Z, HTTP 200, SHA-256 647b433731ca4c921f1575e7a6b11dd60fc51bf188d4e5f8046bff54d7d939f6
+Page 2: 2026-12-22T23:23:04.514Z to 2026-12-22T23:23:04.849Z, HTTP 200, SHA-256 a3707fd82f203a65555b3d6c025fc3b70ff31bd53daef6ebfc077e05a7c52b6d
+Page 3: 2026-12-22T23:23:04.854Z to 2026-12-22T23:23:05.111Z, HTTP 200, SHA-256 6894a41a0c642759de81c002efda6999cbfff8559745bc7d0731f8212264b920
+Private snapshot SHA-256 (uncompressed): 2ba3e194d38cda9b2b52514bf1338faee26a7123a77d436391c98ee09e652874
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2034
+GET https://api.twitter.com/2/users/140862366/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T17:08:07.798Z to 2026-12-23T17:08:08.364Z, HTTP 200, SHA-256 df5cecd34e59ebefdf5b701f92a7f5fbb9cd63e989d0c5a8c59faf74046e9a32
+Page 2: 2026-12-23T17:08:08.368Z to 2026-12-23T17:08:08.795Z, HTTP 200, SHA-256 5e99d22c6a8131ec53dd1831ac3c6a1740838e7b08cc6210c0bc86ba395f858c
+Page 3: 2026-12-23T17:08:08.799Z to 2026-12-23T17:08:09.032Z, HTTP 200, SHA-256 b69c3d4378caa9ab7de7b6bdb956a03639951d7d05bdf58c3c13a4c9a8538439
+Private snapshot SHA-256 (uncompressed): 2b322bccb39866578a19ded882c679702d3cb1074b6d43371dd940a8487ac79c
