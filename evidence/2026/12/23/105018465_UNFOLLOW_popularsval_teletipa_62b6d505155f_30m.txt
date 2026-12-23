@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105018465_UNFOLLOW_popularsval_teletipa_62b6d505155f.txt
+Original SHA-256: 4cb57c0dd8fbbbed1c57ddda382f58f135f3bd583c47dad1ec9f6a305b7eae55
+Change: UNFOLLOW @popularsval (ID 216502061) -> @teletipa (ID 27528421)
+Original observation (UTC): 2026-12-23T10:50:18.465Z
+Verified at (UTC): 2026-12-23T11:20:27.455Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T10:50:21.147Z
+Profile response SHA-256: ebada565b7f05c58430eb7a92e2f67a4b16c5b0bc7dbab4bdc33419e241e4976
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1496
+GET https://api.twitter.com/2/users/216502061/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T11:20:26.777Z to 2026-12-23T11:20:27.157Z, HTTP 200, SHA-256 d93ac729c03c9567c2288b6d839bcb8c0a58ad3e43aa987880ce1316d43fbeac
+Page 2: 2026-12-23T11:20:27.160Z to 2026-12-23T11:20:27.455Z, HTTP 200, SHA-256 e2ce33dfb8c0c50cf105cef28d3ca65edeb1c1e1edbc1aa1d15c9d5b9d0471be
+Private snapshot SHA-256 (uncompressed): cf3367966124c1262294e7b4e2686f90162f7ea916bebad7770179460d778190
