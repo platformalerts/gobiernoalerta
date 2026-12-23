@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 085133678_UNFOLLOW_mjmonteroc_JLRiegoLuque_40a1e98a39ac
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mjmonteroc (ID 310187114) https://x.com/mjmonteroc
+Target: @JLRiegoLuque (ID 317035801) https://x.com/JLRiegoLuque
+X account fields (JSON extract): {"id":"317035801","name":"José Luis Riego","username":"JLRiegoLuque"}
+Observed at (UTC): 2026-12-23T08:51:33.678Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 570
+GET https://api.twitter.com/2/users/310187114/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T06:36:10.163Z to 2026-12-22T06:36:10.471Z, HTTP 200, SHA-256 12811949b18bac8230a6185bd0352a0d160b5f157e404bbbfeecbb5a6ad1217d
+Private snapshot SHA-256 (uncompressed): f7200f8476acf63e5bc0bfd7b40e97de958b0864dbb79a6b4890eaab0f5122a0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 569
+GET https://api.twitter.com/2/users/310187114/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T08:51:33.362Z to 2026-12-23T08:51:33.678Z, HTTP 200, SHA-256 21b8a5b9d6c43b767171bcfbf2d999942da266e09d217b485b1b4563b77e3be6
+Private snapshot SHA-256 (uncompressed): b890414506d012d3ea4cbeae518fada2d9d6a5bddada596ebcd122b428dc73e9
