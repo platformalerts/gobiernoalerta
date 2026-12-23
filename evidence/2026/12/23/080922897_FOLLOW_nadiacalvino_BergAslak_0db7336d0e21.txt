@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 080922897_FOLLOW_nadiacalvino_BergAslak_0db7336d0e21
+Change: FOLLOW (inferred from account IDs)
+Source: @nadiacalvino (ID 602263392) https://x.com/nadiacalvino
+Target: @BergAslak (ID 1187115072281337857) https://x.com/BergAslak
+X account fields (JSON extract): {"id":"1187115072281337857","name":"Aslak Berg","username":"BergAslak"}
+Observed at (UTC): 2026-12-23T08:09:22.897Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1304
+GET https://api.twitter.com/2/users/602263392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T02:30:15.938Z to 2026-12-23T02:30:16.295Z, HTTP 200, SHA-256 654d7335027c8b76f4cd6f475e30d4cf26ac0b63d1f830e82dcf7552787a9225
+Page 2: 2026-12-23T02:30:16.297Z to 2026-12-23T02:30:16.558Z, HTTP 200, SHA-256 b24fcfa32ff6db06211b78369216776a01fe21d4f4f94de2de5bd3abb3cadcb5
+Private snapshot SHA-256 (uncompressed): 9b3442c8dcd5ca04f15cd5b4ecc150f7bc5df0505ba340b44e612550bd00d80f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1305
+GET https://api.twitter.com/2/users/602263392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T08:09:22.007Z to 2026-12-23T08:09:22.631Z, HTTP 200, SHA-256 6969c71a39c37840872733bda4200a999b6d4658298383ec1cc4ff9e728bd1bd
+Page 2: 2026-12-23T08:09:22.634Z to 2026-12-23T08:09:22.897Z, HTTP 200, SHA-256 7e296887a4fbc1341874c94d29d71ec3e05a28376b8457fe749594610e2e8cb9
+Private snapshot SHA-256 (uncompressed): e0be2b55af7dace57b3eecfcca445b0f26f425e7ade9036195c988a01f13f31d
