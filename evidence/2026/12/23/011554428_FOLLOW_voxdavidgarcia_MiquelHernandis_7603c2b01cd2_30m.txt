@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011554428_FOLLOW_voxdavidgarcia_MiquelHernandis_7603c2b01cd2.txt
+Original SHA-256: d9305af2fcfe23af56834cb1c8370d5c9bc31b52ad63d6b8b3d52d61d312b5b7
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @MiquelHernandis (ID 56815929)
+Original observation (UTC): 2026-12-23T01:15:54.428Z
+Verified at (UTC): 2026-12-23T01:46:05.260Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T01:16:02.544Z
+Profile response SHA-256: d2fda141cb4c896bd04208e7b2952574e018004c4384324902ba972ccedb0206
+Latest visible post (UTC): 2026-12-22T12:01:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2871
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T01:46:03.864Z to 2026-12-23T01:46:04.550Z, HTTP 200, SHA-256 b49fc8c813c3c8e2660f166e0c2c66683a5cdccbe571f8e830ddf589b394ec55
+Page 2: 2026-12-23T01:46:04.553Z to 2026-12-23T01:46:04.938Z, HTTP 200, SHA-256 2a82ba7fc4d3cdc9268c90521992edc91697b204430fee0e9a3e337b82ea6907
+Page 3: 2026-12-23T01:46:04.945Z to 2026-12-23T01:46:05.260Z, HTTP 200, SHA-256 d5e6fdc97e61f66aae1bf41495a87099d6f012b06e481e8b57c946d2c08949fd
+Private snapshot SHA-256 (uncompressed): 60a945479fa6fe58e6d48be19238b03c79fab3f18be5de2c7fb8081c67496f3d
