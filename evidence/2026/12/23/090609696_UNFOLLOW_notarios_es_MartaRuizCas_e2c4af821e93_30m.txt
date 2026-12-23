@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090609696_UNFOLLOW_notarios_es_MartaRuizCas_e2c4af821e93.txt
+Original SHA-256: 1835b2c1d7390e460c4202a23384d6792837284f18f6d037333ac00b10dd707c
+Change: UNFOLLOW @notarios_es (ID 929576971) -> @MartaRuizCas (ID 2929279156)
+Original observation (UTC): 2026-12-23T09:06:09.696Z
+Verified at (UTC): 2026-12-23T09:36:17.516Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T09:06:20.352Z
+Profile response SHA-256: 5bcc4ffaa6a95a3ce7604f0fd966536fd2f436404f804406e0ebf19c73081da3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1576
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T09:36:16.857Z to 2026-12-23T09:36:17.238Z, HTTP 200, SHA-256 aa1d929c2e499e2c5fddab19dc1ac621fb2b746ea5a3dfaccc6945cec37a2f41
+Page 2: 2026-12-23T09:36:17.240Z to 2026-12-23T09:36:17.516Z, HTTP 200, SHA-256 81cb42fe929c398642220ceeaa28e2e233266d552a4e0cdc4fcbee0d5cc37a40
+Private snapshot SHA-256 (uncompressed): 51abb46acee6d923406b765857ac90ce137f9d1744ba68eaa5b0693f736b763b
