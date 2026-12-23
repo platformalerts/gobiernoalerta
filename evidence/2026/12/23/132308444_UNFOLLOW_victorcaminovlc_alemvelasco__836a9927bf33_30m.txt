@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132308444_UNFOLLOW_victorcaminovlc_alemvelasco__836a9927bf33.txt
+Original SHA-256: a2c177e779c1581e67c8a701c93cd74cae5f45c963964258af272c2708611fff
+Change: UNFOLLOW @victorcaminovlc (ID 295284777) -> @alemvelasco_ (ID 1614615011292233733)
+Original observation (UTC): 2026-12-23T13:23:08.444Z
+Verified at (UTC): 2026-12-23T13:53:21.089Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T13:23:18.051Z
+Profile response SHA-256: b5ebe699c52804e46f085fbc354c5f140ed5d4c0f80059b519a0908d48a22e43
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3620
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T13:53:19.375Z to 2026-12-23T13:53:19.766Z, HTTP 200, SHA-256 e388bd2fab336b89a51e76d1f7eb311f9670394060d996d366555b57622408e6
+Page 2: 2026-12-23T13:53:19.770Z to 2026-12-23T13:53:20.255Z, HTTP 200, SHA-256 17485d7f65a273ba4cec3476ececf948dbeb1bfb3c3ebe2849c7c5a2d005f53f
+Page 3: 2026-12-23T13:53:20.259Z to 2026-12-23T13:53:20.723Z, HTTP 200, SHA-256 80ad56ddaecba8a8cd99ed8af5dea4017a29fba936b217692e7c448b06792012
+Page 4: 2026-12-23T13:53:20.728Z to 2026-12-23T13:53:21.089Z, HTTP 200, SHA-256 aa6804209b28ebff7b7eb6bcb1f6f7b87c5f1bca54b1668877e7f63463a5b0d4
+Private snapshot SHA-256 (uncompressed): 0d361a9deb458c39b820a2590d42d1b20b1c2836454d95651988c8a5284dd2bc
