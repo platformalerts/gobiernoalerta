@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 190517244_UNFOLLOW_juan_ggallardo_nayaradlatorre_0abb923a2eae
+Change: UNFOLLOW (inferred from account IDs)
+Source: @juan_ggallardo (ID 207116400) https://x.com/juan_ggallardo
+Target: @nayaradlatorre (ID 1683445392149475331) https://x.com/nayaradlatorre
+X account fields (JSON extract): {"id":"1683445392149475331","name":"Nayara","username":"nayaradlatorre"}
+Observed at (UTC): 2026-12-23T19:05:17.244Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T16:33:23.756Z to 2026-12-23T16:33:24.132Z, HTTP 200, SHA-256 2281720c502875d4bec671e009dcfc25add3aafdba8c2dea1cf7b4694136d20e
+Page 2: 2026-12-23T16:33:24.142Z to 2026-12-23T16:33:24.560Z, HTTP 200, SHA-256 6c98ce30b8a4a0a4c2a1a72fdadd5d25aa5637eb7c5c36d1302e4ae294b67a79
+Page 3: 2026-12-23T16:33:24.568Z to 2026-12-23T16:33:24.992Z, HTTP 200, SHA-256 e8acd3436c89925b20751845b1465b913dbe2c8d118ca31951c6acb5dd04d8b4
+Page 4: 2026-12-23T16:33:24.995Z to 2026-12-23T16:33:25.308Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): 3e40eef2cca3a407a592d5527f6a773f3fea7cfd96a04bcbdc2070ede5c4f59d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3434
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T19:05:15.295Z to 2026-12-23T19:05:15.964Z, HTTP 200, SHA-256 cf48994b7b2c2606105a940b3dc9555c854a77af27571fcf7689aae32187fa7d
+Page 2: 2026-12-23T19:05:15.970Z to 2026-12-23T19:05:16.488Z, HTTP 200, SHA-256 da58106b8f3f427cd9a7e561f3587e7b2a8cfbb265b1daf3309304901658155a
+Page 3: 2026-12-23T19:05:16.492Z to 2026-12-23T19:05:16.951Z, HTTP 200, SHA-256 198b4e99c4667d3297ff30230e936dbf3f880d376fd531e1a7573b859ec2b968
+Page 4: 2026-12-23T19:05:16.956Z to 2026-12-23T19:05:17.244Z, HTTP 200, SHA-256 e6482061ea2820cc945aad1ba83a6f683cde307d3cf8835cbf532bed52bd14c9
+Private snapshot SHA-256 (uncompressed): 80fe2c904b8b197dc9ade5613bc471a41af1c36c858e5093178ed1977f6e0604
