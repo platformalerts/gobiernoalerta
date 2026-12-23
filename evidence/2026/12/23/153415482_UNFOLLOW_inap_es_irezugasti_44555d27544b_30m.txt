@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153415482_UNFOLLOW_inap_es_irezugasti_44555d27544b.txt
+Original SHA-256: f7af3de17713f896b168ecb097f502e4ac1d1ee95a1e0c3dd72e875cedf5c6fd
+Change: UNFOLLOW @inap_es (ID 255984883) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-23T15:34:15.482Z
+Verified at (UTC): 2026-12-23T16:04:21.135Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T15:34:21.762Z
+Profile response SHA-256: 65df435fe2940dbbc4017fb6d126bec6f240a7469c5d9f5bf92bfaaaf30ddb21
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 365
+GET https://api.twitter.com/2/users/255984883/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T16:04:20.862Z to 2026-12-23T16:04:21.135Z, HTTP 200, SHA-256 3852026adce8ce610865c8fc01b021ffeeefef4f3b272e6e9e1c8e904d42b9a4
+Private snapshot SHA-256 (uncompressed): a80ff5f67fea4452bd74d6d488a5e78f112c8b277d035b8d9f3e93fa988a69d6
