@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 090609696_UNFOLLOW_notarios_es_MartaRuizCas_e2c4af821e93
+Change: UNFOLLOW (inferred from account IDs)
+Source: @notarios_es (ID 929576971) https://x.com/notarios_es
+Target: @MartaRuizCas (ID 2929279156) https://x.com/MartaRuizCas
+X account fields (JSON extract): {"id":"2929279156","name":"Marta RuizCas","username":"MartaRuizCas"}
+Observed at (UTC): 2026-12-23T09:06:09.696Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1577
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T11:44:05.427Z to 2026-12-22T11:44:05.923Z, HTTP 200, SHA-256 dc9a56d47d62296daf815d329fd681557b0d8dab32746e7a3e1e15f4fa4d588d
+Page 2: 2026-12-22T11:44:05.929Z to 2026-12-22T11:44:06.268Z, HTTP 200, SHA-256 7059c1e281b66cfc2329cfc30b272c2f6f732dd87c74b9e9c06bae5d125a2f5c
+Private snapshot SHA-256 (uncompressed): 14b7556c83e67eb420db0f7d7aa4112c7874a58ec5901aaeb30b5d11a90434b3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1576
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T09:06:09.061Z to 2026-12-23T09:06:09.392Z, HTTP 200, SHA-256 aa1d929c2e499e2c5fddab19dc1ac621fb2b746ea5a3dfaccc6945cec37a2f41
+Page 2: 2026-12-23T09:06:09.395Z to 2026-12-23T09:06:09.696Z, HTTP 200, SHA-256 81cb42fe929c398642220ceeaa28e2e233266d552a4e0cdc4fcbee0d5cc37a40
+Private snapshot SHA-256 (uncompressed): 2bf4f070e14dc2db3efb34a62d08c52294c057a3ae1a548aef91d8185d632367
