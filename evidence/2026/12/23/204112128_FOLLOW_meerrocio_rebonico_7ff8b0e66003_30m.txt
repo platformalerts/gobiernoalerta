@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204112128_FOLLOW_meerrocio_rebonico_7ff8b0e66003.txt
+Original SHA-256: d46834bbc0826e1081871322edc98f7712af84cc3942d4dc84f5130b7523e332
+Change: FOLLOW @meerrocio (ID 4525423215) -> @rebonico (ID 1304056048882528258)
+Original observation (UTC): 2026-12-23T20:41:12.128Z
+Verified at (UTC): 2026-12-23T21:11:23.575Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T20:41:20.201Z
+Profile response SHA-256: d16a8199b016dd672ccc61f5b149e37f6e08d0a2f1b929c4540fb6ddc12cfa2c
+Latest visible post (UTC): 2026-12-23T19:52:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1949
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T21:11:22.848Z to 2026-12-23T21:11:23.225Z, HTTP 200, SHA-256 5593f4e70104a876bc8ac2ec95d31cf5104df856b81094eb689704634adefa24
+Page 2: 2026-12-23T21:11:23.229Z to 2026-12-23T21:11:23.575Z, HTTP 200, SHA-256 ec03231427028b1b4ef51d9f7f5da88a8c5c1e70501bc700097552fd54d76255
+Private snapshot SHA-256 (uncompressed): 180b6bd29e76d1afc0693d4c018b9b09ec775a92c862abb07e7ab935e19e72b1
