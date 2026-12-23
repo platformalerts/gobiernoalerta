@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230122364_FOLLOW_begoabernal_gloria_kel50744_757a2f6f6c01.txt
+Original SHA-256: b50a15a874ac6e8f358931f60755b492a8d9ac47dfff000359202dec09fedcdf
+Change: FOLLOW @begoabernal (ID 921361376) -> @gloria_kel50744 (ID 2045222903231213568)
+Original observation (UTC): 2026-12-23T23:01:22.364Z
+Verified at (UTC): 2026-12-23T23:31:32.578Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T23:01:30.037Z
+Profile response SHA-256: 3525f7e9aeb211c732a768e49b05ff4e73d54651219f5a498d4ddc42d769673f
+Latest visible post (UTC): 2026-12-23T17:00:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1232
+GET https://api.twitter.com/2/users/921361376/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T23:31:31.848Z to 2026-12-23T23:31:32.318Z, HTTP 200, SHA-256 30c9608b83587e205d7c8454b000d34fa0b4554fe9f03d157e8d5a57bd64e527
+Page 2: 2026-12-23T23:31:32.321Z to 2026-12-23T23:31:32.578Z, HTTP 200, SHA-256 180f824f25e8f1cbe3d558f8b1ce703383564a96b321da9952cab900dc78f18d
+Private snapshot SHA-256 (uncompressed): bf6ac77f3a2de96982632c7ac30704913da708e0ad5fc991ade39bbb80aaa0c8
