@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 011554428_FOLLOW_voxdavidgarcia_carmencarbo_fa3578cce3d9
+Change: FOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @carmencarbo (ID 175043596) https://x.com/carmencarbo
+X account fields (JSON extract): {"id":"175043596","name":"carmen carbonell","username":"carmencarbo"}
+Observed at (UTC): 2026-12-23T01:15:54.428Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2868
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T06:25:18.762Z to 2026-12-22T06:25:19.143Z, HTTP 200, SHA-256 c497902de55e5034afa27bc72a38041b6ead22568eac39cb6f8cb51a9ee42641
+Page 2: 2026-12-22T06:25:19.148Z to 2026-12-22T06:25:19.623Z, HTTP 200, SHA-256 624d974f7c54ffb00a6ecee94731b56870dee8d7c8f38f4f55300ff5b2e56f0b
+Page 3: 2026-12-22T06:25:19.629Z to 2026-12-22T06:25:20.001Z, HTTP 200, SHA-256 8cabab7a029a8f29cba8318a179c63e46c3ea7ccc0f3d08fee038739980e3400
+Private snapshot SHA-256 (uncompressed): 3840253748c28f0ffb5a0b511cebf5a11b72b4bee1afd511e65f9acc6eae978e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2871
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T01:15:53.195Z to 2026-12-23T01:15:53.710Z, HTTP 200, SHA-256 b49fc8c813c3c8e2660f166e0c2c66683a5cdccbe571f8e830ddf589b394ec55
+Page 2: 2026-12-23T01:15:53.715Z to 2026-12-23T01:15:54.071Z, HTTP 200, SHA-256 2a82ba7fc4d3cdc9268c90521992edc91697b204430fee0e9a3e337b82ea6907
+Page 3: 2026-12-23T01:15:54.074Z to 2026-12-23T01:15:54.428Z, HTTP 200, SHA-256 d5e6fdc97e61f66aae1bf41495a87099d6f012b06e481e8b57c946d2c08949fd
+Private snapshot SHA-256 (uncompressed): c57e0b66a4d1037bc22eba3499afff4dd719ef7db656b315d378e1f9b99255c0
