@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164024121_FOLLOW_jon_echeverria__juanrruiiizz_60da89443d2f.txt
+Original SHA-256: ca63856e738a6a92a428cabac9c0819b1ff19c3d6339bc8f85e584111eb22916
+Change: FOLLOW @jon_echeverria_ (ID 1184913506522546176) -> @juanrruiiizz (ID 2116503279261663232)
+Original observation (UTC): 2026-12-23T16:40:24.121Z
+Verified at (UTC): 2026-12-23T17:10:25.455Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T16:40:34.104Z
+Profile response SHA-256: f8ddd6331f43d76dfa7d84291ea6304c083852291498299148e4a315af0a62e4
+Latest visible post (UTC): 2026-12-23T10:08:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1110
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T17:10:24.849Z to 2026-12-23T17:10:25.201Z, HTTP 200, SHA-256 862589da43211e48acc8267d5554d1efb57ebae1eb5f3e9e9d0df4a6557a289b
+Page 2: 2026-12-23T17:10:25.206Z to 2026-12-23T17:10:25.455Z, HTTP 200, SHA-256 286b8cc0da563c4614736818b81e350174694f03ecf4cbfae00108c65a8402f9
+Private snapshot SHA-256 (uncompressed): af34b08b93a293a901d5627a0ea1c37feef65a8ad555c9d5c206d1be5df82d76
