@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 164024121_FOLLOW_jon_echeverria__juanrruiiizz_60da89443d2f
+Change: FOLLOW (inferred from account IDs)
+Source: @jon_echeverria_ (ID 1184913506522546176) https://x.com/jon_echeverria_
+Target: @juanrruiiizz (ID 2116503279261663232) https://x.com/juanrruiiizz
+X account fields (JSON extract): {"id":"2116503279261663232","name":"Juan Ruiz","username":"juanrruiiizz"}
+Observed at (UTC): 2026-12-23T16:40:24.121Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1109
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T10:22:47.282Z to 2026-12-22T10:22:47.789Z, HTTP 200, SHA-256 0f5a9728d380771d87fc957d7697010e2ed31e5a3ba28fb91be24e9d60bfdad9
+Page 2: 2026-12-22T10:22:47.792Z to 2026-12-22T10:22:48.037Z, HTTP 200, SHA-256 00b8c1ba4588539f89665ce0fc6a168613595afa0aced202187ce22e5274c013
+Private snapshot SHA-256 (uncompressed): d87eaa52c56a2d918364d04a43286ffc1709c92aeb08a61a19d62542f9084055
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1110
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T16:40:23.363Z to 2026-12-23T16:40:23.869Z, HTTP 200, SHA-256 862589da43211e48acc8267d5554d1efb57ebae1eb5f3e9e9d0df4a6557a289b
+Page 2: 2026-12-23T16:40:23.875Z to 2026-12-23T16:40:24.121Z, HTTP 200, SHA-256 286b8cc0da563c4614736818b81e350174694f03ecf4cbfae00108c65a8402f9
+Private snapshot SHA-256 (uncompressed): 17068bcfbddd83f38b05c2bbb9675812f7eefed3cba31fe3c414b3ea7242742d
