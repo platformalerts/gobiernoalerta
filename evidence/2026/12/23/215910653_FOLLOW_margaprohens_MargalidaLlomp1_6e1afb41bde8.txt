@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215910653_FOLLOW_margaprohens_MargalidaLlomp1_6e1afb41bde8
+Change: FOLLOW (inferred from account IDs)
+Source: @margaprohens (ID 361322719) https://x.com/margaprohens
+Target: @MargalidaLlomp1 (ID 1624346620333592577) https://x.com/MargalidaLlomp1
+X account fields (JSON extract): {"id":"1624346620333592577","name":"Margalida Llompart","username":"MargalidaLlomp1"}
+Observed at (UTC): 2026-12-23T21:59:10.653Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1798
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T06:27:20.920Z to 2026-12-23T06:27:21.269Z, HTTP 200, SHA-256 4c5a4094169c236db4a913f215a3329fb24da01d7f81e3a351fdc55cb92a420e
+Page 2: 2026-12-23T06:27:21.270Z to 2026-12-23T06:27:21.610Z, HTTP 200, SHA-256 4986879b441c2ce66faf288441f7c9895948cf959e8cdc74cc5364e85acfe7c1
+Private snapshot SHA-256 (uncompressed): 740429a2404c05903a54c6375f274aeb55cbb9d73e51fb9ab61ab3a5ab6c5943
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1799
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T21:59:09.816Z to 2026-12-23T21:59:10.263Z, HTTP 200, SHA-256 c4d0de9c2435ff3b86c64e376f76ed51b2d5c9aaa8118060b0dbae5112c06961
+Page 2: 2026-12-23T21:59:10.266Z to 2026-12-23T21:59:10.653Z, HTTP 200, SHA-256 9590dea79b252d94a5540e58ffeb6059c0362eae87ab7f279094b21607423be1
+Private snapshot SHA-256 (uncompressed): c983fffd73d6a44a63b037694f7b4c0232a7e9f388a0fe8f4795716781ceb30b
