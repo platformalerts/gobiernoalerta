@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033759833_UNFOLLOW_ionebelarra_alemvelasco__708bbf06e8eb.txt
+Original SHA-256: ce20e0d7029dc32cef5fdbbe55b0660ce86192db5ba30e12d408c787b62c463c
+Change: UNFOLLOW @ionebelarra (ID 344739325) -> @alemvelasco_ (ID 1614615011292233733)
+Original observation (UTC): 2026-12-23T03:37:59.833Z
+Verified at (UTC): 2026-12-23T04:08:08.574Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T03:38:07.164Z
+Profile response SHA-256: b5ebe699c52804e46f085fbc354c5f140ed5d4c0f80059b519a0908d48a22e43
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2894
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T04:08:07.334Z to 2026-12-23T04:08:07.726Z, HTTP 200, SHA-256 02107aa394d99cfe704804d77763607b10d60b95f0b2163f7078e7976d63a81b
+Page 2: 2026-12-23T04:08:07.729Z to 2026-12-23T04:08:08.157Z, HTTP 200, SHA-256 e6e8b1ac7a094a20da1bfe23cf91ca5ddf8ce9be35915ea5e16dc424b94dd9d3
+Page 3: 2026-12-23T04:08:08.159Z to 2026-12-23T04:08:08.574Z, HTTP 200, SHA-256 583fca71d36e0003a963068b4be60f85b3492058d23d855c88b9838e09ac7ea2
+Private snapshot SHA-256 (uncompressed): b662e2c9c6ad15111be0c786e59defa8336d057b65b78f2d0a2d19a0b90b8525
