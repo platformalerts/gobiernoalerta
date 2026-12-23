@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215910653_FOLLOW_margaprohens_MargalidaLlomp1_6e1afb41bde8.txt
+Original SHA-256: d13ee3cb58ff3d804af906db804e6312652cc6d8ca7a5dde418cda02bf0c5f25
+Change: FOLLOW @margaprohens (ID 361322719) -> @MargalidaLlomp1 (ID 1624346620333592577)
+Original observation (UTC): 2026-12-23T21:59:10.653Z
+Verified at (UTC): 2026-12-23T22:29:14.635Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T21:59:13.318Z
+Profile response SHA-256: d2af51f9e305076c444511d634fa472fc47f6214ca34608f09e3bae58469bcce
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1799
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T22:29:13.858Z to 2026-12-23T22:29:14.254Z, HTTP 200, SHA-256 c4d0de9c2435ff3b86c64e376f76ed51b2d5c9aaa8118060b0dbae5112c06961
+Page 2: 2026-12-23T22:29:14.259Z to 2026-12-23T22:29:14.635Z, HTTP 200, SHA-256 9590dea79b252d94a5540e58ffeb6059c0362eae87ab7f279094b21607423be1
+Private snapshot SHA-256 (uncompressed): 8e40ec8f822b1830420776ddb6fd03348dd202ba195d21375d096b010e662c1d
