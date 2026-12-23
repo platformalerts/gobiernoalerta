@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214221155_FOLLOW_arnaldootegi_erria_eus_17b20c3d7f70
+Change: FOLLOW (inferred from account IDs)
+Source: @arnaldootegi (ID 122375549) https://x.com/arnaldootegi
+Target: @erria_eus (ID 950756934730297345) https://x.com/erria_eus
+X account fields (JSON extract): {"id":"950756934730297345","name":"erria","username":"erria_eus"}
+Observed at (UTC): 2026-12-23T21:42:21.155Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 482
+GET https://api.twitter.com/2/users/122375549/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T16:42:25.358Z to 2026-12-23T16:42:25.695Z, HTTP 200, SHA-256 7e691a1e8c6118ba89a799a345d864cc49dc526b23eb6e883fc234204e23c7b0
+Private snapshot SHA-256 (uncompressed): 71e395b3265d715280deb240f10eda16fe22c47adc8dee806f6ba0c2f2794bac
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 483
+GET https://api.twitter.com/2/users/122375549/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T21:42:20.876Z to 2026-12-23T21:42:21.155Z, HTTP 200, SHA-256 c14d9cbd9c1b73ecd1d396a0f44c72bac17730bfac39dec87d0a687a205610bd
+Private snapshot SHA-256 (uncompressed): 673def58aaa1f29bc355750ece98c3f85279b8bf434abf82d721cd9aa256a06e
