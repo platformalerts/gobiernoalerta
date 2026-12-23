@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 135420496_FOLLOW_igarrigavaz_JGMaiquez_e245f4aff191
+Change: FOLLOW (inferred from account IDs)
+Source: @igarrigavaz (ID 2876878144) https://x.com/igarrigavaz
+Target: @JGMaiquez (ID 1507797397644140549) https://x.com/JGMaiquez
+X account fields (JSON extract): {"id":"1507797397644140549","name":"Jaime Garcia-Máiquez","username":"JGMaiquez"}
+Observed at (UTC): 2026-12-23T13:54:20.496Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2995
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T20:28:23.269Z to 2026-12-22T20:28:23.724Z, HTTP 200, SHA-256 8e2ca9e0d985ea1a966883854ec88e4226041d5bb9043e0a5172724eae9fa421
+Page 2: 2026-12-22T20:28:23.728Z to 2026-12-22T20:28:24.089Z, HTTP 200, SHA-256 267f0c0d2ede7ea7823b6f4c3669be06fd75187f1762c5af7cb4abb7aa15ecba
+Page 3: 2026-12-22T20:28:24.092Z to 2026-12-22T20:28:24.477Z, HTTP 200, SHA-256 236f39279d5866cd35eaf57a0f6d34b4878e0d351e247c81d23672f170e1dbf2
+Private snapshot SHA-256 (uncompressed): d8fe7e2a5a35b3bbace7a1ab72e2690c39715224dd9b83a89307e9ae5bf0e0db
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2996
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T13:54:19.197Z to 2026-12-23T13:54:19.680Z, HTTP 200, SHA-256 4d597e530885d098e452b91846a699c55306cfb7542b60bf95f97577b305f461
+Page 2: 2026-12-23T13:54:19.686Z to 2026-12-23T13:54:20.082Z, HTTP 200, SHA-256 4a1fd5b3288e45068884ed4e1dfb5fa6740b6f8afc42935e69a46136d2a10934
+Page 3: 2026-12-23T13:54:20.087Z to 2026-12-23T13:54:20.496Z, HTTP 200, SHA-256 3bb3c7be15bd1d87d3716d84c7c6e7a43769888b860562202b661f037f6ebb21
+Private snapshot SHA-256 (uncompressed): ae730d93b2a1680d73afe14a79740c8569d2ecf5095f0c29cd6b1524f55273e1
