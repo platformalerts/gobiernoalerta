@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 071600403_UNFOLLOW_mjosecatala_boisaka85_18d2713e4480
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mjosecatala (ID 129861742) https://x.com/mjosecatala
+Target: @boisaka85 (ID 251566990) https://x.com/boisaka85
+X account fields (JSON extract): {"id":"251566990","name":"Juan","username":"boisaka85"}
+Observed at (UTC): 2026-12-23T07:16:00.403Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2328
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T14:49:21.335Z to 2026-12-22T14:49:21.838Z, HTTP 200, SHA-256 ebf0cc7970c6329329ae73281d15a23e0a106394dccab1f4ea808956ae25f677
+Page 2: 2026-12-22T14:49:21.844Z to 2026-12-22T14:49:22.192Z, HTTP 200, SHA-256 f19df44f4d4420c93eaa892356d1aabfb29ffd44f465369ee2c78fe4d7d99890
+Page 3: 2026-12-22T14:49:22.197Z to 2026-12-22T14:49:22.578Z, HTTP 200, SHA-256 2e8e8cf906778cee04776257aa85979c722a87618fd470bca3187bd9be32acd8
+Private snapshot SHA-256 (uncompressed): 87d388618385f45660a0a8945cddc1359110e85c9a5d2e7aea3f16bb2feb4612
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2327
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T07:15:59.403Z to 2026-12-23T07:15:59.826Z, HTTP 200, SHA-256 ebf0cc7970c6329329ae73281d15a23e0a106394dccab1f4ea808956ae25f677
+Page 2: 2026-12-23T07:15:59.827Z to 2026-12-23T07:16:00.158Z, HTTP 200, SHA-256 efc1150b168036a4b00d13a35fcce7dc80c76d8ea02eba2eaa45135c68a165a4
+Page 3: 2026-12-23T07:16:00.160Z to 2026-12-23T07:16:00.403Z, HTTP 200, SHA-256 4d81d5e00acc1a55ff303f8145066890a75f1dc7401eac0b16a2cef335ca4272
+Private snapshot SHA-256 (uncompressed): e92f82f66500c715ec55d1fff4336ac0bd007d4f43df51be727ecd3e3c5f3be2
