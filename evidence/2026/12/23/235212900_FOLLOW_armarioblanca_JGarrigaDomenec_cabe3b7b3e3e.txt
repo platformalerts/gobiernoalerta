@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 235212900_FOLLOW_armarioblanca_JGarrigaDomenec_cabe3b7b3e3e
+Change: FOLLOW (inferred from account IDs)
+Source: @armarioblanca (ID 1422888332372107267) https://x.com/armarioblanca
+Target: @JGarrigaDomenec (ID 463148553) https://x.com/JGarrigaDomenec
+X account fields (JSON extract): {"id":"463148553","name":"Joan Garriga","username":"JGarrigaDomenec"}
+Observed at (UTC): 2026-12-23T23:52:12.900Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 507
+GET https://api.twitter.com/2/users/1422888332372107267/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T14:36:44.790Z to 2026-12-23T14:36:45.127Z, HTTP 200, SHA-256 897b6f82d53c7c957e7257775e871f3966053d7b0bfdc35643b396ff3d07366f
+Private snapshot SHA-256 (uncompressed): fc774481f8e13f8ad2af1b78f510388dd4ec9ec9db31b2b5a15a2e38e7a892e3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 508
+GET https://api.twitter.com/2/users/1422888332372107267/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T23:52:12.558Z to 2026-12-23T23:52:12.900Z, HTTP 200, SHA-256 fa481db4eb4197527869d95ea5ef90895f8319a9884929690fa2222a27fa2906
+Private snapshot SHA-256 (uncompressed): 5425e62171aca345de6cb19901ac24c56abf65c23e6cdd462ae11d306dede684
