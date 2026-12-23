@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053224539_UNFOLLOW_puertosestado_EUAtlantic_3edb20332468.txt
+Original SHA-256: c8aea5633673519b19725996358d0f2a10702cd23845658b58f27768c8da75aa
+Change: UNFOLLOW @puertosestado (ID 1095843602) -> @EUAtlantic (ID 2811296941)
+Original observation (UTC): 2026-12-23T05:32:24.539Z
+Verified at (UTC): 2026-12-23T06:02:31.161Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T05:32:33.093Z
+Profile response SHA-256: 26f3d3e9f595f6c65da1d4a933868c76332e5b9f5cff629413618977621412ad
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2987
+GET https://api.twitter.com/2/users/1095843602/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T06:02:29.851Z to 2026-12-23T06:02:30.366Z, HTTP 200, SHA-256 36c994c08ae9342893d710514153e3f79da856a72959b15fb96df5ee0b9213c5
+Page 2: 2026-12-23T06:02:30.369Z to 2026-12-23T06:02:30.751Z, HTTP 200, SHA-256 615aa5cb68c8140d6cbb2bb8e4e8d1643753baeaf91d59de50497e7f9e3cf06d
+Page 3: 2026-12-23T06:02:30.754Z to 2026-12-23T06:02:31.161Z, HTTP 200, SHA-256 4f9d213aa939a8bb1f468fe69fcff70886240fe842a87789e9f0504f5cab33c2
+Private snapshot SHA-256 (uncompressed): f8a6c82db14fb7620f11e373e098c76c11d5773ea9849b6f38afd575285f1bc7
