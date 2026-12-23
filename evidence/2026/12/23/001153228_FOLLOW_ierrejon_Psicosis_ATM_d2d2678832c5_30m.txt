@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001153228_FOLLOW_ierrejon_Psicosis_ATM_d2d2678832c5.txt
+Original SHA-256: 724405cdea4dbcaa6d9b026d0437502b557db6366a66157dc65361cff4153a48
+Change: FOLLOW @ierrejon (ID 482389606) -> @Psicosis_ATM (ID 1775996972274487296)
+Original observation (UTC): 2026-12-23T00:11:53.228Z
+Verified at (UTC): 2026-12-23T00:42:02.823Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T00:11:57.242Z
+Profile response SHA-256: 0ac2622d07cd06dd632ece14aa6f0dd5786e3eb1cb7adf71e7ce6a1d901a018d
+Latest visible post (UTC): 2026-12-22T23:37:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5020
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T00:41:59.847Z to 2026-12-23T00:42:00.310Z, HTTP 200, SHA-256 41f82231c353941ad6326c053ea43db5ceb5305df6874d69d77863d16ca31d3f
+Page 2: 2026-12-23T00:42:00.312Z to 2026-12-23T00:42:00.804Z, HTTP 200, SHA-256 e6a755e74f7428ddb5420def5a16251277b9f69e80b6bcd4892d289d58c546e8
+Page 3: 2026-12-23T00:42:00.807Z to 2026-12-23T00:42:01.279Z, HTTP 200, SHA-256 b11ffe196e36f262f52a3510ac2376d8e55dc156d9a701ae0ae541c28513bccd
+Page 4: 2026-12-23T00:42:01.281Z to 2026-12-23T00:42:02.012Z, HTTP 200, SHA-256 9d0addb4edea70097af7ce380be66cb5a3b85828f4dd08c6018586717b75da23
+Page 5: 2026-12-23T00:42:02.018Z to 2026-12-23T00:42:02.598Z, HTTP 200, SHA-256 ef7a646907cc4f31fdad2440c30d0628e2edffaa409b52af8e5b1520af24ae60
+Page 6: 2026-12-23T00:42:02.601Z to 2026-12-23T00:42:02.823Z, HTTP 200, SHA-256 c3630a10fe03700e3235e4f9e72afc331b32d8d0ecf1d142fd10f97108052edc
+Private snapshot SHA-256 (uncompressed): bcb96126c0c2d2165f8ca4096db822b25077ca6f895a02154a6290c6ceb49b83
