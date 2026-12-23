@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131514580_UNFOLLOW_parlacan_2020SIMI_0c0157ddd386.txt
+Original SHA-256: 7fe8480ecfcf4c37dd071a948bb7c4190f09a3002a775d77e013043175b514d4
+Change: UNFOLLOW @parlacan (ID 326148594) -> @2020SIMI (ID 3513986175)
+Original observation (UTC): 2026-12-23T13:15:14.580Z
+Verified at (UTC): 2026-12-23T13:45:18.202Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T13:15:17.050Z
+Profile response SHA-256: c0994dc94daabf31af96ea893dd1d277574bedd179f7b56bf3231738e61eec22
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 814
+GET https://api.twitter.com/2/users/326148594/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T13:45:17.879Z to 2026-12-23T13:45:18.202Z, HTTP 200, SHA-256 164d8e35b01816e04e1bdded7387d2471e975077e8f1f164378e3cdd82d1dd84
+Private snapshot SHA-256 (uncompressed): 522408bc67cfb432e2a0cfe4a855be4a1288a38a9f71231de239f4e17b3d825f
