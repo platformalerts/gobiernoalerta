@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011554428_FOLLOW_voxdavidgarcia_carmencarbo_fa3578cce3d9.txt
+Original SHA-256: 0de3e0f9184f084bbe8c03d2e409ddcb532c6f827e925a54160b697874f385e9
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @carmencarbo (ID 175043596)
+Original observation (UTC): 2026-12-23T01:15:54.428Z
+Verified at (UTC): 2026-12-23T01:46:05.260Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T01:16:02.760Z
+Profile response SHA-256: a208f82f70e923178b846b3b71c76ae318ed86a04b064a5c46b43a3423f72586
+Latest visible post (UTC): 2026-09-29T18:11:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2871
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T01:46:03.864Z to 2026-12-23T01:46:04.550Z, HTTP 200, SHA-256 b49fc8c813c3c8e2660f166e0c2c66683a5cdccbe571f8e830ddf589b394ec55
+Page 2: 2026-12-23T01:46:04.553Z to 2026-12-23T01:46:04.938Z, HTTP 200, SHA-256 2a82ba7fc4d3cdc9268c90521992edc91697b204430fee0e9a3e337b82ea6907
+Page 3: 2026-12-23T01:46:04.945Z to 2026-12-23T01:46:05.260Z, HTTP 200, SHA-256 d5e6fdc97e61f66aae1bf41495a87099d6f012b06e481e8b57c946d2c08949fd
+Private snapshot SHA-256 (uncompressed): 60a945479fa6fe58e6d48be19238b03c79fab3f18be5de2c7fb8081c67496f3d
