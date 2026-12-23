@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214221155_FOLLOW_arnaldootegi_erria_eus_17b20c3d7f70.txt
+Original SHA-256: e55fe29a0b7bb3b972a0c323b125508ee4a46bb7c80646c00b20712d81ec298a
+Change: FOLLOW @arnaldootegi (ID 122375549) -> @erria_eus (ID 950756934730297345)
+Original observation (UTC): 2026-12-23T21:42:21.155Z
+Verified at (UTC): 2026-12-23T22:12:26.131Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T21:42:30.866Z
+Profile response SHA-256: d783ad00fa77d22ef86562c101ba1dfbb5c5b7784c9687546e7a124e44992c24
+Latest visible post (UTC): 2026-12-23T21:12:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 483
+GET https://api.twitter.com/2/users/122375549/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T22:12:25.857Z to 2026-12-23T22:12:26.131Z, HTTP 200, SHA-256 c14d9cbd9c1b73ecd1d396a0f44c72bac17730bfac39dec87d0a687a205610bd
+Private snapshot SHA-256 (uncompressed): c3df6390d86f773dd3e5860f9ed9be34668f5a7410896d28b6af9c256fd52145
