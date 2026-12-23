@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004928647_FOLLOW_mguardiolam_PP_Andujar_590da8f8bbd8.txt
+Original SHA-256: 7b55046719775118eaee8844b5575b62702b906bdd84bd9644736f8973cb277c
+Change: FOLLOW @mguardiolam (ID 1490631187232178177) -> @PP_Andujar (ID 386081080)
+Original observation (UTC): 2026-12-23T00:49:28.647Z
+Verified at (UTC): 2026-12-23T01:19:30.460Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T00:49:35.735Z
+Profile response SHA-256: 0cfad818f37172418b2447b4219f6532374464f1ab616a8ac3a11c6ab3784d45
+Latest visible post (UTC): 2026-12-21T10:06:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3256
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T01:19:28.862Z to 2026-12-23T01:19:29.403Z, HTTP 200, SHA-256 9a9b118fc3396d275b8046d64f11254efaebec7251a2f08364f5cb16d68209f5
+Page 2: 2026-12-23T01:19:29.406Z to 2026-12-23T01:19:29.832Z, HTTP 200, SHA-256 70da8f0c207c37655dc16a8cd4261543aba055a92d327e6011e407219389debc
+Page 3: 2026-12-23T01:19:29.835Z to 2026-12-23T01:19:30.226Z, HTTP 200, SHA-256 7f192e7827a071e507f5f1c407f861fb584d97259bff06a4e904d37b5252f07f
+Page 4: 2026-12-23T01:19:30.229Z to 2026-12-23T01:19:30.460Z, HTTP 200, SHA-256 762cef50ae0488995d5286ff07fc033e01593385b325ab57a1c1eb1b4ed77242
+Private snapshot SHA-256 (uncompressed): acb891530050bca3083c1497b39af1136873cf6edbe21ed3d571e2c8554d54e9
