@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103810485_UNFOLLOW_cepedaue_teletipa_1c663a60dd64.txt
+Original SHA-256: d9a667e8e305f2c57b02c0de4d6de28f8807ed7a7ae71ea5b0515941c38f1e88
+Change: UNFOLLOW @cepedaue (ID 912313223155736576) -> @teletipa (ID 27528421)
+Original observation (UTC): 2026-12-23T10:38:10.485Z
+Verified at (UTC): 2026-12-23T11:08:20.717Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T10:38:12.072Z
+Profile response SHA-256: ebada565b7f05c58430eb7a92e2f67a4b16c5b0bc7dbab4bdc33419e241e4976
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1194
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T11:08:20.066Z to 2026-12-23T11:08:20.439Z, HTTP 200, SHA-256 e47b866cf9b29170e4f7b40978096df6b2bbef0485c3dab30747fd39bace25c7
+Page 2: 2026-12-23T11:08:20.442Z to 2026-12-23T11:08:20.717Z, HTTP 200, SHA-256 0fd661be8824bf9e4866ef705ef9ae6acf4238ee32b90c310958dd0d02d21350
+Private snapshot SHA-256 (uncompressed): 43ee50f4f47d1edd1fce81fa7deb0acf7869d994759d772d69bd1d88641b50ca
