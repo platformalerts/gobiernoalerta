@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012109389_FOLLOW_imbrodamelilla_KissofSofiah_653e697127a5
+Change: FOLLOW (inferred from account IDs)
+Source: @imbrodamelilla (ID 274008249) https://x.com/imbrodamelilla
+Target: @KissofSofiah (ID 2061068855758430208) https://x.com/KissofSofiah
+X account fields (JSON extract): {"id":"2061068855758430208","name":"Sofia clips","username":"KissofSofiah"}
+Observed at (UTC): 2026-12-23T01:21:09.389Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 370
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T16:34:10.324Z to 2026-12-22T16:34:10.602Z, HTTP 200, SHA-256 4ddbb82f0cbc57d95214271e143f7171395ad15c5c6db175074a83976f0174cf
+Private snapshot SHA-256 (uncompressed): 638b07fdefa1186d56f24da8bd976a237280bf137bada90f3dbda5a5c09cc56f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 372
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T01:21:09.095Z to 2026-12-23T01:21:09.389Z, HTTP 200, SHA-256 df1568546fb95fa5937b74c4cbdaa1170557e21cbe8fb73de29ffa51d9641f17
+Private snapshot SHA-256 (uncompressed): 2cac1896d559e8c208c4a0f93773b0dbb2be77004f77ccb2178562c457b8be39
