@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 090408163_FOLLOW_par_gal_MObelleiro_a046555cf641
+Change: FOLLOW (inferred from account IDs)
+Source: @par_gal (ID 70669082) https://x.com/par_gal
+Target: @MObelleiro (ID 254252442) https://x.com/MObelleiro
+X account fields (JSON extract): {"id":"254252442","name":"María Obelleiro","username":"MObelleiro"}
+Observed at (UTC): 2026-12-23T09:04:08.163Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 491
+GET https://api.twitter.com/2/users/70669082/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:34:09.471Z to 2026-12-22T20:34:09.818Z, HTTP 200, SHA-256 293b59edf4bee38baa1bf327039aaf736bc5f72b5138cb7c582a40fa4043f7bb
+Private snapshot SHA-256 (uncompressed): fdff6692e12f94c445c3dcc6e1b0b15f9ed9f1905bb03f452689de4f9ec7ba53
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 492
+GET https://api.twitter.com/2/users/70669082/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:04:07.833Z to 2026-12-23T09:04:08.163Z, HTTP 200, SHA-256 f2051f43970b31f0d1e95dac66ab3073bbe9d31a2e486654a71f9041ad3d3e5c
+Private snapshot SHA-256 (uncompressed): b938cc9bf7d345916207cb15eade297d847f950ed2ca537913bc56c248b19405
