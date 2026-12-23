@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 004928647_FOLLOW_mguardiolam_PP_Andujar_590da8f8bbd8
+Change: FOLLOW (inferred from account IDs)
+Source: @mguardiolam (ID 1490631187232178177) https://x.com/mguardiolam
+Target: @PP_Andujar (ID 386081080) https://x.com/PP_Andujar
+X account fields (JSON extract): {"id":"386081080","name":"pp andújar","username":"PP_Andujar"}
+Observed at (UTC): 2026-12-23T00:49:28.647Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3255
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T14:29:22.330Z to 2026-12-22T14:29:22.740Z, HTTP 200, SHA-256 9a9b118fc3396d275b8046d64f11254efaebec7251a2f08364f5cb16d68209f5
+Page 2: 2026-12-22T14:29:22.742Z to 2026-12-22T14:29:23.118Z, HTTP 200, SHA-256 70da8f0c207c37655dc16a8cd4261543aba055a92d327e6011e407219389debc
+Page 3: 2026-12-22T14:29:23.123Z to 2026-12-22T14:29:23.499Z, HTTP 200, SHA-256 1488a544cbad22436bbd5204e5549f342b0a243f127f8a861b032cc8af88f638
+Page 4: 2026-12-22T14:29:23.502Z to 2026-12-22T14:29:23.754Z, HTTP 200, SHA-256 16beddb14ac369128a9bfc8a5c088ea48c4866f0110b99afbefb3ee9f34a2c29
+Private snapshot SHA-256 (uncompressed): 074e397e31ad2f1b8aa759079ee6032d72acd2c85b265412f938e6e7a1f9c01c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3256
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T00:49:27.019Z to 2026-12-23T00:49:27.495Z, HTTP 200, SHA-256 9a9b118fc3396d275b8046d64f11254efaebec7251a2f08364f5cb16d68209f5
+Page 2: 2026-12-23T00:49:27.498Z to 2026-12-23T00:49:27.851Z, HTTP 200, SHA-256 70da8f0c207c37655dc16a8cd4261543aba055a92d327e6011e407219389debc
+Page 3: 2026-12-23T00:49:27.853Z to 2026-12-23T00:49:28.369Z, HTTP 200, SHA-256 7f192e7827a071e507f5f1c407f861fb584d97259bff06a4e904d37b5252f07f
+Page 4: 2026-12-23T00:49:28.372Z to 2026-12-23T00:49:28.647Z, HTTP 200, SHA-256 762cef50ae0488995d5286ff07fc033e01593385b325ab57a1c1eb1b4ed77242
+Private snapshot SHA-256 (uncompressed): 0e122fa2da4731bae637b12594d652b3d989fddd417927839fd8914399928a0b
