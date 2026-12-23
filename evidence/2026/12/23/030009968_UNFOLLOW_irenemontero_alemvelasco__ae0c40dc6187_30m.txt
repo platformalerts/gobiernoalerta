@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030009968_UNFOLLOW_irenemontero_alemvelasco__ae0c40dc6187.txt
+Original SHA-256: dac7f0233078f145fe74d271024f82406763068e7b9a662412b3777b4a30a814
+Change: UNFOLLOW @irenemontero (ID 372812630) -> @alemvelasco_ (ID 1614615011292233733)
+Original observation (UTC): 2026-12-23T03:00:09.968Z
+Verified at (UTC): 2026-12-23T03:30:14.396Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T03:00:21.812Z
+Profile response SHA-256: b5ebe699c52804e46f085fbc354c5f140ed5d4c0f80059b519a0908d48a22e43
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2298
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T03:30:12.954Z to 2026-12-23T03:30:13.492Z, HTTP 200, SHA-256 5dcf2c07dae8333dd6422b2dbf738cb19e724586873dd95c91f2d25525931919
+Page 2: 2026-12-23T03:30:13.494Z to 2026-12-23T03:30:13.861Z, HTTP 200, SHA-256 0f7cc04b97a92ef55e13b0fc54e2cfd9a608b0202dba23f34a637b03c599b857
+Page 3: 2026-12-23T03:30:13.866Z to 2026-12-23T03:30:14.396Z, HTTP 200, SHA-256 e017ceb1684a4e9de07a38e5f78659a4149120c28603d2b9b41bb693124f0542
+Private snapshot SHA-256 (uncompressed): 1ac9b7dad09cdf5a2794ca5afbd21bbd0b5aa1b8e7f8d56b2787693a12d3162d
