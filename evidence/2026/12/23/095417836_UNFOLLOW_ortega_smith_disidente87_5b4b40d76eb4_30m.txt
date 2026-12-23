@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095417836_UNFOLLOW_ortega_smith_disidente87_5b4b40d76eb4.txt
+Original SHA-256: 0dadbe19175471519da270d36f6d9540b5e8766636a40df19512a263007692db
+Change: UNFOLLOW @ortega_smith (ID 1118941682) -> @disidente87 (ID 470426747)
+Original observation (UTC): 2026-12-23T09:54:17.836Z
+Verified at (UTC): 2026-12-23T10:24:20.247Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T09:54:19.680Z
+Profile response SHA-256: 522e8679201d96ecb965207d92953c0fb47a705beb8d2982e90fc028ec206ffd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T10:24:19.856Z to 2026-12-23T10:24:20.247Z, HTTP 200, SHA-256 2ea279936d36dbe54ace9f1583d8c8baef94663353cd4734075c3b54a289eea4
+Private snapshot SHA-256 (uncompressed): 7be7ecc9c50d57f6acafb34baeeec0507127ae7a5f7ed7e231447657a02bc6a4
