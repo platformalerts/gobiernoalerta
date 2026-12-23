@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133412117_UNFOLLOW_gabrielrufian_olivares_javier_6d3e09f64ffe.txt
+Original SHA-256: 608ecbd30ef3e7b8ba4e0172f58db23fa6e91a745b109656fabdb5e288f0d6ac
+Change: UNFOLLOW @gabrielrufian (ID 2904896141) -> @olivares_javier (ID 284613501)
+Original observation (UTC): 2026-12-23T13:34:12.117Z
+Verified at (UTC): 2026-12-23T14:04:22.942Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T13:34:15.462Z
+Profile response SHA-256: 454386c44544e069a624bedfdbfe607cd8d3cb3f6edbd3d9ac56fb0e96971d52
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4884
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T14:04:21.031Z to 2026-12-23T14:04:21.395Z, HTTP 200, SHA-256 f9435c825744a80c6cb51b031990bc88d3ccbf57cc9aafd0bf6758c1c26e8c57
+Page 2: 2026-12-23T14:04:21.398Z to 2026-12-23T14:04:21.775Z, HTTP 200, SHA-256 38030b83d17ef79214c0f8660daf30c37e2e374e9c6db4771af4d2505b2c0c8f
+Page 3: 2026-12-23T14:04:21.784Z to 2026-12-23T14:04:22.166Z, HTTP 200, SHA-256 d69770dd7f3e524c53a1d5dccc819c14b7f3e062de9123c2a17337a2ac174e79
+Page 4: 2026-12-23T14:04:22.170Z to 2026-12-23T14:04:22.581Z, HTTP 200, SHA-256 ac667998bb3c04f4b4285b944f65d83738c76c6b70ec2fe654d74a40339194a5
+Page 5: 2026-12-23T14:04:22.585Z to 2026-12-23T14:04:22.942Z, HTTP 200, SHA-256 683dcfe72a87ef510f1d0a0688ea1eb8cdff414bf92eb8e1a40547ba996b220a
+Private snapshot SHA-256 (uncompressed): 925786c09b5803bb6b5b385c56b1d94ea8b6f30aa4350887343591f095fda8eb
