@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050834652_FOLLOW_nestorrego_BieitoLobeira_d53baa71991a.txt
+Original SHA-256: 2d7ea4c69bc951f76a69036b792e92c35121eb6e4fb106a0c72a575f2f1e13fe
+Change: FOLLOW @nestorrego (ID 435720619) -> @BieitoLobeira (ID 2135478049072152576)
+Original observation (UTC): 2026-12-23T05:08:34.652Z
+Verified at (UTC): 2026-12-23T05:38:45.266Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T05:08:42.077Z
+Profile response SHA-256: b9b80db6b0a9294783ce1f19eef16a4d470edfbf9cd93c90688f5cd8c7841c8d
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3238
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T05:38:43.867Z to 2026-12-23T05:38:44.226Z, HTTP 200, SHA-256 ebb3d73ac2cd6a9a3b8c5ca518d9c4260fae832409dda86f8f2264be88617e69
+Page 2: 2026-12-23T05:38:44.230Z to 2026-12-23T05:38:44.617Z, HTTP 200, SHA-256 9e9bbc1f970665aba8ba32510bb5d3806ceccd60b1c4435ed226ae68d2af4745
+Page 3: 2026-12-23T05:38:44.619Z to 2026-12-23T05:38:44.986Z, HTTP 200, SHA-256 bf46289ee460d0b62fe6f8ac9a774d0cd516338c5fe890040e1c0f3b9625d93f
+Page 4: 2026-12-23T05:38:44.990Z to 2026-12-23T05:38:45.266Z, HTTP 200, SHA-256 1b20d30a58205639a7a1708b4ea05ca9a39283395f5945e10e732398ead20c56
+Private snapshot SHA-256 (uncompressed): b8b1b70b1c4813b81389e29c9f4e147e6dda33652dd6fbaafd8f1c3e6fbaaea2
