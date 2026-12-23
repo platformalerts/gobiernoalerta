@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135420496_FOLLOW_igarrigavaz_JGMaiquez_e245f4aff191.txt
+Original SHA-256: 2847d8e81105e64f505bbd89a44a65b2a1350e78fd1ad88d4bcf3279801102d4
+Change: FOLLOW @igarrigavaz (ID 2876878144) -> @JGMaiquez (ID 1507797397644140549)
+Original observation (UTC): 2026-12-23T13:54:20.496Z
+Verified at (UTC): 2026-12-23T14:24:26.168Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T13:54:27.043Z
+Profile response SHA-256: eac797dd97a2eb8ff5d4dd24f8fcd2c0d24f369571fd41f5e709d84fde4292d5
+Latest visible post (UTC): 2026-12-23T08:55:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2996
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T14:24:24.935Z to 2026-12-23T14:24:25.374Z, HTTP 200, SHA-256 4d597e530885d098e452b91846a699c55306cfb7542b60bf95f97577b305f461
+Page 2: 2026-12-23T14:24:25.377Z to 2026-12-23T14:24:25.753Z, HTTP 200, SHA-256 4a1fd5b3288e45068884ed4e1dfb5fa6740b6f8afc42935e69a46136d2a10934
+Page 3: 2026-12-23T14:24:25.758Z to 2026-12-23T14:24:26.168Z, HTTP 200, SHA-256 3bb3c7be15bd1d87d3716d84c7c6e7a43769888b860562202b661f037f6ebb21
+Private snapshot SHA-256 (uncompressed): 65224fae222b9f06419ebe0b60e0e0c8d4b75de12d9f786d2bd833671b98fa5b
