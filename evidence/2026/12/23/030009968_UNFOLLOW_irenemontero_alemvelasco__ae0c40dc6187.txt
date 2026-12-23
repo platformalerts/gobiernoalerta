@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 030009968_UNFOLLOW_irenemontero_alemvelasco__ae0c40dc6187
+Change: UNFOLLOW (inferred from account IDs)
+Source: @irenemontero (ID 372812630) https://x.com/irenemontero
+Target: @alemvelasco_ (ID 1614615011292233733) https://x.com/alemvelasco_
+X account fields (JSON extract): {"id":"1614615011292233733","name":"alemvelasco_","username":"alemvelasco_"}
+Observed at (UTC): 2026-12-23T03:00:09.968Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2299
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T12:38:06.954Z to 2026-12-22T12:38:07.423Z, HTTP 200, SHA-256 194b40813906c31dc6a2126de8407e8e75bd26831cb168d413a70ceb1893bf38
+Page 2: 2026-12-22T12:38:07.428Z to 2026-12-22T12:38:07.955Z, HTTP 200, SHA-256 faa418db455bc03691c4e4cf12cee751631c472fbb9d0b4426ea57776b55fa83
+Page 3: 2026-12-22T12:38:07.960Z to 2026-12-22T12:38:08.239Z, HTTP 200, SHA-256 9d656081d91dde081105d49c1d5dc9062dc20cb3baa928a69d517027c80d1977
+Private snapshot SHA-256 (uncompressed): 1e4a4a5156be899f8cad1d0a3bd9648a3342492e6e4d9b89c5798d23b3c5ed93
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2298
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T03:00:08.955Z to 2026-12-23T03:00:09.322Z, HTTP 200, SHA-256 5dcf2c07dae8333dd6422b2dbf738cb19e724586873dd95c91f2d25525931919
+Page 2: 2026-12-23T03:00:09.327Z to 2026-12-23T03:00:09.678Z, HTTP 200, SHA-256 0f7cc04b97a92ef55e13b0fc54e2cfd9a608b0202dba23f34a637b03c599b857
+Page 3: 2026-12-23T03:00:09.685Z to 2026-12-23T03:00:09.968Z, HTTP 200, SHA-256 e017ceb1684a4e9de07a38e5f78659a4149120c28603d2b9b41bb693124f0542
+Private snapshot SHA-256 (uncompressed): fffd50e8a8aa53d8bea9462eea2cf02582ffe2d16ce72a5d9d37280b30659c58
