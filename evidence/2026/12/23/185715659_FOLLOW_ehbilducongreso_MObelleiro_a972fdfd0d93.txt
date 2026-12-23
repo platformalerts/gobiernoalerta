@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 185715659_FOLLOW_ehbilducongreso_MObelleiro_a972fdfd0d93
+Change: FOLLOW (inferred from account IDs)
+Source: @ehbilducongreso (ID 381128084) https://x.com/ehbilducongreso
+Target: @MObelleiro (ID 254252442) https://x.com/MObelleiro
+X account fields (JSON extract): {"id":"254252442","name":"María Obelleiro","username":"MObelleiro"}
+Observed at (UTC): 2026-12-23T18:57:15.659Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2981
+GET https://api.twitter.com/2/users/381128084/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T17:43:25.351Z to 2026-12-22T17:43:25.848Z, HTTP 200, SHA-256 490535cf6ad7fd29537298cdf6d2e8df1564edb35bcbbca0efbe3aaa2edcb86d
+Page 2: 2026-12-22T17:43:25.851Z to 2026-12-22T17:43:26.221Z, HTTP 200, SHA-256 9976f0edece4bcc6a070d388c74062e9f6006a85092478be1dd87a1dd75444f2
+Page 3: 2026-12-22T17:43:26.223Z to 2026-12-22T17:43:26.720Z, HTTP 200, SHA-256 a0441a62271941f1f2c52f363f9f26e6cc67f1ca740d8e968b388e6946afabd0
+Private snapshot SHA-256 (uncompressed): 8d968430b43072564e10d27ca097c4def6780959d1678d09a5df5cbf97735160
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2982
+GET https://api.twitter.com/2/users/381128084/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T18:57:14.458Z to 2026-12-23T18:57:14.850Z, HTTP 200, SHA-256 15028fb8f84ef98f74453e756989c60b930e7444f82a83b16d5fc5890dabe97e
+Page 2: 2026-12-23T18:57:14.858Z to 2026-12-23T18:57:15.242Z, HTTP 200, SHA-256 e2b1dc70ea6f2dfd4ec0662cba959cdbcba54cc1435d5a76b5f47c1fd3fb1a33
+Page 3: 2026-12-23T18:57:15.247Z to 2026-12-23T18:57:15.659Z, HTTP 200, SHA-256 e3832b7c599cd6a22f4a2789fd01a880bbb11d0101634419c66c252f8d74098f
+Private snapshot SHA-256 (uncompressed): fcbcab40d7f7528ea901bc86d931a5475fd34e1df5a74e44f40bb927325b59ec
