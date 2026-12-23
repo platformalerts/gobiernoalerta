@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031411219_UNFOLLOW_aguedamico_alemvelasco__a59984e8a0be.txt
+Original SHA-256: 049233451d92988c4ba129291ae52d89f5a8396dc4703063a3c6acc66790546b
+Change: UNFOLLOW @aguedamico (ID 1112316392) -> @alemvelasco_ (ID 1614615011292233733)
+Original observation (UTC): 2026-12-23T03:14:11.219Z
+Verified at (UTC): 2026-12-23T03:44:18.685Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T03:14:19.286Z
+Profile response SHA-256: b5ebe699c52804e46f085fbc354c5f140ed5d4c0f80059b519a0908d48a22e43
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1772
+GET https://api.twitter.com/2/users/1112316392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T03:44:17.776Z to 2026-12-23T03:44:18.366Z, HTTP 200, SHA-256 8c0b6a37c53efbb4c30e6bce79651bb4a6d178b410543dd8631947dab3c40ae0
+Page 2: 2026-12-23T03:44:18.369Z to 2026-12-23T03:44:18.685Z, HTTP 200, SHA-256 393ee1327a077984729ad7f53de5efdd4dff06ed6532993de878f00f8e8dfb0e
+Private snapshot SHA-256 (uncompressed): 0bff300a100abd7a43cd6daba0c7cd6d8afa352e0d441bea6be675425ab962c2
