@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193214444_FOLLOW_ierrejon_realBob_Johnson_55f232c1af0b.txt
+Original SHA-256: ac6463ee181a831b30c7e22538e0563376e3c959a7dafeb4183e8655c6ef52c0
+Change: FOLLOW @ierrejon (ID 482389606) -> @realBob_Johnson (ID 1453829579366359045)
+Original observation (UTC): 2026-12-23T19:32:14.444Z
+Verified at (UTC): 2026-12-23T20:02:21.067Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T19:32:17.348Z
+Profile response SHA-256: 88cff90dd131968c87e6f40ad2dd522fc8aef98f2f01e9bfc3df9622a58c6003
+Latest visible post (UTC): 2026-12-23T15:52:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5022
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T20:02:18.861Z to 2026-12-23T20:02:19.215Z, HTTP 200, SHA-256 49973204385110d9d4463561b961b060cf874edaebc6e77f7318983950cb42e3
+Page 2: 2026-12-23T20:02:19.219Z to 2026-12-23T20:02:19.665Z, HTTP 200, SHA-256 b82cc34d525514d99944032d3abaa836ad000224a0377e264540a18582f0d08a
+Page 3: 2026-12-23T20:02:19.671Z to 2026-12-23T20:02:20.029Z, HTTP 200, SHA-256 d93509a33deaf2e64e2e4101357b00c6101c8396ac8362942beecf5c288bc3e5
+Page 4: 2026-12-23T20:02:20.031Z to 2026-12-23T20:02:20.376Z, HTTP 200, SHA-256 e7ca71c012ec1e9fbea1d0949b29fa5664e9aacfcf16b4c4fb95a68cd7dc1433
+Page 5: 2026-12-23T20:02:20.381Z to 2026-12-23T20:02:20.793Z, HTTP 200, SHA-256 e896f1689c697b06ca4abd83dc794c58886806c99398101c36cf2ce02be92582
+Page 6: 2026-12-23T20:02:20.796Z to 2026-12-23T20:02:21.067Z, HTTP 200, SHA-256 1c1c93180cc35556bc31ca1ea7d8eeb974a9187385ce99f112ffda52180d2713
+Private snapshot SHA-256 (uncompressed): 2d155678bdf41fafe6d87bcba6897b1f4b90983b641392a7038bdb0f704cbf81
