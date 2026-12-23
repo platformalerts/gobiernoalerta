@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062201449_FOLLOW_jrgomezbesteiro_MObelleiro_ff3306f887d7.txt
+Original SHA-256: 05f716326a552b3ff734bef3e03c4aa606762a01243d45845998bdef37993a3b
+Change: FOLLOW @jrgomezbesteiro (ID 388247359) -> @MObelleiro (ID 254252442)
+Original observation (UTC): 2026-12-23T06:22:01.449Z
+Verified at (UTC): 2026-12-23T06:52:08.491Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T06:22:08.805Z
+Profile response SHA-256: 34766c8e86652b12a1b3cc5cfddb0c96972322a541e0736bbcd319224d7256ca
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1473
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T06:52:07.839Z to 2026-12-23T06:52:08.228Z, HTTP 200, SHA-256 8a3f1c49808294a78b9726db7ac8c4bdb899c7c99eed93d22e155ae183936e04
+Page 2: 2026-12-23T06:52:08.230Z to 2026-12-23T06:52:08.491Z, HTTP 200, SHA-256 536d9a8e2d729f47e222125aecce4d6c7f95f6784847a1d789821ecd58556ebb
+Private snapshot SHA-256 (uncompressed): 349e7d9a55b3053b923cd54a986a009f16594f9046e126289a0213101a534f32
