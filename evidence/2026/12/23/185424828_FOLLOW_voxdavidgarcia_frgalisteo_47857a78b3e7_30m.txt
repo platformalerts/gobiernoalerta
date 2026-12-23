@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185424828_FOLLOW_voxdavidgarcia_frgalisteo_47857a78b3e7.txt
+Original SHA-256: 0f4a5dae26c39496fef81627f2d9477082ace3713f4c4b8cdd88716941b52346
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @frgalisteo (ID 578444846)
+Original observation (UTC): 2026-12-23T18:54:24.828Z
+Verified at (UTC): 2026-12-23T19:24:27.097Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T18:54:25.191Z
+Profile response SHA-256: 5a3cfc1d34dcb0498dbb017fd8fb63e57f5b628a891262c51c6a021e407e0940
+Latest visible post (UTC): 2026-12-23T13:13:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2871
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T19:24:25.845Z to 2026-12-23T19:24:26.270Z, HTTP 200, SHA-256 258f6692119ad97754a00f0564ec3a942d9aa8bf2412c559c64db187b7381f13
+Page 2: 2026-12-23T19:24:26.274Z to 2026-12-23T19:24:26.710Z, HTTP 200, SHA-256 2a82ba7fc4d3cdc9268c90521992edc91697b204430fee0e9a3e337b82ea6907
+Page 3: 2026-12-23T19:24:26.720Z to 2026-12-23T19:24:27.097Z, HTTP 200, SHA-256 d5e6fdc97e61f66aae1bf41495a87099d6f012b06e481e8b57c946d2c08949fd
+Private snapshot SHA-256 (uncompressed): ae3edec4a3a96796195bfe8a7a4a258808f773c98304a3f23338541b49c4aa09
