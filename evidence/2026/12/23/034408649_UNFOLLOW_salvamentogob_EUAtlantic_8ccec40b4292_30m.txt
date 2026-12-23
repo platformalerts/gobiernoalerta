@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034408649_UNFOLLOW_salvamentogob_EUAtlantic_8ccec40b4292.txt
+Original SHA-256: e912f17292b4d4d4440b545446f6acece0e10207b85c8f44d324f0e03b0b24a0
+Change: UNFOLLOW @salvamentogob (ID 399345170) -> @EUAtlantic (ID 2811296941)
+Original observation (UTC): 2026-12-23T03:44:08.649Z
+Verified at (UTC): 2026-12-23T04:14:19.917Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T03:44:19.529Z
+Profile response SHA-256: 26f3d3e9f595f6c65da1d4a933868c76332e5b9f5cff629413618977621412ad
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2151
+GET https://api.twitter.com/2/users/399345170/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T04:14:18.849Z to 2026-12-23T04:14:19.256Z, HTTP 200, SHA-256 6335a000d8a0ff4f407d117143a3f26edd64bf17364d33179a58e6b90c77658b
+Page 2: 2026-12-23T04:14:19.258Z to 2026-12-23T04:14:19.659Z, HTTP 200, SHA-256 b454bc31738c18688c00aaadfce48bd316224a3ca044d05e6a8ec429fe40aaf0
+Page 3: 2026-12-23T04:14:19.662Z to 2026-12-23T04:14:19.917Z, HTTP 200, SHA-256 9b6979883f9f5dd769c5fe57aa8eb4712ae8a4b4185a89ee7f405ed387fb4557
+Private snapshot SHA-256 (uncompressed): 821c002198e36df6f046387b1ea8754269fac64ba819a6abaaf0517cc916318f
