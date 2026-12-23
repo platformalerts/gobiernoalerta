@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 053224539_UNFOLLOW_puertosestado_EUAtlantic_3edb20332468
+Change: UNFOLLOW (inferred from account IDs)
+Source: @puertosestado (ID 1095843602) https://x.com/puertosestado
+Target: @EUAtlantic (ID 2811296941) https://x.com/EUAtlantic
+X account fields (JSON extract): {"id":"2811296941","name":"EU Atlantic Strategy","username":"EUAtlantic"}
+Observed at (UTC): 2026-12-23T05:32:24.539Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2988
+GET https://api.twitter.com/2/users/1095843602/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T07:05:05.970Z to 2026-12-22T07:05:06.296Z, HTTP 200, SHA-256 e832c09fd79dd43dd317269b09b76c2f39621a63b3f2fc631d1872e2c732dedc
+Page 2: 2026-12-22T07:05:06.300Z to 2026-12-22T07:05:06.753Z, HTTP 200, SHA-256 db3a3d5659e462606852335bb555f608578630406519887229b5c3427e78bc61
+Page 3: 2026-12-22T07:05:06.755Z to 2026-12-22T07:05:07.100Z, HTTP 200, SHA-256 86cc9f9229d9008da09a85b987a848481cc8773e64cb9938641f7edd1835f8c1
+Private snapshot SHA-256 (uncompressed): a5fdd2424672a8e0737bb06836b33555b983daed288ac61424faa49747e0277b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2987
+GET https://api.twitter.com/2/users/1095843602/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T05:32:23.281Z to 2026-12-23T05:32:23.707Z, HTTP 200, SHA-256 36c994c08ae9342893d710514153e3f79da856a72959b15fb96df5ee0b9213c5
+Page 2: 2026-12-23T05:32:23.711Z to 2026-12-23T05:32:24.046Z, HTTP 200, SHA-256 615aa5cb68c8140d6cbb2bb8e4e8d1643753baeaf91d59de50497e7f9e3cf06d
+Page 3: 2026-12-23T05:32:24.050Z to 2026-12-23T05:32:24.539Z, HTTP 200, SHA-256 4f9d213aa939a8bb1f468fe69fcff70886240fe842a87789e9f0504f5cab33c2
+Private snapshot SHA-256 (uncompressed): 3c1c5fcefb98e5155774506044dd0e1f509c159967849e04df697603fcc93f0d
