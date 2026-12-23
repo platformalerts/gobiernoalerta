@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 102814365_FOLLOW_mertxeaizpurua_MObelleiro_57948d9c6a38
+Change: FOLLOW (inferred from account IDs)
+Source: @mertxeaizpurua (ID 555326714) https://x.com/mertxeaizpurua
+Target: @MObelleiro (ID 254252442) https://x.com/MObelleiro
+X account fields (JSON extract): {"id":"254252442","name":"María Obelleiro","username":"MObelleiro"}
+Observed at (UTC): 2026-12-23T10:28:14.365Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1524
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T10:35:28.995Z to 2026-12-22T10:35:29.352Z, HTTP 200, SHA-256 c78cc7c18304bd59d94243b33047746246bd700993db090b2c044cf2b3d5784a
+Page 2: 2026-12-22T10:35:29.356Z to 2026-12-22T10:35:29.673Z, HTTP 200, SHA-256 643d23d9da03b1edf4c7a7f083cb7e834dddc75f3faa0ec9d9ee732a8fe3e6ad
+Private snapshot SHA-256 (uncompressed): 31ed6e11f06eeb5c10e7c512823f883b19f601d57872043a26896eb3b47710c3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1525
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T10:28:13.628Z to 2026-12-23T10:28:14.101Z, HTTP 200, SHA-256 26ab2ea0dc42d28e42e7b979eec579eada31a40330c053be1ef62e5587f0f259
+Page 2: 2026-12-23T10:28:14.105Z to 2026-12-23T10:28:14.365Z, HTTP 200, SHA-256 04d9297e9f5fe8971959cd156a00e05e1299151fe64832f6d18610f4f3eebea2
+Private snapshot SHA-256 (uncompressed): 968620f2d6ad4f41ffcfa73d8744faeadba5a6eb536bcf1687eebad3f8521e29
