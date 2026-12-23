@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 020425713_FOLLOW_isabelperezmoi1_juandimc_055f1eb2f0bb
+Change: FOLLOW (inferred from account IDs)
+Source: @isabelperezmoi1 (ID 1138024185148641280) https://x.com/isabelperezmoi1
+Target: @juandimc (ID 164179219) https://x.com/juandimc
+X account fields (JSON extract): {"id":"164179219","name":"Juan Diego Madueño","username":"juandimc"}
+Observed at (UTC): 2026-12-23T02:04:25.713Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4998
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T13:14:19.458Z to 2026-12-22T13:14:19.973Z, HTTP 200, SHA-256 e7492e7651bb2f76df735fcb7a8fab1f549b3e872eeb6a11bd6d0ec9cf84ce4a
+Page 2: 2026-12-22T13:14:19.978Z to 2026-12-22T13:14:20.693Z, HTTP 200, SHA-256 ce31371e99ea0aff03432913dcec949b06a05422abc4cee72348cc082078ed14
+Page 3: 2026-12-22T13:14:20.698Z to 2026-12-22T13:14:21.134Z, HTTP 200, SHA-256 1bcd69bae84cad803bba44dba6730efa543c0b41cca5210fd60708e0e7baf5fa
+Page 4: 2026-12-22T13:14:21.146Z to 2026-12-22T13:14:21.962Z, HTTP 200, SHA-256 dff900ac0b6403e10aadea0a29bc588d754f801a69e148a23d2ef471492c2794
+Page 5: 2026-12-22T13:14:21.972Z to 2026-12-22T13:14:22.519Z, HTTP 200, SHA-256 4215ff80c785b470a1a153e7bc227b34df9e1742683c0b44c720d9789346669c
+Private snapshot SHA-256 (uncompressed): d2bb1e7e4fe42ffe667d0d407b20e5d21fcbb770334978afd19d1cbfc1aaf202
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4999
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T02:04:23.707Z to 2026-12-23T02:04:24.161Z, HTTP 200, SHA-256 ff62200fb98b1a6669e37e8859927f5adb47a23c6a37f00981b5e478eecf11a0
+Page 2: 2026-12-23T02:04:24.166Z to 2026-12-23T02:04:24.532Z, HTTP 200, SHA-256 bcc4062876e66f0d0410fcdc0e17fc58d49ef4e1af2a06f385d30991cac1fa08
+Page 3: 2026-12-23T02:04:24.537Z to 2026-12-23T02:04:24.964Z, HTTP 200, SHA-256 b07ac29be3db437d4598d20ca94c3c8afe9cba045639124449008c584401df53
+Page 4: 2026-12-23T02:04:24.971Z to 2026-12-23T02:04:25.295Z, HTTP 200, SHA-256 654fb7334ec10b8145153ab5b22308aeaeb2a32598d3b12d04cd8a4a93b1a96a
+Page 5: 2026-12-23T02:04:25.303Z to 2026-12-23T02:04:25.713Z, HTTP 200, SHA-256 ce0a263b5b2deebd002265261354d401dcb49ae19f5081a8502a2e499d3e8285
+Private snapshot SHA-256 (uncompressed): 9faf6f31ab6e8edea09b9bb19c017be7df79e3fbe9afe9bbdf024413abcb7587
