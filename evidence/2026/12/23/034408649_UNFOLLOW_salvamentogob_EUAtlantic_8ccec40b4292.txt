@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 034408649_UNFOLLOW_salvamentogob_EUAtlantic_8ccec40b4292
+Change: UNFOLLOW (inferred from account IDs)
+Source: @salvamentogob (ID 399345170) https://x.com/salvamentogob
+Target: @EUAtlantic (ID 2811296941) https://x.com/EUAtlantic
+X account fields (JSON extract): {"id":"2811296941","name":"EU Atlantic Strategy","username":"EUAtlantic"}
+Observed at (UTC): 2026-12-23T03:44:08.649Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2152
+GET https://api.twitter.com/2/users/399345170/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T12:47:04.585Z to 2026-12-22T12:47:04.978Z, HTTP 200, SHA-256 6335a000d8a0ff4f407d117143a3f26edd64bf17364d33179a58e6b90c77658b
+Page 2: 2026-12-22T12:47:04.981Z to 2026-12-22T12:47:05.315Z, HTTP 200, SHA-256 b116f9aa1ddf74d6c6021dd6659dcde3ee3805abf92ee863fe9c61e82fcdda4b
+Page 3: 2026-12-22T12:47:05.317Z to 2026-12-22T12:47:05.552Z, HTTP 200, SHA-256 eb91d8b3865f2c5234fb4843574710dad7cde3c35b17490807237143bea48382
+Private snapshot SHA-256 (uncompressed): 1ab00d03eb9b5f3e06e82b842a6df31a5dd28c338af9883b3918a0d37bc56b9f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2151
+GET https://api.twitter.com/2/users/399345170/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T03:44:07.517Z to 2026-12-23T03:44:07.992Z, HTTP 200, SHA-256 6335a000d8a0ff4f407d117143a3f26edd64bf17364d33179a58e6b90c77658b
+Page 2: 2026-12-23T03:44:07.995Z to 2026-12-23T03:44:08.376Z, HTTP 200, SHA-256 b454bc31738c18688c00aaadfce48bd316224a3ca044d05e6a8ec429fe40aaf0
+Page 3: 2026-12-23T03:44:08.385Z to 2026-12-23T03:44:08.649Z, HTTP 200, SHA-256 9b6979883f9f5dd769c5fe57aa8eb4712ae8a4b4185a89ee7f405ed387fb4557
+Private snapshot SHA-256 (uncompressed): a4d02a93aecf3b2ef57adebb068b974a812a2dae65964f7bf4ddc4d5e40262e4
