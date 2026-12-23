@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194626087_UNFOLLOW_redelectricaree_EUSmartCities_6daf866c664b.txt
+Original SHA-256: 4d6d8a52ecc0c64b48e4d40d997d0b2a2e0037538c5b0c793f8fcaecfdd08dd5
+Change: UNFOLLOW @redelectricaree (ID 90877970) -> @EUSmartCities (ID 436518985)
+Original observation (UTC): 2026-12-23T19:46:26.087Z
+Verified at (UTC): 2026-12-23T20:16:37.933Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T19:46:36.032Z
+Profile response SHA-256: 75b40458cd031572d80d20bf93c8ead0e04935d17958bdb6f5bb3c4fc95d0d57
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1127
+GET https://api.twitter.com/2/users/90877970/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T20:16:37.300Z to 2026-12-23T20:16:37.696Z, HTTP 200, SHA-256 1a18a1cab8ef6075f5ae36af27938d34a33242a31e925b0581ea10a73e91e21d
+Page 2: 2026-12-23T20:16:37.701Z to 2026-12-23T20:16:37.933Z, HTTP 200, SHA-256 3266382f61665d7348078c78a66416b2b4fe1e6484caf6eb638daf21fdb91aff
+Private snapshot SHA-256 (uncompressed): 39955057e1a1c2e201d6792bb31464b3da67d52e618685da810f04b768dd20ba
