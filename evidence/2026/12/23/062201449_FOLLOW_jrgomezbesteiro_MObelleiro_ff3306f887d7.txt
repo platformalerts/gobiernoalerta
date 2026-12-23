@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 062201449_FOLLOW_jrgomezbesteiro_MObelleiro_ff3306f887d7
+Change: FOLLOW (inferred from account IDs)
+Source: @jrgomezbesteiro (ID 388247359) https://x.com/jrgomezbesteiro
+Target: @MObelleiro (ID 254252442) https://x.com/MObelleiro
+X account fields (JSON extract): {"id":"254252442","name":"María Obelleiro","username":"MObelleiro"}
+Observed at (UTC): 2026-12-23T06:22:01.449Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1472
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T19:20:11.046Z to 2026-12-22T19:20:16.389Z, HTTP 200, SHA-256 ae44d3df11890afc860cb804cc3b8a25dca66a2fe3d6b02b0ee4074bc34a3c79
+Page 2: 2026-12-22T19:20:16.391Z to 2026-12-22T19:20:16.702Z, HTTP 200, SHA-256 afe1c9fba80cafb754124cda2e390ee6b3dfd1fca2e4ca8b0629ae92ed4b1662
+Private snapshot SHA-256 (uncompressed): 3a200a572f4c096c258eec8d3daece465e328ae51a7be33e0e9ec24cd77e5432
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1473
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T06:22:00.705Z to 2026-12-23T06:22:01.121Z, HTTP 200, SHA-256 8a3f1c49808294a78b9726db7ac8c4bdb899c7c99eed93d22e155ae183936e04
+Page 2: 2026-12-23T06:22:01.125Z to 2026-12-23T06:22:01.449Z, HTTP 200, SHA-256 536d9a8e2d729f47e222125aecce4d6c7f95f6784847a1d789821ecd58556ebb
+Private snapshot SHA-256 (uncompressed): 39f0ad1fda959d93f5f4c84d69d2811085b7598edbdf1ae00b182a70b233973b
