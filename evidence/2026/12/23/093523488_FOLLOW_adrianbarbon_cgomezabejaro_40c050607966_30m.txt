@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093523488_FOLLOW_adrianbarbon_cgomezabejaro_40c050607966.txt
+Original SHA-256: 1261e9e221934dccc56e83e2a572770458b92adfb8bd66c4b56609384b0cc217
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @cgomezabejaro (ID 211815293)
+Original observation (UTC): 2026-12-23T09:35:23.488Z
+Verified at (UTC): 2026-12-23T10:05:27.181Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T09:35:33.507Z
+Profile response SHA-256: 58fe496446f34ab5e0bc72c531722dd47bcde411ef085d3bf2c36e5dc8a0feef
+Latest visible post (UTC): 2026-12-22T22:33:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5140
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T10:05:24.972Z to 2026-12-23T10:05:25.318Z, HTTP 200, SHA-256 f82550ae97fa473259ce467298fa2b7b5bcc94e8a1c12285cfb9d72f66ed229b
+Page 2: 2026-12-23T10:05:25.320Z to 2026-12-23T10:05:25.676Z, HTTP 200, SHA-256 19b19716e5928d57838292de225f8100cc965603a73a7ab1bd00cdacd2e27a64
+Page 3: 2026-12-23T10:05:25.679Z to 2026-12-23T10:05:26.014Z, HTTP 200, SHA-256 9eb97cee7d0c5971a9526394deadbad0c3985b9d67d55251bab8ccdaae043d87
+Page 4: 2026-12-23T10:05:26.018Z to 2026-12-23T10:05:26.361Z, HTTP 200, SHA-256 d35af9ad3106308a5e7ad762724c66ad96541fb0af1e71508fdeb88a3f468166
+Page 5: 2026-12-23T10:05:26.363Z to 2026-12-23T10:05:26.918Z, HTTP 200, SHA-256 45bc20f456d4bde4b9f254da6e570f1814aef05d29873d1b1864d96b01a9d6a2
+Page 6: 2026-12-23T10:05:26.923Z to 2026-12-23T10:05:27.181Z, HTTP 200, SHA-256 e249cd2ff78ea265205ee6c3b9e7a3ef6b25095a35ab5b6c9d41147c6351c889
+Private snapshot SHA-256 (uncompressed): 388c8c7c8f2c58a02708490f5eb60fec2004e1fed1de2dbbe202b1798adb61c2
