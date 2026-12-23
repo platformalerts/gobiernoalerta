@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071600403_UNFOLLOW_mjosecatala_boisaka85_18d2713e4480.txt
+Original SHA-256: c980ff67e0256bb20ca02860770a95738019e2b81556194ff331f5a0a692b266
+Change: UNFOLLOW @mjosecatala (ID 129861742) -> @boisaka85 (ID 251566990)
+Original observation (UTC): 2026-12-23T07:16:00.403Z
+Verified at (UTC): 2026-12-23T07:46:08.076Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T07:16:09.024Z
+Profile response SHA-256: 0d0c04bb7ba8b2a7fc6b77fd2ea4715fa628d917843a846b0654a344778fd539
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2327
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T07:46:06.850Z to 2026-12-23T07:46:07.377Z, HTTP 200, SHA-256 ebf0cc7970c6329329ae73281d15a23e0a106394dccab1f4ea808956ae25f677
+Page 2: 2026-12-23T07:46:07.381Z to 2026-12-23T07:46:07.765Z, HTTP 200, SHA-256 efc1150b168036a4b00d13a35fcce7dc80c76d8ea02eba2eaa45135c68a165a4
+Page 3: 2026-12-23T07:46:07.769Z to 2026-12-23T07:46:08.076Z, HTTP 200, SHA-256 4d81d5e00acc1a55ff303f8145066890a75f1dc7401eac0b16a2cef335ca4272
+Private snapshot SHA-256 (uncompressed): dcb4c03fb92ac4e3e062b39f8378cbf956fc52e8732badacb77effc3a89da2a6
