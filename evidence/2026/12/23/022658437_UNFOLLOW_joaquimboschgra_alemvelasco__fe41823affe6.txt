@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 022658437_UNFOLLOW_joaquimboschgra_alemvelasco__fe41823affe6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @joaquimboschgra (ID 337016752) https://x.com/joaquimboschgra
+Target: @alemvelasco_ (ID 1614615011292233733) https://x.com/alemvelasco_
+X account fields (JSON extract): {"id":"1614615011292233733","name":"alemvelasco_","username":"alemvelasco_"}
+Observed at (UTC): 2026-12-23T02:26:58.437Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2569
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T08:51:10.766Z to 2026-12-21T08:51:11.267Z, HTTP 200, SHA-256 a87247aaa88fedc12c9d2df085c5ca5510782853c91b9c08f1b5dadec91f76fd
+Page 2: 2026-12-21T08:51:11.274Z to 2026-12-21T08:51:11.775Z, HTTP 200, SHA-256 3c1146c5fb579fe0005a36c3b76e987623f2d6fcb8764cab026f8d6a0b71a568
+Page 3: 2026-12-21T08:51:11.779Z to 2026-12-21T08:51:12.069Z, HTTP 200, SHA-256 ab2731a3a6fa72888012a3ea7ae36813ae0e75fc21eed3807da7de7cebda44e2
+Private snapshot SHA-256 (uncompressed): c9dab1a564a734fab1185d662089d8eb1e4728039b4c882e035d72756ee97007
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2568
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T02:26:57.411Z to 2026-12-23T02:26:57.756Z, HTTP 200, SHA-256 9b0593d9cf026f42c5bc8117a0f0afebc71922aa167148f728c716921c883fa8
+Page 2: 2026-12-23T02:26:57.761Z to 2026-12-23T02:26:58.088Z, HTTP 200, SHA-256 cbfd8aa72b975bd3491ce203157edd6a4cb365bdf8f0913c84d0c4c12d95373f
+Page 3: 2026-12-23T02:26:58.097Z to 2026-12-23T02:26:58.437Z, HTTP 200, SHA-256 7402b863c64ed2176cf553dec7374e21e5cc30bb9f565f516cc9407c5818bc1b
+Private snapshot SHA-256 (uncompressed): 078a51d83e5372f5d73060be55d7a8095544523e8283eceabd6d93484f091bdd
