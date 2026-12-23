@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120918091_FOLLOW_anaponton_ServosGaliza_0b838499126c.txt
+Original SHA-256: 1bd7398eac012cf6060663ae6a075a08e88a0540b89faaee34cb92957f0972b7
+Change: FOLLOW @anaponton (ID 83093494) -> @ServosGaliza (ID 930919676766539776)
+Original observation (UTC): 2026-12-23T12:09:18.091Z
+Verified at (UTC): 2026-12-23T12:39:20.982Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T12:09:19.083Z
+Profile response SHA-256: 7c049e67ac5f6f942c66876481d2b742467d91479473ca60b16adb761ba9c560
+Latest visible post (UTC): 2026-12-23T11:02:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2379
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T12:39:19.840Z to 2026-12-23T12:39:20.240Z, HTTP 200, SHA-256 a31b75c177aff6e11e4752d52c6ad62adbea9341fd694031ed05166b06137ed4
+Page 2: 2026-12-23T12:39:20.246Z to 2026-12-23T12:39:20.661Z, HTTP 200, SHA-256 f51993991b0d92389c2dce64a956df5c4812e2adcc49d40ca04c6c82faf7046d
+Page 3: 2026-12-23T12:39:20.665Z to 2026-12-23T12:39:20.982Z, HTTP 200, SHA-256 8f223013e8ac0370896d66d0e66f614985f89db0a280c3da879a97f1b8e7d6c1
+Private snapshot SHA-256 (uncompressed): 1da0104242692babd30c58ee9465861b3e7016a3783f6267cb1ceea1095a2b13
