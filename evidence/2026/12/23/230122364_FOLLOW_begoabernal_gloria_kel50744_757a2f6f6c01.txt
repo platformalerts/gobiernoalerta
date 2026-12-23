@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 230122364_FOLLOW_begoabernal_gloria_kel50744_757a2f6f6c01
+Change: FOLLOW (inferred from account IDs)
+Source: @begoabernal (ID 921361376) https://x.com/begoabernal
+Target: @gloria_kel50744 (ID 2045222903231213568) https://x.com/gloria_kel50744
+X account fields (JSON extract): {"id":"2045222903231213568","name":"Gloria Kelly","username":"gloria_kel50744"}
+Observed at (UTC): 2026-12-23T23:01:22.364Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1231
+GET https://api.twitter.com/2/users/921361376/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T19:09:16.916Z to 2026-12-23T19:09:17.342Z, HTTP 200, SHA-256 d5be6cbdd1d31f11cb97410c7fc0f3dbadd367b6748477620bcf49516d5a9ba0
+Page 2: 2026-12-23T19:09:17.347Z to 2026-12-23T19:09:17.620Z, HTTP 200, SHA-256 12ddb8d11de3415a94f054ea1f995ac289d6410547a02f360018afe62ac8d989
+Private snapshot SHA-256 (uncompressed): 1f39fa477a9eb401ae7942c9ed487cc213325ff732b6aea752d09dd54b64a205
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1232
+GET https://api.twitter.com/2/users/921361376/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T23:01:21.696Z to 2026-12-23T23:01:22.119Z, HTTP 200, SHA-256 30c9608b83587e205d7c8454b000d34fa0b4554fe9f03d157e8d5a57bd64e527
+Page 2: 2026-12-23T23:01:22.121Z to 2026-12-23T23:01:22.364Z, HTTP 200, SHA-256 180f824f25e8f1cbe3d558f8b1ce703383564a96b321da9952cab900dc78f18d
+Private snapshot SHA-256 (uncompressed): 217746715de558d66358fb6029359ecd493625956731c27b5ece27b4bcfb4444
