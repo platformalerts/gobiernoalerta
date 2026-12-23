@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044507707_FOLLOW_anaponton_MObelleiro_8c93e5bc76ed.txt
+Original SHA-256: 296a2e499faf87e81e602439a57dcfb656f0b67966a0292035310ba54356fded
+Change: FOLLOW @anaponton (ID 83093494) -> @MObelleiro (ID 254252442)
+Original observation (UTC): 2026-12-23T04:45:07.707Z
+Verified at (UTC): 2026-12-23T05:15:19.115Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T04:45:11.451Z
+Profile response SHA-256: 34766c8e86652b12a1b3cc5cfddb0c96972322a541e0736bbcd319224d7256ca
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2378
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T05:15:18.031Z to 2026-12-23T05:15:18.353Z, HTTP 200, SHA-256 cbd02e80bb96cd4115d0bfd01de112091b2bb41cf54188d034a417ef9afb1e5d
+Page 2: 2026-12-23T05:15:18.356Z to 2026-12-23T05:15:18.848Z, HTTP 200, SHA-256 0984526eed77abfe8aac2a228d2fe3701fead04d8a0a6611bb280666bee747c9
+Page 3: 2026-12-23T05:15:18.851Z to 2026-12-23T05:15:19.115Z, HTTP 200, SHA-256 ce872513810e38e6b00dcf88dffd51549b621c3c8fe7971cd0790f5050ce8837
+Private snapshot SHA-256 (uncompressed): 56fb13793f04c52ba0588a9382953aac19f35f105b58b819616f7cc38e45789e
