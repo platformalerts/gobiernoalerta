@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194616884_FOLLOW_adrianbarbon_danrol06_c628bcbc8133.txt
+Original SHA-256: b688c5248a2033d2c82fcc93fc3070a922d442493c8e7b686286541a267bd2c2
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @danrol06 (ID 2073160978779324416)
+Original observation (UTC): 2026-12-23T19:46:16.884Z
+Verified at (UTC): 2026-12-23T20:16:25.221Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T19:46:25.086Z
+Profile response SHA-256: 94613f7e5af1fa86836d8e6b1be1b9128e60e1e8443431489dd2bb45adc2270a
+Latest visible post (UTC): 2026-12-23T10:17:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5141
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T20:16:22.972Z to 2026-12-23T20:16:23.344Z, HTTP 200, SHA-256 941084bc6e2de3db3eee9cf0bbd125de2f456230d765b0c800613f00ccf942da
+Page 2: 2026-12-23T20:16:23.348Z to 2026-12-23T20:16:23.709Z, HTTP 200, SHA-256 89174ca1077c3ba90840d47aa0fc593a0fc24ab20101ad4600866edb4b6df4ac
+Page 3: 2026-12-23T20:16:23.716Z to 2026-12-23T20:16:24.075Z, HTTP 200, SHA-256 31c5364cbc88a4a2b331aefe87dfc74bda689c36db1b924aa6d8c529ebff6a78
+Page 4: 2026-12-23T20:16:24.080Z to 2026-12-23T20:16:24.481Z, HTTP 200, SHA-256 f529ed1ce20b1ad8a47c2d96f794104597b78be6b7877f930f8b013f3b15dd7f
+Page 5: 2026-12-23T20:16:24.487Z to 2026-12-23T20:16:24.969Z, HTTP 200, SHA-256 22c38d6253b9e3dc29cdffa5c20bf6afc5592b1f67b5a2ab8a93aab9fa94ec8e
+Page 6: 2026-12-23T20:16:24.974Z to 2026-12-23T20:16:25.221Z, HTTP 200, SHA-256 93c5a323d7136962a84a5b84eb0f1dcb1d42513a7a4f69a93e23763a2a1e543a
+Private snapshot SHA-256 (uncompressed): 7c5a8472f92a1be665f5998a6040ffec434e5e7c1a91fea5ccfdb4337d1a6bcd
