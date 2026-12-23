@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180215249_FOLLOW_obloque_BieitoLobeira_3b136cdc7c5a.txt
+Original SHA-256: 0a9ba559e3f7597bc5bc9708d43c71b52c9f14ea005844396bc83d5cb34e520c
+Change: FOLLOW @obloque (ID 155544328) -> @BieitoLobeira (ID 2135478049072152576)
+Original observation (UTC): 2026-12-23T18:02:15.249Z
+Verified at (UTC): 2026-12-23T18:32:24.972Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T18:02:17.064Z
+Profile response SHA-256: 5db8fd417410316826c1730e5e252a55fe50e0526755e8d38fc113d9291202ea
+Latest visible post (UTC): 2026-12-23T11:34:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5543
+GET https://api.twitter.com/2/users/155544328/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T18:32:22.714Z to 2026-12-23T18:32:23.044Z, HTTP 200, SHA-256 8739580228d26934e91c8b83d6e868666076d05ea5a6504c3453f81a7f34d25b
+Page 2: 2026-12-23T18:32:23.046Z to 2026-12-23T18:32:23.464Z, HTTP 200, SHA-256 08ab8fe90cc48e6722153196cdff72156d37ef3e26c6b394a71f9701a3c11705
+Page 3: 2026-12-23T18:32:23.472Z to 2026-12-23T18:32:23.906Z, HTTP 200, SHA-256 43d1f77f3a6faed157bfec9b1505980f70318d82bbcec79d253f435e9ddad0ce
+Page 4: 2026-12-23T18:32:23.912Z to 2026-12-23T18:32:24.274Z, HTTP 200, SHA-256 aacbf0cac81b92aa68a425c96043c81f44cc05845a676a73b258921b0d3f1ea2
+Page 5: 2026-12-23T18:32:24.276Z to 2026-12-23T18:32:24.639Z, HTTP 200, SHA-256 d7f41836937fbcf9e69c961e39b36239bb240cc4115aa94525539ae5b3761df9
+Page 6: 2026-12-23T18:32:24.642Z to 2026-12-23T18:32:24.972Z, HTTP 200, SHA-256 ca05a5b0f67b4b13352f07da569cf91a69b639e93ffc8663e6e6e6e9927362f2
+Private snapshot SHA-256 (uncompressed): e0c3f323f084c7af1470d7961477f384ec815f1e25cf951c5b5768be5bec5004
