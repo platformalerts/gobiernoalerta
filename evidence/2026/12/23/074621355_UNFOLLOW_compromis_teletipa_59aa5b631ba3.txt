@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 074621355_UNFOLLOW_compromis_teletipa_59aa5b631ba3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @compromis (ID 148867925) https://x.com/compromis
+Target: @teletipa (ID 27528421) https://x.com/teletipa
+X account fields (JSON extract): {"id":"27528421","name":"Desirée García","username":"teletipa"}
+Observed at (UTC): 2026-12-23T07:46:21.355Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4667
+GET https://api.twitter.com/2/users/148867925/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T11:14:04.665Z to 2026-12-22T11:14:05.158Z, HTTP 200, SHA-256 398c5d8f55429462ff00fcdf7858c1434bb83f7b7372f086b0158b2ab772e2e4
+Page 2: 2026-12-22T11:14:05.160Z to 2026-12-22T11:14:05.516Z, HTTP 200, SHA-256 f25c9d249265b8e4f1f9facf6030e2f4712c06ed5e570a6bab0a2bceb3436cb4
+Page 3: 2026-12-22T11:14:05.519Z to 2026-12-22T11:14:06.193Z, HTTP 200, SHA-256 2874dbb34079d851cbe9625a7309439861cf0d97c6feaf0345fbc20bdd20d1c3
+Page 4: 2026-12-22T11:14:06.197Z to 2026-12-22T11:14:06.598Z, HTTP 200, SHA-256 746efa3a482ec6940ed25bab05fe7f5f564c3d74bf4c5ad5cfd0f49d7f8f75b9
+Page 5: 2026-12-22T11:14:06.600Z to 2026-12-22T11:14:06.890Z, HTTP 200, SHA-256 2c8492cb3343cac3eafd4f0676a440a1cb4cc25193d82c53cab87d7de51f1b65
+Private snapshot SHA-256 (uncompressed): 0628450ccc7c5170d74d2b0512d96db22a326faca56c3d847638c096706ea8d5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4666
+GET https://api.twitter.com/2/users/148867925/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T07:46:19.362Z to 2026-12-23T07:46:19.783Z, HTTP 200, SHA-256 398c5d8f55429462ff00fcdf7858c1434bb83f7b7372f086b0158b2ab772e2e4
+Page 2: 2026-12-23T07:46:19.786Z to 2026-12-23T07:46:20.272Z, HTTP 200, SHA-256 f25c9d249265b8e4f1f9facf6030e2f4712c06ed5e570a6bab0a2bceb3436cb4
+Page 3: 2026-12-23T07:46:20.274Z to 2026-12-23T07:46:20.634Z, HTTP 200, SHA-256 2874dbb34079d851cbe9625a7309439861cf0d97c6feaf0345fbc20bdd20d1c3
+Page 4: 2026-12-23T07:46:20.638Z to 2026-12-23T07:46:21.016Z, HTTP 200, SHA-256 746efa3a482ec6940ed25bab05fe7f5f564c3d74bf4c5ad5cfd0f49d7f8f75b9
+Page 5: 2026-12-23T07:46:21.017Z to 2026-12-23T07:46:21.355Z, HTTP 200, SHA-256 4636dad5a4ff60b52d0ab1b13fd0bbf9edf5d7146d09a2c90c0e20a1d632329a
+Private snapshot SHA-256 (uncompressed): 7d8e2921908bc5b43d513ae15b13626cffbc9037965d9840c14bb4e6ae9b7bd1
