@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233633819_FOLLOW_madrid_bcarabante_dbd842a61699.txt
+Original SHA-256: 2ce7a834cdc8fe13a4d4844a40e69004dc76f43180efb28aacb5328d3688e631
+Change: FOLLOW @madrid (ID 816178) -> @bcarabante (ID 262337416)
+Original observation (UTC): 2026-12-22T23:36:33.819Z
+Verified at (UTC): 2026-12-23T00:06:40.110Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T23:36:44.066Z
+Profile response SHA-256: 7a4a0eb10b0ec80ef727bfd41989c45d557bcac4c08807b17555577f51600528
+Latest visible post (UTC): 2026-12-22T13:49:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 164
+GET https://api.twitter.com/2/users/816178/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T00:06:39.849Z to 2026-12-23T00:06:40.110Z, HTTP 200, SHA-256 9364e612b6356c44a6403a40a80b2c8586c321ea60a56570b3e7eff8c2fce315
+Private snapshot SHA-256 (uncompressed): 2fc047f2657a51f429d1d17c3afd6eb4dd313cb25f9827f9c271df31007db407
