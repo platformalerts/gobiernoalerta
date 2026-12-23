@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 000906791_UNFOLLOW_gabrielrufian_alemvelasco__cc8dac5ebde7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @gabrielrufian (ID 2904896141) https://x.com/gabrielrufian
+Target: @alemvelasco_ (ID 1614615011292233733) https://x.com/alemvelasco_
+X account fields (JSON extract): {"id":"1614615011292233733","name":"alemvelasco_","username":"alemvelasco_"}
+Observed at (UTC): 2026-12-23T00:09:06.791Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4885
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T14:22:19.173Z to 2026-12-22T14:22:19.925Z, HTTP 200, SHA-256 42e0d5d0375d1aa26fb0bb0ad36e4cbd53f1dc6d0c33e6416a16e6531f1634b7
+Page 2: 2026-12-22T14:22:19.928Z to 2026-12-22T14:22:20.545Z, HTTP 200, SHA-256 440cbd490b4cc0471dc0e140eca74b2560a3c56328409f937e21d4e3afc88359
+Page 3: 2026-12-22T14:22:20.550Z to 2026-12-22T14:22:21.071Z, HTTP 200, SHA-256 d938058264ce4160308253fd7d6b9696bead0f4a6e36d45d9701a82b0b50333e
+Page 4: 2026-12-22T14:22:21.073Z to 2026-12-22T14:22:21.503Z, HTTP 200, SHA-256 8be8ed576fa34b34ce89a91b55f9bb7056e7548456d71452959e0b3277f05f85
+Page 5: 2026-12-22T14:22:21.509Z to 2026-12-22T14:22:22.073Z, HTTP 200, SHA-256 35fa0ebe290fb6263dc54698c8489a2b9a02c907feb49b75ce82a9b84a82d1c9
+Private snapshot SHA-256 (uncompressed): 35623f70cdbac2b2ff0d0b9cea185483014e6e44994b17ae57fa7bd7cacc4cd7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4884
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T00:09:04.700Z to 2026-12-23T00:09:05.224Z, HTTP 200, SHA-256 29a53f3f118a9b0a9bb98376c14eb118a882ba9f24f47f218268f84abca6b444
+Page 2: 2026-12-23T00:09:05.229Z to 2026-12-23T00:09:05.588Z, HTTP 200, SHA-256 8032954278cfe1ae7ae8f4eb0e4cfaae8aaae2b60131b5ff61517cbbe2e1a1e6
+Page 3: 2026-12-23T00:09:05.592Z to 2026-12-23T00:09:06.015Z, HTTP 200, SHA-256 f1ed6be7a9748964683d6ff8ad730956d435621a2e69ed911cedbf014a346bc3
+Page 4: 2026-12-23T00:09:06.019Z to 2026-12-23T00:09:06.430Z, HTTP 200, SHA-256 ac667998bb3c04f4b4285b944f65d83738c76c6b70ec2fe654d74a40339194a5
+Page 5: 2026-12-23T00:09:06.433Z to 2026-12-23T00:09:06.791Z, HTTP 200, SHA-256 683dcfe72a87ef510f1d0a0688ea1eb8cdff414bf92eb8e1a40547ba996b220a
+Private snapshot SHA-256 (uncompressed): 6f1e31afca1380571ebbc61ccb50731f2aeba4fca3fec19ea0105e1a59d0718a
