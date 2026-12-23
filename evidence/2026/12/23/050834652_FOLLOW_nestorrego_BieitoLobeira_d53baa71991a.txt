@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 050834652_FOLLOW_nestorrego_BieitoLobeira_d53baa71991a
+Change: FOLLOW (inferred from account IDs)
+Source: @nestorrego (ID 435720619) https://x.com/nestorrego
+Target: @BieitoLobeira (ID 2135478049072152576) https://x.com/BieitoLobeira
+X account fields (JSON extract): {"id":"2135478049072152576","name":"Bieito Lobeira","username":"BieitoLobeira"}
+Observed at (UTC): 2026-12-23T05:08:34.652Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3236
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T15:49:23.044Z to 2026-12-22T15:49:23.429Z, HTTP 200, SHA-256 ffd049e802b2deb82bd3f0471a48495f590ae7c8233935e41b64ac2440251d15
+Page 2: 2026-12-22T15:49:23.432Z to 2026-12-22T15:49:23.864Z, HTTP 200, SHA-256 ce5c624d9a7a0ceefedaf7b567b5327a93030c9c5d220e5b75ec178480b3258c
+Page 3: 2026-12-22T15:49:23.867Z to 2026-12-22T15:49:24.218Z, HTTP 200, SHA-256 fd5da3abc1e670494a268664f66a10bcde9ca647ff8fc73b191233859e35e708
+Page 4: 2026-12-22T15:49:24.221Z to 2026-12-22T15:49:24.513Z, HTTP 200, SHA-256 f42c864cc4e11dfc9c6dae70c0443760ee013754005a6732fc12dd0cd043ed8e
+Private snapshot SHA-256 (uncompressed): e141a9bf0c1787dcc0731efea6de81e94a2901670b3d51ec6e9b20722094dba7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3238
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T05:08:33.106Z to 2026-12-23T05:08:33.578Z, HTTP 200, SHA-256 ebb3d73ac2cd6a9a3b8c5ca518d9c4260fae832409dda86f8f2264be88617e69
+Page 2: 2026-12-23T05:08:33.583Z to 2026-12-23T05:08:33.992Z, HTTP 200, SHA-256 9e9bbc1f970665aba8ba32510bb5d3806ceccd60b1c4435ed226ae68d2af4745
+Page 3: 2026-12-23T05:08:33.996Z to 2026-12-23T05:08:34.397Z, HTTP 200, SHA-256 bf46289ee460d0b62fe6f8ac9a774d0cd516338c5fe890040e1c0f3b9625d93f
+Page 4: 2026-12-23T05:08:34.399Z to 2026-12-23T05:08:34.652Z, HTTP 200, SHA-256 1b20d30a58205639a7a1708b4ea05ca9a39283395f5945e10e732398ead20c56
+Private snapshot SHA-256 (uncompressed): 1e27762b860247836c31d2bfee60c0f8577cd184b81e61751b1c49bc8d037b67
