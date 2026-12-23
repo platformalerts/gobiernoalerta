@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204112128_UNFOLLOW_meerrocio_nayaradlatorre_87c5d6081401.txt
+Original SHA-256: e4c32ea86120062fd33640bcf1a43955086663c3fc46810c9f982c0fb9bc6bf1
+Change: UNFOLLOW @meerrocio (ID 4525423215) -> @nayaradlatorre (ID 1683445392149475331)
+Original observation (UTC): 2026-12-23T20:41:12.128Z
+Verified at (UTC): 2026-12-23T21:11:23.575Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T20:41:20.432Z
+Profile response SHA-256: c4c04a437ce104d2b4d83dffbd49a0ddedefeede25227e7b95abb29ad761d27a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1949
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T21:11:22.848Z to 2026-12-23T21:11:23.225Z, HTTP 200, SHA-256 5593f4e70104a876bc8ac2ec95d31cf5104df856b81094eb689704634adefa24
+Page 2: 2026-12-23T21:11:23.229Z to 2026-12-23T21:11:23.575Z, HTTP 200, SHA-256 ec03231427028b1b4ef51d9f7f5da88a8c5c1e70501bc700097552fd54d76255
+Private snapshot SHA-256 (uncompressed): 180b6bd29e76d1afc0693d4c018b9b09ec775a92c862abb07e7ab935e19e72b1
