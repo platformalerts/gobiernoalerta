@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012109389_FOLLOW_imbrodamelilla_KissofSofiah_653e697127a5.txt
+Original SHA-256: 1b75fd538035d060906820dbe522ca7fa904a43204d58f1521c0eb7f3b83d0b8
+Change: FOLLOW @imbrodamelilla (ID 274008249) -> @KissofSofiah (ID 2061068855758430208)
+Original observation (UTC): 2026-12-23T01:21:09.389Z
+Verified at (UTC): 2026-12-23T01:51:13.133Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T01:21:18.564Z
+Profile response SHA-256: 247d672e0cc5f72194e7b59b95e6832e0fe8c26e65d3483ff2f3c8919cb369d2
+Latest visible post (UTC): 2026-12-22T22:20:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 372
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T01:51:12.869Z to 2026-12-23T01:51:13.133Z, HTTP 200, SHA-256 df1568546fb95fa5937b74c4cbdaa1170557e21cbe8fb73de29ffa51d9641f17
+Private snapshot SHA-256 (uncompressed): c235931fa4aae99214b87999a7d5d9ab96596dfca37fb711b03f3e528e91a120
