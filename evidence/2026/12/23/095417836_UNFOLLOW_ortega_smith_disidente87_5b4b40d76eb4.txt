@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 095417836_UNFOLLOW_ortega_smith_disidente87_5b4b40d76eb4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ortega_smith (ID 1118941682) https://x.com/ortega_smith
+Target: @disidente87 (ID 470426747) https://x.com/disidente87
+X account fields (JSON extract): {"id":"470426747","name":"DISIDENCIA ESPAÑOLA #Spexit","username":"disidente87"}
+Observed at (UTC): 2026-12-23T09:54:17.836Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 721
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:44:17.271Z to 2026-12-22T08:44:17.609Z, HTTP 200, SHA-256 9548d72ea2ee7a598678024f60db9a3192165a4c89b7d6b0ea8640a6670d0c6b
+Private snapshot SHA-256 (uncompressed): 387347b7a4032624dcb187f46d4cb2e0b373b1285c486cf62470222ff4a83097
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:54:17.500Z to 2026-12-23T09:54:17.836Z, HTTP 200, SHA-256 2ea279936d36dbe54ace9f1583d8c8baef94663353cd4734075c3b54a289eea4
+Private snapshot SHA-256 (uncompressed): 02e0694610d5166ca26a05bf25148c4f3d3226c3f939b353220456d28d63fd75
