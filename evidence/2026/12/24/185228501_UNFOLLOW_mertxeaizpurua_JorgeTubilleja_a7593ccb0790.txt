@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 185228501_UNFOLLOW_mertxeaizpurua_JorgeTubilleja_a7593ccb0790
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mertxeaizpurua (ID 555326714) https://x.com/mertxeaizpurua
+Target: @JorgeTubilleja (ID 295076551) https://x.com/JorgeTubilleja
+X account fields (JSON extract): {"id":"295076551","name":"Jorge Tubilleja","username":"JorgeTubilleja"}
+Observed at (UTC): 2026-12-24T18:52:28.501Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1525
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T11:05:15.272Z to 2026-12-24T11:05:15.618Z, HTTP 200, SHA-256 26ab2ea0dc42d28e42e7b979eec579eada31a40330c053be1ef62e5587f0f259
+Page 2: 2026-12-24T11:05:15.622Z to 2026-12-24T11:05:15.929Z, HTTP 200, SHA-256 04d9297e9f5fe8971959cd156a00e05e1299151fe64832f6d18610f4f3eebea2
+Private snapshot SHA-256 (uncompressed): 779e85c8c58e3c2b3f21c202e2ea478955ad15b0f43a1085bc61eb781ff8fb52
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1524
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T18:52:27.757Z to 2026-12-24T18:52:28.148Z, HTTP 200, SHA-256 a610fd4a9fbd5cef4ad39f990c6cb9668bc55bcda4a0d1ac91f8b0270b2fe57d
+Page 2: 2026-12-24T18:52:28.153Z to 2026-12-24T18:52:28.501Z, HTTP 200, SHA-256 643d23d9da03b1edf4c7a7f083cb7e834dddc75f3faa0ec9d9ee732a8fe3e6ad
+Private snapshot SHA-256 (uncompressed): 6d43b86af0cb20db7d1a18c226f164ae926b012eef46a6aa3aa5afd9a2268d2f
