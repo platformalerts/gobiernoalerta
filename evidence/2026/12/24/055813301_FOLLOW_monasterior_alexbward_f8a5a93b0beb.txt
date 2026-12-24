@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 055813301_FOLLOW_monasterior_alexbward_f8a5a93b0beb
+Change: FOLLOW (inferred from account IDs)
+Source: @monasterior (ID 2216589010) https://x.com/monasterior
+Target: @alexbward (ID 385447668) https://x.com/alexbward
+X account fields (JSON extract): {"id":"385447668","name":"Alex Ward","username":"alexbward"}
+Observed at (UTC): 2026-12-24T05:58:13.301Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2126
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T18:51:38.230Z to 2026-12-23T18:51:38.765Z, HTTP 200, SHA-256 8ae2e5621c1edd4d8abcd149c56d24ed36709a34c96f54e32f7a7a3a81b2d155
+Page 2: 2026-12-23T18:51:38.766Z to 2026-12-23T18:51:39.281Z, HTTP 200, SHA-256 a15988809a294fecc9347b21cec8590094578aa0d457f8668fe13c931b649cda
+Page 3: 2026-12-23T18:51:39.284Z to 2026-12-23T18:51:39.516Z, HTTP 200, SHA-256 c4b4ec8349e5e08f994f973ca843bc1a9e959eaada28b6a7b31de8bea4176dc8
+Private snapshot SHA-256 (uncompressed): 84174962d92d616495ff2c16849c1a7ae0c4346a4d05b8aa050f8614df65683f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2127
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T05:58:12.122Z to 2026-12-24T05:58:12.652Z, HTTP 200, SHA-256 a72b5e7035763f6f8c588f4c719093bd5d4248ab74e32a47752aa5d5917cd4e0
+Page 2: 2026-12-24T05:58:12.656Z to 2026-12-24T05:58:13.042Z, HTTP 200, SHA-256 635a7fc0eebb0fda756db8d23f53e8227403e8ee11a0981761b8ace041f15496
+Page 3: 2026-12-24T05:58:13.047Z to 2026-12-24T05:58:13.301Z, HTTP 200, SHA-256 adea63e913e551e8f25d52e45172fc87c4d82fffe5d61f5c89c4cfdffdbc14b1
+Private snapshot SHA-256 (uncompressed): a48ca41bd31041bf16b37f4b31a5445d550c938c430cf25ee7821343cb9e1384
