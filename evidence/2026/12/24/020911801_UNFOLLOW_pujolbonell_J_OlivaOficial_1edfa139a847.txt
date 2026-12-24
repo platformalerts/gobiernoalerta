@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 020911801_UNFOLLOW_pujolbonell_J_OlivaOficial_1edfa139a847
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pujolbonell (ID 769612830563790848) https://x.com/pujolbonell
+Target: @J_OlivaOficial (ID 1268450703288262659) https://x.com/J_OlivaOficial
+X account fields (JSON extract): {"id":"1268450703288262659","name":"Jordi B. Oliva - Oficial","username":"J_OlivaOficial"}
+Observed at (UTC): 2026-12-24T02:09:11.801Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1877
+GET https://api.twitter.com/2/users/769612830563790848/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T12:49:11.578Z to 2026-12-23T12:49:12.031Z, HTTP 200, SHA-256 ba588b7a0cda6a1d8279066bcac3d9c5d0957e385816d8ee21c7c2ae9aa0cf29
+Page 2: 2026-12-23T12:49:12.034Z to 2026-12-23T12:49:12.403Z, HTTP 200, SHA-256 90ab3146538989237eae0391172f26e3fda3258e537ec7527e74b80c04335e7d
+Private snapshot SHA-256 (uncompressed): 92fa6444c0d28802f58b06f817c72e9af91013d558b3bab7d4fee1a53a37099c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1876
+GET https://api.twitter.com/2/users/769612830563790848/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:09:10.914Z to 2026-12-24T02:09:11.405Z, HTTP 200, SHA-256 ba588b7a0cda6a1d8279066bcac3d9c5d0957e385816d8ee21c7c2ae9aa0cf29
+Page 2: 2026-12-24T02:09:11.408Z to 2026-12-24T02:09:11.801Z, HTTP 200, SHA-256 4b6128411748bd7bffe60e5863e74388dc8d7e859642ee099a778542be1ce846
+Private snapshot SHA-256 (uncompressed): d957db4d0a6b9e5bbfc09f61c6c88acac2f312bcac9dbd36f584801be4b8c2be
