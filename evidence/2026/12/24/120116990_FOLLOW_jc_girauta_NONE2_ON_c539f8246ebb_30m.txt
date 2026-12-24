@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120116990_FOLLOW_jc_girauta_NONE2_ON_c539f8246ebb.txt
+Original SHA-256: cb0d494bbe9f96b05885c93fa2b89bd829748c7dbc5bbe045250761263444572
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @NONE2_ON (ID 459202451)
+Original observation (UTC): 2026-12-24T12:01:16.990Z
+Verified at (UTC): 2026-12-24T12:31:22.651Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T12:01:22.252Z
+Profile response SHA-256: 70d6bd1b80f36e6fb958de56154581bf68a8f1dfa530a52f9c4a42683d51c2bc
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 922
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T12:31:22.173Z to 2026-12-24T12:31:22.651Z, HTTP 200, SHA-256 50d92622acf9dade4c3754bf5906712ca9da807bfffd4aaf34817fdb295324a6
+Private snapshot SHA-256 (uncompressed): c9bb3e20d39f717fbb663bfc2a3a9cfcb1d84b11de739eef50a6380eb67b3274
