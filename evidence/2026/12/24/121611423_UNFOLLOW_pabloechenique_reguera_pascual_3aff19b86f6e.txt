@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 121611423_UNFOLLOW_pabloechenique_reguera_pascual_3aff19b86f6e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pabloechenique (ID 25555639) https://x.com/pabloechenique
+Target: @reguera_pascual (ID 1486389990695313413) https://x.com/reguera_pascual
+X account fields (JSON extract): {"id":"1486389990695313413","name":"Iván Reguera","username":"reguera_pascual"}
+Observed at (UTC): 2026-12-24T12:16:11.423Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2679
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T21:58:18.755Z to 2026-12-23T21:58:19.189Z, HTTP 200, SHA-256 7d591346e1039cd5865f07645ef6cf8d8b226ce8fdc791e4e2e160f13b49513c
+Page 2: 2026-12-23T21:58:19.191Z to 2026-12-23T21:58:19.591Z, HTTP 200, SHA-256 17177f70746670e07aeaeb79b04d7184f519e957b06dc9d4ad77e11d40c571a0
+Page 3: 2026-12-23T21:58:19.597Z to 2026-12-23T21:58:19.993Z, HTTP 200, SHA-256 2ef49ae827657570e2ee70c69dc39f84b0e52a164d525bf2e4c860bb278a35f1
+Private snapshot SHA-256 (uncompressed): 5f4040bfb91f19094d78d84f7553a4a27d0fc2ea8d37fc08d24e19f0f0d62746
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2678
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T12:16:10.281Z to 2026-12-24T12:16:10.703Z, HTTP 200, SHA-256 c5deb4853d90f6b5a6b9ade54300ec47f03360e5244240144b2023016745b727
+Page 2: 2026-12-24T12:16:10.705Z to 2026-12-24T12:16:11.062Z, HTTP 200, SHA-256 1cba60522f19cbdddbd097b3d541c673c0fe875d3477ed05762387da9f2af91b
+Page 3: 2026-12-24T12:16:11.067Z to 2026-12-24T12:16:11.423Z, HTTP 200, SHA-256 c214ffc861e138d0856bef3c3cee9a06f058be9d815b5b2fbc0dc11fcce6e98b
+Private snapshot SHA-256 (uncompressed): 986e2967823779fec87d2a90c6001bbdd1abc6cbb9c768458f43e4cb6f44d2ca
