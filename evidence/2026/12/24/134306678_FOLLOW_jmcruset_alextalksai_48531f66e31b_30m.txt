@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134306678_FOLLOW_jmcruset_alextalksai_48531f66e31b.txt
+Original SHA-256: d2c730eb479dfdf9af5e5010b0d2e3344b93b55e3dbc6f1543ba27bbccbcdff3
+Change: FOLLOW @jmcruset (ID 894032443) -> @alextalksai (ID 1161272189645180931)
+Original observation (UTC): 2026-12-24T13:43:06.678Z
+Verified at (UTC): 2026-12-24T14:13:10.682Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T13:43:08.143Z
+Profile response SHA-256: 8f08b53fc8cedd3dee32116d9e23ed0333f34faa76949f933d77155b63408fb7
+Latest visible post (UTC): 2026-12-24T05:44:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3567
+GET https://api.twitter.com/2/users/894032443/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T14:13:09.251Z to 2026-12-24T14:13:09.617Z, HTTP 200, SHA-256 da7c6f534b50324f1f0a94b034aedac2df89c4228e9e0e3c119962eb02a15a4d
+Page 2: 2026-12-24T14:13:09.619Z to 2026-12-24T14:13:10.030Z, HTTP 200, SHA-256 673b4235e5baa8890ffddc374b3c793e376151304459109afcf83ce3920ef8f5
+Page 3: 2026-12-24T14:13:10.038Z to 2026-12-24T14:13:10.398Z, HTTP 200, SHA-256 e5ea59920a7c93228d70a29c910f3ea476686e703a45b9efcf6cdf5cd5da9197
+Page 4: 2026-12-24T14:13:10.401Z to 2026-12-24T14:13:10.682Z, HTTP 200, SHA-256 df96f84bba22648759eceea216dd47b130c5e719d6be3260ee94af09c88a9b7d
+Private snapshot SHA-256 (uncompressed): 1403c61b79ab5e139bf3fccfc508a220043a3b5f8728dc16202e9480bb840149
