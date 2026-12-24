@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113109273_FOLLOW_junqueras_ALXRMN__bf1f82624680.txt
+Original SHA-256: 91de2873184f54f75b470c48e2ff944bd2a0ccec1abb0cd4bf10586245301e17
+Change: FOLLOW @junqueras (ID 31416615) -> @ALXRMN_ (ID 745990243304734720)
+Original observation (UTC): 2026-12-24T11:31:09.273Z
+Verified at (UTC): 2026-12-24T12:01:11.579Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T11:31:17.161Z
+Profile response SHA-256: 7d3da8e3ddd703af118322066ee51adee573b83f62c44bf79539f7029e57eca1
+Latest visible post (UTC): 2026-12-23T21:45:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1365
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T12:01:10.851Z to 2026-12-24T12:01:11.328Z, HTTP 200, SHA-256 d1a04f71cc0a93eebe61f928b5f3f3fa0def16db2f58c6e1bcd8955d4e8c934e
+Page 2: 2026-12-24T12:01:11.330Z to 2026-12-24T12:01:11.579Z, HTTP 200, SHA-256 e4076630ffc82148e24c62d4ed007f36c0365cf382ae2248478959114163d01c
+Private snapshot SHA-256 (uncompressed): 20bb5fe68aa59dcabe33fcde441e510ed5d694c8073550b7da8ead83c321718e
