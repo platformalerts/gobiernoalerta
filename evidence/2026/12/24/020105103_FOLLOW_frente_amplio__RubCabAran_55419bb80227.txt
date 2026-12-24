@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 020105103_FOLLOW_frente_amplio__RubCabAran_55419bb80227
+Change: FOLLOW (inferred from account IDs)
+Source: @frente_amplio_ (ID 2074823412938096640) https://x.com/frente_amplio_
+Target: @RubCabAran (ID 2000869828769570816) https://x.com/RubCabAran
+X account fields (JSON extract): {"id":"2000869828769570816","name":"Rubén Cabañas Aranda","username":"RubCabAran"}
+Observed at (UTC): 2026-12-24T02:01:05.103Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 27
+GET https://api.twitter.com/2/users/2074823412938096640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T06:24:10.208Z to 2026-12-23T06:24:10.441Z, HTTP 200, SHA-256 9f5fc90e244ce99325d298c1c8d11fdf978d795679951e4fea0b89f22f4eb710
+Private snapshot SHA-256 (uncompressed): 24186a781cbac3aaf6b860a2bcc8effc1160cd584f66e201a27574e04c3b3828
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 31
+GET https://api.twitter.com/2/users/2074823412938096640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:01:04.859Z to 2026-12-24T02:01:05.103Z, HTTP 200, SHA-256 167066e150f8e568d59c0d957c9383e545499b73e74212a9dda0e950d0be3b82
+Private snapshot SHA-256 (uncompressed): 25bf294f7d48c719adf3f114bcfff223abdf61a51d4b4af276da4a4448271990
