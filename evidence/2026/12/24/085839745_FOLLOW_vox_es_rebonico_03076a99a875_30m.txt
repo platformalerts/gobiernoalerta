@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085839745_FOLLOW_vox_es_rebonico_03076a99a875.txt
+Original SHA-256: 645e87ff98761d04d71bca6be2236eed6d105229469bc76d92ecce41a3e271d4
+Change: FOLLOW @vox_es (ID 2201623465) -> @rebonico (ID 1304056048882528258)
+Original observation (UTC): 2026-12-24T08:58:39.745Z
+Verified at (UTC): 2026-12-24T09:28:44.594Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T08:58:47.304Z
+Profile response SHA-256: 7b92f5f3cd8c499639a440cc6828b75f3e5ecdae554168dbca227a06aadf1cd9
+Latest visible post (UTC): 2026-12-23T22:16:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T09:28:43.841Z to 2026-12-24T09:28:44.193Z, HTTP 200, SHA-256 e82e6d083990c0afa01aa75469d234ad56c59e1b5c4e63c5197adbb7e1f1c995
+Page 2: 2026-12-24T09:28:44.196Z to 2026-12-24T09:28:44.594Z, HTTP 200, SHA-256 5b0e9826c366d579b537b40d5a70af926d7e0be046c6a1f3333bdf56f2e85670
+Private snapshot SHA-256 (uncompressed): 4b64e3a29896a61812754dcbed1e1a882d292b11e5f3e261479451aa06420e54
