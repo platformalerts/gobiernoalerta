@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022048738_FOLLOW_vox_es_NONE2_ON_52217d0731f2.txt
+Original SHA-256: 382defb8a3fafc4579ab863dc5b4935bda0034186eec36a3795be0b100cb77be
+Change: FOLLOW @vox_es (ID 2201623465) -> @NONE2_ON (ID 459202451)
+Original observation (UTC): 2026-12-24T02:20:48.738Z
+Verified at (UTC): 2026-12-24T02:50:49.596Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:20:54.053Z
+Profile response SHA-256: 70d6bd1b80f36e6fb958de56154581bf68a8f1dfa530a52f9c4a42683d51c2bc
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:50:48.846Z to 2026-12-24T02:50:49.238Z, HTTP 200, SHA-256 102a9bdb7500da02f23485a076e658e38c98e7d5856fee463fcee4feb25516ab
+Page 2: 2026-12-24T02:50:49.242Z to 2026-12-24T02:50:49.596Z, HTTP 200, SHA-256 bb55f8efd0ee4aaeb1184266e964cbd3f9f68b751647663cee952de664e764f6
+Private snapshot SHA-256 (uncompressed): 05643fb25812dfefaa6ccb5112a4081d12fbfb4a463ea635fa94e28e36d74562
