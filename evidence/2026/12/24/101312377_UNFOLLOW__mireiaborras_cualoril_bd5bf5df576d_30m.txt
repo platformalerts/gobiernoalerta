@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101312377_UNFOLLOW__mireiaborras_cualoril_bd5bf5df576d.txt
+Original SHA-256: 6f93fc8f8401dcdb73bc73b3789e51ef92edbc5024d075508f698a30d0dc7508
+Change: UNFOLLOW @_mireiaborras (ID 2348453556) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-24T10:13:12.377Z
+Verified at (UTC): 2026-12-24T10:43:20.447Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T10:13:22.400Z
+Profile response SHA-256: 48ab5c54bf6476571f18148741c43fb973f88ca83405cf804e8e52456b6645e1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1061
+GET https://api.twitter.com/2/users/2348453556/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T10:43:19.859Z to 2026-12-24T10:43:20.221Z, HTTP 200, SHA-256 909f3ec989f6dfd73608e98dca7dc907f2854762739e7d1df5264e31cf41c277
+Page 2: 2026-12-24T10:43:20.224Z to 2026-12-24T10:43:20.447Z, HTTP 200, SHA-256 c066d20914d5af8fbcf2978e957365575ce9a0d8c9261c8731a55b85de95c7b5
+Private snapshot SHA-256 (uncompressed): c77608eebb1c4f66ab2b7f13fbbd536e58d6d804723ffcfd8cd72404eb9c93a8
