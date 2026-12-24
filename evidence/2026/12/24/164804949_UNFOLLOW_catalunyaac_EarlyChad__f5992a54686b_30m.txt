@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164804949_UNFOLLOW_catalunyaac_EarlyChad__f5992a54686b.txt
+Original SHA-256: dabddf03bfb03ba960aef058a927d944c261dbc25eafd479d9e2ff0c27a917e3
+Change: UNFOLLOW @catalunyaac (ID 1242495397056204803) -> @EarlyChad_ (ID 2394021621)
+Original observation (UTC): 2026-12-24T16:48:04.949Z
+Verified at (UTC): 2026-12-24T17:18:14.237Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T16:48:08.051Z
+Profile response SHA-256: 2c701d1d573ca43eda4b3d27ccb6d24cfbde25b0023abcf7a3bfca42567c0cec
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 337
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T17:18:13.863Z to 2026-12-24T17:18:14.237Z, HTTP 200, SHA-256 b36210d2c77f4290c7eb2b307b2dcc8e3c2e641b755708732aab41e7576afa6d
+Private snapshot SHA-256 (uncompressed): 5d35d69c517327ba49a226f28c3ebe8480c350493cf8ee868113b932f85771a9
