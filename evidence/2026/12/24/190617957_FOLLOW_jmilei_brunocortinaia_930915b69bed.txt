@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 190617957_FOLLOW_jmilei_brunocortinaia_930915b69bed
+Change: FOLLOW (inferred from account IDs)
+Source: @jmilei (ID 4020276615) https://x.com/jmilei
+Target: @brunocortinaia (ID 1831926791344177152) https://x.com/brunocortinaia
+X account fields (JSON extract): {"id":"1831926791344177152","name":"Bruno Cortina IA","username":"brunocortinaia"}
+Observed at (UTC): 2026-12-24T19:06:17.957Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1456
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T04:24:52.039Z to 2026-12-24T04:24:52.488Z, HTTP 200, SHA-256 d73651980cab1b14e8f0cf03a2e53f22aa3de9b5f3435c54f007deb603a03259
+Page 2: 2026-12-24T04:24:52.493Z to 2026-12-24T04:24:52.776Z, HTTP 200, SHA-256 fb8b20de879ecb688f7d6c826cfda804bcd6aa1c725a803bd61a1fb63168be9d
+Private snapshot SHA-256 (uncompressed): 602b2abadcc6e7edd67bc091575de154eeb7ade55e20fab203f997f844abec05
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1457
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:06:17.258Z to 2026-12-24T19:06:17.678Z, HTTP 200, SHA-256 8e2a43d3947a725b782dc58b0cf309b9418bfafff781f52f8a20f49f36ef5770
+Page 2: 2026-12-24T19:06:17.680Z to 2026-12-24T19:06:17.957Z, HTTP 200, SHA-256 c481b779ea7c3d3afb4c151bc3b11c48a8d667671f0ab4d6bcd9e3028132104f
+Private snapshot SHA-256 (uncompressed): 2a1f96eb87badd30260eadee75e8c2c7d4bcc2fb1728570de5408cee948171ed
