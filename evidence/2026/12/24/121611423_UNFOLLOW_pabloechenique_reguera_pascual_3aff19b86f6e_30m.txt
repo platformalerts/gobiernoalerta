@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121611423_UNFOLLOW_pabloechenique_reguera_pascual_3aff19b86f6e.txt
+Original SHA-256: ae164c266da756dbfffe81e4a44137c0103aa549202533eb2935a8bea78f4578
+Change: UNFOLLOW @pabloechenique (ID 25555639) -> @reguera_pascual (ID 1486389990695313413)
+Original observation (UTC): 2026-12-24T12:16:11.423Z
+Verified at (UTC): 2026-12-24T12:46:23.089Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T12:16:16.023Z
+Profile response SHA-256: 4fd1baf51b7cab2789df8a422f4020768c36f976ed9596475578c299e0d48802
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2678
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T12:46:21.839Z to 2026-12-24T12:46:22.249Z, HTTP 200, SHA-256 c5deb4853d90f6b5a6b9ade54300ec47f03360e5244240144b2023016745b727
+Page 2: 2026-12-24T12:46:22.254Z to 2026-12-24T12:46:22.681Z, HTTP 200, SHA-256 1cba60522f19cbdddbd097b3d541c673c0fe875d3477ed05762387da9f2af91b
+Page 3: 2026-12-24T12:46:22.687Z to 2026-12-24T12:46:23.089Z, HTTP 200, SHA-256 c214ffc861e138d0856bef3c3cee9a06f058be9d815b5b2fbc0dc11fcce6e98b
+Private snapshot SHA-256 (uncompressed): a444c054aa8a6d78599e0b9bab81ae5d57287a6543f1c58d02eacac3357d2747
