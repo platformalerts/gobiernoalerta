@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 161119245_FOLLOW_teshsidi_mrnrrodriguez_3a11cc7fa8a9
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @mrnrrodriguez (ID 2115011397234864128) https://x.com/mrnrrodriguez
+X account fields (JSON extract): {"id":"2115011397234864128","name":"Marina Rodríguez","username":"mrnrrodriguez"}
+Observed at (UTC): 2026-12-24T16:11:19.245Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2913
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T07:43:10.414Z to 2026-12-23T07:43:10.746Z, HTTP 200, SHA-256 45b51417e09b48d73721f581ac0fa86aad10fd2d7d1ba297a67fcf49be2a5d36
+Page 2: 2026-12-23T07:43:10.749Z to 2026-12-23T07:43:11.132Z, HTTP 200, SHA-256 316485ec723cb8406b1665545397126f9fcbcee562bc02a852740e007ad73706
+Page 3: 2026-12-23T07:43:11.134Z to 2026-12-23T07:43:11.494Z, HTTP 200, SHA-256 4fdf7a63112c0389ad88192b56edc0788ce28dee4a535349a3d08fa0d82e1037
+Private snapshot SHA-256 (uncompressed): 67f33fd4e4721c4e68bfddf1954349db936503b374ede2bf21767ac1cb228cfc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2914
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T16:11:18.073Z to 2026-12-24T16:11:18.509Z, HTTP 200, SHA-256 099da1a23901b75539c2489f8147699ead0fb25547611404df75ec7772549a8e
+Page 2: 2026-12-24T16:11:18.513Z to 2026-12-24T16:11:18.878Z, HTTP 200, SHA-256 b1a132221af333b9aff1e77d5728ec31bf14faa6febb1994de19031c3c2ae2de
+Page 3: 2026-12-24T16:11:18.884Z to 2026-12-24T16:11:19.245Z, HTTP 200, SHA-256 f68114ca1a74ac3feb3b9fce7dde39208e55a05f92bb590432c45bfa51e448be
+Private snapshot SHA-256 (uncompressed): ad21a761bae1a15580285af0bd45519be8267072c912ef3fe3666b144f19e87c
