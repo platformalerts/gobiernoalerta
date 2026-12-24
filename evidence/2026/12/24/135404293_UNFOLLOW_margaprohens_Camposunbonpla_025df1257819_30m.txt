@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135404293_UNFOLLOW_margaprohens_Camposunbonpla_025df1257819.txt
+Original SHA-256: 94512bd3c9e08696c02fa192516c045587a74dc38505025e9a2112a5835c8205
+Change: UNFOLLOW @margaprohens (ID 361322719) -> @Camposunbonpla (ID 2472894854)
+Original observation (UTC): 2026-12-24T13:54:04.293Z
+Verified at (UTC): 2026-12-24T14:24:12.672Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T13:54:05.051Z
+Profile response SHA-256: 9e7b1239e12464f8123cda25f78ed913cf019ddf7cd0d1ee60e8dbaf0cf62416
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1798
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T14:24:11.916Z to 2026-12-24T14:24:12.328Z, HTTP 200, SHA-256 c4d0de9c2435ff3b86c64e376f76ed51b2d5c9aaa8118060b0dbae5112c06961
+Page 2: 2026-12-24T14:24:12.331Z to 2026-12-24T14:24:12.672Z, HTTP 200, SHA-256 068664f265c8845acaebc2aa6714bfc5750925285583c6efedbcca35baee500f
+Private snapshot SHA-256 (uncompressed): f7f899ad749efc867938c7b182dfce4f75ab84f04e27c129aabf891251a1972a
