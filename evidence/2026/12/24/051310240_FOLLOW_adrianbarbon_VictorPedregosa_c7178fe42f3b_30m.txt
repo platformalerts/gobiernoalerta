@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051310240_FOLLOW_adrianbarbon_VictorPedregosa_c7178fe42f3b.txt
+Original SHA-256: f292ab3782440db062ebb80409a4fe6563095b3000b4169bbbc450c224cc6b44
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @VictorPedregosa (ID 238985546)
+Original observation (UTC): 2026-12-24T05:13:10.240Z
+Verified at (UTC): 2026-12-24T05:43:20.090Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:13:12.094Z
+Profile response SHA-256: 4a6ddbcbb076c1297c2b1bef1452f943ce06656b77f8aea17d4ceb75c5f481f6
+Latest visible post (UTC): 2026-12-22T23:36:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5142
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-24T05:43:17.851Z to 2026-12-24T05:43:18.357Z, HTTP 200, SHA-256 f58944e995873a28b13a6d48b6341e4c775b3602a8d062b8f9365a1db597cae7
+Page 2: 2026-12-24T05:43:18.361Z to 2026-12-24T05:43:18.714Z, HTTP 200, SHA-256 bac3c0ef706912de1234ebc38aa6c777de2942e72c7964b80922590224b8a777
+Page 3: 2026-12-24T05:43:18.718Z to 2026-12-24T05:43:19.049Z, HTTP 200, SHA-256 373b240a4638b674d1a0dc110ac66117c6316b5c2a8f8993ce5041bb7506e492
+Page 4: 2026-12-24T05:43:19.052Z to 2026-12-24T05:43:19.482Z, HTTP 200, SHA-256 5f54fe70fcb9f28117a3c75e1f970d97785f8863832811451588859a186ed95d
+Page 5: 2026-12-24T05:43:19.486Z to 2026-12-24T05:43:19.844Z, HTTP 200, SHA-256 cce434d426a3563d9b2921ce81f182d3984e25587c7790592ec7eb622d9ab96f
+Page 6: 2026-12-24T05:43:19.846Z to 2026-12-24T05:43:20.090Z, HTTP 200, SHA-256 5a3ef8d60cf365d3bb3cecff1bec7bdf8040c8743eb522d9e84c132c9d035894
+Private snapshot SHA-256 (uncompressed): 16bb0631cf2c610a4331b8425dc26a57e1c494f2fef2132ae7412895bb8af2e8
