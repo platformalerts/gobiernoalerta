@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194015438_UNFOLLOW_ierrejon_RodriSurez1_0391836f0e24.txt
+Original SHA-256: 39622c0469fe1fc71adb981f6612d639e4d24eaced52d686ac07f8726b9ed917
+Change: UNFOLLOW @ierrejon (ID 482389606) -> @RodriSurez1 (ID 913872707527245824)
+Original observation (UTC): 2026-12-24T19:40:15.438Z
+Verified at (UTC): 2026-12-24T20:10:26.749Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T19:40:25.250Z
+Profile response SHA-256: 18008f941e8796fea4faa4200d659cc6a025b363aba54fbba31624e119dad051
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5023
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-24T20:10:24.246Z to 2026-12-24T20:10:24.656Z, HTTP 200, SHA-256 d72e55efe27759a7d3c7ec1394b09cfc1aa11636d30c3296cd11c90851a68b02
+Page 2: 2026-12-24T20:10:24.660Z to 2026-12-24T20:10:25.044Z, HTTP 200, SHA-256 829e35dbb9596b227c0aad604aad9991d8b5dc4f725106706d92d226da16b3b3
+Page 3: 2026-12-24T20:10:25.055Z to 2026-12-24T20:10:25.550Z, HTTP 200, SHA-256 665ecf2379071fb476dd569a2f6d897e620f00d4e2050a5243e572c39c7e24aa
+Page 4: 2026-12-24T20:10:25.553Z to 2026-12-24T20:10:26.054Z, HTTP 200, SHA-256 36b11db2843fed42e5f3a66ccb3b902872a09b8a9a3d7ee0fccb82b40005a1cd
+Page 5: 2026-12-24T20:10:26.060Z to 2026-12-24T20:10:26.483Z, HTTP 200, SHA-256 fbda2e492e7421fe3e5150542e67737e3b59a7413de6e3722f1763aab772ff44
+Page 6: 2026-12-24T20:10:26.488Z to 2026-12-24T20:10:26.749Z, HTTP 200, SHA-256 1d044ba32d347e7796f2b1753d2697820398d9619b88fb2445bc90498fa47eae
+Private snapshot SHA-256 (uncompressed): 070581be6e9880ff71003d181cd556455f1f465d1616dd6135d8ec283df5c89f
