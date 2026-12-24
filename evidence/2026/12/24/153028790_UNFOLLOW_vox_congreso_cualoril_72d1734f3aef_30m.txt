@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153028790_UNFOLLOW_vox_congreso_cualoril_72d1734f3aef.txt
+Original SHA-256: 4ed7d74ca4e2da3078d402a817a879f261040027bae53263fb1e173f9533e6e8
+Change: UNFOLLOW @vox_congreso (ID 1136236737326395393) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-24T15:30:28.790Z
+Verified at (UTC): 2026-12-24T16:00:31.826Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T15:30:45.903Z
+Profile response SHA-256: 48ab5c54bf6476571f18148741c43fb973f88ca83405cf804e8e52456b6645e1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 130
+GET https://api.twitter.com/2/users/1136236737326395393/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T16:00:31.585Z to 2026-12-24T16:00:31.826Z, HTTP 200, SHA-256 f70634ce210cfe6c58774a59006f8b27a9c18249a4fb01228fe947e84b6441ee
+Private snapshot SHA-256 (uncompressed): 1aac81e79971da18b0c0df7957582cc701c849d13682ba6b48aec90cf02a4409
