@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192908713_UNFOLLOW_anaponton_RodriSurez1_d7dc510f0ed4.txt
+Original SHA-256: c07d5a4a795d9ce8a6dbe1baeebdb82d034c7c4f6c235a69a3b419316326a064
+Change: UNFOLLOW @anaponton (ID 83093494) -> @RodriSurez1 (ID 913872707527245824)
+Original observation (UTC): 2026-12-24T19:29:08.713Z
+Verified at (UTC): 2026-12-24T19:59:10.947Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T19:29:10.018Z
+Profile response SHA-256: 18008f941e8796fea4faa4200d659cc6a025b363aba54fbba31624e119dad051
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2378
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T19:59:09.855Z to 2026-12-24T19:59:10.253Z, HTTP 200, SHA-256 2f585c17fced3f767b25eb10c52f5e5e0f79d5e6871c80883297dd078e966b74
+Page 2: 2026-12-24T19:59:10.256Z to 2026-12-24T19:59:10.616Z, HTTP 200, SHA-256 0984526eed77abfe8aac2a228d2fe3701fead04d8a0a6611bb280666bee747c9
+Page 3: 2026-12-24T19:59:10.621Z to 2026-12-24T19:59:10.947Z, HTTP 200, SHA-256 ce872513810e38e6b00dcf88dffd51549b621c3c8fe7971cd0790f5050ce8837
+Private snapshot SHA-256 (uncompressed): 4bd6ff1d633acd36de95652e3e2584f4ba0232d4fde1edc04c85f5af5bc1214c
