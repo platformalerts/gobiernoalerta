@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 085839745_UNFOLLOW_vox_es_cualoril_927140198611
+Change: UNFOLLOW (inferred from account IDs)
+Source: @vox_es (ID 2201623465) https://x.com/vox_es
+Target: @cualoril (ID 410306811) https://x.com/cualoril
+X account fields (JSON extract): {"id":"410306811","name":"Inés Cuartero","username":"cualoril"}
+Observed at (UTC): 2026-12-24T08:58:39.745Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T03:25:40.841Z to 2026-12-24T03:25:41.190Z, HTTP 200, SHA-256 102a9bdb7500da02f23485a076e658e38c98e7d5856fee463fcee4feb25516ab
+Page 2: 2026-12-24T03:25:41.197Z to 2026-12-24T03:25:41.626Z, HTTP 200, SHA-256 bb55f8efd0ee4aaeb1184266e964cbd3f9f68b751647663cee952de664e764f6
+Private snapshot SHA-256 (uncompressed): 1ad9e2cfe58ad0d31841c412d5ed14dd8dc5c862c5f0f0531c931ce1f184d255
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T08:58:38.925Z to 2026-12-24T08:58:39.384Z, HTTP 200, SHA-256 e82e6d083990c0afa01aa75469d234ad56c59e1b5c4e63c5197adbb7e1f1c995
+Page 2: 2026-12-24T08:58:39.389Z to 2026-12-24T08:58:39.745Z, HTTP 200, SHA-256 5b0e9826c366d579b537b40d5a70af926d7e0be046c6a1f3333bdf56f2e85670
+Private snapshot SHA-256 (uncompressed): 39589f9c4bd103faa46cbaa077cfefb05b9eaa5fdc0a3dc8dc0aecc2882b3b9e
