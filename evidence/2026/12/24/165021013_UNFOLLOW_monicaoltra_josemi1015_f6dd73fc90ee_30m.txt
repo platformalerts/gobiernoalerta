@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165021013_UNFOLLOW_monicaoltra_josemi1015_f6dd73fc90ee.txt
+Original SHA-256: 778d5a13975337b0dc25b9bd404a05118079bf0021f476bfd10a7fdfb85c7832
+Change: UNFOLLOW @monicaoltra (ID 197863865) -> @josemi1015 (ID 2455712939)
+Original observation (UTC): 2026-12-24T16:50:21.013Z
+Verified at (UTC): 2026-12-24T17:20:26.094Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T16:50:32.119Z
+Profile response SHA-256: b43410f0becbea24feb51b1719668e258880ed7cd8157d71eeb1b6bee66fdb79
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4353
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T17:20:24.174Z to 2026-12-24T17:20:24.627Z, HTTP 200, SHA-256 5d9c85e6ad0706487a811f3d1c6417074b72c0eaf681756f6510a27268c38541
+Page 2: 2026-12-24T17:20:24.630Z to 2026-12-24T17:20:24.997Z, HTTP 200, SHA-256 17487050461da325387af12bce40bc6c35f7c8d39251f1cabceb4f6fa016ebae
+Page 3: 2026-12-24T17:20:25.000Z to 2026-12-24T17:20:25.416Z, HTTP 200, SHA-256 391bec375d8e64431319d229ea570f8307b7603eed59187156f0ecd579a28684
+Page 4: 2026-12-24T17:20:25.419Z to 2026-12-24T17:20:25.810Z, HTTP 200, SHA-256 9d7b0dc86690ad012b7d911bde01792fec8d04caf3254c9730dc9519fb3cfde1
+Page 5: 2026-12-24T17:20:25.813Z to 2026-12-24T17:20:26.094Z, HTTP 200, SHA-256 f09899b75413a18ada8216ef62fb73d5df7c61e7bf96e820caee1e9a39373f24
+Private snapshot SHA-256 (uncompressed): 4e168deae5e89502f4dfcb14dc2c3b28e3795bcffdf56fe762c1408cf2fff419
