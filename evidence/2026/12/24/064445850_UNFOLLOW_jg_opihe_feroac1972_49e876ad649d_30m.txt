@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064445850_UNFOLLOW_jg_opihe_feroac1972_49e876ad649d.txt
+Original SHA-256: 598cc2ae1521f4658a03ac344440e431c374ccc9471a881715b1feec52a82b96
+Change: UNFOLLOW @jg_opihe (ID 985537280) -> @feroac1972 (ID 4858149022)
+Original observation (UTC): 2026-12-24T06:44:45.850Z
+Verified at (UTC): 2026-12-24T07:14:55.474Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T06:44:49.725Z
+Profile response SHA-256: a6fcf1dcb821cb615eb77ebbbd857cb223926ede050ef9a4edc4f90c1d5d90dc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1528
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T07:14:54.854Z to 2026-12-24T07:14:55.204Z, HTTP 200, SHA-256 6c5c9ee5ea6ce9c679a734e18cf01322983b7e5d0c1d01480983c7c74e471c88
+Page 2: 2026-12-24T07:14:55.206Z to 2026-12-24T07:14:55.474Z, HTTP 200, SHA-256 56c028fd6c81b18069e3d6d72c0e6ff681371a55dd6abb44a599664eed2be856
+Private snapshot SHA-256 (uncompressed): f214fc774c6d84295d05762dea13e80f47d6586aaed8457c14293ecc267e1e70
