@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 024019890_FOLLOW_catalunyaac_EPenalba_AC_1dcdcb28d308
+Change: FOLLOW (inferred from account IDs)
+Source: @catalunyaac (ID 1242495397056204803) https://x.com/catalunyaac
+Target: @EPenalba_AC (ID 2120277029408911361) https://x.com/EPenalba_AC
+X account fields (JSON extract): {"id":"2120277029408911361","name":"Eva Penalba Serra","username":"EPenalba_AC"}
+Observed at (UTC): 2026-12-24T02:40:19.890Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 337
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T23:33:20.298Z to 2026-12-22T23:33:20.601Z, HTTP 200, SHA-256 8611fe1adb4131c7dc508def44c826b1cbfe7e40a3c89690a3dff38ed3aaabe9
+Private snapshot SHA-256 (uncompressed): 951aa4c2e906a027848d3dc138c4b80bd21984959ab1b090ac2f68f0cce72f5b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 338
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:40:19.634Z to 2026-12-24T02:40:19.890Z, HTTP 200, SHA-256 3af7d843514562442e020f344ed6f2258e8a0c9c76c1435e2a4548ead3482e65
+Private snapshot SHA-256 (uncompressed): 69361328c333b36eb5f0897db9344cb543ca39d9b5194c29ba19d401619a6557
