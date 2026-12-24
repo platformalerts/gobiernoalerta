@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214208816_FOLLOW_jc_girauta_LaMadreDeSatan_34a010a685ad.txt
+Original SHA-256: 061b64b22aa6c7ea5562568ebf0e994f72a00a7af40bf6bbe3f857ad649ac90e
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @LaMadreDeSatan (ID 1400034025671204865)
+Original observation (UTC): 2026-12-24T21:42:08.816Z
+Verified at (UTC): 2026-12-24T22:12:13.210Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T21:42:11.066Z
+Profile response SHA-256: 652b720869854f3df060dac83044efe14ca8250ac193da8256ab2eb360130198
+Latest visible post (UTC): 2026-12-24T20:13:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 924
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T22:12:12.860Z to 2026-12-24T22:12:13.210Z, HTTP 200, SHA-256 8a398a53ee7c4976471d130e662e397aaa8fc0c2722dec2a60b4acfa5bfe0b14
+Private snapshot SHA-256 (uncompressed): 05c67c04b446753c6cf237c565b1e3d1cc4190163a8a4789f499ff88ed63fa16
