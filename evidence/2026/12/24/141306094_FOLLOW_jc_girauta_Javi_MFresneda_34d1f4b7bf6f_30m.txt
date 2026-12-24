@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141306094_FOLLOW_jc_girauta_Javi_MFresneda_34d1f4b7bf6f.txt
+Original SHA-256: 9bc8fce92829e329dfa5d8330bd7115b6257231f8d37325bcc8abe9b6765a933
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @Javi_MFresneda (ID 1113080655863218176)
+Original observation (UTC): 2026-12-24T14:13:06.094Z
+Verified at (UTC): 2026-12-24T14:43:10.394Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T14:13:10.911Z
+Profile response SHA-256: de68835a26874ccf852ed1554a5b33698c28b5a018bc65e6543d38c8ad322072
+Latest visible post (UTC): 2026-12-24T08:39:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 922
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T14:43:09.942Z to 2026-12-24T14:43:10.394Z, HTTP 200, SHA-256 f5ce30ee0e9be36d5bfd570e9ecbe6db3ede1b2caeab16ac54b7b53dbb981563
+Private snapshot SHA-256 (uncompressed): 013f4135c77b3a2dd313567a275c355b0af315452ab5051121eba8bd57695a42
