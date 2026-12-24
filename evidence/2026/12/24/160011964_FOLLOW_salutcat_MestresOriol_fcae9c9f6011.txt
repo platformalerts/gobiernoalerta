@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 160011964_FOLLOW_salutcat_MestresOriol_fcae9c9f6011
+Change: FOLLOW (inferred from account IDs)
+Source: @salutcat (ID 110394456) https://x.com/salutcat
+Target: @MestresOriol (ID 3018228671) https://x.com/MestresOriol
+X account fields (JSON extract): {"id":"3018228671","name":"Oriol Mestres","username":"MestresOriol"}
+Observed at (UTC): 2026-12-24T16:00:11.964Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 368
+GET https://api.twitter.com/2/users/110394456/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T09:10:18.051Z to 2026-12-24T09:10:18.362Z, HTTP 200, SHA-256 b405728d19dbac13c58ed0326ebf8afad9c70e89b2fb98c58ecf04129a8e4fb9
+Private snapshot SHA-256 (uncompressed): 2ee748c1ae0d78b7c86c076f58df58b5dcd2167751e24efba1b896272544a85c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 369
+GET https://api.twitter.com/2/users/110394456/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T16:00:11.685Z to 2026-12-24T16:00:11.964Z, HTTP 200, SHA-256 13217d383719470d6a38c28063e624d3f42ab3b3ae74c9621279d9860bbf8f52
+Private snapshot SHA-256 (uncompressed): ec5b9af2cea33b1ca5f02d038ef6f10a3b7ddabf22dafbf27ef2d44028b9c43f
