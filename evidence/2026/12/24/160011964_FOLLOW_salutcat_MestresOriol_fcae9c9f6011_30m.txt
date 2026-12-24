@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160011964_FOLLOW_salutcat_MestresOriol_fcae9c9f6011.txt
+Original SHA-256: 4b8393345a692f092f3a92a8755ef20771af12e4f47976281f093d6e85bb5aee
+Change: FOLLOW @salutcat (ID 110394456) -> @MestresOriol (ID 3018228671)
+Original observation (UTC): 2026-12-24T16:00:11.964Z
+Verified at (UTC): 2026-12-24T16:30:20.293Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T16:00:20.981Z
+Profile response SHA-256: a4bbe2b10b0917a14e1de60cf9838695fa7993cfc414315b1292689b646ab5ae
+Latest visible post (UTC): 2026-11-19T20:55:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 369
+GET https://api.twitter.com/2/users/110394456/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T16:30:19.914Z to 2026-12-24T16:30:20.293Z, HTTP 200, SHA-256 13217d383719470d6a38c28063e624d3f42ab3b3ae74c9621279d9860bbf8f52
+Private snapshot SHA-256 (uncompressed): ecfc23c423b4baeb7bce37fe1f029fca60b9df3387674b9412f4e133a45fa4e8
