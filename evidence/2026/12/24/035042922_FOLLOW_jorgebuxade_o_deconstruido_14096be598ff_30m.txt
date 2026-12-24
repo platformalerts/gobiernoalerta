@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035042922_FOLLOW_jorgebuxade_o_deconstruido_14096be598ff.txt
+Original SHA-256: 109d7b868698ef8bf7d641451f30d6575a9f8d6bdf2402224dc65c3f61dc4f80
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @o_deconstruido (ID 1587411050135265281)
+Original observation (UTC): 2026-12-24T03:50:42.922Z
+Verified at (UTC): 2026-12-24T04:20:56.498Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T03:50:45.256Z
+Profile response SHA-256: c1b55a5beaa377b468105989c89509d8d141e5ec498287ee7088ff4bfcebe852
+Latest visible post (UTC): 2026-12-01T14:34:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6323
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-24T04:20:53.283Z to 2026-12-24T04:20:53.831Z, HTTP 200, SHA-256 640a751882a9d7ad33743f577264a4171ae7218838e17bac586ce5330f3c14c8
+Page 2: 2026-12-24T04:20:53.834Z to 2026-12-24T04:20:54.290Z, HTTP 200, SHA-256 1d9cca330efa078c231bfccb5a8616d2959ad0bb89e9d53c29cbcb7bb4993975
+Page 3: 2026-12-24T04:20:54.299Z to 2026-12-24T04:20:54.808Z, HTTP 200, SHA-256 e0d5e4c52e04edddcd17dc7923de12db82a0023ee087636ce7bd87815aba0e80
+Page 4: 2026-12-24T04:20:54.819Z to 2026-12-24T04:20:55.169Z, HTTP 200, SHA-256 f3a017149e37440019dd91345269feadf2545c1574cff33173e83c25b3f21680
+Page 5: 2026-12-24T04:20:55.178Z to 2026-12-24T04:20:55.607Z, HTTP 200, SHA-256 60104fdced687efee79b9cbb67fb6815e9eb4e474f5522de9730fe3a694ed549
+Page 6: 2026-12-24T04:20:55.619Z to 2026-12-24T04:20:56.157Z, HTTP 200, SHA-256 59045fbac31926fd88138719e9c2beaa17bf436b73c7c3228f6623a6e43ef06d
+Page 7: 2026-12-24T04:20:56.162Z to 2026-12-24T04:20:56.498Z, HTTP 200, SHA-256 077e723ad26b21390b5cd4586d82ae7f51e5e2c57773c4f4c6153e7a275d4a7f
+Private snapshot SHA-256 (uncompressed): f2e50824f6098588192ef361fbaa201c0e05ceed23fdef5b8b329c7e740e9a32
