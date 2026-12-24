@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 164804949_UNFOLLOW_catalunyaac_EarlyChad__f5992a54686b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @catalunyaac (ID 1242495397056204803) https://x.com/catalunyaac
+Target: @EarlyChad_ (ID 2394021621) https://x.com/EarlyChad_
+X account fields (JSON extract): {"id":"2394021621","name":"EarlyChad","username":"EarlyChad_"}
+Observed at (UTC): 2026-12-24T16:48:04.949Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 338
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T12:45:10.468Z to 2026-12-24T12:45:10.871Z, HTTP 200, SHA-256 3af7d843514562442e020f344ed6f2258e8a0c9c76c1435e2a4548ead3482e65
+Private snapshot SHA-256 (uncompressed): 0c864ee6e3124ddc6fb5eee54c364c4f5d0b1e6a3f7ee97a930512951542e6b0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 337
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T16:48:04.671Z to 2026-12-24T16:48:04.949Z, HTTP 200, SHA-256 b36210d2c77f4290c7eb2b307b2dcc8e3c2e641b755708732aab41e7576afa6d
+Private snapshot SHA-256 (uncompressed): 8f2125d0361e994af23b2f9c9e87352697509fbe8e26ee345defe28ca1a2bc6d
