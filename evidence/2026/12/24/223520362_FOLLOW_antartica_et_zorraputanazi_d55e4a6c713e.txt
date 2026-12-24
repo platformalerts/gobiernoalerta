@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223520362_FOLLOW_antartica_et_zorraputanazi_d55e4a6c713e
+Change: FOLLOW (inferred from account IDs)
+Source: @antartica_et (ID 1978112659) https://x.com/antartica_et
+Target: @zorraputanazi (ID 1565435103160975360) https://x.com/zorraputanazi
+X account fields (JSON extract): {"id":"1565435103160975360","name":"zorra 🍱🥢","username":"zorraputanazi"}
+Observed at (UTC): 2026-12-24T22:35:20.362Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 102
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T14:39:45.183Z to 2026-12-24T14:39:45.435Z, HTTP 200, SHA-256 6e44f3e6f54e970caa8876e48491cb18dc4470b1907b0aaad3c52b7e47243f26
+Private snapshot SHA-256 (uncompressed): 35ca9cd8e7389687704a638997d25c208b053cab88cec75989f4284345b7cfdc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 103
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T22:35:20.113Z to 2026-12-24T22:35:20.362Z, HTTP 200, SHA-256 bda4712ca10a494d3b42819c4b0e1d894a4f22b0384061df7485b176a85efc68
+Private snapshot SHA-256 (uncompressed): a28cc941e34cd6706e4aae4a42359eda41ab67ca89b534ce246f056883f82dad
