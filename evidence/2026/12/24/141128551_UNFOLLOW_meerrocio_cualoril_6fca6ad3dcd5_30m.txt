@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141128551_UNFOLLOW_meerrocio_cualoril_6fca6ad3dcd5.txt
+Original SHA-256: ce94d31d045587ee05811560d7ba6e4525aa5f26c805f80fd44a37ded4fda983
+Change: UNFOLLOW @meerrocio (ID 4525423215) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-24T14:11:28.551Z
+Verified at (UTC): 2026-12-24T14:41:32.693Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T14:11:33.438Z
+Profile response SHA-256: 48ab5c54bf6476571f18148741c43fb973f88ca83405cf804e8e52456b6645e1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1948
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T14:41:31.955Z to 2026-12-24T14:41:32.323Z, HTTP 200, SHA-256 da9f181f157bcafe2a002b4d012c91a0ea66b9dc706c4d071d7f15de8253575d
+Page 2: 2026-12-24T14:41:32.326Z to 2026-12-24T14:41:32.693Z, HTTP 200, SHA-256 397b4219a611a9d98d31e7fb3583098d56884c78d12aec09eadc4e93824acc25
+Private snapshot SHA-256 (uncompressed): 5b179d451b70ac41937f2dd4f321d38c7c7f17167482618c30d3f113b48869b8
