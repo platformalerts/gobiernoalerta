@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 074507544_FOLLOW_antartica_et_0xLeeem_a56d84601e40
+Change: FOLLOW (inferred from account IDs)
+Source: @antartica_et (ID 1978112659) https://x.com/antartica_et
+Target: @0xLeeem (ID 2075934212054462465) https://x.com/0xLeeem
+X account fields (JSON extract): {"id":"2075934212054462465","name":"Lem","username":"0xLeeem"}
+Observed at (UTC): 2026-12-24T07:45:07.544Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 101
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T22:56:07.283Z to 2026-12-23T22:56:07.528Z, HTTP 200, SHA-256 da86dd3a69b4dabeead93bcb023195f8466371d50bef2f579bfe6125eb8435d9
+Private snapshot SHA-256 (uncompressed): f29ae7a8d3c6d09b7d81543b68474f18e1d1b24c4ef4e72a8dd14a68eb4f406f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 102
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T07:45:07.303Z to 2026-12-24T07:45:07.544Z, HTTP 200, SHA-256 6e44f3e6f54e970caa8876e48491cb18dc4470b1907b0aaad3c52b7e47243f26
+Private snapshot SHA-256 (uncompressed): 11c2e4b75c642484c567ecb354524ec1cbd9d91e74a1f29e92aa19d0ba3de533
