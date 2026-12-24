@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024019890_FOLLOW_catalunyaac_EPenalba_AC_1dcdcb28d308.txt
+Original SHA-256: 74d98492e8b48086152396693ae6968bad6958b1d4e2f49d500bbcb463c57c5c
+Change: FOLLOW @catalunyaac (ID 1242495397056204803) -> @EPenalba_AC (ID 2120277029408911361)
+Original observation (UTC): 2026-12-24T02:40:19.890Z
+Verified at (UTC): 2026-12-24T03:10:28.429Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:40:24.793Z
+Profile response SHA-256: bdcfa5dc11c9c9122a5aad6f1bc971d2c9bd8c02af64614820d60135f8739bb3
+Latest visible post (UTC): 2026-12-22T08:10:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 338
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T03:10:28.132Z to 2026-12-24T03:10:28.429Z, HTTP 200, SHA-256 3af7d843514562442e020f344ed6f2258e8a0c9c76c1435e2a4548ead3482e65
+Private snapshot SHA-256 (uncompressed): 83103b7b5c5b7f7d4204d716889e893a7bad8a26c15d7d776be3fb5e3823cee5
