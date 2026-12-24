@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 064207402_UNFOLLOW_cortesclm_fundacionceres__ee2a2bfbf146
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cortesclm (ID 3648392184) https://x.com/cortesclm
+Target: @fundacionceres_ (ID 3151029082) https://x.com/fundacionceres_
+X account fields (JSON extract): {"id":"3151029082","name":"Fundación CERES","username":"fundacionceres_"}
+Observed at (UTC): 2026-12-24T06:42:07.402Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 320
+GET https://api.twitter.com/2/users/3648392184/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:08:05.731Z to 2026-12-23T09:08:06.108Z, HTTP 200, SHA-256 e63083939b37c421c958302de33187b76466fc006b3e021bd09979302adaec0f
+Private snapshot SHA-256 (uncompressed): f93ce2acc4891e576452e8769f456bd36eb9ab0b0baefce0281ca47dfb2b53bc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 319
+GET https://api.twitter.com/2/users/3648392184/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T06:42:07.102Z to 2026-12-24T06:42:07.402Z, HTTP 200, SHA-256 53dfea9ae1bb4300c39bd3eb526957ab66933a382350b7e9d3fa40b5fb05a705
+Private snapshot SHA-256 (uncompressed): 11a37d5a3403f6603aab604569671b11a9f2e0c1480436549cc2d1e11489311c
