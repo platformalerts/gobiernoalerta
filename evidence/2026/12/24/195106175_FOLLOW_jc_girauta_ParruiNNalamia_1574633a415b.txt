@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195106175_FOLLOW_jc_girauta_ParruiNNalamia_1574633a415b
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @ParruiNNalamia (ID 1551893587562037250) https://x.com/ParruiNNalamia
+X account fields (JSON extract): {"id":"1551893587562037250","name":"*","username":"ParruiNNalamia"}
+Observed at (UTC): 2026-12-24T19:51:06.175Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 922
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T14:13:05.463Z to 2026-12-24T14:13:06.094Z, HTTP 200, SHA-256 f5ce30ee0e9be36d5bfd570e9ecbe6db3ede1b2caeab16ac54b7b53dbb981563
+Private snapshot SHA-256 (uncompressed): 7f80e4272c4eee0669a0b41d7225193bb63bf5c8329a4a63c982618a78e56c7e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 923
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T19:51:05.694Z to 2026-12-24T19:51:06.175Z, HTTP 200, SHA-256 0212f96e263ac988c6b23020326b11af7e5f69c41b1028c15864be4bb3b7e059
+Private snapshot SHA-256 (uncompressed): ffccbca17eef338e400b445f3508caf2e1ff8f09e4e1f8d4d87d5e977cd54917
