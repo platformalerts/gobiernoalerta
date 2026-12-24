@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001415584_FOLLOW_munozabrines_o_deconstruido_de7d2fc9a550.txt
+Original SHA-256: 435f9751fab37298717fe053334740c95376a26a55d51f21bb143ed329b9abc9
+Change: FOLLOW @munozabrines (ID 1521793974008168448) -> @o_deconstruido (ID 1587411050135265281)
+Original observation (UTC): 2026-12-24T00:14:15.584Z
+Verified at (UTC): 2026-12-24T00:44:21.414Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T00:14:22.015Z
+Profile response SHA-256: c1b55a5beaa377b468105989c89509d8d141e5ec498287ee7088ff4bfcebe852
+Latest visible post (UTC): 2026-12-01T14:34:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 647
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T00:44:21.124Z to 2026-12-24T00:44:21.414Z, HTTP 200, SHA-256 3899c3b4d60f0a00ae13fd75798d340625e08234d81a36ef60f1785f7ca825ad
+Private snapshot SHA-256 (uncompressed): cdb5aa25331eeda3eb73167966a9f8c2843b0543bb5dbdb07740fa2d05cc0323
