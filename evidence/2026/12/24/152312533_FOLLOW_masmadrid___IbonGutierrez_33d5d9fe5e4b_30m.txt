@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152312533_FOLLOW_masmadrid___IbonGutierrez_33d5d9fe5e4b.txt
+Original SHA-256: 4974eb3a0ed5266d66daa980986eabf453136e3710cc4613a24e6b7897b610c9
+Change: FOLLOW @masmadrid__ (ID 1083706989589483523) -> @IbonGutierrez (ID 2889443158)
+Original observation (UTC): 2026-12-24T15:23:12.533Z
+Verified at (UTC): 2026-12-24T15:55:29.157Z
+Elapsed seconds: 1937
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T15:23:24.134Z
+Profile response SHA-256: 62eeeb2d2d20f9929ae40e05223cda796c2619c0fb280a174b39eb0f3a325179
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 520
+GET https://api.twitter.com/2/users/1083706989589483523/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T15:55:28.872Z to 2026-12-24T15:55:29.157Z, HTTP 200, SHA-256 400d90e4eb758a3a28b68743fa511e0d97c6b9b508edf1903dabf8577ef82b12
+Private snapshot SHA-256 (uncompressed): 23a977a773151dc14e86e14adad7b3ec0e589f75b3140dfabc9c9d37a0d6d655
