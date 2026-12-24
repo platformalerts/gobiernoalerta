@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164034716_FOLLOW_segittur_juanmalamet_b2604e9c81ba.txt
+Original SHA-256: fd604f8cbbb02f28b974bfcfa61ce4b5683caea17ff87b46ccd2a8548ed8f8da
+Change: FOLLOW @segittur (ID 44964161) -> @juanmalamet (ID 183697175)
+Original observation (UTC): 2026-12-24T16:40:34.716Z
+Verified at (UTC): 2026-12-24T17:10:36.541Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T16:40:45.201Z
+Profile response SHA-256: 1b3c7ffebea0c90ddf5267fc49c042ce4619523c3c02739174b930edce1ad6b7
+Latest visible post (UTC): 2026-12-24T11:31:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1347
+GET https://api.twitter.com/2/users/44964161/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T17:10:35.875Z to 2026-12-24T17:10:36.258Z, HTTP 200, SHA-256 35991084325dc3bd359c5c6d665656b5daeb8ef3252f262a3a3941b96cb22eca
+Page 2: 2026-12-24T17:10:36.260Z to 2026-12-24T17:10:36.541Z, HTTP 200, SHA-256 ba305b9dbe08cdbb5472c4db29ef5132e48033eef97603708f131c671696b929
+Private snapshot SHA-256 (uncompressed): 155b1abb76a43c24d15d7e073bd7620b345ff8a0bbad5661d1c829caec0d4236
