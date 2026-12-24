@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064207402_UNFOLLOW_cortesclm_fundacionceres__ee2a2bfbf146.txt
+Original SHA-256: 803c83aa29673f48251d21b480003d63162610c366a3c710e28fc276b91f5e67
+Change: UNFOLLOW @cortesclm (ID 3648392184) -> @fundacionceres_ (ID 3151029082)
+Original observation (UTC): 2026-12-24T06:42:07.402Z
+Verified at (UTC): 2026-12-24T07:12:13.857Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T06:42:18.029Z
+Profile response SHA-256: 238199fbb2d7b13207765d89ca92fa1026b0fd05226919edbd98e827c25aa614
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 319
+GET https://api.twitter.com/2/users/3648392184/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T07:12:13.611Z to 2026-12-24T07:12:13.857Z, HTTP 200, SHA-256 53dfea9ae1bb4300c39bd3eb526957ab66933a382350b7e9d3fa40b5fb05a705
+Private snapshot SHA-256 (uncompressed): ebdbd3fa72b6065f0f8355110eddfb2fddf231d8cdce654a53c6b7c27a9520a8
