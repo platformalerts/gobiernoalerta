@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020105103_FOLLOW_frente_amplio__RubCabAran_55419bb80227.txt
+Original SHA-256: bc3a4d70a7e978598decca9737cb14b2d8fd2d0a64293f6540698e691d63cfc6
+Change: FOLLOW @frente_amplio_ (ID 2074823412938096640) -> @RubCabAran (ID 2000869828769570816)
+Original observation (UTC): 2026-12-24T02:01:05.103Z
+Verified at (UTC): 2026-12-24T02:31:08.061Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:01:07.130Z
+Profile response SHA-256: 14f3c73aa03e5d5894fae3128110a34b29c5644a6c2557aa27a514329cd1977d
+Latest visible post (UTC): 2026-12-23T21:59:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 31
+GET https://api.twitter.com/2/users/2074823412938096640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:31:07.839Z to 2026-12-24T02:31:08.061Z, HTTP 200, SHA-256 167066e150f8e568d59c0d957c9383e545499b73e74212a9dda0e950d0be3b82
+Private snapshot SHA-256 (uncompressed): 83eabcf96908a544589eff4bc9afa689e765f1afad44e69c86ac9630b4270335
