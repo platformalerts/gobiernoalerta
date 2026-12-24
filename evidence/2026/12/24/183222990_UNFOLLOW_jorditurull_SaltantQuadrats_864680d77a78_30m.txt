@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183222990_UNFOLLOW_jorditurull_SaltantQuadrats_864680d77a78.txt
+Original SHA-256: 20ed51a8450b68c3eee3ce14a3cb5f0fb85e650c77c577e125177e00cc29e8b0
+Change: UNFOLLOW @jorditurull (ID 1070697151) -> @SaltantQuadrats (ID 367866899)
+Original observation (UTC): 2026-12-24T18:32:22.990Z
+Verified at (UTC): 2026-12-24T19:02:30.784Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T18:32:31.053Z
+Profile response SHA-256: 34009522dc1e443f072a4b7dcc9cf69ac5ffdc66d747215efd2ac0d300d56abb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4526
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T19:02:28.845Z to 2026-12-24T19:02:29.386Z, HTTP 200, SHA-256 dd2524b94c905b1e76704708b1be412649d5dac4b2b9c4189157266a13163d70
+Page 2: 2026-12-24T19:02:29.390Z to 2026-12-24T19:02:29.753Z, HTTP 200, SHA-256 0e72ce1567b8d750e0ffe9612ef897fbb19010c910b18e5cce523efece6da9f7
+Page 3: 2026-12-24T19:02:29.758Z to 2026-12-24T19:02:30.156Z, HTTP 200, SHA-256 77e5543f76e53c5accadedaf31bb8f9f44c545f94aa85d96a9fcd52ca345fa0f
+Page 4: 2026-12-24T19:02:30.160Z to 2026-12-24T19:02:30.506Z, HTTP 200, SHA-256 52b27e7d481d500be15efe6c9c52b42d1016ed5b529874c8aedb2d9250d46858
+Page 5: 2026-12-24T19:02:30.510Z to 2026-12-24T19:02:30.784Z, HTTP 200, SHA-256 f858e868b22048e8b9a6354490d365551b21500a826e23aac5aeff4b75164f0e
+Private snapshot SHA-256 (uncompressed): 028b776504a200f2b393bf95f1a3e562255f94397fc554025d8eaf171fe05528
