@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120116990_FOLLOW_jc_girauta_o_deconstruido_2f60a824733d.txt
+Original SHA-256: 4178eb3dcfaf62f1caed4af2cf783059dbfe1f37f6b1f333946b89b350518e2c
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @o_deconstruido (ID 1587411050135265281)
+Original observation (UTC): 2026-12-24T12:01:16.990Z
+Verified at (UTC): 2026-12-24T12:31:22.651Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T12:01:22.485Z
+Profile response SHA-256: c1b55a5beaa377b468105989c89509d8d141e5ec498287ee7088ff4bfcebe852
+Latest visible post (UTC): 2026-12-01T14:34:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 922
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T12:31:22.173Z to 2026-12-24T12:31:22.651Z, HTTP 200, SHA-256 50d92622acf9dade4c3754bf5906712ca9da807bfffd4aaf34817fdb295324a6
+Private snapshot SHA-256 (uncompressed): c9bb3e20d39f717fbb663bfc2a3a9cfcb1d84b11de739eef50a6380eb67b3274
