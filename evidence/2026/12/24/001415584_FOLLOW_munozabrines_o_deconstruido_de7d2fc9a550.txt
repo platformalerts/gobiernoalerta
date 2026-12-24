@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 001415584_FOLLOW_munozabrines_o_deconstruido_de7d2fc9a550
+Change: FOLLOW (inferred from account IDs)
+Source: @munozabrines (ID 1521793974008168448) https://x.com/munozabrines
+Target: @o_deconstruido (ID 1587411050135265281) https://x.com/o_deconstruido
+X account fields (JSON extract): {"id":"1587411050135265281","name":"Onvre Deconstruido","username":"o_deconstruido"}
+Observed at (UTC): 2026-12-24T00:14:15.584Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 645
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T20:26:12.848Z to 2026-12-23T20:26:13.180Z, HTTP 200, SHA-256 e95f0c256133dd585d0cee898df40c73a030c3bb03e5f15fe2d176c793071f24
+Private snapshot SHA-256 (uncompressed): 4bda99f9befac922bfe3ba02f15eaa6c0652f62647ac6d6336e53fc3e431d989
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 647
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T00:14:15.268Z to 2026-12-24T00:14:15.584Z, HTTP 200, SHA-256 3899c3b4d60f0a00ae13fd75798d340625e08234d81a36ef60f1785f7ca825ad
+Private snapshot SHA-256 (uncompressed): 194e78e8a4d63869dd4be70822983d1ceea83b1ee6ffcc3764d936b17057efd8
