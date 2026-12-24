@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195018640_FOLLOW_munozabrines_JJSA1931_d797f6ca23d7.txt
+Original SHA-256: 9fda1a8d9502892be03b69d6985ceb46169be9b0fc54ea8649b0e9927a247272
+Change: FOLLOW @munozabrines (ID 1521793974008168448) -> @JJSA1931 (ID 1100619138)
+Original observation (UTC): 2026-12-24T19:50:18.640Z
+Verified at (UTC): 2026-12-24T20:20:19.182Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T19:50:19.045Z
+Profile response SHA-256: 882cf09d3ab106b1aa82d67c123b5deaf0407cfd79da1bf2b0675dbf0e58dda8
+Latest visible post (UTC): 2026-12-24T19:49:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 648
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T20:20:18.861Z to 2026-12-24T20:20:19.182Z, HTTP 200, SHA-256 a95c98c3112263c38c8365145ef14b8d70a7c3d509683c64be75f23bf8e5d245
+Private snapshot SHA-256 (uncompressed): f682ecf360b6e3da0ae8a8186f083f8e53d66cdadd6df4d3afff03084b7659a3
