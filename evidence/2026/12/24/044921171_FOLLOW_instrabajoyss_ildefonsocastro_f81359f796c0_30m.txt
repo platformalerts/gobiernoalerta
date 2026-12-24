@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044921171_FOLLOW_instrabajoyss_ildefonsocastro_f81359f796c0.txt
+Original SHA-256: 36d98e8a3dc933ecfc5c02e531aa417d60a562d1dcbd613852125c3a951abd0b
+Change: FOLLOW @instrabajoyss (ID 827258953926995969) -> @ildefonsocastro (ID 406278173)
+Original observation (UTC): 2026-12-24T04:49:21.171Z
+Verified at (UTC): 2026-12-24T05:19:26.809Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T04:49:26.756Z
+Profile response SHA-256: e6826d4fd453c85dd8faf6d0bbf2857c34794a2c1c1f2ad5f142e11277298fd1
+Latest visible post (UTC): 2026-12-23T14:01:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4319
+GET https://api.twitter.com/2/users/827258953926995969/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T05:19:24.804Z to 2026-12-24T05:19:25.364Z, HTTP 200, SHA-256 48f721d2ffc564d7660ef766938057209e9bd1fe05e927c14cd531453b66ba49
+Page 2: 2026-12-24T05:19:25.369Z to 2026-12-24T05:19:25.782Z, HTTP 200, SHA-256 67263d39433e5aa511565a53d040df04945669a64415b0d9a08b3184afee58b6
+Page 3: 2026-12-24T05:19:25.789Z to 2026-12-24T05:19:26.161Z, HTTP 200, SHA-256 9bbb1b73b96fb34cfb05b3556e0efa5fe90468e7f1ed0d6a537e37a130e54ad2
+Page 4: 2026-12-24T05:19:26.164Z to 2026-12-24T05:19:26.561Z, HTTP 200, SHA-256 2d1b7c6149209eca0d645c31a2a8a1643ad2cdd630d8db9870611076841b6d31
+Page 5: 2026-12-24T05:19:26.565Z to 2026-12-24T05:19:26.809Z, HTTP 200, SHA-256 b8238d1b98853d1a42f6b5902cab94d192670a3ebaeb138c1a5ba5e6409c37fb
+Private snapshot SHA-256 (uncompressed): 81d8deee65ae7c5b79c9cad6aa282fc417d38b1fff66fe0e1cc3e8b24ce2f0e4
