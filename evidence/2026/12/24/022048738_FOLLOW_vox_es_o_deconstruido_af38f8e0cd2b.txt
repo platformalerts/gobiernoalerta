@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 022048738_FOLLOW_vox_es_o_deconstruido_af38f8e0cd2b
+Change: FOLLOW (inferred from account IDs)
+Source: @vox_es (ID 2201623465) https://x.com/vox_es
+Target: @o_deconstruido (ID 1587411050135265281) https://x.com/o_deconstruido
+X account fields (JSON extract): {"id":"1587411050135265281","name":"Onvre Deconstruido","username":"o_deconstruido"}
+Observed at (UTC): 2026-12-24T02:20:48.738Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1915
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T15:58:25.455Z to 2026-12-23T15:58:26.064Z, HTTP 200, SHA-256 1977fedb33e0c70bae0f97566e86e73f6f9eef0385a69a6f58eb8ba3a7be99b1
+Page 2: 2026-12-23T15:58:26.066Z to 2026-12-23T15:58:26.520Z, HTTP 200, SHA-256 d7b916072db61bd8b07d22034b1d3c23ade98362582b8a3f990e23ffe08649b8
+Private snapshot SHA-256 (uncompressed): c36e5205e71b8ab42d9332115543218dc440346e6fd3bc5470471aadb42ef9f8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:20:48.005Z to 2026-12-24T02:20:48.378Z, HTTP 200, SHA-256 102a9bdb7500da02f23485a076e658e38c98e7d5856fee463fcee4feb25516ab
+Page 2: 2026-12-24T02:20:48.381Z to 2026-12-24T02:20:48.738Z, HTTP 200, SHA-256 bb55f8efd0ee4aaeb1184266e964cbd3f9f68b751647663cee952de664e764f6
+Private snapshot SHA-256 (uncompressed): 252a3a550dc5a62a38ea911c61579276d8d6174def7656175d7fcd1bab525aec
