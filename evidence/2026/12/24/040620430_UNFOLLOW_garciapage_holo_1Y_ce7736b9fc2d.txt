@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 040620430_UNFOLLOW_garciapage_holo_1Y_ce7736b9fc2d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @garciapage (ID 162409872) https://x.com/garciapage
+Target: @holo_1Y (ID 292782796) https://x.com/holo_1Y
+X account fields (JSON extract): {"id":"292782796","name":"もこくんっ@11\/7ﾗｸﾞｵｰﾙ","username":"holo_1Y"}
+Observed at (UTC): 2026-12-24T04:06:20.430Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4140
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T18:20:20.175Z to 2026-12-22T18:20:20.527Z, HTTP 200, SHA-256 6e31d85d3db631350c5efd6bca46147822d8ce6cfa9b7f34ba103f65f852d4dd
+Page 2: 2026-12-22T18:20:20.531Z to 2026-12-22T18:20:21.002Z, HTTP 200, SHA-256 4bf7f046513374e96375a9d3d5f8f5de751b9b11c8dc2451811772a645cc8ffb
+Page 3: 2026-12-22T18:20:21.006Z to 2026-12-22T18:20:21.496Z, HTTP 200, SHA-256 7e3d2174f86671ac9e64e662213559f0caac6a1b3e7b4dd612d72bf7619bf46e
+Page 4: 2026-12-22T18:20:21.498Z to 2026-12-22T18:20:21.982Z, HTTP 200, SHA-256 696ab7c2d5c0f7286b3ee5d0ad206bd9f097d3ba6626214ceb5582562b4d7b78
+Page 5: 2026-12-22T18:20:21.986Z to 2026-12-22T18:20:22.263Z, HTTP 200, SHA-256 ed110be0c5da8bd098a86ef039d47e5ff32cb1daff2984c56630de910dfec285
+Private snapshot SHA-256 (uncompressed): 487dbfdbd7cd10b16444b805f932f542832d30e2c4db557bb1c9a2d001c75ddb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4137
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T04:06:18.456Z to 2026-12-24T04:06:18.812Z, HTTP 200, SHA-256 5a01a134f0b311c3bec67e13eee78fd023848bfdc834dc3428a68f2083b68c68
+Page 2: 2026-12-24T04:06:18.816Z to 2026-12-24T04:06:19.266Z, HTTP 200, SHA-256 fd8e9e89644b91caecb44b7a8d114979b41ca3d5d49cec8e1f40a97b04809d7d
+Page 3: 2026-12-24T04:06:19.271Z to 2026-12-24T04:06:19.782Z, HTTP 200, SHA-256 3022dd70d102f495cc073f1ae114b92b463214ada72d48c4d662700073a6d30c
+Page 4: 2026-12-24T04:06:19.786Z to 2026-12-24T04:06:20.157Z, HTTP 200, SHA-256 5aa12c39df7abf3a963f8267804ee41dae334883385fb0694149406e16f8a820
+Page 5: 2026-12-24T04:06:20.165Z to 2026-12-24T04:06:20.430Z, HTTP 200, SHA-256 4a3787650833df26d6019d409e9da2ec0218aa5d3f05c694ee8c2cfc64640bbd
+Private snapshot SHA-256 (uncompressed): dc67c9115088ab7d0c845369cfc0792f5ebe8ce1e92aa408ea3b7c38e9ed2449
