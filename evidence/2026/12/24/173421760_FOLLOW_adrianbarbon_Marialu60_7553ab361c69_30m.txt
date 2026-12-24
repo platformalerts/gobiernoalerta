@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173421760_FOLLOW_adrianbarbon_Marialu60_7553ab361c69.txt
+Original SHA-256: 88248164670261a52d5064d6a14597062d7ff6837380b0e717fb9fe9d76f4190
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @Marialu60 (ID 525434995)
+Original observation (UTC): 2026-12-24T17:34:21.760Z
+Verified at (UTC): 2026-12-24T18:04:32.399Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T17:34:32.142Z
+Profile response SHA-256: 869faa566c667457a38f28f02ceb18095c26416cdb28039dd8fa70eb7ccc205a
+Latest visible post (UTC): 2026-12-24T16:01:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5142
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-24T18:04:29.895Z to 2026-12-24T18:04:30.489Z, HTTP 200, SHA-256 13c6894ff539d1f052913efa2be984cdfd26d381ce87ce36cac33630f1accb71
+Page 2: 2026-12-24T18:04:30.493Z to 2026-12-24T18:04:30.900Z, HTTP 200, SHA-256 adba398d75e7b87f6b89b172418b88c0f8df50ec824e104c0511d248142f80e8
+Page 3: 2026-12-24T18:04:30.904Z to 2026-12-24T18:04:31.272Z, HTTP 200, SHA-256 373b240a4638b674d1a0dc110ac66117c6316b5c2a8f8993ce5041bb7506e492
+Page 4: 2026-12-24T18:04:31.275Z to 2026-12-24T18:04:31.757Z, HTTP 200, SHA-256 cbfb10b2e04307ed102de3615bbe29d0ffb5339533c7df5ac2306da8ba8f7ca4
+Page 5: 2026-12-24T18:04:31.760Z to 2026-12-24T18:04:32.139Z, HTTP 200, SHA-256 cce434d426a3563d9b2921ce81f182d3984e25587c7790592ec7eb622d9ab96f
+Page 6: 2026-12-24T18:04:32.142Z to 2026-12-24T18:04:32.399Z, HTTP 200, SHA-256 5a3ef8d60cf365d3bb3cecff1bec7bdf8040c8743eb522d9e84c132c9d035894
+Private snapshot SHA-256 (uncompressed): 788e99131b099a28136367ab7dcf935b9b8367aad1f798f891ff26a305d45f19
