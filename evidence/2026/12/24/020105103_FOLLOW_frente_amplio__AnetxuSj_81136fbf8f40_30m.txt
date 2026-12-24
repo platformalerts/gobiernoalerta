@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020105103_FOLLOW_frente_amplio__AnetxuSj_81136fbf8f40.txt
+Original SHA-256: b3df7424735267b2a7293f5c501b9762c0f2f83fa307a8965aa4ffc425d70347
+Change: FOLLOW @frente_amplio_ (ID 2074823412938096640) -> @AnetxuSj (ID 1751334718967078912)
+Original observation (UTC): 2026-12-24T02:01:05.103Z
+Verified at (UTC): 2026-12-24T02:31:08.061Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-24T02:01:06.574Z
+Profile response SHA-256: 3bdba61f9213571b7870ed69802bb22215f16668ddec3a52994c52cccc5320a3
+Latest visible post (UTC): 2026-01-03T10:41:46Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 31
+GET https://api.twitter.com/2/users/2074823412938096640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T02:31:07.839Z to 2026-12-24T02:31:08.061Z, HTTP 200, SHA-256 167066e150f8e568d59c0d957c9383e545499b73e74212a9dda0e950d0be3b82
+Private snapshot SHA-256 (uncompressed): 83eabcf96908a544589eff4bc9afa689e765f1afad44e69c86ac9630b4270335
