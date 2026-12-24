@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161119245_FOLLOW_teshsidi_mrnrrodriguez_3a11cc7fa8a9.txt
+Original SHA-256: 8f003e902bf5f96ced563ac1697261a5ba635be990f8ca4e0a691cce783c555d
+Change: FOLLOW @teshsidi (ID 1266577880) -> @mrnrrodriguez (ID 2115011397234864128)
+Original observation (UTC): 2026-12-24T16:11:19.245Z
+Verified at (UTC): 2026-12-24T16:41:30.492Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T16:11:24.034Z
+Profile response SHA-256: 009274deee27bc3771cee0cbc1ef837949f945da52460fadd5b9d104ff22d5af
+Latest visible post (UTC): 2026-12-23T22:12:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2914
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T16:41:28.886Z to 2026-12-24T16:41:29.604Z, HTTP 200, SHA-256 099da1a23901b75539c2489f8147699ead0fb25547611404df75ec7772549a8e
+Page 2: 2026-12-24T16:41:29.607Z to 2026-12-24T16:41:30.105Z, HTTP 200, SHA-256 b1a132221af333b9aff1e77d5728ec31bf14faa6febb1994de19031c3c2ae2de
+Page 3: 2026-12-24T16:41:30.111Z to 2026-12-24T16:41:30.492Z, HTTP 200, SHA-256 f68114ca1a74ac3feb3b9fce7dde39208e55a05f92bb590432c45bfa51e448be
+Private snapshot SHA-256 (uncompressed): a3dad05676cdf45e7ff48ee9f18e600228735e98f542980aec2686943e84b5cb
