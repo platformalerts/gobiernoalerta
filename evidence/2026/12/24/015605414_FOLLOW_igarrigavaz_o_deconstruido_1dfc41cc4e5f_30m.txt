@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015605414_FOLLOW_igarrigavaz_o_deconstruido_1dfc41cc4e5f.txt
+Original SHA-256: e5856bda195d1a54ebfba03eae68e89a4f4727d405a5d6271252f805306e2f0b
+Change: FOLLOW @igarrigavaz (ID 2876878144) -> @o_deconstruido (ID 1587411050135265281)
+Original observation (UTC): 2026-12-24T01:56:05.414Z
+Verified at (UTC): 2026-12-24T02:26:16.988Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T01:56:14.031Z
+Profile response SHA-256: c1b55a5beaa377b468105989c89509d8d141e5ec498287ee7088ff4bfcebe852
+Latest visible post (UTC): 2026-12-01T14:34:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2997
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T02:26:15.899Z to 2026-12-24T02:26:16.266Z, HTTP 200, SHA-256 8b6a781ac83b4e4c98340283b7c4491e8958199d412aae7db885e8d339f492a9
+Page 2: 2026-12-24T02:26:16.269Z to 2026-12-24T02:26:16.627Z, HTTP 200, SHA-256 42c23379124e26d466065f5d03ce5efb100c64e2aeac8ad4d637e35abb46d571
+Page 3: 2026-12-24T02:26:16.632Z to 2026-12-24T02:26:16.988Z, HTTP 200, SHA-256 e784f96abb286a19d991a087752be19b26e1d224cdb0f7b9869cfcd8999a89ae
+Private snapshot SHA-256 (uncompressed): 496515d906c33cfb25a05a72be2f69e6ef78dce20ce7a4609718fae564d9cbc2
