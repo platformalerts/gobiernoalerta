@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 101312377_UNFOLLOW__mireiaborras_cualoril_bd5bf5df576d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @_mireiaborras (ID 2348453556) https://x.com/_mireiaborras
+Target: @cualoril (ID 410306811) https://x.com/cualoril
+X account fields (JSON extract): {"id":"410306811","name":"Inés Cuartero","username":"cualoril"}
+Observed at (UTC): 2026-12-24T10:13:12.377Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1062
+GET https://api.twitter.com/2/users/2348453556/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T06:31:04.702Z to 2026-12-24T06:31:05.053Z, HTTP 200, SHA-256 fad148f2677917b1879bf82dc93e6aa93fcd0f4decc07ebe44dd452a3d4c6596
+Page 2: 2026-12-24T06:31:05.056Z to 2026-12-24T06:31:05.285Z, HTTP 200, SHA-256 f48a9238d413e959992f9bbc73998b079cca76097fa7112fe24cd5380098842f
+Private snapshot SHA-256 (uncompressed): dc72b92f43806e2d5684b498e92ab7dc9a1641a9d3e87e339d9ef44a8f3268a0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1061
+GET https://api.twitter.com/2/users/2348453556/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T10:13:11.722Z to 2026-12-24T10:13:12.113Z, HTTP 200, SHA-256 909f3ec989f6dfd73608e98dca7dc907f2854762739e7d1df5264e31cf41c277
+Page 2: 2026-12-24T10:13:12.118Z to 2026-12-24T10:13:12.377Z, HTTP 200, SHA-256 c066d20914d5af8fbcf2978e957365575ce9a0d8c9261c8731a55b85de95c7b5
+Private snapshot SHA-256 (uncompressed): 21368f7516aa16cfef647688ae1edc6277a2882ce7b7e99b43f2a9acb01285f9
