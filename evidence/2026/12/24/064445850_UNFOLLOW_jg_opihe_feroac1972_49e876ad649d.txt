@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 064445850_UNFOLLOW_jg_opihe_feroac1972_49e876ad649d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jg_opihe (ID 985537280) https://x.com/jg_opihe
+Target: @feroac1972 (ID 4858149022) https://x.com/feroac1972
+X account fields (JSON extract): {"id":"4858149022","name":"feroac","username":"feroac1972"}
+Observed at (UTC): 2026-12-24T06:44:45.850Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1528
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T18:18:20.527Z to 2026-12-23T18:18:21.008Z, HTTP 200, SHA-256 c96a82e0f3c29d3bb2b7e2007155c3205236a70ce49da759f46ae74f76246cf1
+Page 2: 2026-12-23T18:18:21.010Z to 2026-12-23T18:18:21.318Z, HTTP 200, SHA-256 56c028fd6c81b18069e3d6d72c0e6ff681371a55dd6abb44a599664eed2be856
+Private snapshot SHA-256 (uncompressed): 45c0cea3add33b4fd1d3a407501fe3ac8c6769300215436444317ef5cdae14f3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1528
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T06:44:45.187Z to 2026-12-24T06:44:45.557Z, HTTP 200, SHA-256 6c5c9ee5ea6ce9c679a734e18cf01322983b7e5d0c1d01480983c7c74e471c88
+Page 2: 2026-12-24T06:44:45.561Z to 2026-12-24T06:44:45.850Z, HTTP 200, SHA-256 56c028fd6c81b18069e3d6d72c0e6ff681371a55dd6abb44a599664eed2be856
+Private snapshot SHA-256 (uncompressed): 09c291bacbee36b39ceccfe02d31686e7af7d62220b5706d34f14b5111aaf5ec
