@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004506749_UNFOLLOW_gabrielrufian_MiriamJLas_563763d92a18.txt
+Original SHA-256: d416c126f495591ac5ad059d28363214bc3dced975c6a6fc0c6867ca1ce63f73
+Change: UNFOLLOW @gabrielrufian (ID 2904896141) -> @MiriamJLas (ID 795728429471690753)
+Original observation (UTC): 2026-12-24T00:45:06.749Z
+Verified at (UTC): 2026-12-24T01:15:10.877Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T00:45:17.235Z
+Profile response SHA-256: cd4e8b495d4966324d33f89f48dc94f9c88386e60c42c1ac5f2c422c2e39546e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4883
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T01:15:08.879Z to 2026-12-24T01:15:09.243Z, HTTP 200, SHA-256 608a4442a3ec7acc7227035c1a81f838a5fc73497fece01afe6fd3b491f9de18
+Page 2: 2026-12-24T01:15:09.246Z to 2026-12-24T01:15:09.582Z, HTTP 200, SHA-256 a818ccddcdd10913c6523b2b7e4872f6d6dfee505b829c81b184d1349c7527d8
+Page 3: 2026-12-24T01:15:09.585Z to 2026-12-24T01:15:09.904Z, HTTP 200, SHA-256 9a7926dd9ab113092ba68a5aeef5acc8cfcaaae7c3b62714cbe4f205e03814ba
+Page 4: 2026-12-24T01:15:09.906Z to 2026-12-24T01:15:10.378Z, HTTP 200, SHA-256 09705a85f69ea163a23385b4f1c12a396af99e96a04b74b623e07aa0e94945e6
+Page 5: 2026-12-24T01:15:10.382Z to 2026-12-24T01:15:10.877Z, HTTP 200, SHA-256 b55f8ffabce8e06994f34f2549128f349bb94db5a9d1459b9e188d3412f0a896
+Private snapshot SHA-256 (uncompressed): 430f0f083d083b0d35aefe24d6e3f7f0b6db4e736bad8d98ad0cfa785d005fa7
