@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055813301_FOLLOW_monasterior_alexbward_f8a5a93b0beb.txt
+Original SHA-256: f4ad1ffbf950756863ff2ad2f53160badeee5f164011c6215309afad994de763
+Change: FOLLOW @monasterior (ID 2216589010) -> @alexbward (ID 385447668)
+Original observation (UTC): 2026-12-24T05:58:13.301Z
+Verified at (UTC): 2026-12-24T06:28:24.828Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:58:24.049Z
+Profile response SHA-256: 3652887a7280d14948cabe5c9062ed1c8ced7b64b208982d56b3d494d10bd291
+Latest visible post (UTC): 2026-12-24T04:06:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2127
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T06:28:23.873Z to 2026-12-24T06:28:24.236Z, HTTP 200, SHA-256 a72b5e7035763f6f8c588f4c719093bd5d4248ab74e32a47752aa5d5917cd4e0
+Page 2: 2026-12-24T06:28:24.239Z to 2026-12-24T06:28:24.606Z, HTTP 200, SHA-256 635a7fc0eebb0fda756db8d23f53e8227403e8ee11a0981761b8ace041f15496
+Page 3: 2026-12-24T06:28:24.610Z to 2026-12-24T06:28:24.828Z, HTTP 200, SHA-256 adea63e913e551e8f25d52e45172fc87c4d82fffe5d61f5c89c4cfdffdbc14b1
+Private snapshot SHA-256 (uncompressed): 13c445bbf95c4aee96baf06bcf1178d6ea8641ffe66a8193a967b433d97e254f
