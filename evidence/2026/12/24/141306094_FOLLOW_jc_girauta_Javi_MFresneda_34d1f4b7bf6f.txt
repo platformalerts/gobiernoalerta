@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141306094_FOLLOW_jc_girauta_Javi_MFresneda_34d1f4b7bf6f
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @Javi_MFresneda (ID 1113080655863218176) https://x.com/Javi_MFresneda
+X account fields (JSON extract): {"id":"1113080655863218176","name":"Javier Martínez-Fresneda","username":"Javi_MFresneda"}
+Observed at (UTC): 2026-12-24T14:13:06.094Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 922
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T12:01:16.660Z to 2026-12-24T12:01:16.990Z, HTTP 200, SHA-256 50d92622acf9dade4c3754bf5906712ca9da807bfffd4aaf34817fdb295324a6
+Private snapshot SHA-256 (uncompressed): f3b69ce75cdb9a009082b87959e059db132d5b98c46b7f0f9e013a2abd8d00d8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 922
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T14:13:05.463Z to 2026-12-24T14:13:06.094Z, HTTP 200, SHA-256 f5ce30ee0e9be36d5bfd570e9ecbe6db3ede1b2caeab16ac54b7b53dbb981563
+Private snapshot SHA-256 (uncompressed): 7f80e4272c4eee0669a0b41d7225193bb63bf5c8329a4a63c982618a78e56c7e
