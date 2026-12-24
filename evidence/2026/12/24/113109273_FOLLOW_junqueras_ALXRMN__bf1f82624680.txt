@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 113109273_FOLLOW_junqueras_ALXRMN__bf1f82624680
+Change: FOLLOW (inferred from account IDs)
+Source: @junqueras (ID 31416615) https://x.com/junqueras
+Target: @ALXRMN_ (ID 745990243304734720) https://x.com/ALXRMN_
+X account fields (JSON extract): {"id":"745990243304734720","name":"Àlex Ramon🌊","username":"ALXRMN_"}
+Observed at (UTC): 2026-12-24T11:31:09.273Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1364
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T12:43:11.588Z to 2026-12-22T12:43:12.016Z, HTTP 200, SHA-256 e2f296c316c8615403d16e405ae569147b6b4138c16bb028359d45b64ff2cec7
+Page 2: 2026-12-22T12:43:12.020Z to 2026-12-22T12:43:12.293Z, HTTP 200, SHA-256 ceaf877a78fdd5848c7b2166e102f3d0f9259ff85ec9f8e65304b7195da6b360
+Private snapshot SHA-256 (uncompressed): a5967d8c223f9327915c6bd459f797b915dcf5b6179a54af7ef39554864a5180
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1365
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T11:31:08.586Z to 2026-12-24T11:31:09.000Z, HTTP 200, SHA-256 d1a04f71cc0a93eebe61f928b5f3f3fa0def16db2f58c6e1bcd8955d4e8c934e
+Page 2: 2026-12-24T11:31:09.005Z to 2026-12-24T11:31:09.273Z, HTTP 200, SHA-256 e4076630ffc82148e24c62d4ed007f36c0365cf382ae2248478959114163d01c
+Private snapshot SHA-256 (uncompressed): e901afbb0434e78f38d9f3f491840722db5cf7510b771116091d16b544fca50b
