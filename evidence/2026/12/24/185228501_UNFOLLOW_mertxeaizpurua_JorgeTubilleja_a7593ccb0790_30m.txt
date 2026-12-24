@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185228501_UNFOLLOW_mertxeaizpurua_JorgeTubilleja_a7593ccb0790.txt
+Original SHA-256: 9e11e4913b4989a992e32ce4b60ea439b4d03dfc4632e69461ebc9bd719b057a
+Change: UNFOLLOW @mertxeaizpurua (ID 555326714) -> @JorgeTubilleja (ID 295076551)
+Original observation (UTC): 2026-12-24T18:52:28.501Z
+Verified at (UTC): 2026-12-24T19:22:39.010Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T18:52:33.988Z
+Profile response SHA-256: 0e712c5a57e066238d61671971369925fb8ff69e7bd6a17c45be2af7bb740303
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1524
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:22:37.846Z to 2026-12-24T19:22:38.718Z, HTTP 200, SHA-256 a610fd4a9fbd5cef4ad39f990c6cb9668bc55bcda4a0d1ac91f8b0270b2fe57d
+Page 2: 2026-12-24T19:22:38.720Z to 2026-12-24T19:22:39.010Z, HTTP 200, SHA-256 643d23d9da03b1edf4c7a7f083cb7e834dddc75f3faa0ec9d9ee732a8fe3e6ad
+Private snapshot SHA-256 (uncompressed): d80ec9c97440664b38d48620d2c3ff3e9274da82e75a6e34c625ef13d3e73602
