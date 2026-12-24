@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 021535498_FOLLOW_aitor_esteban_perezreverte_514204360eba
+Change: FOLLOW (inferred from account IDs)
+Source: @aitor_esteban (ID 158442670) https://x.com/aitor_esteban
+Target: @perezreverte (ID 111933542) https://x.com/perezreverte
+X account fields (JSON extract): {"id":"111933542","name":"Arturo Pérez-Reverte","username":"perezreverte"}
+Observed at (UTC): 2026-12-24T02:15:35.498Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1977
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T15:14:17.525Z to 2026-12-23T15:14:17.983Z, HTTP 200, SHA-256 d5aba14e50ea19daa062d0c8246f8c95b0fdab0612c2ef8fb65021f2abc07104
+Page 2: 2026-12-23T15:14:17.986Z to 2026-12-23T15:14:18.622Z, HTTP 200, SHA-256 80c8a7c656d73f887ee402f3629efd8ab8c039ad3b63f4ccab4ceab3ebb9ecc9
+Private snapshot SHA-256 (uncompressed): 1aab19ebcb4289e8da1608a9d64188b674bfa6cbab0e61db65941123e30959ec
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1978
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:15:34.755Z to 2026-12-24T02:15:35.116Z, HTTP 200, SHA-256 a76ed626620d4313957da4ef9e15c21b3d9eff45501a5cd5ffb71baeb99dd33e
+Page 2: 2026-12-24T02:15:35.122Z to 2026-12-24T02:15:35.498Z, HTTP 200, SHA-256 ff8376f994259e7a36c1bbdf26ea1fbc981f9323484a7776f0ac9e6062757cd4
+Private snapshot SHA-256 (uncompressed): 57a6bfc87526004d75f1bda0448cde9a26071df254d0ceb95e70e7fced5382c4
