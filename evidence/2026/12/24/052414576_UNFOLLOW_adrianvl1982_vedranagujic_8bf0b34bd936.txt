@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 052414576_UNFOLLOW_adrianvl1982_vedranagujic_8bf0b34bd936
+Change: UNFOLLOW (inferred from account IDs)
+Source: @adrianvl1982 (ID 763382833) https://x.com/adrianvl1982
+Target: @vedranagujic (ID 43298374) https://x.com/vedranagujic
+X account fields (JSON extract): {"id":"43298374","name":"Vedrana Gujić","username":"vedranagujic"}
+Observed at (UTC): 2026-12-24T05:24:14.576Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1419
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T02:34:13.911Z to 2026-12-23T02:34:14.299Z, HTTP 200, SHA-256 3b62aa13b3d0d2ca1d0fd81a5a14c5c4afe81a3d7674f5b258610b8723249f10
+Page 2: 2026-12-23T02:34:14.301Z to 2026-12-23T02:34:14.624Z, HTTP 200, SHA-256 bbeb8c63f2e75fac0b3005e214e8dfe0e1cafe7e7110829e761f92cf0b2da02d
+Private snapshot SHA-256 (uncompressed): 7a368c1b433ecfbcc080d0ea8d2443b4187398f437c5765ae0e07d55b80b2833
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1418
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T05:24:13.931Z to 2026-12-24T05:24:14.305Z, HTTP 200, SHA-256 3b62aa13b3d0d2ca1d0fd81a5a14c5c4afe81a3d7674f5b258610b8723249f10
+Page 2: 2026-12-24T05:24:14.309Z to 2026-12-24T05:24:14.576Z, HTTP 200, SHA-256 90f21bab79363bb605ab465fdac013b8738e5be693765847dff96ec04aa0ea83
+Private snapshot SHA-256 (uncompressed): 0a50d362e609011cd83093f474e46234b478b6dbfcc04272243cf5497f7573e6
