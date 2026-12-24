@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021535498_FOLLOW_aitor_esteban_perezreverte_514204360eba.txt
+Original SHA-256: da6620bd9159bd60c78293792d0f7f38268f5ea1572c4ed29d27b423a3279ca3
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @perezreverte (ID 111933542)
+Original observation (UTC): 2026-12-24T02:15:35.498Z
+Verified at (UTC): 2026-12-24T02:45:42.617Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:15:36.063Z
+Profile response SHA-256: c98c7d26becabdf216953cb81d3c55eecee1ea82956819e5f6ae584af693fcea
+Latest visible post (UTC): 2026-12-23T23:35:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1978
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:45:41.874Z to 2026-12-24T02:45:42.271Z, HTTP 200, SHA-256 a76ed626620d4313957da4ef9e15c21b3d9eff45501a5cd5ffb71baeb99dd33e
+Page 2: 2026-12-24T02:45:42.274Z to 2026-12-24T02:45:42.617Z, HTTP 200, SHA-256 ff8376f994259e7a36c1bbdf26ea1fbc981f9323484a7776f0ac9e6062757cd4
+Private snapshot SHA-256 (uncompressed): 2e6b1de31b1f07f4a4dee4cc7a4c7dbf2ab7042474a3355d94f7588bc872744e
