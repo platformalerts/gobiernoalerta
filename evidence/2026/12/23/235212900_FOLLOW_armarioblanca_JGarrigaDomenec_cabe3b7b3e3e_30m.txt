@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235212900_FOLLOW_armarioblanca_JGarrigaDomenec_cabe3b7b3e3e.txt
+Original SHA-256: 35020c51dce71ad11ba7d26f4f5ed4df0762c65cd3ef127531d173f3dc2a9d2c
+Change: FOLLOW @armarioblanca (ID 1422888332372107267) -> @JGarrigaDomenec (ID 463148553)
+Original observation (UTC): 2026-12-23T23:52:12.900Z
+Verified at (UTC): 2026-12-24T00:22:14.739Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T23:52:22.036Z
+Profile response SHA-256: 0786fef0d93aa73ec66b9761c158ad18372c4b6cf2048f41d1d724ca097bd69e
+Latest visible post (UTC): 2026-12-23T22:56:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 508
+GET https://api.twitter.com/2/users/1422888332372107267/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T00:22:14.424Z to 2026-12-24T00:22:14.739Z, HTTP 200, SHA-256 fa481db4eb4197527869d95ea5ef90895f8319a9884929690fa2222a27fa2906
+Private snapshot SHA-256 (uncompressed): 510a7c48b6becbe1c9f6b14b5922df1a99b8f20a090a5cd1a22e1cceb4a3aec6
