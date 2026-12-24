@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190617957_FOLLOW_jmilei_brunocortinaia_930915b69bed.txt
+Original SHA-256: 5fe955379db5bd59fa5d9b6ee565672102d59b3ef2ae5b631501bce2c712b244
+Change: FOLLOW @jmilei (ID 4020276615) -> @brunocortinaia (ID 1831926791344177152)
+Original observation (UTC): 2026-12-24T19:06:17.957Z
+Verified at (UTC): 2026-12-24T19:36:24.736Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T19:06:19.181Z
+Profile response SHA-256: aa33854ac9a4ff5c365485a8464766e4a85e23f14d7f6de9a82846b21f2359ec
+Latest visible post (UTC): 2026-12-24T18:32:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1457
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:36:23.855Z to 2026-12-24T19:36:24.415Z, HTTP 200, SHA-256 8e2a43d3947a725b782dc58b0cf309b9418bfafff781f52f8a20f49f36ef5770
+Page 2: 2026-12-24T19:36:24.418Z to 2026-12-24T19:36:24.736Z, HTTP 200, SHA-256 c481b779ea7c3d3afb4c151bc3b11c48a8d667671f0ab4d6bcd9e3028132104f
+Private snapshot SHA-256 (uncompressed): 960b59afceb1435075765891aa722cf838a40d2e423c9013b8994da4ccd4c49f
