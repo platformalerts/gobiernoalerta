@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052414576_UNFOLLOW_adrianvl1982_vedranagujic_8bf0b34bd936.txt
+Original SHA-256: eb2488583b40146fa999f6f6441d9b74656bd45dda588931d6a6ff9cff624e89
+Change: UNFOLLOW @adrianvl1982 (ID 763382833) -> @vedranagujic (ID 43298374)
+Original observation (UTC): 2026-12-24T05:24:14.576Z
+Verified at (UTC): 2026-12-24T05:54:23.518Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T05:24:20.038Z
+Profile response SHA-256: 43f2d783302e2055387ea758f91e36143a4f965fb3276d5c83665f55322ae9d4
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1418
+GET https://api.twitter.com/2/users/763382833/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T05:54:22.860Z to 2026-12-24T05:54:23.236Z, HTTP 200, SHA-256 3b62aa13b3d0d2ca1d0fd81a5a14c5c4afe81a3d7674f5b258610b8723249f10
+Page 2: 2026-12-24T05:54:23.238Z to 2026-12-24T05:54:23.518Z, HTTP 200, SHA-256 90f21bab79363bb605ab465fdac013b8738e5be693765847dff96ec04aa0ea83
+Private snapshot SHA-256 (uncompressed): a2a1b2317967b4b2f57b382ac6444adaccfb54d5883969793d5b5f44e0a28a4b
