@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190505071_FOLLOW_joanbaldovi_mgonzalezelpais_d3bd85590d5b.txt
+Original SHA-256: d0d0840da85c31ac6e02ab0439aedf24c29a0c19fcb9c3ef4f62f6ffd1a758a1
+Change: FOLLOW @joanbaldovi (ID 378944786) -> @mgonzalezelpais (ID 381050968)
+Original observation (UTC): 2026-12-24T19:05:05.071Z
+Verified at (UTC): 2026-12-24T19:35:08.695Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T19:05:12.577Z
+Profile response SHA-256: b0964247586163f5ac566847c892f06368951c80f52f63f1e35a055ccb48a0ca
+Latest visible post (UTC): 2026-12-24T16:07:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1960
+GET https://api.twitter.com/2/users/378944786/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:35:07.860Z to 2026-12-24T19:35:08.284Z, HTTP 200, SHA-256 114874a85db7ed6d0e51453e0b2dca39aa9b76507153734d42ab54aa7177efd7
+Page 2: 2026-12-24T19:35:08.286Z to 2026-12-24T19:35:08.695Z, HTTP 200, SHA-256 6c30e268322693c0888ed92559a5e5342dcebfa2503b84f98ba6c2568654c2a0
+Private snapshot SHA-256 (uncompressed): 9520a6788bfd0d194f0166b429a2841dcfe00a5447a95cb01dcac4851d4edd8c
