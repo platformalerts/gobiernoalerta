@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020911801_UNFOLLOW_pujolbonell_J_OlivaOficial_1edfa139a847.txt
+Original SHA-256: bd6e969ed0fe489d8313e55d643c6120719fa13c029b60e2f6b3107f943fc46f
+Change: UNFOLLOW @pujolbonell (ID 769612830563790848) -> @J_OlivaOficial (ID 1268450703288262659)
+Original observation (UTC): 2026-12-24T02:09:11.801Z
+Verified at (UTC): 2026-12-24T02:39:20.572Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T02:09:14.022Z
+Profile response SHA-256: 43a05243d58a3eaad596ecec90a29c12d879372f76e3b22b842010439ff85ef3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1876
+GET https://api.twitter.com/2/users/769612830563790848/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:39:19.854Z to 2026-12-24T02:39:20.211Z, HTTP 200, SHA-256 ba588b7a0cda6a1d8279066bcac3d9c5d0957e385816d8ee21c7c2ae9aa0cf29
+Page 2: 2026-12-24T02:39:20.213Z to 2026-12-24T02:39:20.572Z, HTTP 200, SHA-256 4b6128411748bd7bffe60e5863e74388dc8d7e859642ee099a778542be1ce846
+Private snapshot SHA-256 (uncompressed): b312e98eca143bf52dd85f9f9a6a8ac58c8bb0dc1c24d91b49f08807b028b3d9
