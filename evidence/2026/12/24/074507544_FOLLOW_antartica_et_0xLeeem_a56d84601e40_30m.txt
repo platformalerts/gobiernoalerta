@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074507544_FOLLOW_antartica_et_0xLeeem_a56d84601e40.txt
+Original SHA-256: b28d3c3ce5e9d08fc0797605dcc2e2a4b4a3f82b703b577458bef661c5936f27
+Change: FOLLOW @antartica_et (ID 1978112659) -> @0xLeeem (ID 2075934212054462465)
+Original observation (UTC): 2026-12-24T07:45:07.544Z
+Verified at (UTC): 2026-12-24T08:15:13.088Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T07:45:16.065Z
+Profile response SHA-256: 49e858c7a5a9003166fbbfb0139ab88dbeca15cdcc3fa8bd2dfb9fa8c907b43a
+Latest visible post (UTC): 2026-12-24T02:44:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 102
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T08:15:12.855Z to 2026-12-24T08:15:13.088Z, HTTP 200, SHA-256 6e44f3e6f54e970caa8876e48491cb18dc4470b1907b0aaad3c52b7e47243f26
+Private snapshot SHA-256 (uncompressed): 002562d11f35d7e4d8fa4e0efce362a79c602941c475964ffbd33e374e30a29b
