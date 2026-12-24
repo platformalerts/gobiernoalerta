@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 015605414_FOLLOW_igarrigavaz_o_deconstruido_1dfc41cc4e5f
+Change: FOLLOW (inferred from account IDs)
+Source: @igarrigavaz (ID 2876878144) https://x.com/igarrigavaz
+Target: @o_deconstruido (ID 1587411050135265281) https://x.com/o_deconstruido
+X account fields (JSON extract): {"id":"1587411050135265281","name":"Onvre Deconstruido","username":"o_deconstruido"}
+Observed at (UTC): 2026-12-24T01:56:05.414Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2996
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T21:24:52.524Z to 2026-12-23T21:24:52.926Z, HTTP 200, SHA-256 4d597e530885d098e452b91846a699c55306cfb7542b60bf95f97577b305f461
+Page 2: 2026-12-23T21:24:52.930Z to 2026-12-23T21:24:53.429Z, HTTP 200, SHA-256 4a1fd5b3288e45068884ed4e1dfb5fa6740b6f8afc42935e69a46136d2a10934
+Page 3: 2026-12-23T21:24:53.432Z to 2026-12-23T21:24:53.840Z, HTTP 200, SHA-256 3bb3c7be15bd1d87d3716d84c7c6e7a43769888b860562202b661f037f6ebb21
+Private snapshot SHA-256 (uncompressed): c7f2e2e35df0910b9b7ec414a3e7f844d366748386411586b37cf9581eddb472
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2997
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T01:56:04.207Z to 2026-12-24T01:56:04.668Z, HTTP 200, SHA-256 8b6a781ac83b4e4c98340283b7c4491e8958199d412aae7db885e8d339f492a9
+Page 2: 2026-12-24T01:56:04.674Z to 2026-12-24T01:56:05.015Z, HTTP 200, SHA-256 42c23379124e26d466065f5d03ce5efb100c64e2aeac8ad4d637e35abb46d571
+Page 3: 2026-12-24T01:56:05.018Z to 2026-12-24T01:56:05.414Z, HTTP 200, SHA-256 e784f96abb286a19d991a087752be19b26e1d224cdb0f7b9869cfcd8999a89ae
+Private snapshot SHA-256 (uncompressed): 1538543db46a180df0ced3c501cec2af57be1f2a28bf7b18e110cf86b069c9ef
