@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 135404293_UNFOLLOW_margaprohens_Camposunbonpla_025df1257819
+Change: UNFOLLOW (inferred from account IDs)
+Source: @margaprohens (ID 361322719) https://x.com/margaprohens
+Target: @Camposunbonpla (ID 2472894854) https://x.com/Camposunbonpla
+X account fields (JSON extract): {"id":"2472894854","name":"Campos un bon pla","username":"Camposunbonpla"}
+Observed at (UTC): 2026-12-24T13:54:04.293Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1799
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T06:21:25.430Z to 2026-12-24T06:21:25.816Z, HTTP 200, SHA-256 c4d0de9c2435ff3b86c64e376f76ed51b2d5c9aaa8118060b0dbae5112c06961
+Page 2: 2026-12-24T06:21:25.820Z to 2026-12-24T06:21:26.196Z, HTTP 200, SHA-256 9590dea79b252d94a5540e58ffeb6059c0362eae87ab7f279094b21607423be1
+Private snapshot SHA-256 (uncompressed): 1ff70ed882b4d2fb8d8a9006607dee9b688b7b4ca7b5d50fc2df31a170305d0c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1798
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T13:54:03.524Z to 2026-12-24T13:54:03.923Z, HTTP 200, SHA-256 c4d0de9c2435ff3b86c64e376f76ed51b2d5c9aaa8118060b0dbae5112c06961
+Page 2: 2026-12-24T13:54:03.925Z to 2026-12-24T13:54:04.293Z, HTTP 200, SHA-256 068664f265c8845acaebc2aa6714bfc5750925285583c6efedbcca35baee500f
+Private snapshot SHA-256 (uncompressed): f389f2581fea0be8203505e4c09605c88ef2fe8f474067fc360086d08ac3480d
