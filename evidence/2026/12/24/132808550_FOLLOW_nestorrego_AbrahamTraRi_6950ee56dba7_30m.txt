@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132808550_FOLLOW_nestorrego_AbrahamTraRi_6950ee56dba7.txt
+Original SHA-256: 24689ae542cf99c6586a46a1d1f8c340a247dea595a538e33ac576e5b9ba17f9
+Change: FOLLOW @nestorrego (ID 435720619) -> @AbrahamTraRi (ID 1411976345341542402)
+Original observation (UTC): 2026-12-24T13:28:08.550Z
+Verified at (UTC): 2026-12-24T13:58:11.396Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T13:28:09.099Z
+Profile response SHA-256: 407f1aa15cbf3d8b440f4e462478ea4cf2a1e86e4e5d5b4a8f7725ceef37f266
+Latest visible post (UTC): 2026-12-23T17:03:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3240
+GET https://api.twitter.com/2/users/435720619/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T13:58:09.866Z to 2026-12-24T13:58:10.284Z, HTTP 200, SHA-256 b2ddc5f82fe90568829f14ab608c2b32dea00251a67b203e970e933d0eb71e6c
+Page 2: 2026-12-24T13:58:10.288Z to 2026-12-24T13:58:10.668Z, HTTP 200, SHA-256 50f773421b56a34d8071a87cf069a62929bc8ebac160755b22753bed8a92b63a
+Page 3: 2026-12-24T13:58:10.675Z to 2026-12-24T13:58:11.084Z, HTTP 200, SHA-256 36a4de3822f2a534013af06076224a427e600155110c14f1010f16f627aceb9a
+Page 4: 2026-12-24T13:58:11.087Z to 2026-12-24T13:58:11.396Z, HTTP 200, SHA-256 30d1ec6a40c1aa63f285a34bb91c496f566a8d610877b8651145b1992eb0da10
+Private snapshot SHA-256 (uncompressed): dd093ea2b855a01f3f1f62a36b65b45fcc573fedb9311e867d6f4bc10965b3fd
