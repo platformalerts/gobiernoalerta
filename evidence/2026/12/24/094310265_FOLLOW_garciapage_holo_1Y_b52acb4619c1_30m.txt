@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094310265_FOLLOW_garciapage_holo_1Y_b52acb4619c1.txt
+Original SHA-256: ac5d6fed4438a10dbba34269145ee2d2bb568048b5b215204c68b1a55eb16118
+Change: FOLLOW @garciapage (ID 162409872) -> @holo_1Y (ID 292782796)
+Original observation (UTC): 2026-12-24T09:43:10.265Z
+Verified at (UTC): 2026-12-24T10:13:21.847Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T09:43:20.934Z
+Profile response SHA-256: c806fdd6893f56f053773916f64daf58e0d26bb78e4cadd4428ab83fcd6cda7e
+Latest visible post (UTC): 2026-12-24T09:35:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4138
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T10:13:19.852Z to 2026-12-24T10:13:20.234Z, HTTP 200, SHA-256 5a01a134f0b311c3bec67e13eee78fd023848bfdc834dc3428a68f2083b68c68
+Page 2: 2026-12-24T10:13:20.236Z to 2026-12-24T10:13:20.786Z, HTTP 200, SHA-256 fd8e9e89644b91caecb44b7a8d114979b41ca3d5d49cec8e1f40a97b04809d7d
+Page 3: 2026-12-24T10:13:20.792Z to 2026-12-24T10:13:21.140Z, HTTP 200, SHA-256 3022dd70d102f495cc073f1ae114b92b463214ada72d48c4d662700073a6d30c
+Page 4: 2026-12-24T10:13:21.142Z to 2026-12-24T10:13:21.616Z, HTTP 200, SHA-256 1e4489ead101727d7104aabe8c1446e280e2d6f66459609290bccc0a4ece5eb8
+Page 5: 2026-12-24T10:13:21.620Z to 2026-12-24T10:13:21.847Z, HTTP 200, SHA-256 15af87581c22841e920daaf2eecf0b6cde41f61a5b3ef051b39c62592b34cf05
+Private snapshot SHA-256 (uncompressed): 5d54af380967cf88c9f35c8fded038781771693997ac07f18b35d9f8d7f9301c
