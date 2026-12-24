@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 164034716_FOLLOW_segittur_juanmalamet_b2604e9c81ba
+Change: FOLLOW (inferred from account IDs)
+Source: @segittur (ID 44964161) https://x.com/segittur
+Target: @juanmalamet (ID 183697175) https://x.com/juanmalamet
+X account fields (JSON extract): {"id":"183697175","name":"Juanma Lamet","username":"juanmalamet"}
+Observed at (UTC): 2026-12-24T16:40:34.716Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1346
+GET https://api.twitter.com/2/users/44964161/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T15:38:08.748Z to 2026-12-24T15:38:09.288Z, HTTP 200, SHA-256 052a60b3f1a3208542baddbaee5f1285e81ee9048574eae059aca3cb43f03143
+Page 2: 2026-12-24T15:38:09.293Z to 2026-12-24T15:38:09.618Z, HTTP 200, SHA-256 b3d99cada677a348332d8e8c0c0da3567aa05ebe12feb5075204d18ad995a19d
+Private snapshot SHA-256 (uncompressed): d196de19fb4f307a748b49845b8651e15db8c0fa37a7c5d1d1a6bb76f953cc20
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1347
+GET https://api.twitter.com/2/users/44964161/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T16:40:33.985Z to 2026-12-24T16:40:34.413Z, HTTP 200, SHA-256 35991084325dc3bd359c5c6d665656b5daeb8ef3252f262a3a3941b96cb22eca
+Page 2: 2026-12-24T16:40:34.415Z to 2026-12-24T16:40:34.716Z, HTTP 200, SHA-256 ba305b9dbe08cdbb5472c4db29ef5132e48033eef97603708f131c671696b929
+Private snapshot SHA-256 (uncompressed): 9580175ef113ebe86bcf69a87f9414b33976aaad275e509ede089b231e029a93
