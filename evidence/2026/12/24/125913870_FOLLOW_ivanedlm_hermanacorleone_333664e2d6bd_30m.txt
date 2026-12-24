@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125913870_FOLLOW_ivanedlm_hermanacorleone_333664e2d6bd.txt
+Original SHA-256: 3d15449efbbeb951d92955392a932fb11c820dac26375408a56167dafc40e6f5
+Change: FOLLOW @ivanedlm (ID 48976307) -> @hermanacorleone (ID 588607995)
+Original observation (UTC): 2026-12-24T12:59:13.870Z
+Verified at (UTC): 2026-12-24T13:29:25.670Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T12:59:17.130Z
+Profile response SHA-256: f274b162df93afdfd729746ec73947c47b043cdd08a7b8b989f339044634b71a
+Latest visible post (UTC): 2026-12-24T11:19:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4333
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T13:29:23.858Z to 2026-12-24T13:29:24.244Z, HTTP 200, SHA-256 010bf7f630e7f01a86585f2edeeb6c0e0062df7c2095ee799be9aa3530067b17
+Page 2: 2026-12-24T13:29:24.247Z to 2026-12-24T13:29:24.599Z, HTTP 200, SHA-256 3a3169cedec75b2599fe34626ebd8d6ac81059ff61ad23b2f12331c85f9f5627
+Page 3: 2026-12-24T13:29:24.609Z to 2026-12-24T13:29:25.024Z, HTTP 200, SHA-256 318d98c40628de58335dcce57d036b3c6c7ee28f39f926f68f195f0502531bb6
+Page 4: 2026-12-24T13:29:25.029Z to 2026-12-24T13:29:25.390Z, HTTP 200, SHA-256 749325bb63ae353b321978c1e7499c60ea20235c252d84b59326d10e25b6eedc
+Page 5: 2026-12-24T13:29:25.394Z to 2026-12-24T13:29:25.670Z, HTTP 200, SHA-256 313042c8fbce9260b214508c39e1d526b9237700a511bf3e574222d4a4275e98
+Private snapshot SHA-256 (uncompressed): 8853b202dcbbd24126f706b0f6689493dccfde544ce3cdee53207928db98e9c1
