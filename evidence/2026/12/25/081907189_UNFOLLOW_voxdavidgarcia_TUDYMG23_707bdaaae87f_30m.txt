@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081907189_UNFOLLOW_voxdavidgarcia_TUDYMG23_707bdaaae87f.txt
+Original SHA-256: e38be4005cd633159e0a9c467ab71b6b13d927dbdaf2c2bb0d28804a2f18fb44
+Change: UNFOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @TUDYMG23 (ID 833752594052956160)
+Original observation (UTC): 2026-12-25T08:19:07.189Z
+Verified at (UTC): 2026-12-25T08:49:17.909Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T08:19:13.053Z
+Profile response SHA-256: 4adffe3a6f0d83310a31c9d24b0a02620a31e1f3198b21f204f472d062b31dd0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2871
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T08:49:16.846Z to 2026-12-25T08:49:17.181Z, HTTP 200, SHA-256 bfc540b00b671fa19946e5b78637733135e59983493c374b32dc5d8cfa1bb5de
+Page 2: 2026-12-25T08:49:17.184Z to 2026-12-25T08:49:17.531Z, HTTP 200, SHA-256 38f490e08930bcd19e4644948c3ddaa86e9781e58345bddfc6264cc9ad2e413c
+Page 3: 2026-12-25T08:49:17.535Z to 2026-12-25T08:49:17.909Z, HTTP 200, SHA-256 aec20ca725243becab095ae50c5308588a9011ac7fcd90a6f575470d79f67544
+Private snapshot SHA-256 (uncompressed): 98f208cfa233ccb457d1bfabf734504288d63ca22a9a2b15d271809e541a6bb2
