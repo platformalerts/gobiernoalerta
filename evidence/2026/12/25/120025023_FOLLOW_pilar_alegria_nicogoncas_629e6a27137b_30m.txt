@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120025023_FOLLOW_pilar_alegria_nicogoncas_629e6a27137b.txt
+Original SHA-256: 1bee0b573336c1d3a0f057ba6eb0f7fb431f936228266c88659c97a4a28cb444
+Change: FOLLOW @pilar_alegria (ID 399370765) -> @nicogoncas (ID 10622932)
+Original observation (UTC): 2026-12-25T12:00:25.023Z
+Verified at (UTC): 2026-12-25T12:30:27.122Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T12:00:27.182Z
+Profile response SHA-256: e8c49325d645e5b7d5018c66cdb2a3ac1aef5f13bc97970490ed14e298cac485
+Latest visible post (UTC): 2026-12-24T23:58:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2264
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T12:30:25.854Z to 2026-12-25T12:30:26.355Z, HTTP 200, SHA-256 d9748a96f35bc1ce3cd5bfa266bca32bd7666e6f5a2604457663c65f5375aa8b
+Page 2: 2026-12-25T12:30:26.357Z to 2026-12-25T12:30:26.882Z, HTTP 200, SHA-256 b6469c26edf4262fc79c72812c8b1f7e817a37a3fb2bcf0ace2a481756fe0acb
+Page 3: 2026-12-25T12:30:26.884Z to 2026-12-25T12:30:27.122Z, HTTP 200, SHA-256 3e738292b4d7081bbafe46bce818e5753a8610c5f224550a673311985c2dfa5a
+Private snapshot SHA-256 (uncompressed): 158d170e11e130f212d8bd28918d21485ff6dbf6ba317883aef3d90755ba0554
