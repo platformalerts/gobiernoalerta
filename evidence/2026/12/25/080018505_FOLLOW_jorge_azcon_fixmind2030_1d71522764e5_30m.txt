@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080018505_FOLLOW_jorge_azcon_fixmind2030_1d71522764e5.txt
+Original SHA-256: f9b31c602d4dfce5e882c43a03fd90d3f91239d5e7a7f94b5de31531e17c18bf
+Change: FOLLOW @jorge_azcon (ID 270827206) -> @fixmind2030 (ID 1481454511734542337)
+Original observation (UTC): 2026-12-25T08:00:18.505Z
+Verified at (UTC): 2026-12-25T08:30:27.607Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T08:00:29.151Z
+Profile response SHA-256: b86c1b415da086337b1338fadc6eae8f0bf2e1bc977d8e71d72d93166ae4eaef
+Latest visible post (UTC): 2026-12-25T07:13:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1151
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T08:30:26.841Z to 2026-12-25T08:30:27.361Z, HTTP 200, SHA-256 56079a36d244ac29bb994bfe954874f70df0dbf08678205455baf1ac9eff9e35
+Page 2: 2026-12-25T08:30:27.365Z to 2026-12-25T08:30:27.607Z, HTTP 200, SHA-256 6f25366c48db10d626fabf9f235e612db34720fff5ae00cf42eed8220dc3c0ca
+Private snapshot SHA-256 (uncompressed): 0e9015eed859823d4854b21705e8025e642bf7224aa9dc9db2191b2c8c1cc254
