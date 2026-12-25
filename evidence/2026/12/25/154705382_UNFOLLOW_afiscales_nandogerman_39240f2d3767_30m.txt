@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154705382_UNFOLLOW_afiscales_nandogerman_39240f2d3767.txt
+Original SHA-256: 425f02af75f908a420be6bcfac0f6cbc3f7831868582aa7d312c72204b1af98f
+Change: UNFOLLOW @afiscales (ID 925634497) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-25T15:47:05.382Z
+Verified at (UTC): 2026-12-25T16:17:07.108Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T15:47:15.615Z
+Profile response SHA-256: ef5dfa4971816a760fbe0195afd2970df459700f7e6b7c8a03eaa74dc1d4f2fd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 396
+GET https://api.twitter.com/2/users/925634497/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T16:17:06.840Z to 2026-12-25T16:17:07.108Z, HTTP 200, SHA-256 7dbd147084027a32b2751640a2ccdd9db1591bd7cf6099cd7b8aced257b6211c
+Private snapshot SHA-256 (uncompressed): aa481e16af73164ef5a0c2b232edbd45bb3fa34e1f3a1f191bd573399cc3f589
