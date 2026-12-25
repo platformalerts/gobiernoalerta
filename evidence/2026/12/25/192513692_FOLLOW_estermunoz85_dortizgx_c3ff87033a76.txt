@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 192513692_FOLLOW_estermunoz85_dortizgx_c3ff87033a76
+Change: FOLLOW (inferred from account IDs)
+Source: @estermunoz85 (ID 96952331) https://x.com/estermunoz85
+Target: @dortizgx (ID 149211936) https://x.com/dortizgx
+X account fields (JSON extract): {"id":"149211936","name":"Daniel Ortiz 🇪🇸","username":"dortizgx"}
+Observed at (UTC): 2026-12-25T19:25:13.692Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2895
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T18:54:04.881Z to 2026-12-25T18:54:05.324Z, HTTP 200, SHA-256 839531a07270bd0bfa406e5c4a9dab621b1b100db990cf9d2fc68bfd18628df8
+Page 2: 2026-12-25T18:54:05.330Z to 2026-12-25T18:54:05.716Z, HTTP 200, SHA-256 bd139e11bc38afdede4eacda63c1a21846c9d1f12a9484727dd63a67f29293ef
+Page 3: 2026-12-25T18:54:05.718Z to 2026-12-25T18:54:06.126Z, HTTP 200, SHA-256 75f07afdbc33d5e009beb4c3995802e752b9f0d2480ad64e5e6b539300e8c095
+Private snapshot SHA-256 (uncompressed): c264db3dd29a00f4dc5787bfbfcd00a1ff4d3fa8c882812d41089a7aad9fda32
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2896
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T19:25:12.485Z to 2026-12-25T19:25:12.833Z, HTTP 200, SHA-256 266db2df1f6f5eba27d8d2a5a7ca5b353b97f92ad0317e38e04c2d0d89525b3e
+Page 2: 2026-12-25T19:25:12.834Z to 2026-12-25T19:25:13.268Z, HTTP 200, SHA-256 a3f72f24fdf8100f6bc3e1975e313fcab21476fcdbef684c1af07a3fc9c8bd36
+Page 3: 2026-12-25T19:25:13.272Z to 2026-12-25T19:25:13.692Z, HTTP 200, SHA-256 6f6adaf9a02b0f436b4c9bb95edd7f1d6a578a6a9c3cde6dcb38f7f1eda3cb1a
+Private snapshot SHA-256 (uncompressed): d0a5544b1a245e0a1f9914a4db62dc230240c5d1a85f29928e59c23e7b8d0edf
