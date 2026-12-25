@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 120524691_UNFOLLOW_notarios_es_nandogerman_f22b7e69fac3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @notarios_es (ID 929576971) https://x.com/notarios_es
+Target: @nandogerman (ID 388222859) https://x.com/nandogerman
+X account fields (JSON extract): {"id":"388222859","name":"nandogerman","username":"nandogerman"}
+Observed at (UTC): 2026-12-25T12:05:24.691Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1576
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T05:49:40.496Z to 2026-12-25T05:49:40.965Z, HTTP 200, SHA-256 aa1d929c2e499e2c5fddab19dc1ac621fb2b746ea5a3dfaccc6945cec37a2f41
+Page 2: 2026-12-25T05:49:40.967Z to 2026-12-25T05:49:41.276Z, HTTP 200, SHA-256 81cb42fe929c398642220ceeaa28e2e233266d552a4e0cdc4fcbee0d5cc37a40
+Private snapshot SHA-256 (uncompressed): 9560d2f18040db585369621d0f297b9a22b8c50484882e0e9a17bf17557a071c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1575
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T12:05:23.803Z to 2026-12-25T12:05:24.267Z, HTTP 200, SHA-256 c085b3fbaae4d6ecdf58789f6aa4b1c2c3d17222f099344499c2e1a8599238fb
+Page 2: 2026-12-25T12:05:24.273Z to 2026-12-25T12:05:24.691Z, HTTP 200, SHA-256 02d9e7c8263bf4ce0ccee5f41676dc7f21fcab1977c728371963242ea9fe33bc
+Private snapshot SHA-256 (uncompressed): c9053919f2b5f55e3a1be40417039c6daa60557ba362df3bd5c86a10d33b9855
