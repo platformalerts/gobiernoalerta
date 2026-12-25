@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042920392_FOLLOW_jc_girauta_AfroGlobalEvent_d2aee4a80f1e.txt
+Original SHA-256: 0f63a9be51938a49f42602c59b2c005e9976c89575b19674e8e6e91916b4417d
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @AfroGlobalEvent (ID 2102385796971950080)
+Original observation (UTC): 2026-12-25T04:29:20.392Z
+Verified at (UTC): 2026-12-25T04:59:27.784Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T04:29:26.155Z
+Profile response SHA-256: 9f1e1d1518b1f654fbc519bd3913b8f666b4fd6ca5186310596af5c99901193d
+Latest visible post (UTC): 2026-12-24T21:39:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T04:59:27.447Z to 2026-12-25T04:59:27.784Z, HTTP 200, SHA-256 4685c1d11f46cfd92d5f2643a74adc90f75a07b81da7d4b9aca70bb3439087d5
+Private snapshot SHA-256 (uncompressed): e776fe110004d22be1f7c55d092274c92e7e95aa172d9a16e0837fff47d73bcb
