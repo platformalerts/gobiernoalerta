@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221812428_FOLLOW_joaquimboschgra_nandogerman_6b4eed3ec993.txt
+Original SHA-256: 111314e12a27fe9f0c8d757037e69384e7c99b49a0318fd60fa1be350177cf6a
+Change: FOLLOW @joaquimboschgra (ID 337016752) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-25T22:18:12.428Z
+Verified at (UTC): 2026-12-25T22:48:22.168Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T22:18:14.075Z
+Profile response SHA-256: cd50d32a1fd750fa29d3f8af5c4f342bfef7d45f80d0bd155c699f75774b727a
+Latest visible post (UTC): 2026-12-25T19:22:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2567
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T22:48:20.848Z to 2026-12-25T22:48:21.378Z, HTTP 200, SHA-256 71af9a59e6a05ec80056a32b0fa5adcf35988b76404264d572e4a5fb30ba461c
+Page 2: 2026-12-25T22:48:21.381Z to 2026-12-25T22:48:21.816Z, HTTP 200, SHA-256 ba37e7c09fc36bd32469d7d169de45f94635555dabc1caec5749ae7c650f83d3
+Page 3: 2026-12-25T22:48:21.822Z to 2026-12-25T22:48:22.168Z, HTTP 200, SHA-256 56fff08aca728ed7b860842e2e5463d10111d5ed2f1a3331330813bdc76568d1
+Private snapshot SHA-256 (uncompressed): 101724fea3a0d801175af88a1e81eb9499215088342737cdf7b5780104a0b2af
