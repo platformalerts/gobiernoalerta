@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140114901_UNFOLLOW_lilithverstryng_reguera_pascual_396968e7853f.txt
+Original SHA-256: 0698167f23a0e1d5c718eab4ef4d554e207472543397ec67274eac5adb020643
+Change: UNFOLLOW @lilithverstryng (ID 4355812876) -> @reguera_pascual (ID 1486389990695313413)
+Original observation (UTC): 2026-12-25T14:01:14.901Z
+Verified at (UTC): 2026-12-25T14:31:16.162Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T14:01:23.035Z
+Profile response SHA-256: 4fd1baf51b7cab2789df8a422f4020768c36f976ed9596475578c299e0d48802
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1652
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T14:31:15.420Z to 2026-12-25T14:31:15.755Z, HTTP 200, SHA-256 bf64e98ec800cc38a903e3c5dfc9b7307598d5779291cc7617bbdda84b0a821c
+Page 2: 2026-12-25T14:31:15.758Z to 2026-12-25T14:31:16.162Z, HTTP 200, SHA-256 c2f5ef36a98e85876a9cfbcf91b411551b946f14d4efb93097d23d10723121fc
+Private snapshot SHA-256 (uncompressed): 7face74c0a38f7238c0117be5234f23a199a9e1bd3e374e71282ade23df7ef71
