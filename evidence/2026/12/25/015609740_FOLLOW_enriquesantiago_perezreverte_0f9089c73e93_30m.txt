@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015609740_FOLLOW_enriquesantiago_perezreverte_0f9089c73e93.txt
+Original SHA-256: 2c0010c9508544f9696a09c4022fc65409c145732c87b4ff9ef50c9acc2a2904
+Change: FOLLOW @enriquesantiago (ID 293012562) -> @perezreverte (ID 111933542)
+Original observation (UTC): 2026-12-25T01:56:09.740Z
+Verified at (UTC): 2026-12-25T02:26:19.944Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T01:56:11.125Z
+Profile response SHA-256: 7c64c5009647212e16e5ae4308fad433f267fbce361c8b2eae77c0f43c909687
+Latest visible post (UTC): 2026-12-24T17:29:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2359
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T02:26:18.843Z to 2026-12-25T02:26:19.257Z, HTTP 200, SHA-256 96f8b2cbfe8705617d10acf177ab47fd9401f0744e05636e26d1b14a96866197
+Page 2: 2026-12-25T02:26:19.260Z to 2026-12-25T02:26:19.677Z, HTTP 200, SHA-256 090a3b0d3302794680287ace216e8678e8ff1e964f485060c2d957111ba4b451
+Page 3: 2026-12-25T02:26:19.681Z to 2026-12-25T02:26:19.944Z, HTTP 200, SHA-256 74b11e30817f4a5ec95e5dfeec6437395bd940c322b5f6fbbb527c1dbcda0fa6
+Private snapshot SHA-256 (uncompressed): 5ce013e01584b8aaba2e8ec7c1d4a52b2543391f68e994c6b10e06bf0b997111
