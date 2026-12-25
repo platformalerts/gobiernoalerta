@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 233620965_FOLLOW_patxilopez_cinemadavid_421f48438e3c
+Change: FOLLOW (inferred from account IDs)
+Source: @patxilopez (ID 16084460) https://x.com/patxilopez
+Target: @cinemadavid (ID 1704861950) https://x.com/cinemadavid
+X account fields (JSON extract): {"id":"1704861950","name":"David Bernal","username":"cinemadavid"}
+Observed at (UTC): 2026-12-25T23:36:20.965Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2631
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T18:01:05.259Z to 2026-12-25T18:01:05.619Z, HTTP 200, SHA-256 95b18f087e29ade5f563a3e20d23836962687210cc1b0df217c7105b4675f7e6
+Page 2: 2026-12-25T18:01:05.623Z to 2026-12-25T18:01:05.976Z, HTTP 200, SHA-256 d09a14caab9d93f0f8069ae09e89cf14e1939e72e83024596eae530a4e380e69
+Page 3: 2026-12-25T18:01:05.979Z to 2026-12-25T18:01:06.279Z, HTTP 200, SHA-256 11fa8db515888e2bbd7a1b9feb78c13a18b81457f5581706093679e416d7ca96
+Private snapshot SHA-256 (uncompressed): fad64517cc00402e1bfb7c3188f2d5f0b73174b91a9f22a5e44d271494a3ba28
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2632
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T23:36:19.949Z to 2026-12-25T23:36:20.306Z, HTTP 200, SHA-256 12c9b36119126c2051b135f6340033df07b05f11bd9beef077c2b8e3dd501d8a
+Page 2: 2026-12-25T23:36:20.308Z to 2026-12-25T23:36:20.655Z, HTTP 200, SHA-256 1856e7d1148625e7600043d4935821b9ad41af7706d239776cc564756c8da6b7
+Page 3: 2026-12-25T23:36:20.659Z to 2026-12-25T23:36:20.965Z, HTTP 200, SHA-256 8246c512d1a93e129424c022ecffdeb53115a90e0a43f300bfe2281d4a15e740
+Private snapshot SHA-256 (uncompressed): 9176211a0b21c71477654f9a015832450f8e8859b86ca0b4c2f1167064ec6f68
