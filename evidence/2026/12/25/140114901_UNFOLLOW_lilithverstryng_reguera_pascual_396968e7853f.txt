@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 140114901_UNFOLLOW_lilithverstryng_reguera_pascual_396968e7853f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @lilithverstryng (ID 4355812876) https://x.com/lilithverstryng
+Target: @reguera_pascual (ID 1486389990695313413) https://x.com/reguera_pascual
+X account fields (JSON extract): {"id":"1486389990695313413","name":"Iván Reguera","username":"reguera_pascual"}
+Observed at (UTC): 2026-12-25T14:01:14.901Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1653
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T04:53:08.751Z to 2026-12-24T04:53:09.095Z, HTTP 200, SHA-256 f22e0d674d87e9dea3c8c2777423cb9762d21b45ad9d2763c49c3aa7420664a8
+Page 2: 2026-12-24T04:53:09.103Z to 2026-12-24T04:53:09.414Z, HTTP 200, SHA-256 231eff66dcc4fcf837b18a0a737161af968b8ec6350ea18e93d2ce967f07e66a
+Private snapshot SHA-256 (uncompressed): a471e2cc2fbb99da4c99005f407d2412a0752eb5966a02ad3d290a6c9a18ab1b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1652
+GET https://api.twitter.com/2/users/4355812876/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T14:01:14.143Z to 2026-12-25T14:01:14.529Z, HTTP 200, SHA-256 bf64e98ec800cc38a903e3c5dfc9b7307598d5779291cc7617bbdda84b0a821c
+Page 2: 2026-12-25T14:01:14.534Z to 2026-12-25T14:01:14.901Z, HTTP 200, SHA-256 c2f5ef36a98e85876a9cfbcf91b411551b946f14d4efb93097d23d10723121fc
+Private snapshot SHA-256 (uncompressed): 9dcb24899cb9c88cdd218ec1b5d375af607984019179e0e9c418fecd599d2586
