@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 053745577_UNFOLLOW_ortega_smith_drmpedro_b64508c0a00c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ortega_smith (ID 1118941682) https://x.com/ortega_smith
+Target: @drmpedro (ID 245516705) https://x.com/drmpedro
+X account fields (JSON extract): {"id":"245516705","name":"Pedro 🇪🇸⭐️⭐️🇪🇸","username":"drmpedro"}
+Observed at (UTC): 2026-12-25T05:37:45.577Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T14:57:14.886Z to 2026-12-24T14:57:15.230Z, HTTP 200, SHA-256 2ea279936d36dbe54ace9f1583d8c8baef94663353cd4734075c3b54a289eea4
+Private snapshot SHA-256 (uncompressed): 555f0c72746471cbfceba8b46c9b2ecf478a70b35f5b2609319ad2d70c9a7ed1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 719
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T05:37:45.218Z to 2026-12-25T05:37:45.577Z, HTTP 200, SHA-256 e45060b494b690a1823fb4f349fb210562e5288323a48025dc6d6cd352aa90a3
+Private snapshot SHA-256 (uncompressed): 0d3825c1e3b0b225ff2c67d4143cd473b0b8f4a99c68d544fa57d3f6a8503c03
