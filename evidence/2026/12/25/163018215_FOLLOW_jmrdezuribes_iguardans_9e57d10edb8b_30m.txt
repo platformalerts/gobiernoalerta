@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163018215_FOLLOW_jmrdezuribes_iguardans_9e57d10edb8b.txt
+Original SHA-256: d99f6c5c6b5f8d73cf9ae1f67a078f02306df6f202ef4c082cabf4480d03f58c
+Change: FOLLOW @jmrdezuribes (ID 480581884) -> @iguardans (ID 35066609)
+Original observation (UTC): 2026-12-25T16:30:18.215Z
+Verified at (UTC): 2026-12-25T17:00:21.415Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T16:30:29.067Z
+Profile response SHA-256: 53164a8fa55ae12212ecb1c8dd13bd32705327b6cf741e5f050e4302b8e6b406
+Latest visible post (UTC): 2026-12-25T12:05:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6125
+GET https://api.twitter.com/2/users/480581884/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-25T17:00:18.854Z to 2026-12-25T17:00:19.262Z, HTTP 200, SHA-256 4c31850dcbfdca0667e233aea8afaa4110dd8640ac646f1e4c257bb672d40415
+Page 2: 2026-12-25T17:00:19.265Z to 2026-12-25T17:00:19.697Z, HTTP 200, SHA-256 6fbf90b5c172b91c2222e4d6aa59da27f98021a4398be6c18c0703bd05ce424f
+Page 3: 2026-12-25T17:00:19.699Z to 2026-12-25T17:00:20.025Z, HTTP 200, SHA-256 cb2757918c57e38c598e886782b690c39fc977dbe5c8e46ddb7cd627794df055
+Page 4: 2026-12-25T17:00:20.029Z to 2026-12-25T17:00:20.354Z, HTTP 200, SHA-256 e2e32c42422ce35b059242e76b0a96e55970fd225833245a89abb25b7f943e9d
+Page 5: 2026-12-25T17:00:20.358Z to 2026-12-25T17:00:20.777Z, HTTP 200, SHA-256 6304598d2c75cee4655635e6bfd25927ee111f9e8991a9d868232cc3034dc323
+Page 6: 2026-12-25T17:00:20.781Z to 2026-12-25T17:00:21.172Z, HTTP 200, SHA-256 5907e5b697c5babcb07823d908c2415216d1099a85dd7f8f9ee683eaf8fb36e4
+Page 7: 2026-12-25T17:00:21.174Z to 2026-12-25T17:00:21.415Z, HTTP 200, SHA-256 133f4dc3bda0b7494c6ee3e69484746e82e7a71b5119ef6105e27caeec582ee3
+Private snapshot SHA-256 (uncompressed): 6a551fad282a5f98dda2b3d3fb970db42ac67410bf9e81a16af0dde1ae897133
