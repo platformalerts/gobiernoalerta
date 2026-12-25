@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 015609740_FOLLOW_enriquesantiago_perezreverte_0f9089c73e93
+Change: FOLLOW (inferred from account IDs)
+Source: @enriquesantiago (ID 293012562) https://x.com/enriquesantiago
+Target: @perezreverte (ID 111933542) https://x.com/perezreverte
+X account fields (JSON extract): {"id":"111933542","name":"Arturo Pérez-Reverte","username":"perezreverte"}
+Observed at (UTC): 2026-12-25T01:56:09.740Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2358
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T15:55:35.155Z to 2026-12-24T15:55:35.599Z, HTTP 200, SHA-256 01d3749b77bf1d286784523f4f8dabc05b08975b2378a41ed2e03408098e8afb
+Page 2: 2026-12-24T15:55:35.602Z to 2026-12-24T15:55:35.982Z, HTTP 200, SHA-256 25ab1aec06510d2873b3fd38c564735f4de7ae3eb597bce721a651831f96f98d
+Page 3: 2026-12-24T15:55:35.987Z to 2026-12-24T15:55:36.286Z, HTTP 200, SHA-256 f441a0936a89a256a4a567a06bf343a7c343d64dc66c6804befcbba76cfd128d
+Private snapshot SHA-256 (uncompressed): 98cd6611f0cb4a6f66dd05cffe1748135b8c3cea4a9c1d74d9e078e946bbf733
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2359
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T01:56:08.653Z to 2026-12-25T01:56:09.010Z, HTTP 200, SHA-256 96f8b2cbfe8705617d10acf177ab47fd9401f0744e05636e26d1b14a96866197
+Page 2: 2026-12-25T01:56:09.015Z to 2026-12-25T01:56:09.420Z, HTTP 200, SHA-256 090a3b0d3302794680287ace216e8678e8ff1e964f485060c2d957111ba4b451
+Page 3: 2026-12-25T01:56:09.422Z to 2026-12-25T01:56:09.740Z, HTTP 200, SHA-256 74b11e30817f4a5ec95e5dfeec6437395bd940c322b5f6fbbb527c1dbcda0fa6
+Private snapshot SHA-256 (uncompressed): 8960dc3bbe0acbe0e7bb26b4805effdb81aa93b96407ffaef2fe04f8324f397d
