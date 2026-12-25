@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 220315875_UNFOLLOW_jc_girauta_o_deconstruido_70dd871c3ccd
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @o_deconstruido (ID 1587411050135265281) https://x.com/o_deconstruido
+X account fields (JSON extract): {"id":"1587411050135265281","name":"Onvre Deconstruido","username":"o_deconstruido"}
+Observed at (UTC): 2026-12-25T22:03:15.875Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 924
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T17:43:16.816Z to 2026-12-25T17:43:17.142Z, HTTP 200, SHA-256 be9637280e03db60bc8600a4d2faee9223dcd174f76bc257633ee5ee97247bd0
+Private snapshot SHA-256 (uncompressed): 8dc8efc7e8e2063b50e496f2b02a2bb8e48fb74f851ea8f380f4a83d22a1c22d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 924
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T22:03:15.549Z to 2026-12-25T22:03:15.875Z, HTTP 200, SHA-256 6cff8ff6aab2d9ef3125c0f272aa154881303b0136aef26685b419d36b5b3e75
+Private snapshot SHA-256 (uncompressed): 2ae13202e7b50cc9df32d4a17a673fb7e24091f898d56da070714a127a67aaac
