@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162717992_FOLLOW_maspais_es_IbonGutierrez_f0543abf0f4c.txt
+Original SHA-256: c1a2249c04ba2a8b6355bea83879214883030b2b60d07615bb1abbab54b9acd9
+Change: FOLLOW @maspais_es (ID 1173373987726008321) -> @IbonGutierrez (ID 2889443158)
+Original observation (UTC): 2026-12-25T16:27:17.992Z
+Verified at (UTC): 2026-12-25T16:57:23.143Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T16:27:25.043Z
+Profile response SHA-256: 62eeeb2d2d20f9929ae40e05223cda796c2619c0fb280a174b39eb0f3a325179
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 600
+GET https://api.twitter.com/2/users/1173373987726008321/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T16:57:22.850Z to 2026-12-25T16:57:23.143Z, HTTP 200, SHA-256 d370f36cc21c13938c56519bc1a1e31b660eac845c2bfb65abee4e174995068e
+Private snapshot SHA-256 (uncompressed): 9dc0ed6189e0869ed4c3af376d40b238ea368b4cca0087a05aa1b2d9d9479f8a
