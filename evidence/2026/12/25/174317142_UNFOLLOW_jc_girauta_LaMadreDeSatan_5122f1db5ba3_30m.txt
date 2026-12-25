@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174317142_UNFOLLOW_jc_girauta_LaMadreDeSatan_5122f1db5ba3.txt
+Original SHA-256: 1c9fd2d489bdbcc5f79af028435779718870d780f6a550b759254780f4c390e2
+Change: UNFOLLOW @jc_girauta (ID 1833826504737738752) -> @LaMadreDeSatan (ID 1400034025671204865)
+Original observation (UTC): 2026-12-25T17:43:17.142Z
+Verified at (UTC): 2026-12-25T18:13:26.328Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T17:43:29.301Z
+Profile response SHA-256: 6eb56b43906692ffdfb5f6dc7336f079ad9f71bc11f988adc42c66152feafe82
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 924
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T18:13:25.894Z to 2026-12-25T18:13:26.328Z, HTTP 200, SHA-256 be9637280e03db60bc8600a4d2faee9223dcd174f76bc257633ee5ee97247bd0
+Private snapshot SHA-256 (uncompressed): 00d2ce4ae68e275fe4ebfa23df3789cd49e1fa27416ccaf9f109614ec8c42feb
