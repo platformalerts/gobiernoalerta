@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232727499_UNFOLLOW_datosgob_almu_hs_e85871516aac.txt
+Original SHA-256: b0e49098bee866f00a043e8a7fce70e17d031d21a68c56bc242589473c1763e4
+Change: UNFOLLOW @datosgob (ID 38187876) -> @almu_hs (ID 298641701)
+Original observation (UTC): 2026-12-25T23:27:27.499Z
+Verified at (UTC): 2026-12-25T23:57:30.126Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-25T23:27:33.308Z
+Profile response SHA-256: f27546e4be84a0f41057bf552857bd37d25b9dd3105f1a32cc9a8587c47b85ad
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2840
+GET https://api.twitter.com/2/users/38187876/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T23:57:28.977Z to 2026-12-25T23:57:29.382Z, HTTP 200, SHA-256 dcacc715424bcd619917b1ce8df55e1aab0f80453f6d9a2487abcc578165b6e4
+Page 2: 2026-12-25T23:57:29.384Z to 2026-12-25T23:57:29.736Z, HTTP 200, SHA-256 2a0867d2e963c61078ebd522642175a2ca09fc32a0c5afa6fcb5d9ee99e698d7
+Page 3: 2026-12-25T23:57:29.740Z to 2026-12-25T23:57:30.126Z, HTTP 200, SHA-256 3433ab63ac1cd8172d1c2ddc67d2385e39e33517aebd271a5231a4531576d95a
+Private snapshot SHA-256 (uncompressed): d1da2159f13da5eb0d0956bfce5fd3086d0a4f05d815e5b25c03267408573f5a
