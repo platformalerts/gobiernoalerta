@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153712961_UNFOLLOW_joaquimboschgra_Maribel60780973_3c53075cb800.txt
+Original SHA-256: 9193c17c123e4313ec0ff402d4dc05eb782465505a3528961c20e861fe22f46f
+Change: UNFOLLOW @joaquimboschgra (ID 337016752) -> @Maribel60780973 (ID 1257333393777405952)
+Original observation (UTC): 2026-12-25T15:37:12.961Z
+Verified at (UTC): 2026-12-25T16:07:15.069Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T15:37:16.077Z
+Profile response SHA-256: 6755d768bd16ab3ad2626b90a8dfbd958a3329514cea621f3a823b2fbb4a232e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2566
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T16:07:13.850Z to 2026-12-25T16:07:14.325Z, HTTP 200, SHA-256 71af9a59e6a05ec80056a32b0fa5adcf35988b76404264d572e4a5fb30ba461c
+Page 2: 2026-12-25T16:07:14.329Z to 2026-12-25T16:07:14.658Z, HTTP 200, SHA-256 9af61d91c3b2a8723e52cd58937984f46f2d7b9f9ff06f9e21590052624e31ea
+Page 3: 2026-12-25T16:07:14.664Z to 2026-12-25T16:07:15.069Z, HTTP 200, SHA-256 4a650557dc734b1d476b88241ec85e924fdd9616cac776de1d58d8949af15809
+Private snapshot SHA-256 (uncompressed): cb43eb358bbf09ba5a74bba5d200472679d0ea8fc52dc4df261762e3b0e5d9b9
