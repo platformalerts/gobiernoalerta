@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 042920392_FOLLOW_jc_girauta_AfroGlobalEvent_d2aee4a80f1e
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @AfroGlobalEvent (ID 2102385796971950080) https://x.com/AfroGlobalEvent
+X account fields (JSON extract): {"id":"2102385796971950080","name":"AfroGlobal","username":"AfroGlobalEvent"}
+Observed at (UTC): 2026-12-25T04:29:20.392Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 924
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T21:42:08.251Z to 2026-12-24T21:42:08.816Z, HTTP 200, SHA-256 8a398a53ee7c4976471d130e662e397aaa8fc0c2722dec2a60b4acfa5bfe0b14
+Private snapshot SHA-256 (uncompressed): 4db7503bd67913f93538cd57985a0a907649ad1e1a93ea053e8c17d449531e8b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T04:29:19.984Z to 2026-12-25T04:29:20.392Z, HTTP 200, SHA-256 4685c1d11f46cfd92d5f2643a74adc90f75a07b81da7d4b9aca70bb3439087d5
+Private snapshot SHA-256 (uncompressed): bd6f1f8dd4f8c73fb8f4c85394b4cbac277dd2ce3f1229438f32619151c9b79d
