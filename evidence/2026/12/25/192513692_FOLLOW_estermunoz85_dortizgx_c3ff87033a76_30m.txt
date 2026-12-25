@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192513692_FOLLOW_estermunoz85_dortizgx_c3ff87033a76.txt
+Original SHA-256: 549c372e301fffef1f88fd2aa387168a210cb345a2c05f74b588396b3e144cdb
+Change: FOLLOW @estermunoz85 (ID 96952331) -> @dortizgx (ID 149211936)
+Original observation (UTC): 2026-12-25T19:25:13.692Z
+Verified at (UTC): 2026-12-25T19:55:20.086Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T19:25:23.035Z
+Profile response SHA-256: 5c83444c5d32fae6f1a7738c786bd74eaee62d028d8cca13e184ce8dd1035c8c
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2896
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T19:55:18.845Z to 2026-12-25T19:55:19.276Z, HTTP 200, SHA-256 266db2df1f6f5eba27d8d2a5a7ca5b353b97f92ad0317e38e04c2d0d89525b3e
+Page 2: 2026-12-25T19:55:19.279Z to 2026-12-25T19:55:19.688Z, HTTP 200, SHA-256 a3f72f24fdf8100f6bc3e1975e313fcab21476fcdbef684c1af07a3fc9c8bd36
+Page 3: 2026-12-25T19:55:19.693Z to 2026-12-25T19:55:20.086Z, HTTP 200, SHA-256 6f6adaf9a02b0f436b4c9bb95edd7f1d6a578a6a9c3cde6dcb38f7f1eda3cb1a
+Private snapshot SHA-256 (uncompressed): dbe25c9960b2f8f82fbd04fc5b05225415e91a93675747a612ddb2826b29ecc5
