@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144722652_UNFOLLOW_gonzalezpons_TUDYMG23_b8b7a4afdd66.txt
+Original SHA-256: 3c21728d11af5a9597ad7003b463ee75b3a71c63aa79e7878c49ffe7ab7815a9
+Change: UNFOLLOW @gonzalezpons (ID 106231214) -> @TUDYMG23 (ID 833752594052956160)
+Original observation (UTC): 2026-12-25T14:47:22.652Z
+Verified at (UTC): 2026-12-25T15:17:33.494Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T14:47:34.042Z
+Profile response SHA-256: 4adffe3a6f0d83310a31c9d24b0a02620a31e1f3198b21f204f472d062b31dd0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5525
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-25T15:17:30.851Z to 2026-12-25T15:17:31.516Z, HTTP 200, SHA-256 732467f3610cb8ad2c65f5f0740a5ee6600b31fd51d39135f669b2f3368e801d
+Page 2: 2026-12-25T15:17:31.521Z to 2026-12-25T15:17:31.908Z, HTTP 200, SHA-256 f6c974c0e795ac96669d5c7d3ed20728aec5dc7f370ea362321b4317f274cb77
+Page 3: 2026-12-25T15:17:31.910Z to 2026-12-25T15:17:32.349Z, HTTP 200, SHA-256 995ec07877ca4486df89e6565a48fa7fbc7c9968d4c75fef1e73a2670fdefbb9
+Page 4: 2026-12-25T15:17:32.355Z to 2026-12-25T15:17:32.717Z, HTTP 200, SHA-256 189c99f29327dd903c1ff11e06acf40785107baf2901345eb5e64f6444451652
+Page 5: 2026-12-25T15:17:32.722Z to 2026-12-25T15:17:33.162Z, HTTP 200, SHA-256 2a12e3e94840ac6abdcf4421fe7517f252528db5d3af83d9645b3bfa025d9eb1
+Page 6: 2026-12-25T15:17:33.166Z to 2026-12-25T15:17:33.494Z, HTTP 200, SHA-256 848cac17371fe6f647364c2a31b62ea956daecab048d7a573c2e32e35f629775
+Private snapshot SHA-256 (uncompressed): 3c51a8dd02bebb7b585bfe065befc66b0d7ee7a41f0bbdfee6356f47b0d9c348
