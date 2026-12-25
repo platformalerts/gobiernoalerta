@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113933142_UNFOLLOW_ciutadanscs_SergioFMunoz_7974de41052b.txt
+Original SHA-256: e9805fb1cb92426e6f92ace631b6fddf9e4a6cb5dab7f9ca01edfca90ee51041
+Change: UNFOLLOW @ciutadanscs (ID 2785536912) -> @SergioFMunoz (ID 317766524)
+Original observation (UTC): 2026-12-25T11:39:33.142Z
+Verified at (UTC): 2026-12-25T12:09:34.893Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T11:39:35.018Z
+Profile response SHA-256: d8acf3d0112f9632fc81f3d1249b9acc732aff943a6d0663380e3e619013fcd6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2305
+GET https://api.twitter.com/2/users/2785536912/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T12:09:33.943Z to 2026-12-25T12:09:34.287Z, HTTP 200, SHA-256 64b4923d17fc0486b01645d6391ef69c487fa1d47e6d9ad186b670339be5ab5a
+Page 2: 2026-12-25T12:09:34.290Z to 2026-12-25T12:09:34.610Z, HTTP 200, SHA-256 04d63a03d77f95fb7715310e5f9f1710f6af1430aa325efad97de63f47cd93c9
+Page 3: 2026-12-25T12:09:34.615Z to 2026-12-25T12:09:34.893Z, HTTP 200, SHA-256 b876c3ec732476064fc0161fc9695e41a09d5d03854d19fece777d46229e59ba
+Private snapshot SHA-256 (uncompressed): 92ac22a38d89bc31e64aecdf692cb0216a07aa2aa5e97f45265fd7f51092ddee
