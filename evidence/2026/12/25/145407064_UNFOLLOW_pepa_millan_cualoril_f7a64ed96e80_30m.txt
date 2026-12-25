@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145407064_UNFOLLOW_pepa_millan_cualoril_f7a64ed96e80.txt
+Original SHA-256: 6c56eebeec67e6e7cb36d064983a8b7cc58315ff6d02127656c5b30fac4a1178
+Change: UNFOLLOW @pepa_millan (ID 1103432653536149504) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-25T14:54:07.064Z
+Verified at (UTC): 2026-12-25T15:24:13.576Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T14:54:09.034Z
+Profile response SHA-256: 48ab5c54bf6476571f18148741c43fb973f88ca83405cf804e8e52456b6645e1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1123
+GET https://api.twitter.com/2/users/1103432653536149504/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T15:24:12.890Z to 2026-12-25T15:24:13.312Z, HTTP 200, SHA-256 f1e6ed2cbc5ba909945e2e13cdbd0448f639d7608ad01bfd13b6dc7b9a8f4bea
+Page 2: 2026-12-25T15:24:13.319Z to 2026-12-25T15:24:13.576Z, HTTP 200, SHA-256 823cd195e8e9cb68d63e451951cc5b2c12a3d1008a94a38688e09d5b22e7a8fc
+Private snapshot SHA-256 (uncompressed): c3b665e3420cbb34ff19bd3ab59af2ef0f4ad8fd6f685e50133923ceb145c28d
