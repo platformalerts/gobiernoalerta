@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173410938_FOLLOW_antartica_et_RamonLarramendi_74ba816f9c0d.txt
+Original SHA-256: caf0a9f3249bb5c0b039c4171ed35ecf7db4200b22c2762dbccc7b827721cf02
+Change: FOLLOW @antartica_et (ID 1978112659) -> @RamonLarramendi (ID 2491913377)
+Original observation (UTC): 2026-12-25T17:34:10.938Z
+Verified at (UTC): 2026-12-25T18:04:14.101Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T17:34:14.329Z
+Profile response SHA-256: c3a63075efe8d5081b89a4ddd90964c5e205c688c5f1c0d80b937ce5cf5957f7
+Latest visible post (UTC): 2026-12-24T16:25:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 102
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T18:04:13.863Z to 2026-12-25T18:04:14.101Z, HTTP 200, SHA-256 a3d735c8ce9a2b260895f2480cac94abf081c2ca767bc92b1efb8d4bcb0f48f4
+Private snapshot SHA-256 (uncompressed): f5887e80e1555d5d3c16eda3a7c9eee1790eeee6d2ccfc052e3fd0dbb31e5266
