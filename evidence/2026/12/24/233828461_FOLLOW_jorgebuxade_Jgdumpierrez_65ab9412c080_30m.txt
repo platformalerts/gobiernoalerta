@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233828461_FOLLOW_jorgebuxade_Jgdumpierrez_65ab9412c080.txt
+Original SHA-256: 4a67ad616077c7e3cc9e6b6086636f850a2dd7acbe801253f5d68a1794aa32b5
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @Jgdumpierrez (ID 493040569)
+Original observation (UTC): 2026-12-24T23:38:28.461Z
+Verified at (UTC): 2026-12-25T00:08:38.505Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T23:38:32.085Z
+Profile response SHA-256: d740405c90c7132c3f6ccffcb111a2ded52ea4abbea76c9f0d2f7173e49464d7
+Latest visible post (UTC): 2026-12-24T22:24:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6324
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-25T00:08:35.693Z to 2026-12-25T00:08:36.093Z, HTTP 200, SHA-256 51503ea57367135b355039f992b18af665ec76504c4017fec6c78949f955f7b8
+Page 2: 2026-12-25T00:08:36.096Z to 2026-12-25T00:08:36.545Z, HTTP 200, SHA-256 d433fd2dd8b261105723f78fedbbac91d95d8b9fc541033fafa5448931de8d9b
+Page 3: 2026-12-25T00:08:36.556Z to 2026-12-25T00:08:37.011Z, HTTP 200, SHA-256 585dd1dd8c64700b42e47194889fd618d33a2a88d2691db382025d149e805a72
+Page 4: 2026-12-25T00:08:37.020Z to 2026-12-25T00:08:37.393Z, HTTP 200, SHA-256 f2ff0efa3a29cc82fe11ed49cfad2004d6e587b0fae38c8c35329c8c4cb70d6d
+Page 5: 2026-12-25T00:08:37.402Z to 2026-12-25T00:08:37.884Z, HTTP 200, SHA-256 43107db929144d21d03cabf5719c754c6bbb4196e0c4954b0637e19f689c2147
+Page 6: 2026-12-25T00:08:37.892Z to 2026-12-25T00:08:38.233Z, HTTP 200, SHA-256 695efa8f099da3a1b89cbc6502c0ecb050e8506ced8e866e7df088b7968aa030
+Page 7: 2026-12-25T00:08:38.235Z to 2026-12-25T00:08:38.505Z, HTTP 200, SHA-256 b6de1ab3336733ef5b722cc21e0d2cad15d221186f8f861e5a1518ed7d130f74
+Private snapshot SHA-256 (uncompressed): 9d16a53374307a03ca1d047bfdbc3bb799a87fdf8401ec69f38b84a45a534a93
