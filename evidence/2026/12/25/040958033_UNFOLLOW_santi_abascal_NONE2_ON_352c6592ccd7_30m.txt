@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040958033_UNFOLLOW_santi_abascal_NONE2_ON_352c6592ccd7.txt
+Original SHA-256: 7f001bfc5741e8fa06e965f878a074ba969e78aa7211a383f5822ed5b920c8e0
+Change: UNFOLLOW @santi_abascal (ID 260788584) -> @NONE2_ON (ID 459202451)
+Original observation (UTC): 2026-12-25T04:09:58.033Z
+Verified at (UTC): 2026-12-25T04:40:01.116Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T04:10:00.057Z
+Profile response SHA-256: 3cfd55b6d7f46e1297ad2b8f20233000e25ab3cffa0f3ba240c1752d2b313fc1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4445
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T04:39:59.409Z to 2026-12-25T04:39:59.796Z, HTTP 200, SHA-256 50ec360f436aad6d7055370c04e00569dd72d184ccaff56c6f435461063b8b12
+Page 2: 2026-12-25T04:39:59.799Z to 2026-12-25T04:40:00.129Z, HTTP 200, SHA-256 1eee26abf8c691727b7974a8bcf5012ceabc2c632671ea94673ee66591c94637
+Page 3: 2026-12-25T04:40:00.132Z to 2026-12-25T04:40:00.519Z, HTTP 200, SHA-256 ea72752efdff2ae16460a6a5be8ffab692499f86c090b8cb631f3dd70ab1ffe4
+Page 4: 2026-12-25T04:40:00.522Z to 2026-12-25T04:40:00.853Z, HTTP 200, SHA-256 53721f452b0ecc86124a2d5cd8d9d1f346eb0a64cb8d41338e3565c166816e70
+Page 5: 2026-12-25T04:40:00.855Z to 2026-12-25T04:40:01.116Z, HTTP 200, SHA-256 9e2a78c8337d963153830f604eba0c4aad457181df1fdc0c5a27a40e335b4481
+Private snapshot SHA-256 (uncompressed): 7485e1946fc0824918f466b93e254740202d2d7fa694749893332b083c99bdcc
