@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143609184_FOLLOW_jorditurull_SaltantQuadrats_bcd86aceb5c4.txt
+Original SHA-256: 1a62cf2df07eaa9d24ba3e15708b41465f8604c478ec41a124b711e64ff2953b
+Change: FOLLOW @jorditurull (ID 1070697151) -> @SaltantQuadrats (ID 367866899)
+Original observation (UTC): 2026-12-25T14:36:09.184Z
+Verified at (UTC): 2026-12-25T15:06:15.896Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T14:36:10.041Z
+Profile response SHA-256: c3c8d3c80f09bcb1b1efd168c486e2852b86e69279faffae8e43ab91f7d2c5b4
+Latest visible post (UTC): 2026-12-25T12:54:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4527
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T15:06:13.854Z to 2026-12-25T15:06:14.249Z, HTTP 200, SHA-256 dd2524b94c905b1e76704708b1be412649d5dac4b2b9c4189157266a13163d70
+Page 2: 2026-12-25T15:06:14.253Z to 2026-12-25T15:06:14.619Z, HTTP 200, SHA-256 3f9806ecdf6c1eb11efeda034a18af001cfa5d0e266c4e4ea6c2b7255e24ea12
+Page 3: 2026-12-25T15:06:14.624Z to 2026-12-25T15:06:15.036Z, HTTP 200, SHA-256 3cae39b4afc5107d8b7f7ccff2137b66fbbd1536850a59d158641faddeb9fa3e
+Page 4: 2026-12-25T15:06:15.040Z to 2026-12-25T15:06:15.538Z, HTTP 200, SHA-256 c7fdbf50cce76d0912aa5e8334599d5064496f5b4562cba08a8615a7dfed43b5
+Page 5: 2026-12-25T15:06:15.541Z to 2026-12-25T15:06:15.896Z, HTTP 200, SHA-256 9b19649d28566cb5d626a02f003b2d8a0f403cd7d616864ff715c94f16c72c42
+Private snapshot SHA-256 (uncompressed): 2bb4eae3f3de7e0438a3c423ddeaadd6b4edd163e7b986d6f9446ac5e3bb4202
