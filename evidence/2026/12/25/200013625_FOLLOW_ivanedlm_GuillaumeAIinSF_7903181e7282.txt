@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 200013625_FOLLOW_ivanedlm_GuillaumeAIinSF_7903181e7282
+Change: FOLLOW (inferred from account IDs)
+Source: @ivanedlm (ID 48976307) https://x.com/ivanedlm
+Target: @GuillaumeAIinSF (ID 1656385215026085889) https://x.com/GuillaumeAIinSF
+X account fields (JSON extract): {"id":"1656385215026085889","name":"Guillaume Baud","username":"GuillaumeAIinSF"}
+Observed at (UTC): 2026-12-25T20:00:13.625Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4337
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T06:29:05.347Z to 2026-12-25T06:29:05.751Z, HTTP 200, SHA-256 5802add9615678110afe950623b21f67b0387b8d6d81f0228a0981a7c81e3ba0
+Page 2: 2026-12-25T06:29:05.756Z to 2026-12-25T06:29:06.113Z, HTTP 200, SHA-256 9da56defb610490e784bd8f476ad1099db92a3765a4dec2333cc1eaf13727b98
+Page 3: 2026-12-25T06:29:06.116Z to 2026-12-25T06:29:06.548Z, HTTP 200, SHA-256 d0f83b48e93857145e02df9bd822c607517ee537b9773e57b0882ac1428361cc
+Page 4: 2026-12-25T06:29:06.552Z to 2026-12-25T06:29:06.872Z, HTTP 200, SHA-256 7adb764c18be2ed5fb71e9ad41a22e20d6fe4ea04e2dc81bf0dc017b95d13a3f
+Page 5: 2026-12-25T06:29:06.877Z to 2026-12-25T06:29:07.158Z, HTTP 200, SHA-256 04d5ce1462a634234c3ebf56123803d956bf51b041f3ec0a5f242845ee230c91
+Private snapshot SHA-256 (uncompressed): 9f511b20c5cd9cfafb4d57a1bae8acb7b37d52e9df21dde0c5d914f213800c93
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4340
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T20:00:11.536Z to 2026-12-25T20:00:11.915Z, HTTP 200, SHA-256 73f8e0bc89afa46c6c14feea752ec1bed53f4fde0709d8ddaf01d2cf6772438b
+Page 2: 2026-12-25T20:00:11.917Z to 2026-12-25T20:00:12.454Z, HTTP 200, SHA-256 9fdc2f3d17c06568441c13b064672b2fd6b806c5afb90503ebdf9c0f88140b5c
+Page 3: 2026-12-25T20:00:12.457Z to 2026-12-25T20:00:12.970Z, HTTP 200, SHA-256 c89029fdf917d3072378cc1edc96c3e8440c790ee123a4a470521024616fee91
+Page 4: 2026-12-25T20:00:12.976Z to 2026-12-25T20:00:13.358Z, HTTP 200, SHA-256 42ab8bf8ec1e84e9c585521784697e49623d65ace6420528f09a2b0e3fb03f34
+Page 5: 2026-12-25T20:00:13.361Z to 2026-12-25T20:00:13.625Z, HTTP 200, SHA-256 b8c72ac1c0267374f33dfc0d423ce7ed2cf31eb2cc3faf5209eac15b2dff4611
+Private snapshot SHA-256 (uncompressed): b5c35cd19ee5a86749aeed9f96f63d5e256fe30a82b4b640d24da034d0c83274
