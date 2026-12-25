@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 162717992_FOLLOW_maspais_es_IbonGutierrez_f0543abf0f4c
+Change: FOLLOW (inferred from account IDs)
+Source: @maspais_es (ID 1173373987726008321) https://x.com/maspais_es
+Target: @IbonGutierrez (ID 2889443158) https://x.com/IbonGutierrez
+X account fields (JSON extract): {"id":"2889443158","name":"Ibnn","username":"IbonGutierrez"}
+Observed at (UTC): 2026-12-25T16:27:17.992Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 599
+GET https://api.twitter.com/2/users/1173373987726008321/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T13:25:11.481Z to 2026-12-25T13:25:11.788Z, HTTP 200, SHA-256 298329741fb055861dd8175a22bc96d52845c35a99fb74023179c6f7a1cdfa38
+Private snapshot SHA-256 (uncompressed): 1ba88f13a74e2e9343a5fda4024d10fa7ecaa64441bde60e7541cc5e82b4f4a5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 600
+GET https://api.twitter.com/2/users/1173373987726008321/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T16:27:17.684Z to 2026-12-25T16:27:17.992Z, HTTP 200, SHA-256 d370f36cc21c13938c56519bc1a1e31b660eac845c2bfb65abee4e174995068e
+Private snapshot SHA-256 (uncompressed): e463a727da3a92cd197ae8d8d5c0ede656dbf88bfc85cf15c1a79cbdae161684
