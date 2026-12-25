@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120608786_UNFOLLOW_jc_girauta_TUDYMG23_8a5256b95a17.txt
+Original SHA-256: 86e1230ca7910d35d6e471c5884876057a136eb8fc94e38e67c254ac74431202
+Change: UNFOLLOW @jc_girauta (ID 1833826504737738752) -> @TUDYMG23 (ID 833752594052956160)
+Original observation (UTC): 2026-12-25T12:06:08.786Z
+Verified at (UTC): 2026-12-25T12:36:15.214Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T12:06:19.069Z
+Profile response SHA-256: 4adffe3a6f0d83310a31c9d24b0a02620a31e1f3198b21f204f472d062b31dd0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T12:36:14.853Z to 2026-12-25T12:36:15.214Z, HTTP 200, SHA-256 2de90b0703b85fd1da875e8375f126ff8a25f79879e394db104cd97f448c5676
+Private snapshot SHA-256 (uncompressed): 8763fd165678a55af83c8273fb97d3572161ffd91714b0b7eb2325d32c10cf80
