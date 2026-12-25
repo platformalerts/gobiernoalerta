@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 134027842_FOLLOW_borsanro_suzuxtwy_975117d2b457
+Change: FOLLOW (inferred from account IDs)
+Source: @borsanro (ID 353645938) https://x.com/borsanro
+Target: @suzuxtwy (ID 2077851075189919744) https://x.com/suzuxtwy
+X account fields (JSON extract): {"id":"2077851075189919744","name":"⚝","username":"suzuxtwy"}
+Observed at (UTC): 2026-12-25T13:40:27.842Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2815
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T15:04:28.664Z to 2026-12-24T15:04:29.012Z, HTTP 200, SHA-256 a6af182118c58fee58f51fb13f097b1f4d924456c6a71405ddd42404a878d9ab
+Page 2: 2026-12-24T15:04:29.016Z to 2026-12-24T15:04:29.393Z, HTTP 200, SHA-256 90e087045b4cb11821d70216f0e72bd5a8a320564c3209338a4920d9b9ba2082
+Page 3: 2026-12-24T15:04:29.397Z to 2026-12-24T15:04:29.731Z, HTTP 200, SHA-256 0f35dc9048aaa476d45dc12e1c8e6eeb23443f4ef09721d84e2f460fcec17693
+Private snapshot SHA-256 (uncompressed): a551d4c8237ee3d4c6765e2b9e71e21bacfb321f9b12493b306f8df4a4f42934
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2816
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T13:40:26.613Z to 2026-12-25T13:40:27.040Z, HTTP 200, SHA-256 d06b86ef21a93b8150f5d08a05111150d7bbe5c3e26a61b5a0e700878f36d3da
+Page 2: 2026-12-25T13:40:27.044Z to 2026-12-25T13:40:27.507Z, HTTP 200, SHA-256 f859c314239cd6d7210c59ca6fd6644700d5348c56c9432ed749fccf85b095cd
+Page 3: 2026-12-25T13:40:27.512Z to 2026-12-25T13:40:27.842Z, HTTP 200, SHA-256 33dae4e7112c00d0637a0776fec2c1770870d05f540ffc3bceb6a4280e9aa1d1
+Private snapshot SHA-256 (uncompressed): 2abe1ba5ce031ab87f29aaf73763ad207dd1cafe0b5e061fc10c9197012685b9
