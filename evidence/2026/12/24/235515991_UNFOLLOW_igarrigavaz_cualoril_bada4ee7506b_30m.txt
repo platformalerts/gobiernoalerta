@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235515991_UNFOLLOW_igarrigavaz_cualoril_bada4ee7506b.txt
+Original SHA-256: 6ca141e1d438c36fba4bf973549960dbca8fb3602cf0f4a9ac6a37fcae3c1df1
+Change: UNFOLLOW @igarrigavaz (ID 2876878144) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-24T23:55:15.991Z
+Verified at (UTC): 2026-12-25T00:25:25.117Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T23:55:25.050Z
+Profile response SHA-256: 48ab5c54bf6476571f18148741c43fb973f88ca83405cf804e8e52456b6645e1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2996
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T00:25:23.399Z to 2026-12-25T00:25:23.961Z, HTTP 200, SHA-256 8b6a781ac83b4e4c98340283b7c4491e8958199d412aae7db885e8d339f492a9
+Page 2: 2026-12-25T00:25:23.964Z to 2026-12-25T00:25:24.427Z, HTTP 200, SHA-256 2549de46e3a513e025e6bdc25f45d264ea8e6f3c03517b29d02d072a448e3884
+Page 3: 2026-12-25T00:25:24.431Z to 2026-12-25T00:25:25.117Z, HTTP 200, SHA-256 3bb3c7be15bd1d87d3716d84c7c6e7a43769888b860562202b661f037f6ebb21
+Private snapshot SHA-256 (uncompressed): 36baa0df663dcbdaeec81b8470058ee1c6d8f2237aa3128756c7734775b60a56
