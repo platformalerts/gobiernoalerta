@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015110236_FOLLOW_gpssenado_gaelportbou_b30f22049386.txt
+Original SHA-256: 87de696b9931c82e7b61d34f2786d391792d4e767a939ae667d960e9a25169e1
+Change: FOLLOW @gpssenado (ID 20690104) -> @gaelportbou (ID 1039948308284887041)
+Original observation (UTC): 2026-12-25T01:51:10.236Z
+Verified at (UTC): 2026-12-25T02:21:15.479Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T01:51:20.200Z
+Profile response SHA-256: a181cec5f22e2c7f28aa9b47f7bf527254dbecad30410627842e2d13176df05f
+Latest visible post (UTC): 2026-12-24T14:09:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1144
+GET https://api.twitter.com/2/users/20690104/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T02:21:14.876Z to 2026-12-25T02:21:15.261Z, HTTP 200, SHA-256 c7272505782d0e39cd598b9304184470db9cfecf894ccfd8dcc6ad6db1cf919f
+Page 2: 2026-12-25T02:21:15.264Z to 2026-12-25T02:21:15.479Z, HTTP 200, SHA-256 3d49a028167b503d44032cb69c45cee67c747ebd02ce56d24b738423852fb7c1
+Private snapshot SHA-256 (uncompressed): f5994f2dbc9aee45d53e8724a0ef05c4581eb074d67d40ae924ab64998d95174
