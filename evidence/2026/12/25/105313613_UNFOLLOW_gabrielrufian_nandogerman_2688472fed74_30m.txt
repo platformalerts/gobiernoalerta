@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105313613_UNFOLLOW_gabrielrufian_nandogerman_2688472fed74.txt
+Original SHA-256: eddd648989da98f47a98852106857cc59149f1c593f4c77dcc0a5f6e29bd58cd
+Change: UNFOLLOW @gabrielrufian (ID 2904896141) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-25T10:53:13.613Z
+Verified at (UTC): 2026-12-25T11:23:17.020Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T10:53:18.026Z
+Profile response SHA-256: ef5dfa4971816a760fbe0195afd2970df459700f7e6b7c8a03eaa74dc1d4f2fd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4882
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T11:23:14.877Z to 2026-12-25T11:23:15.316Z, HTTP 200, SHA-256 bc473883bf7500a80c8d1389acbb77ee39ded3afcc8db7491d3c0df5706cf242
+Page 2: 2026-12-25T11:23:15.319Z to 2026-12-25T11:23:15.708Z, HTTP 200, SHA-256 b292abb560fd051961960ec4db9edf4d05a847631af4e649289fa5da964056d6
+Page 3: 2026-12-25T11:23:15.714Z to 2026-12-25T11:23:16.112Z, HTTP 200, SHA-256 baacdc6d0921a02ddfd85985e4b1212a69322549420f4061d67b30034a4617ab
+Page 4: 2026-12-25T11:23:16.117Z to 2026-12-25T11:23:16.520Z, HTTP 200, SHA-256 18ff34bb6eeb5bfd5014bca2a30cb27a702a802c8b941c148c8f2dba3d143f5b
+Page 5: 2026-12-25T11:23:16.524Z to 2026-12-25T11:23:17.020Z, HTTP 200, SHA-256 8d2f7a6c2c8b7693788096a8c272f97f372d03fe43000b80364fbff49a9ab610
+Private snapshot SHA-256 (uncompressed): ebad3fa2c1387435fa50eb96d437e9c16bd2f76b365d4ca2b738012779719d4d
