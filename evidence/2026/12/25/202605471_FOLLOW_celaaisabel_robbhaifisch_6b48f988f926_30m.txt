@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202605471_FOLLOW_celaaisabel_robbhaifisch_6b48f988f926.txt
+Original SHA-256: 6f3804cb3839bf584c9ab3b1ff06b04d93772bbc46a75bbb1318606a39c5c0bf
+Change: FOLLOW @celaaisabel (ID 1926442338) -> @robbhaifisch (ID 793244994)
+Original observation (UTC): 2026-12-25T20:26:05.471Z
+Verified at (UTC): 2026-12-25T20:56:10.099Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T20:26:11.101Z
+Profile response SHA-256: 80d31add373fe485b51291f8d397aa33e495d2cb0672ee7530e0016b1d7e4bb7
+Latest visible post (UTC): 2026-12-25T20:12:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 242
+GET https://api.twitter.com/2/users/1926442338/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T20:56:09.853Z to 2026-12-25T20:56:10.099Z, HTTP 200, SHA-256 51a08a4448cae98ba2f184cd58c3b28fd18d147973643286a63c5cfbed195986
+Private snapshot SHA-256 (uncompressed): 4f4cc825226152d2898dd18304ff1f38bcbf78a3e6465e3e110f4f323144d4a5
