@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231726842_UNFOLLOW_hermanntertsch_o_deconstruido_efbc780505a0.txt
+Original SHA-256: 4fec4e85271009eeea3b77c1890a847bf6bb42b9f13b49fc409617f573f08ceb
+Change: UNFOLLOW @hermanntertsch (ID 257332880) -> @o_deconstruido (ID 1587411050135265281)
+Original observation (UTC): 2026-12-25T23:17:26.842Z
+Verified at (UTC): 2026-12-25T23:47:39.194Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T23:17:31.404Z
+Profile response SHA-256: a76dcb76f19e348b8b4d2be5b74f67982a76a159394c37718ee80e4eeb0b9535
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4793
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T23:47:36.897Z to 2026-12-25T23:47:37.404Z, HTTP 200, SHA-256 e61c476f27d774ec211fc7d41bace89e027a03d39014e9ad5c11110439965bb3
+Page 2: 2026-12-25T23:47:37.407Z to 2026-12-25T23:47:37.970Z, HTTP 200, SHA-256 52b5976a21a049316ec810a41659e682af2be27f4fe162aa5c8c1b144864b015
+Page 3: 2026-12-25T23:47:37.976Z to 2026-12-25T23:47:38.345Z, HTTP 200, SHA-256 027060b8cb76245ff786454e5df8ce5ed2aea2b1df4f5ccf78745a8b27ed3c7c
+Page 4: 2026-12-25T23:47:38.348Z to 2026-12-25T23:47:38.778Z, HTTP 200, SHA-256 c4cfc002fcfd29afc2b6c589b93c5ddc77cc582e66e1e982a5a06f8ff662a88d
+Page 5: 2026-12-25T23:47:38.780Z to 2026-12-25T23:47:39.194Z, HTTP 200, SHA-256 146bfe0c4ab8ed09f43794392df573f8928f6420fb81d6f902acd38b6c36ebdc
+Private snapshot SHA-256 (uncompressed): f1a27c5e61fc7e957760e1ec058b89bc6730f8fd745b8ea79a7c80f5885eb0cb
