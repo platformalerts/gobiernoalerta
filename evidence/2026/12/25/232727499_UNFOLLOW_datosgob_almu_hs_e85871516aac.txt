@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 232727499_UNFOLLOW_datosgob_almu_hs_e85871516aac
+Change: UNFOLLOW (inferred from account IDs)
+Source: @datosgob (ID 38187876) https://x.com/datosgob
+Target: @almu_hs (ID 298641701) https://x.com/almu_hs
+X account fields (JSON extract): {"id":"298641701","name":"Almudena García","username":"almu_hs"}
+Observed at (UTC): 2026-12-25T23:27:27.499Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2841
+GET https://api.twitter.com/2/users/38187876/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T21:36:20.408Z to 2026-12-25T21:36:20.779Z, HTTP 200, SHA-256 dcacc715424bcd619917b1ce8df55e1aab0f80453f6d9a2487abcc578165b6e4
+Page 2: 2026-12-25T21:36:20.782Z to 2026-12-25T21:36:21.256Z, HTTP 200, SHA-256 de91565531e5c4df08806ddf85b0b9665835c5277a647514090579c8204fa732
+Page 3: 2026-12-25T21:36:21.258Z to 2026-12-25T21:36:21.602Z, HTTP 200, SHA-256 b862a216a5a6eeb36d121128a455832cc1257cb52ea6a8bf3468d4d35c5284d8
+Private snapshot SHA-256 (uncompressed): 1391205a9656b3cb393a8ffd588f9977eaeba2e6428d949959d12946c7a74289
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2840
+GET https://api.twitter.com/2/users/38187876/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T23:27:26.355Z to 2026-12-25T23:27:26.742Z, HTTP 200, SHA-256 dcacc715424bcd619917b1ce8df55e1aab0f80453f6d9a2487abcc578165b6e4
+Page 2: 2026-12-25T23:27:26.747Z to 2026-12-25T23:27:27.189Z, HTTP 200, SHA-256 2a0867d2e963c61078ebd522642175a2ca09fc32a0c5afa6fcb5d9ee99e698d7
+Page 3: 2026-12-25T23:27:27.191Z to 2026-12-25T23:27:27.499Z, HTTP 200, SHA-256 3433ab63ac1cd8172d1c2ddc67d2385e39e33517aebd271a5231a4531576d95a
+Private snapshot SHA-256 (uncompressed): f186be0567003e85a996e39623cf03d6a9ff3a88ff01aea7f516e59de690ef65
