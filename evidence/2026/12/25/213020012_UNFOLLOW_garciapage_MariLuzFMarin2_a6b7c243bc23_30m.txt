@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213020012_UNFOLLOW_garciapage_MariLuzFMarin2_a6b7c243bc23.txt
+Original SHA-256: 80d741b0432bd0ab990d49621f58fca6e5805acf444842a6d932fcceb2586971
+Change: UNFOLLOW @garciapage (ID 162409872) -> @MariLuzFMarin2 (ID 800745516006940672)
+Original observation (UTC): 2026-12-25T21:30:20.012Z
+Verified at (UTC): 2026-12-25T22:00:26.266Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T21:30:27.067Z
+Profile response SHA-256: cee92ccc20399c01e04609e782580c3bada98ccfbeab8aba48faa527b2712ec1
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4137
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T22:00:24.117Z to 2026-12-25T22:00:24.594Z, HTTP 200, SHA-256 effec55da6603501c8f5b5c9d805a119dba793deeb0dbad3613b9c91f88538f0
+Page 2: 2026-12-25T22:00:24.598Z to 2026-12-25T22:00:25.071Z, HTTP 200, SHA-256 f79aac73694b57789a6092f8fb5f9eb47cf1d7bd34612fc95905e769febf80e6
+Page 3: 2026-12-25T22:00:25.074Z to 2026-12-25T22:00:25.560Z, HTTP 200, SHA-256 5272b1ad0554105cb704cb5802ec1689856c04c64ce30bd4e48e7b78da2a16a0
+Page 4: 2026-12-25T22:00:25.564Z to 2026-12-25T22:00:25.998Z, HTTP 200, SHA-256 982e8860d4cec276a5e0ed36d44fbb4572e9fa52519699d0f491f129fabe38cf
+Page 5: 2026-12-25T22:00:26.002Z to 2026-12-25T22:00:26.266Z, HTTP 200, SHA-256 4a3787650833df26d6019d409e9da2ec0218aa5d3f05c694ee8c2cfc64640bbd
+Private snapshot SHA-256 (uncompressed): edbd390dc6e94df8c766f064a8ae367ce0efc197d0bcc7b7ac015fc6f33da47d
