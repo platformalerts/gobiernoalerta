@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 213313837_FOLLOW_catalunyaac_LupionLaura_e917a6fe34a4
+Change: FOLLOW (inferred from account IDs)
+Source: @catalunyaac (ID 1242495397056204803) https://x.com/catalunyaac
+Target: @LupionLaura (ID 914388199757303808) https://x.com/LupionLaura
+X account fields (JSON extract): {"id":"914388199757303808","name":"Laura_ac","username":"LupionLaura"}
+Observed at (UTC): 2026-12-25T21:33:13.837Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 337
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T16:23:43.645Z to 2026-12-25T16:23:43.904Z, HTTP 200, SHA-256 b36210d2c77f4290c7eb2b307b2dcc8e3c2e641b755708732aab41e7576afa6d
+Private snapshot SHA-256 (uncompressed): 16ea1de4066878b75c1dea5620bcd05a75bb6d30015e6b8878dbdcc097402994
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 338
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T21:33:13.565Z to 2026-12-25T21:33:13.837Z, HTTP 200, SHA-256 d779c3f9105e5897312d4539dfd340450074dbf8229f0398075627a84cc98a7e
+Private snapshot SHA-256 (uncompressed): edb4080aa4af4c37adb9dae038fb96567e7b9ed69758a4d6051d5a5c5c37816b
