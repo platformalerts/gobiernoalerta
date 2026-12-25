@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212626413_FOLLOW_ierrejon_itwalks_b593f2633621.txt
+Original SHA-256: 81fd51fc8b554aa775b166d50fb993887d6e67981bcc82632983410f9e3c829d
+Change: FOLLOW @ierrejon (ID 482389606) -> @itwalks (ID 14083868)
+Original observation (UTC): 2026-12-25T21:26:26.413Z
+Verified at (UTC): 2026-12-25T21:56:33.995Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-25T21:26:29.358Z
+Profile response SHA-256: 2862634468850ff96c218d1c149b223cc8704bc4f4001670c5a99f54a6817c7b
+Latest visible post (UTC): 2024-05-09T16:26:06Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5025
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-25T21:56:31.853Z to 2026-12-25T21:56:32.265Z, HTTP 200, SHA-256 eb6572846a90ed26acf0bb6608b1770749c3842cdcb054391476d3ebd865dd50
+Page 2: 2026-12-25T21:56:32.268Z to 2026-12-25T21:56:32.647Z, HTTP 200, SHA-256 829e35dbb9596b227c0aad604aad9991d8b5dc4f725106706d92d226da16b3b3
+Page 3: 2026-12-25T21:56:32.652Z to 2026-12-25T21:56:33.062Z, HTTP 200, SHA-256 d8edb1838ef417ee27e93448aa5360a90199e1df0570649d6dcd7d8d8a4c8537
+Page 4: 2026-12-25T21:56:33.064Z to 2026-12-25T21:56:33.423Z, HTTP 200, SHA-256 17d96afe3534cbaa0c2df094e7eccef2b8b7e80427f03f650ccbb4f8d764faca
+Page 5: 2026-12-25T21:56:33.426Z to 2026-12-25T21:56:33.773Z, HTTP 200, SHA-256 049766ccb3b2599b53a791c1712969f798ab7b5f8343a2b8f5aeec0efe7173f5
+Page 6: 2026-12-25T21:56:33.775Z to 2026-12-25T21:56:33.995Z, HTTP 200, SHA-256 e77dfdf559f23be2d39d5c6d65a81b1132cb7b18e276c14b22260aa6f841bb79
+Private snapshot SHA-256 (uncompressed): cce3081b579e415cca1cef74fe326b55fc757f9be3fe1de3d4b8ab315ca1face
