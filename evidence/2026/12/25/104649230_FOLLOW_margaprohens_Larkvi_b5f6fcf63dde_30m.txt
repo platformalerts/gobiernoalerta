@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104649230_FOLLOW_margaprohens_Larkvi_b5f6fcf63dde.txt
+Original SHA-256: 5164dfeff776b0530bc9ec4f09d24f955fa047385587a073734af3b8425ea991
+Change: FOLLOW @margaprohens (ID 361322719) -> @Larkvi (ID 44546042)
+Original observation (UTC): 2026-12-25T10:46:49.230Z
+Verified at (UTC): 2026-12-25T11:16:53.994Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T10:46:58.715Z
+Profile response SHA-256: 9036b912ecc44342c5593b9dbac27bf45d8f12282a09e07d4c8fd6606f9a4e00
+Latest visible post (UTC): 2026-12-25T10:46:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1799
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T11:16:52.855Z to 2026-12-25T11:16:53.324Z, HTTP 200, SHA-256 b10a2c2dee9f619047b836ba784a945c681cc169d3f6a8c034a125fd87f00051
+Page 2: 2026-12-25T11:16:53.329Z to 2026-12-25T11:16:53.994Z, HTTP 200, SHA-256 396e012b5a99242407340e1a1a039ed75d18e4297856cde32ca7b449103f2acf
+Private snapshot SHA-256 (uncompressed): 4e9f277800fac1d72dba01ace0dcb1e7dddafc401b07063abfcf17bcd1229d2d
