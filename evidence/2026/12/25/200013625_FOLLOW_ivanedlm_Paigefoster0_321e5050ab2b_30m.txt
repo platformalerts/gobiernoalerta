@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200013625_FOLLOW_ivanedlm_Paigefoster0_321e5050ab2b.txt
+Original SHA-256: c1ea79ff527fcbaf6e99de85d6f10a675124b22daf207f7c1621ae4eb9f82641
+Change: FOLLOW @ivanedlm (ID 48976307) -> @Paigefoster0 (ID 2127004978367590400)
+Original observation (UTC): 2026-12-25T20:00:13.625Z
+Verified at (UTC): 2026-12-25T20:30:25.759Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T20:00:22.495Z
+Profile response SHA-256: f16437dd70d2b9be4f3566cc9d6325e02a955df4a2923f22b89253a9e97ece31
+Latest visible post (UTC): 2026-12-25T19:58:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4340
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T20:30:23.812Z to 2026-12-25T20:30:24.172Z, HTTP 200, SHA-256 73f8e0bc89afa46c6c14feea752ec1bed53f4fde0709d8ddaf01d2cf6772438b
+Page 2: 2026-12-25T20:30:24.175Z to 2026-12-25T20:30:24.693Z, HTTP 200, SHA-256 9fdc2f3d17c06568441c13b064672b2fd6b806c5afb90503ebdf9c0f88140b5c
+Page 3: 2026-12-25T20:30:24.696Z to 2026-12-25T20:30:25.092Z, HTTP 200, SHA-256 c89029fdf917d3072378cc1edc96c3e8440c790ee123a4a470521024616fee91
+Page 4: 2026-12-25T20:30:25.094Z to 2026-12-25T20:30:25.495Z, HTTP 200, SHA-256 42ab8bf8ec1e84e9c585521784697e49623d65ace6420528f09a2b0e3fb03f34
+Page 5: 2026-12-25T20:30:25.497Z to 2026-12-25T20:30:25.759Z, HTTP 200, SHA-256 b8c72ac1c0267374f33dfc0d423ce7ed2cf31eb2cc3faf5209eac15b2dff4611
+Private snapshot SHA-256 (uncompressed): ef6521033d4da1ca87956a11e2c73ae6d2e0a220fc2932b637edb5f47ec27513
