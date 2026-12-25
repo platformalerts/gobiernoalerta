@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233908417_UNFOLLOW_rita_maestre_IbonGutierrez_06885dbc008f.txt
+Original SHA-256: 28b929910ad7eba290d7ceccaaf8e1e8259d1527865d85a72323cbbd3974dcfd
+Change: UNFOLLOW @rita_maestre (ID 2495032879) -> @IbonGutierrez (ID 2889443158)
+Original observation (UTC): 2026-12-24T23:39:08.417Z
+Verified at (UTC): 2026-12-25T00:09:11.844Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T23:39:16.567Z
+Profile response SHA-256: afc91b5d3ef3dec1733aa5c4735d65ebb7d88c3138e8e48c6011d7d9d912a29a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2546
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T00:09:10.863Z to 2026-12-25T00:09:11.204Z, HTTP 200, SHA-256 0735758e99085b897b496f51a3c884efbc715547a7ad2c38832a57a729834dca
+Page 2: 2026-12-25T00:09:11.207Z to 2026-12-25T00:09:11.563Z, HTTP 200, SHA-256 8086281f314570320edeed658bc54b3e7a545695266d3100717f4b39ad2a8637
+Page 3: 2026-12-25T00:09:11.567Z to 2026-12-25T00:09:11.844Z, HTTP 200, SHA-256 b96cb0a910d17ddbe0249deaece1675a0b55554e7cb7aef5c9a3e78dcf24d6ca
+Private snapshot SHA-256 (uncompressed): 563600aba1f65758925f22a18429cce2973d407963222bf0dbc37eead59871ff
