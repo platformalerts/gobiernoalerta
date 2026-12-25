@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 104649230_FOLLOW_margaprohens_Larkvi_b5f6fcf63dde
+Change: FOLLOW (inferred from account IDs)
+Source: @margaprohens (ID 361322719) https://x.com/margaprohens
+Target: @Larkvi (ID 44546042) https://x.com/Larkvi
+X account fields (JSON extract): {"id":"44546042","name":"Lark 🌸","username":"Larkvi"}
+Observed at (UTC): 2026-12-25T10:46:49.230Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1798
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T06:20:57.733Z to 2026-12-25T06:20:58.144Z, HTTP 200, SHA-256 95cd0443a9bdaf9d7d265ec41c1d45c7fc1e58515c505ea9b1fb846f77ded31c
+Page 2: 2026-12-25T06:20:58.146Z to 2026-12-25T06:20:58.463Z, HTTP 200, SHA-256 068664f265c8845acaebc2aa6714bfc5750925285583c6efedbcca35baee500f
+Private snapshot SHA-256 (uncompressed): 2062820686fe0f92ac1096c9141410fb60b205e55f4c1cb12d59a7a4eed6def0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1799
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T10:46:48.466Z to 2026-12-25T10:46:48.853Z, HTTP 200, SHA-256 b10a2c2dee9f619047b836ba784a945c681cc169d3f6a8c034a125fd87f00051
+Page 2: 2026-12-25T10:46:48.858Z to 2026-12-25T10:46:49.230Z, HTTP 200, SHA-256 396e012b5a99242407340e1a1a039ed75d18e4297856cde32ca7b449103f2acf
+Private snapshot SHA-256 (uncompressed): ca6559ab748eb3a1384d1c506b2ac5c2f00d197212085639f7405bc3e199a565
