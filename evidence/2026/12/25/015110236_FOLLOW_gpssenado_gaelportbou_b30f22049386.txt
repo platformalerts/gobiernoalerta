@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 015110236_FOLLOW_gpssenado_gaelportbou_b30f22049386
+Change: FOLLOW (inferred from account IDs)
+Source: @gpssenado (ID 20690104) https://x.com/gpssenado
+Target: @gaelportbou (ID 1039948308284887041) https://x.com/gaelportbou
+X account fields (JSON extract): {"id":"1039948308284887041","name":"Gael Rodríguez Garrido","username":"gaelportbou"}
+Observed at (UTC): 2026-12-25T01:51:10.236Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1143
+GET https://api.twitter.com/2/users/20690104/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T11:56:09.536Z to 2026-12-24T11:56:09.899Z, HTTP 200, SHA-256 09a4ab568c4e54cf57b7e8d417c960937047ad73a2e7474f7c61ce449b2b0f39
+Page 2: 2026-12-24T11:56:09.903Z to 2026-12-24T11:56:10.150Z, HTTP 200, SHA-256 2cd6267a145de5f7ff0fde9fec6a77d4657d07ddfed0ab6c6dcc85c771c3ef44
+Private snapshot SHA-256 (uncompressed): 7d34a6e3ab32cc818c97f1fc6e1ef60caca0757dbf3d7adf3dd97b81997241c4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1144
+GET https://api.twitter.com/2/users/20690104/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T01:51:09.642Z to 2026-12-25T01:51:10.009Z, HTTP 200, SHA-256 c7272505782d0e39cd598b9304184470db9cfecf894ccfd8dcc6ad6db1cf919f
+Page 2: 2026-12-25T01:51:10.015Z to 2026-12-25T01:51:10.236Z, HTTP 200, SHA-256 3d49a028167b503d44032cb69c45cee67c747ebd02ce56d24b738423852fb7c1
+Private snapshot SHA-256 (uncompressed): 36affa6fe51bce2a5ce430b28c02e445c33b80e3ac87bb9d7fe6ec2b2559ab15
