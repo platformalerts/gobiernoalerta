@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 120025023_FOLLOW_pilar_alegria_nicogoncas_629e6a27137b
+Change: FOLLOW (inferred from account IDs)
+Source: @pilar_alegria (ID 399370765) https://x.com/pilar_alegria
+Target: @nicogoncas (ID 10622932) https://x.com/nicogoncas
+X account fields (JSON extract): {"id":"10622932","name":"Nicolás González  Casares","username":"nicogoncas"}
+Observed at (UTC): 2026-12-25T12:00:25.023Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2263
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T12:47:14.586Z to 2026-12-22T12:47:14.948Z, HTTP 200, SHA-256 cc5385d7c3c635c270719a8c6d732c23012a4eec31ae404a4a649b0d7b868c62
+Page 2: 2026-12-22T12:47:14.953Z to 2026-12-22T12:47:15.396Z, HTTP 200, SHA-256 56f528c501b6654da639f1fa3c9334a29039bfdc8185bdd3a4e70d67edce53d4
+Page 3: 2026-12-22T12:47:15.398Z to 2026-12-22T12:47:15.640Z, HTTP 200, SHA-256 0a4bd43bfd15e9cf603b9f9804a7bd6d694b6e4fd1716eab9d6ea187af27234a
+Private snapshot SHA-256 (uncompressed): 1e7849f5dbdb29e73cf10b0e3f56326e995891a6e14245086769ca2092d86720
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2264
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T12:00:24.063Z to 2026-12-25T12:00:24.412Z, HTTP 200, SHA-256 d9748a96f35bc1ce3cd5bfa266bca32bd7666e6f5a2604457663c65f5375aa8b
+Page 2: 2026-12-25T12:00:24.414Z to 2026-12-25T12:00:24.752Z, HTTP 200, SHA-256 b6469c26edf4262fc79c72812c8b1f7e817a37a3fb2bcf0ace2a481756fe0acb
+Page 3: 2026-12-25T12:00:24.755Z to 2026-12-25T12:00:25.023Z, HTTP 200, SHA-256 3e738292b4d7081bbafe46bce818e5753a8610c5f224550a673311985c2dfa5a
+Private snapshot SHA-256 (uncompressed): 57cc9db9f72b27376a8db3c052edca5c8e2d552a9d5b98906b5a12ad93586b1f
