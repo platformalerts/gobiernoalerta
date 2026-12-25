@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084519728_FOLLOW_sumar_carlosemeceta_dcc18c30e090.txt
+Original SHA-256: ceeea5b8780546030bdaa5f6583283f6682186a1c3837418a66b4d0270cdf186
+Change: FOLLOW @sumar (ID 1535297915412955137) -> @carlosemeceta (ID 2936946441)
+Original observation (UTC): 2026-12-25T08:45:19.728Z
+Verified at (UTC): 2026-12-25T09:15:29.127Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T08:45:27.021Z
+Profile response SHA-256: 9bef98830d8db52675204de2053a42d3f9a829e80b54784c3b49522d738e887d
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 321
+GET https://api.twitter.com/2/users/1535297915412955137/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T09:15:28.852Z to 2026-12-25T09:15:29.127Z, HTTP 200, SHA-256 a867817aeb60ed067cd628c7a110f8f2670c06238f0a8b0e5167a377022729dc
+Private snapshot SHA-256 (uncompressed): 57710694272f079213f897e8ebbf47d6a0285a5d9f9961e2a4f5736cbff0d1eb
