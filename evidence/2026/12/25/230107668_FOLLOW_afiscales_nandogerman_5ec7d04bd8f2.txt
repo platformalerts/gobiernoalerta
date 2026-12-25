@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 230107668_FOLLOW_afiscales_nandogerman_5ec7d04bd8f2
+Change: FOLLOW (inferred from account IDs)
+Source: @afiscales (ID 925634497) https://x.com/afiscales
+Target: @nandogerman (ID 388222859) https://x.com/nandogerman
+X account fields (JSON extract): {"id":"388222859","name":"nandogerman","username":"nandogerman"}
+Observed at (UTC): 2026-12-25T23:01:07.668Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 396
+GET https://api.twitter.com/2/users/925634497/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T15:47:05.123Z to 2026-12-25T15:47:05.382Z, HTTP 200, SHA-256 7dbd147084027a32b2751640a2ccdd9db1591bd7cf6099cd7b8aced257b6211c
+Private snapshot SHA-256 (uncompressed): 9e948a9cc34ceba60dcdb39fcac6021151f45816a683b3e8cbb99e5a24158145
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 397
+GET https://api.twitter.com/2/users/925634497/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T23:01:07.255Z to 2026-12-25T23:01:07.668Z, HTTP 200, SHA-256 8d1c49a24a8d6e2da082b8eda590173ef1b19d02e493e80fff1295f2178c9923
+Private snapshot SHA-256 (uncompressed): 91f93d59392ca0ceb2c596c48584a0726dd2d9e3ea5b79050b0221df730f0273
