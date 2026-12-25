@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 081907189_UNFOLLOW_voxdavidgarcia_TUDYMG23_707bdaaae87f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @TUDYMG23 (ID 833752594052956160) https://x.com/TUDYMG23
+X account fields (JSON extract): {"id":"833752594052956160","name":"𝑬𝒎𝒊𝒍𝒚 𝑪𝒉𝒂𝒕𝒆𝒂𝒖ﮩ٨ـﮩﮩ٨ﮩ❤️ 🏥","username":"TUDYMG23"}
+Observed at (UTC): 2026-12-25T08:19:07.189Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2872
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T01:20:09.380Z to 2026-12-25T01:20:09.869Z, HTTP 200, SHA-256 bfc540b00b671fa19946e5b78637733135e59983493c374b32dc5d8cfa1bb5de
+Page 2: 2026-12-25T01:20:09.873Z to 2026-12-25T01:20:10.212Z, HTTP 200, SHA-256 36ccc9efb8103ea49bcab7cef08bf8c4e35e23b0024cae6c67a79b0d0921f62e
+Page 3: 2026-12-25T01:20:10.222Z to 2026-12-25T01:20:10.588Z, HTTP 200, SHA-256 65bf18cbb4a907f12a3421424e2156d69d88bce4d91e9019506a25f21803acfc
+Private snapshot SHA-256 (uncompressed): 688bb34d5e55fc6ac675ae5e580b99f56fe438df2dfaabd3595f2e3969f49376
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2871
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T08:19:06.001Z to 2026-12-25T08:19:06.422Z, HTTP 200, SHA-256 bfc540b00b671fa19946e5b78637733135e59983493c374b32dc5d8cfa1bb5de
+Page 2: 2026-12-25T08:19:06.428Z to 2026-12-25T08:19:06.862Z, HTTP 200, SHA-256 38f490e08930bcd19e4644948c3ddaa86e9781e58345bddfc6264cc9ad2e413c
+Page 3: 2026-12-25T08:19:06.865Z to 2026-12-25T08:19:07.189Z, HTTP 200, SHA-256 aec20ca725243becab095ae50c5308588a9011ac7fcd90a6f575470d79f67544
+Private snapshot SHA-256 (uncompressed): 0291a0fe9310d178ca6795191470fc47d8e5db30237011272b375350f5da8682
