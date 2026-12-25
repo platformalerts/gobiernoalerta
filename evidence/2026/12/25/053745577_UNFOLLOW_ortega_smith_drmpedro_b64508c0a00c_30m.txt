@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053745577_UNFOLLOW_ortega_smith_drmpedro_b64508c0a00c.txt
+Original SHA-256: e78c396b156067b7bb0602b96ed35df15b3fb0786d7f7b02f1dc029832bea084
+Change: UNFOLLOW @ortega_smith (ID 1118941682) -> @drmpedro (ID 245516705)
+Original observation (UTC): 2026-12-25T05:37:45.577Z
+Verified at (UTC): 2026-12-25T06:07:53.239Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T05:37:47.022Z
+Profile response SHA-256: 31439d8c3641676c0ed636faf3eaad12fbbf15e827d6b6c021ef43cc436ae364
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 719
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T06:07:52.875Z to 2026-12-25T06:07:53.239Z, HTTP 200, SHA-256 e45060b494b690a1823fb4f349fb210562e5288323a48025dc6d6cd352aa90a3
+Private snapshot SHA-256 (uncompressed): 2ad3f64b3542626ea5c98bbe478908defe44be9b86e2d16100c48d1be4e82fbc
