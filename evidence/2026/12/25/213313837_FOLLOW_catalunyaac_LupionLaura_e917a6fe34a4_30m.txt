@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213313837_FOLLOW_catalunyaac_LupionLaura_e917a6fe34a4.txt
+Original SHA-256: 310e86ee7eabbf4f34286b74576ea8aa2ddead77365faa407c8c5aaa70efbee8
+Change: FOLLOW @catalunyaac (ID 1242495397056204803) -> @LupionLaura (ID 914388199757303808)
+Original observation (UTC): 2026-12-25T21:33:13.837Z
+Verified at (UTC): 2026-12-25T22:03:19.161Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T21:33:23.229Z
+Profile response SHA-256: 768bfc55238babc17402fb0b3c755c092cb19e138f05a4a83b7fd6a8208c19c3
+Latest visible post (UTC): 2026-12-25T21:32:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 338
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T22:03:18.881Z to 2026-12-25T22:03:19.161Z, HTTP 200, SHA-256 d779c3f9105e5897312d4539dfd340450074dbf8229f0398075627a84cc98a7e
+Private snapshot SHA-256 (uncompressed): 33fe4700d6ae8e9d56222d5094f45a86fea2b01c9cff341b402f3911e14474be
