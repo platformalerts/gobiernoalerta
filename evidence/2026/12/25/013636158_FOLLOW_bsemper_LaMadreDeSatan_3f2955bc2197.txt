@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 013636158_FOLLOW_bsemper_LaMadreDeSatan_3f2955bc2197
+Change: FOLLOW (inferred from account IDs)
+Source: @bsemper (ID 1151557338) https://x.com/bsemper
+Target: @LaMadreDeSatan (ID 1400034025671204865) https://x.com/LaMadreDeSatan
+X account fields (JSON extract): {"id":"1400034025671204865","name":"La Madre de Satán","username":"LaMadreDeSatan"}
+Observed at (UTC): 2026-12-25T01:36:36.158Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2827
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T18:53:13.373Z to 2026-12-24T18:53:13.773Z, HTTP 200, SHA-256 6844a67c09d9b0ce31f4cbc27a7bbee29f6ee7062cb0376479cf54f40cea4149
+Page 2: 2026-12-24T18:53:13.777Z to 2026-12-24T18:53:14.154Z, HTTP 200, SHA-256 0d74f272833030f42240d169107049c061171c25e7417f204b64aa88012275ec
+Page 3: 2026-12-24T18:53:14.159Z to 2026-12-24T18:53:14.536Z, HTTP 200, SHA-256 387455231625aa08f1a4284ea25549b71380af222290cb45ccf69d620134eb7f
+Private snapshot SHA-256 (uncompressed): 3e6ab99b2dfed2a93813834a9c09f91e98a4c0054ed155a26408c11e635d0870
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2828
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T01:36:34.926Z to 2026-12-25T01:36:35.252Z, HTTP 200, SHA-256 0b6235dad5e5918eb24adb643c5a53636bd501f84b69cb1c494486746be3ad7f
+Page 2: 2026-12-25T01:36:35.254Z to 2026-12-25T01:36:35.699Z, HTTP 200, SHA-256 13cb17cede7780e7b0e99e5ddeec9758f18f1876a18c53892a98c0939ed90dd0
+Page 3: 2026-12-25T01:36:35.702Z to 2026-12-25T01:36:36.158Z, HTTP 200, SHA-256 9cc7ee4d72263fb2c9c89804fae91d95aa651f92712e9ea9bec9e5b554b04aca
+Private snapshot SHA-256 (uncompressed): 1722be3297fd05f0395e98edc12da9d540ef4d343bcbf75d8817977fc78b3c2c
