@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173410938_UNFOLLOW_antartica_et_zorraputanazi_f72748599790.txt
+Original SHA-256: 0df30700e8fa322133f2595f02a5e5797b2fd3ff3cc955fecafa9b907211cf23
+Change: UNFOLLOW @antartica_et (ID 1978112659) -> @zorraputanazi (ID 1565435103160975360)
+Original observation (UTC): 2026-12-25T17:34:10.938Z
+Verified at (UTC): 2026-12-25T18:04:14.101Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T17:34:14.704Z
+Profile response SHA-256: 6b306341180cbe85864f84abbe9d0488ce7f5f5b5705040ff1165d230bcdaad5
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 102
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T18:04:13.863Z to 2026-12-25T18:04:14.101Z, HTTP 200, SHA-256 a3d735c8ce9a2b260895f2480cac94abf081c2ca767bc92b1efb8d4bcb0f48f4
+Private snapshot SHA-256 (uncompressed): f5887e80e1555d5d3c16eda3a7c9eee1790eeee6d2ccfc052e3fd0dbb31e5266
