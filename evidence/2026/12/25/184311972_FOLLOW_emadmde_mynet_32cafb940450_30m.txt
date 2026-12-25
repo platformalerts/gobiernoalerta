@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184311972_FOLLOW_emadmde_mynet_32cafb940450.txt
+Original SHA-256: ac076c22e7662fe2e21b444db4009c8a3b331dad4cf0865078c30ca29958817f
+Change: FOLLOW @emadmde (ID 2330514919) -> @mynet (ID 204757142)
+Original observation (UTC): 2026-12-25T18:43:11.972Z
+Verified at (UTC): 2026-12-25T19:13:18.238Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T18:43:18.737Z
+Profile response SHA-256: d3eefd55ade47200af4ba933477f84c0b5d10bdee0257f25a00decd9822c4746
+Latest visible post (UTC): 2026-12-25T17:53:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 340
+GET https://api.twitter.com/2/users/2330514919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T19:13:17.849Z to 2026-12-25T19:13:18.238Z, HTTP 200, SHA-256 4829c3379cc7636476ece0bf06edcd35f42c3a3f1ae91401a6a383e1a6e5149c
+Private snapshot SHA-256 (uncompressed): a0f531b6baa3502977c1f4dd1d60ecb80b5d7580681fd17d8581433267f864ac
