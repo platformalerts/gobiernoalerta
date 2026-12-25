@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 084107437_UNFOLLOW_jg_opihe_nandogerman_6d72de163b19
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jg_opihe (ID 985537280) https://x.com/jg_opihe
+Target: @nandogerman (ID 388222859) https://x.com/nandogerman
+X account fields (JSON extract): {"id":"388222859","name":"nandogerman","username":"nandogerman"}
+Observed at (UTC): 2026-12-25T08:41:07.437Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1528
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T02:29:28.434Z to 2026-12-25T02:29:28.857Z, HTTP 200, SHA-256 6c5c9ee5ea6ce9c679a734e18cf01322983b7e5d0c1d01480983c7c74e471c88
+Page 2: 2026-12-25T02:29:28.860Z to 2026-12-25T02:29:29.153Z, HTTP 200, SHA-256 56c028fd6c81b18069e3d6d72c0e6ff681371a55dd6abb44a599664eed2be856
+Private snapshot SHA-256 (uncompressed): 7bc2da7fe320b3906a175a1a282a6f17aaa174f114bcee783ba00e904f750eff
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1527
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T08:41:06.563Z to 2026-12-25T08:41:07.100Z, HTTP 200, SHA-256 a224b849492744ebe373eeaa44b27b57c9f68f5ee9f9c29ad4742df1b905f0ee
+Page 2: 2026-12-25T08:41:07.106Z to 2026-12-25T08:41:07.437Z, HTTP 200, SHA-256 1e190ac870e8a5bf4f0a949613ef1d16d42a329fcbbf0fa60be197d44637a8fb
+Private snapshot SHA-256 (uncompressed): 41cb1807aa1cd2b764a2f58c0ebab0db679a5f4221316ce2a14c4ed36e87c4e2
