@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 202605471_FOLLOW_celaaisabel_robbhaifisch_6b48f988f926
+Change: FOLLOW (inferred from account IDs)
+Source: @celaaisabel (ID 1926442338) https://x.com/celaaisabel
+Target: @robbhaifisch (ID 793244994) https://x.com/robbhaifisch
+X account fields (JSON extract): {"id":"793244994","name":"Roberto Martín","username":"robbhaifisch"}
+Observed at (UTC): 2026-12-25T20:26:05.471Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 241
+GET https://api.twitter.com/2/users/1926442338/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T22:46:04.924Z to 2026-12-24T22:46:05.222Z, HTTP 200, SHA-256 9623ccbed526c61efd2fb0c50817cdc458d7f7ce9cad824b385a0153b27a129c
+Private snapshot SHA-256 (uncompressed): c39e7f4f3a0195367aad3ca3b5915ff27083bf62c047281a02e64277c10f6353
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 242
+GET https://api.twitter.com/2/users/1926442338/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T20:26:05.158Z to 2026-12-25T20:26:05.471Z, HTTP 200, SHA-256 51a08a4448cae98ba2f184cd58c3b28fd18d147973643286a63c5cfbed195986
+Private snapshot SHA-256 (uncompressed): 2bb4a85cefc8084f7b808a484c2c390fd5a1e3827390ea0ad2d7536440c95b72
