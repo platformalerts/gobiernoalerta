@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 203751843_UNFOLLOW_parlamentib_GemmaMarchena_859348071550
+Change: UNFOLLOW (inferred from account IDs)
+Source: @parlamentib (ID 434873644) https://x.com/parlamentib
+Target: @GemmaMarchena (ID 242240839) https://x.com/GemmaMarchena
+X account fields (JSON extract): {"id":"242240839","name":"Gemma Marchena","username":"GemmaMarchena"}
+Observed at (UTC): 2026-12-25T20:37:51.843Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 419
+GET https://api.twitter.com/2/users/434873644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T10:14:07.364Z to 2026-12-25T10:14:07.681Z, HTTP 200, SHA-256 dfd17459c1127601d48fcf2d650f1f264b8af9f229643c160995616329f1a36f
+Private snapshot SHA-256 (uncompressed): bb5da0f7fea3a708f079fd4dd469b59954949899ce0b3fbbb3ffccb19c0788cd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 418
+GET https://api.twitter.com/2/users/434873644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T20:37:51.564Z to 2026-12-25T20:37:51.843Z, HTTP 200, SHA-256 b9309dd103706643d566d20753580b82ea2076b6464eb7c5af6489f7f434e2da
+Private snapshot SHA-256 (uncompressed): e7749665f001664ba37a6ab53fd3689aa00272d2984a250189ded8760fbea216
