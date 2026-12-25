@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134027842_FOLLOW_borsanro_suzuxtwy_975117d2b457.txt
+Original SHA-256: 6247bfce3740b0c7fe081bfcfa81845af86c40296b99434ec1250021ec9744f2
+Change: FOLLOW @borsanro (ID 353645938) -> @suzuxtwy (ID 2077851075189919744)
+Original observation (UTC): 2026-12-25T13:40:27.842Z
+Verified at (UTC): 2026-12-25T14:10:31.082Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T13:40:34.962Z
+Profile response SHA-256: 805f4c8b9ce050e60c8a2b5be560d64061cc255785e8aefefc2f7c7d6e8a200a
+Latest visible post (UTC): 2026-12-25T10:46:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2816
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T14:10:29.856Z to 2026-12-25T14:10:30.269Z, HTTP 200, SHA-256 d06b86ef21a93b8150f5d08a05111150d7bbe5c3e26a61b5a0e700878f36d3da
+Page 2: 2026-12-25T14:10:30.274Z to 2026-12-25T14:10:30.691Z, HTTP 200, SHA-256 f859c314239cd6d7210c59ca6fd6644700d5348c56c9432ed749fccf85b095cd
+Page 3: 2026-12-25T14:10:30.697Z to 2026-12-25T14:10:31.082Z, HTTP 200, SHA-256 33dae4e7112c00d0637a0776fec2c1770870d05f540ffc3bceb6a4280e9aa1d1
+Private snapshot SHA-256 (uncompressed): 8cdf6c6474aa34ab00ea83733376359db390fd45f4b400702f1dddf941cfeff7
