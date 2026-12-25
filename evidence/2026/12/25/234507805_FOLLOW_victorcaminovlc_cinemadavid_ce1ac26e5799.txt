@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 234507805_FOLLOW_victorcaminovlc_cinemadavid_ce1ac26e5799
+Change: FOLLOW (inferred from account IDs)
+Source: @victorcaminovlc (ID 295284777) https://x.com/victorcaminovlc
+Target: @cinemadavid (ID 1704861950) https://x.com/cinemadavid
+X account fields (JSON extract): {"id":"1704861950","name":"David Bernal","username":"cinemadavid"}
+Observed at (UTC): 2026-12-25T23:45:07.805Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3620
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T09:12:15.252Z to 2026-12-25T09:12:15.629Z, HTTP 200, SHA-256 54e603ef0e06f391ea9d786acc369257f70dceee13a5b6fcc2865aa9ea91bfed
+Page 2: 2026-12-25T09:12:15.631Z to 2026-12-25T09:12:16.047Z, HTTP 200, SHA-256 b5eeb44ddbb0d820650e9a6086c958b7a1ce54dd0c2ea0d957d231cbc3532bb5
+Page 3: 2026-12-25T09:12:16.050Z to 2026-12-25T09:12:16.432Z, HTTP 200, SHA-256 80ad56ddaecba8a8cd99ed8af5dea4017a29fba936b217692e7c448b06792012
+Page 4: 2026-12-25T09:12:16.440Z to 2026-12-25T09:12:16.746Z, HTTP 200, SHA-256 aa6804209b28ebff7b7eb6bcb1f6f7b87c5f1bca54b1668877e7f63463a5b0d4
+Private snapshot SHA-256 (uncompressed): 5f0f4d1bc87d49864cb6299e71637991113c2d3c798e3883a56a09f3beb54c00
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3621
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T23:45:06.154Z to 2026-12-25T23:45:06.554Z, HTTP 200, SHA-256 54e603ef0e06f391ea9d786acc369257f70dceee13a5b6fcc2865aa9ea91bfed
+Page 2: 2026-12-25T23:45:06.557Z to 2026-12-25T23:45:07.056Z, HTTP 200, SHA-256 7f06ac5b20370429044112476998cacb8558b259b978676f43dc5f0dae5f1d69
+Page 3: 2026-12-25T23:45:07.060Z to 2026-12-25T23:45:07.477Z, HTTP 200, SHA-256 1f9b09678119cec5a58678522595750005529e8226c54ad348d93a4c756ad9ab
+Page 4: 2026-12-25T23:45:07.479Z to 2026-12-25T23:45:07.805Z, HTTP 200, SHA-256 f0436d7e01927975694c3f637d690e79e82e925b40238ccd515f6b935e79ed0d
+Private snapshot SHA-256 (uncompressed): c097a9ef4bb56953f277f2baac64f0ad7c77074e49679f2b89104fc64a1ce6a7
