@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 182122838_FOLLOW_arcadisd_democrata_info_f074ed21967a
+Change: FOLLOW (inferred from account IDs)
+Source: @arcadisd (ID 631938963) https://x.com/arcadisd
+Target: @democrata_info (ID 1577328214036434944) https://x.com/democrata_info
+X account fields (JSON extract): {"id":"1577328214036434944","name":"demócrata","username":"democrata_info"}
+Observed at (UTC): 2026-12-25T18:21:22.838Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1631
+GET https://api.twitter.com/2/users/631938963/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T08:52:06.066Z to 2026-12-25T08:52:06.490Z, HTTP 200, SHA-256 03a99412aacd27522207eb4bab9245989c93f2301b02f13417cb0dcc19e42e87
+Page 2: 2026-12-25T08:52:06.496Z to 2026-12-25T08:52:06.860Z, HTTP 200, SHA-256 c00a71f27b4e31677e664336b28f615d7a1eb02ef233a9973b73b56f622f18bd
+Private snapshot SHA-256 (uncompressed): 1321f0dfa643a9c322ce48a432a9fd70162b6576d4886fc2a098588a5c1c4734
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1632
+GET https://api.twitter.com/2/users/631938963/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T18:21:22.145Z to 2026-12-25T18:21:22.552Z, HTTP 200, SHA-256 ae567b3eb94866dd5cc8f1e888d5d7bf379d3a1b43ab3d4e1599000de2d7548b
+Page 2: 2026-12-25T18:21:22.555Z to 2026-12-25T18:21:22.838Z, HTTP 200, SHA-256 7c3e6cf6d62d2879aa35cd7728b7d2bfb6b8206976819890f4d82a294af165e4
+Private snapshot SHA-256 (uncompressed): 64f2e7583a541e45bbaf718633ea2da8d6cd6b8a14f0ee882e3ee06ab6c5b904
