@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 153712961_UNFOLLOW_joaquimboschgra_Maribel60780973_3c53075cb800
+Change: UNFOLLOW (inferred from account IDs)
+Source: @joaquimboschgra (ID 337016752) https://x.com/joaquimboschgra
+Target: @Maribel60780973 (ID 1257333393777405952) https://x.com/Maribel60780973
+X account fields (JSON extract): {"id":"1257333393777405952","name":"Maribel","username":"Maribel60780973"}
+Observed at (UTC): 2026-12-25T15:37:12.961Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2567
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T15:10:12.684Z to 2026-12-25T15:10:13.142Z, HTTP 200, SHA-256 b76040689d942e713d842a57793621ab063c2922e69db59e07e665fe55388285
+Page 2: 2026-12-25T15:10:13.147Z to 2026-12-25T15:10:13.534Z, HTTP 200, SHA-256 cbfd8aa72b975bd3491ce203157edd6a4cb365bdf8f0913c84d0c4c12d95373f
+Page 3: 2026-12-25T15:10:13.540Z to 2026-12-25T15:10:13.865Z, HTTP 200, SHA-256 2383a2bc402c8a433ba9f24cacaedbd538787aa56648ba013b63b4d27de2fa8a
+Private snapshot SHA-256 (uncompressed): 5fdf7db93a1781bdd62cf1bd81e1e997666bdcf06f9e1f9f6e4c6781fc5e7dc8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2566
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T15:37:11.706Z to 2026-12-25T15:37:12.240Z, HTTP 200, SHA-256 71af9a59e6a05ec80056a32b0fa5adcf35988b76404264d572e4a5fb30ba461c
+Page 2: 2026-12-25T15:37:12.247Z to 2026-12-25T15:37:12.665Z, HTTP 200, SHA-256 9af61d91c3b2a8723e52cd58937984f46f2d7b9f9ff06f9e21590052624e31ea
+Page 3: 2026-12-25T15:37:12.671Z to 2026-12-25T15:37:12.961Z, HTTP 200, SHA-256 4a650557dc734b1d476b88241ec85e924fdd9616cac776de1d58d8949af15809
+Private snapshot SHA-256 (uncompressed): db7e57c432b1e50833c627accc60fa5ec17a0bd00aaf30d068bc57f5d63bbfaf
