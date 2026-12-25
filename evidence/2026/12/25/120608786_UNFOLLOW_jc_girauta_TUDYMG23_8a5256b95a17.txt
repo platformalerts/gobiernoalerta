@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 120608786_UNFOLLOW_jc_girauta_TUDYMG23_8a5256b95a17
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @TUDYMG23 (ID 833752594052956160) https://x.com/TUDYMG23
+X account fields (JSON extract): {"id":"833752594052956160","name":"𝑬𝒎𝒊𝒍𝒚 𝑪𝒉𝒂𝒕𝒆𝒂𝒖ﮩ٨ـﮩﮩ٨ﮩ❤️ 🏥","username":"TUDYMG23"}
+Observed at (UTC): 2026-12-25T12:06:08.786Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T04:29:19.984Z to 2026-12-25T04:29:20.392Z, HTTP 200, SHA-256 4685c1d11f46cfd92d5f2643a74adc90f75a07b81da7d4b9aca70bb3439087d5
+Private snapshot SHA-256 (uncompressed): bd6f1f8dd4f8c73fb8f4c85394b4cbac277dd2ce3f1229438f32619151c9b79d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T12:06:08.448Z to 2026-12-25T12:06:08.786Z, HTTP 200, SHA-256 2de90b0703b85fd1da875e8375f126ff8a25f79879e394db104cd97f448c5676
+Private snapshot SHA-256 (uncompressed): 39f2d25740a9a08fb0a39ebfacd627fb94cdb123a44b203bdae2bd19f9ea2e41
