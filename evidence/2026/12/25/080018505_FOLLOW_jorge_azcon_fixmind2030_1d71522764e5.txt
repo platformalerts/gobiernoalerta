@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 080018505_FOLLOW_jorge_azcon_fixmind2030_1d71522764e5
+Change: FOLLOW (inferred from account IDs)
+Source: @jorge_azcon (ID 270827206) https://x.com/jorge_azcon
+Target: @fixmind2030 (ID 1481454511734542337) https://x.com/fixmind2030
+X account fields (JSON extract): {"id":"1481454511734542337","name":"🎬 🎥FIXMINDCINEMA🍿","username":"fixmind2030"}
+Observed at (UTC): 2026-12-25T08:00:18.505Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1150
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T14:42:24.513Z to 2026-12-24T14:42:24.936Z, HTTP 200, SHA-256 4741a80391cf09c36121927641d84ec750dd14acdedcbd4255822797578af8a7
+Page 2: 2026-12-24T14:42:24.940Z to 2026-12-24T14:42:25.182Z, HTTP 200, SHA-256 6e4ef77c69c902262c93a3af3e65a3f7a23d25a5d3001ea4856a8963dc2cab7b
+Private snapshot SHA-256 (uncompressed): 7d23ed0004a3b04d4012268212702393660c829dc69d9dcacc9e298188074a71
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1151
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T08:00:17.850Z to 2026-12-25T08:00:18.237Z, HTTP 200, SHA-256 56079a36d244ac29bb994bfe954874f70df0dbf08678205455baf1ac9eff9e35
+Page 2: 2026-12-25T08:00:18.242Z to 2026-12-25T08:00:18.505Z, HTTP 200, SHA-256 6f25366c48db10d626fabf9f235e612db34720fff5ae00cf42eed8220dc3c0ca
+Private snapshot SHA-256 (uncompressed): 9343719601264f32f2917c71bc98223ddb3f205de35ada4f7a36ee6139880e0c
