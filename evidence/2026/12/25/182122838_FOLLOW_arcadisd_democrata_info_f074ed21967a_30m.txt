@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182122838_FOLLOW_arcadisd_democrata_info_f074ed21967a.txt
+Original SHA-256: e87f6ce86fb38deba3b5c493fbe2c31d35bb1a9437563a21260ac1ef9f94576a
+Change: FOLLOW @arcadisd (ID 631938963) -> @democrata_info (ID 1577328214036434944)
+Original observation (UTC): 2026-12-25T18:21:22.838Z
+Verified at (UTC): 2026-12-25T18:51:30.852Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T18:21:24.059Z
+Profile response SHA-256: ed2b3c23063d2e36c1b9b0ece0b357462b66b724db37a000bae98deb5a9cf703
+Latest visible post (UTC): 2026-12-25T17:00:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1632
+GET https://api.twitter.com/2/users/631938963/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T18:51:30.108Z to 2026-12-25T18:51:30.469Z, HTTP 200, SHA-256 ae567b3eb94866dd5cc8f1e888d5d7bf379d3a1b43ab3d4e1599000de2d7548b
+Page 2: 2026-12-25T18:51:30.473Z to 2026-12-25T18:51:30.852Z, HTTP 200, SHA-256 7c3e6cf6d62d2879aa35cd7728b7d2bfb6b8206976819890f4d82a294af165e4
+Private snapshot SHA-256 (uncompressed): 062ee39f1a686e5eb02ae9551c40d8cab2bd9fb53b48fdd8a92567ec9b613c10
