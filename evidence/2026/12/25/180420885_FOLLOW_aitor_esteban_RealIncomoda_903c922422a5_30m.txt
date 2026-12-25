@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180420885_FOLLOW_aitor_esteban_RealIncomoda_903c922422a5.txt
+Original SHA-256: 29e950e3bb5089e548a0476c6db7cf0355cc25c6b6b511f450a0250b6e964ab6
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @RealIncomoda (ID 747162878734663681)
+Original observation (UTC): 2026-12-25T18:04:20.885Z
+Verified at (UTC): 2026-12-25T18:34:30.642Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T18:04:24.564Z
+Profile response SHA-256: d0628640622ceeb024cd80c5d0235954743dcfca788ba46eb67ea5c723f80555
+Latest visible post (UTC): 2026-12-25T13:02:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1979
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T18:34:29.849Z to 2026-12-25T18:34:30.206Z, HTTP 200, SHA-256 92a7a44a0ec9ee237b41d9628711b4f4fcceefcb940d3c5d021b440cef802a0c
+Page 2: 2026-12-25T18:34:30.208Z to 2026-12-25T18:34:30.642Z, HTTP 200, SHA-256 2df3cf0c49326adcdc0aedfcaa4b9c791d0f36cc29c41fa9cbdeb332f87d514b
+Private snapshot SHA-256 (uncompressed): 9f2b6d47c0eea947530081e9942a572df1df3d8c551a45127215043598088176
