@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001106577_FOLLOW_juecesapm_CarlitosDuess_ff1d336e89c6.txt
+Original SHA-256: daae5d397698823e043c1971fb8262c7fd09970bf1b7390257b3c156748d3371
+Change: FOLLOW @juecesapm (ID 2392695583) -> @CarlitosDuess (ID 3003311447)
+Original observation (UTC): 2026-12-25T00:11:06.577Z
+Verified at (UTC): 2026-12-25T00:41:16.783Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T00:11:12.015Z
+Profile response SHA-256: a5b116e94aaa0818a37bbb66b67ab063e68f3c318015353dab4b9bc6b0b20e84
+Latest visible post (UTC): 2026-11-30T11:35:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4836
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T00:41:14.862Z to 2026-12-25T00:41:15.263Z, HTTP 200, SHA-256 255e8f7d497a6400c803c2bf9add6d5aa3397e0b33ee42f110045b1821ea8b0b
+Page 2: 2026-12-25T00:41:15.265Z to 2026-12-25T00:41:15.640Z, HTTP 200, SHA-256 6186693524b8debb0f9433e55cb5cdf4b569c71773d367d014d13ce672e69f32
+Page 3: 2026-12-25T00:41:15.646Z to 2026-12-25T00:41:16.087Z, HTTP 200, SHA-256 3ea51f1ae0c03700db0bac1f2936c382cd55dc46b73a72c2469641b16b143a5a
+Page 4: 2026-12-25T00:41:16.092Z to 2026-12-25T00:41:16.424Z, HTTP 200, SHA-256 edf013e1cb87c5d75fbd1226279cf64aa3c1b96c8a81af53ad5445698f4e33a9
+Page 5: 2026-12-25T00:41:16.430Z to 2026-12-25T00:41:16.783Z, HTTP 200, SHA-256 49e28f75cb0ca4bb9cf003d876e78fe88d572402378a7d45d659db2303b813ce
+Private snapshot SHA-256 (uncompressed): adcaf3495fd853b76d1f2a781f29cfd0ed98caf4a7ee5f7b6631abbed8fc7118
