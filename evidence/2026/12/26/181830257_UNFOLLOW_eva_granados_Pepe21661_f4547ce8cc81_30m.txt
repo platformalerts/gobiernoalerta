@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181830257_UNFOLLOW_eva_granados_Pepe21661_f4547ce8cc81.txt
+Original SHA-256: 681a7b83211deacd38a59167514b0a06bca79888538b9b5b4ed1f72f033a0f1f
+Change: UNFOLLOW @eva_granados (ID 210607838) -> @Pepe21661 (ID 1830254603276857344)
+Original observation (UTC): 2026-12-26T18:18:30.257Z
+Verified at (UTC): 2026-12-26T18:48:37.171Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T18:18:35.534Z
+Profile response SHA-256: ceb45d667791d354c1337d507ae9e81850644104bc9fd63a35e0942c67c75230
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5810
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T18:48:34.868Z to 2026-12-26T18:48:35.223Z, HTTP 200, SHA-256 230d7a5575a49bf3e401ce357f0c90a39da10e693cdd0d03b45b1868810dd3da
+Page 2: 2026-12-26T18:48:35.227Z to 2026-12-26T18:48:35.600Z, HTTP 200, SHA-256 1097f7cb0c808478d420fdab665133f44578761d869a273f75d1161dc168f9ae
+Page 3: 2026-12-26T18:48:35.606Z to 2026-12-26T18:48:35.970Z, HTTP 200, SHA-256 fc01d2d4f383bc3c7d392d3e53cf6a1418647bb3db66f6e0fa0f420d1a25f1af
+Page 4: 2026-12-26T18:48:35.975Z to 2026-12-26T18:48:36.407Z, HTTP 200, SHA-256 451e94d0105cfc976834fa88a9304fc2a2a2b7d40a875467ea8d009c16ea0207
+Page 5: 2026-12-26T18:48:36.411Z to 2026-12-26T18:48:36.773Z, HTTP 200, SHA-256 4af6473330dbd9f043f9a7ab3f26a3abee6baad01f4a69691f71ec54a97b60d7
+Page 6: 2026-12-26T18:48:36.778Z to 2026-12-26T18:48:37.171Z, HTTP 200, SHA-256 81cd38310a6c264e7e7fca1c05ee023c069d322282fd3807f866b94a205d2b59
+Private snapshot SHA-256 (uncompressed): 4ba3091e0ac048b75925ad48b14b4061d2030caffdf9f9d8a2e4f0025debe85c
