@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012810518_FOLLOW_munozabrines_JbJband09105007_6cab5ef35fa7
+Change: FOLLOW (inferred from account IDs)
+Source: @munozabrines (ID 1521793974008168448) https://x.com/munozabrines
+Target: @JbJband09105007 (ID 1462156587137650704) https://x.com/JbJband09105007
+X account fields (JSON extract): {"id":"1462156587137650704","name":"JB-AND","username":"JbJband09105007"}
+Observed at (UTC): 2026-12-26T01:28:10.518Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 648
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T07:32:08.266Z to 2026-12-25T07:32:08.577Z, HTTP 200, SHA-256 a95c98c3112263c38c8365145ef14b8d70a7c3d509683c64be75f23bf8e5d245
+Private snapshot SHA-256 (uncompressed): 476d10f4e1affa5ae791ada3131d2d8ee51e8a8ff6b7379b38523acc0cd99d42
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 648
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T01:28:10.144Z to 2026-12-26T01:28:10.518Z, HTTP 200, SHA-256 e00f27049669b778a0fd72def465cbf3e44077fb7db8bd348f1e8edfde157dc0
+Private snapshot SHA-256 (uncompressed): 370e791bd4c4db939ba735c226a8eb017a7b9d6e2e9aa8074e5ec3c63bea34ed
