@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 013426146_UNFOLLOW_jon_echeverria__Kumanazo_85d9ab5c3c16
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jon_echeverria_ (ID 1184913506522546176) https://x.com/jon_echeverria_
+Target: @Kumanazo (ID 1943724616372871169) https://x.com/Kumanazo
+X account fields (JSON extract): {"id":"1943724616372871169","name":"Kuman","username":"Kumanazo"}
+Observed at (UTC): 2026-12-26T01:34:26.146Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1110
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T17:52:23.325Z to 2026-12-25T17:52:23.667Z, HTTP 200, SHA-256 67af4d9252cb3126a659d872917a5afa8d834c0fd4a9893f84e49d34c26917c7
+Page 2: 2026-12-25T17:52:23.670Z to 2026-12-25T17:52:23.896Z, HTTP 200, SHA-256 286b8cc0da563c4614736818b81e350174694f03ecf4cbfae00108c65a8402f9
+Private snapshot SHA-256 (uncompressed): 6a4dc1d6eb90e14699c9cd60a8741a6af6c2b066ed1e8e7b73b5d6f00048ada6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1109
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T01:34:25.495Z to 2026-12-26T01:34:25.908Z, HTTP 200, SHA-256 731dbefe9499b5efc7664ec6c4d51509366a0034f9ddc9901cecfd95373fd30d
+Page 2: 2026-12-26T01:34:25.910Z to 2026-12-26T01:34:26.146Z, HTTP 200, SHA-256 00b8c1ba4588539f89665ce0fc6a168613595afa0aced202187ce22e5274c013
+Private snapshot SHA-256 (uncompressed): d157febd8a6d130b23176375be94934b29de6a9e04943fe5cf47dad802b25b04
