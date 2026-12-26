@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 234725940_FOLLOW_monicaoltra_veneciana1981_f482c72e2e1a
+Change: FOLLOW (inferred from account IDs)
+Source: @monicaoltra (ID 197863865) https://x.com/monicaoltra
+Target: @veneciana1981 (ID 2328866569) https://x.com/veneciana1981
+X account fields (JSON extract): {"id":"2328866569","name":"Laura Morán 🏳️‍🌈","username":"veneciana1981"}
+Observed at (UTC): 2026-12-26T23:47:25.940Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4353
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-26T04:25:15.064Z to 2026-12-26T04:25:15.450Z, HTTP 200, SHA-256 5d9c85e6ad0706487a811f3d1c6417074b72c0eaf681756f6510a27268c38541
+Page 2: 2026-12-26T04:25:15.456Z to 2026-12-26T04:25:15.833Z, HTTP 200, SHA-256 17487050461da325387af12bce40bc6c35f7c8d39251f1cabceb4f6fa016ebae
+Page 3: 2026-12-26T04:25:15.841Z to 2026-12-26T04:25:16.219Z, HTTP 200, SHA-256 8e326aeff249084f361319ef882beea7eb3fbed62526628230f6ff95eeed1f9d
+Page 4: 2026-12-26T04:25:16.222Z to 2026-12-26T04:25:16.589Z, HTTP 200, SHA-256 9d7b0dc86690ad012b7d911bde01792fec8d04caf3254c9730dc9519fb3cfde1
+Page 5: 2026-12-26T04:25:16.592Z to 2026-12-26T04:25:16.852Z, HTTP 200, SHA-256 f09899b75413a18ada8216ef62fb73d5df7c61e7bf96e820caee1e9a39373f24
+Private snapshot SHA-256 (uncompressed): ddb1343932359ad51b35e0ee273563a9de4f2bd69e9b971059308938ae9bed08
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4354
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-26T23:47:23.849Z to 2026-12-26T23:47:24.271Z, HTTP 200, SHA-256 7bbf796d8954ab5ecb159c7313d0ed87a047c78abbf47685eff77be4737e0adc
+Page 2: 2026-12-26T23:47:24.273Z to 2026-12-26T23:47:24.808Z, HTTP 200, SHA-256 6baae36ef2bf76cfe02165dfdbd9fd84bee4a4bb33df4c92b33c0ff112a8f13a
+Page 3: 2026-12-26T23:47:24.813Z to 2026-12-26T23:47:25.252Z, HTTP 200, SHA-256 a162979cbeb949eb02e1e885cb6908d6305f0f429aa5b7d4bcee914a85b7bd2f
+Page 4: 2026-12-26T23:47:25.254Z to 2026-12-26T23:47:25.666Z, HTTP 200, SHA-256 1aefcb1dc81378977e3a7979cd8dad61a7bd16efade702477ff23c629ca1ab24
+Page 5: 2026-12-26T23:47:25.672Z to 2026-12-26T23:47:25.940Z, HTTP 200, SHA-256 1296a16c6fc20a2d3ef2726653bddf10843e7fbc6ac9b5d5bbc147ad93b5f13b
+Private snapshot SHA-256 (uncompressed): 5c6c0bb84e3001ea641c51fca9141386b9645823ad2caed56c938c52c53d45c4
