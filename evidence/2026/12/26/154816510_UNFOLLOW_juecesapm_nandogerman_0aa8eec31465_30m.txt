@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154816510_UNFOLLOW_juecesapm_nandogerman_0aa8eec31465.txt
+Original SHA-256: 92455ffbe3a53bb2e8fdf80ce2bff4158e4ad7b8014acdb0b304274039522a2c
+Change: UNFOLLOW @juecesapm (ID 2392695583) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-26T15:48:16.510Z
+Verified at (UTC): 2026-12-26T16:18:19.071Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T15:48:27.090Z
+Profile response SHA-256: ef5dfa4971816a760fbe0195afd2970df459700f7e6b7c8a03eaa74dc1d4f2fd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4835
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-26T16:18:17.164Z to 2026-12-26T16:18:17.519Z, HTTP 200, SHA-256 9c11785df7b2d9971297346cfeee5365133dafa16d697239edd8e750d956a38d
+Page 2: 2026-12-26T16:18:17.522Z to 2026-12-26T16:18:17.974Z, HTTP 200, SHA-256 6186693524b8debb0f9433e55cb5cdf4b569c71773d367d014d13ce672e69f32
+Page 3: 2026-12-26T16:18:17.978Z to 2026-12-26T16:18:18.314Z, HTTP 200, SHA-256 3ea51f1ae0c03700db0bac1f2936c382cd55dc46b73a72c2469641b16b143a5a
+Page 4: 2026-12-26T16:18:18.320Z to 2026-12-26T16:18:18.773Z, HTTP 200, SHA-256 edf013e1cb87c5d75fbd1226279cf64aa3c1b96c8a81af53ad5445698f4e33a9
+Page 5: 2026-12-26T16:18:18.776Z to 2026-12-26T16:18:19.071Z, HTTP 200, SHA-256 e454a8a4572d8dfc403324d5d6d92ec3b3f28e113d25eb0d34886a3f9a0da72f
+Private snapshot SHA-256 (uncompressed): 0ded31c3f170acf446fb2633c80916cf821bebcd8cad589091682417ca9e6c56
