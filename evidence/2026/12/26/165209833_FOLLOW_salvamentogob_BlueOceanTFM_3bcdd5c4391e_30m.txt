@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165209833_FOLLOW_salvamentogob_BlueOceanTFM_3bcdd5c4391e.txt
+Original SHA-256: dbe1c0012c1dd7b4146a2b00f2552701b9dbcc659adf8e753c1eb2641aecd9a0
+Change: FOLLOW @salvamentogob (ID 399345170) -> @BlueOceanTFM (ID 536991714)
+Original observation (UTC): 2026-12-26T16:52:09.833Z
+Verified at (UTC): 2026-12-26T17:22:19.939Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T16:52:15.022Z
+Profile response SHA-256: 230c6bb01289e829934e105baafbf6e4f906c0ec5dbe3c47cc74ef4a3277c71c
+Latest visible post (UTC): 2026-12-25T01:59:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2152
+GET https://api.twitter.com/2/users/399345170/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T17:22:18.857Z to 2026-12-26T17:22:19.264Z, HTTP 200, SHA-256 78477f7e974b96a51fcf1d2a0a3e1831d29e50ac23298bf9ba1ff4215d4e846d
+Page 2: 2026-12-26T17:22:19.267Z to 2026-12-26T17:22:19.687Z, HTTP 200, SHA-256 29e4326e6e9b73dfd8d4a8e7375410b117827f9550b27d2acf49b7a8119ff253
+Page 3: 2026-12-26T17:22:19.691Z to 2026-12-26T17:22:19.939Z, HTTP 200, SHA-256 eb91d8b3865f2c5234fb4843574710dad7cde3c35b17490807237143bea48382
+Private snapshot SHA-256 (uncompressed): e1d7c868737c59131ffa1df5d4dca8ff125669dfc2f5a87593b652c9427506a3
