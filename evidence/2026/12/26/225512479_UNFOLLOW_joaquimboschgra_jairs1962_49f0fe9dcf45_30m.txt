@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225512479_UNFOLLOW_joaquimboschgra_jairs1962_49f0fe9dcf45.txt
+Original SHA-256: eb6cdaf5663c5455697c153a85208dc2bc1733fb094801c6259ef667971c2334
+Change: UNFOLLOW @joaquimboschgra (ID 337016752) -> @jairs1962 (ID 1058420884879347714)
+Original observation (UTC): 2026-12-26T22:55:12.479Z
+Verified at (UTC): 2026-12-26T23:25:18.945Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T22:55:20.034Z
+Profile response SHA-256: 13c9efe7c0f6fb13cd76fe275a954efee84efcccfb7af24ed872c3f3af90dea0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2565
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T23:25:17.854Z to 2026-12-26T23:25:18.221Z, HTTP 200, SHA-256 acb6f606f3f872e5dd20d6a970a3dd6168816d5d2863a58ef5aa7a4d2da831cc
+Page 2: 2026-12-26T23:25:18.223Z to 2026-12-26T23:25:18.624Z, HTTP 200, SHA-256 16aa05555d1b675d3030a6daea8924402955b3b8fbab582ea385923cfd28c866
+Page 3: 2026-12-26T23:25:18.630Z to 2026-12-26T23:25:18.945Z, HTTP 200, SHA-256 0a6b39dd49bf716c12492386a491804eba15c9d8df2039a4ceb08b8b22a99e1d
+Private snapshot SHA-256 (uncompressed): ae7c003799b69e645b887a1d018be1449dfa9dc8bd07cd831172fa5b97cead48
