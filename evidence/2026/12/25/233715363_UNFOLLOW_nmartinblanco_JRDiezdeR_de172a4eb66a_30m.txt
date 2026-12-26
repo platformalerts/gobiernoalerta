@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233715363_UNFOLLOW_nmartinblanco_JRDiezdeR_de172a4eb66a.txt
+Original SHA-256: b5898618b188d1ea1ba2523ff9fc7d98616bba6a8b335ae8ede7485b5c344279
+Change: UNFOLLOW @nmartinblanco (ID 852681528) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-25T23:37:15.363Z
+Verified at (UTC): 2026-12-26T00:07:17.985Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T23:37:17.048Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2167
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T00:07:16.867Z to 2026-12-26T00:07:17.387Z, HTTP 200, SHA-256 0372601ea7439d2b8ec7f7e13d60e6c0040def8ea5a1b64b0fc92e797cd80eca
+Page 2: 2026-12-26T00:07:17.390Z to 2026-12-26T00:07:17.727Z, HTTP 200, SHA-256 a2c468406839dc5ba6273a2af804ee5b130130960948979c18853009282c535f
+Page 3: 2026-12-26T00:07:17.731Z to 2026-12-26T00:07:17.985Z, HTTP 200, SHA-256 14b8a58e76326c2706e5f3c1501b73483f7c547047124c66479030dc0788034d
+Private snapshot SHA-256 (uncompressed): 26f539795d7191f7b8ca7d22778862e4e0ff41391146ea37e0ccbfaef08fbade
