@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 121305153_FOLLOW_monasterior_JLperiodista96_e9303c297a40
+Change: FOLLOW (inferred from account IDs)
+Source: @monasterior (ID 2216589010) https://x.com/monasterior
+Target: @JLperiodista96 (ID 1413246035539939332) https://x.com/JLperiodista96
+X account fields (JSON extract): {"id":"1413246035539939332","name":"Jose Luis Tan Estrada","username":"JLperiodista96"}
+Observed at (UTC): 2026-12-26T12:13:05.153Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2127
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T05:20:37.357Z to 2026-12-26T05:20:37.761Z, HTTP 200, SHA-256 a72b5e7035763f6f8c588f4c719093bd5d4248ab74e32a47752aa5d5917cd4e0
+Page 2: 2026-12-26T05:20:37.763Z to 2026-12-26T05:20:38.265Z, HTTP 200, SHA-256 635a7fc0eebb0fda756db8d23f53e8227403e8ee11a0981761b8ace041f15496
+Page 3: 2026-12-26T05:20:38.267Z to 2026-12-26T05:20:38.494Z, HTTP 200, SHA-256 adea63e913e551e8f25d52e45172fc87c4d82fffe5d61f5c89c4cfdffdbc14b1
+Private snapshot SHA-256 (uncompressed): 82af675044e3e77a2f8fd1013f3a1eb68856f3a60acec02a4e121c4378938e68
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2129
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T12:13:03.975Z to 2026-12-26T12:13:04.336Z, HTTP 200, SHA-256 171696ada40cdaebab7f8f7efbdfdb27e206bfb414acf7c0142d41380513d2d7
+Page 2: 2026-12-26T12:13:04.339Z to 2026-12-26T12:13:04.897Z, HTTP 200, SHA-256 49ef8fe7f3ad22aa768c264000c476b41e9b0da84abe1b167fbb78d1a12e1b97
+Page 3: 2026-12-26T12:13:04.899Z to 2026-12-26T12:13:05.153Z, HTTP 200, SHA-256 98c2eb9da6e2b0348b961b8f7018631dec444b61790dadd887ecde413c06efd4
+Private snapshot SHA-256 (uncompressed): 43dc35f297ec5b8335594b40ebc481d05016c3ec08a03282fcc5c965b9d7a926
