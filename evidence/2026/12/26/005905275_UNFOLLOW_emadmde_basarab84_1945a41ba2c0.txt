@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 005905275_UNFOLLOW_emadmde_basarab84_1945a41ba2c0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @emadmde (ID 2330514919) https://x.com/emadmde
+Target: @basarab84 (ID 811146985956900864) https://x.com/basarab84
+X account fields (JSON extract): {"id":"811146985956900864","name":"Vlad Popescu","username":"basarab84"}
+Observed at (UTC): 2026-12-26T00:59:05.275Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 340
+GET https://api.twitter.com/2/users/2330514919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T18:47:19.994Z to 2026-12-25T18:47:20.263Z, HTTP 200, SHA-256 4829c3379cc7636476ece0bf06edcd35f42c3a3f1ae91401a6a383e1a6e5149c
+Private snapshot SHA-256 (uncompressed): 3a9e072d28c6d07cc66dc8355154d8cf592fd8c7acc5b028f976c67f8834de34
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 339
+GET https://api.twitter.com/2/users/2330514919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T00:59:04.953Z to 2026-12-26T00:59:05.275Z, HTTP 200, SHA-256 4767982d92153e6e865199c08f322c78023c9082d1259ca528db1eb5d94d432f
+Private snapshot SHA-256 (uncompressed): 645e5d30c27ce70d3f01fb589640c48298809bce734c63b7ed8c38ac0b23c715
