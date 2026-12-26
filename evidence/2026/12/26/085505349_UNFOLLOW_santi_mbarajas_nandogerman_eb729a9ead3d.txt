@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 085505349_UNFOLLOW_santi_mbarajas_nandogerman_eb729a9ead3d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @santi_mbarajas (ID 853997057656401921) https://x.com/santi_mbarajas
+Target: @nandogerman (ID 388222859) https://x.com/nandogerman
+X account fields (JSON extract): {"id":"388222859","name":"nandogerman","username":"nandogerman"}
+Observed at (UTC): 2026-12-26T08:55:05.349Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1245
+GET https://api.twitter.com/2/users/853997057656401921/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T07:43:02.846Z to 2026-12-26T07:43:03.265Z, HTTP 200, SHA-256 38664c2002c7f6406199cded4f4fc44d506fcba6140811a85502d7a1ee479637
+Page 2: 2026-12-26T07:43:03.267Z to 2026-12-26T07:43:03.549Z, HTTP 200, SHA-256 48f5510874db63c447dad15d4594e1fbac26e651005ac7377e9b0f79bae62473
+Private snapshot SHA-256 (uncompressed): ef2ba8a4de5e86b081d2e09d3270be3024eb54b114ccfbf9bef18e59e8f23548
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1244
+GET https://api.twitter.com/2/users/853997057656401921/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T08:55:04.634Z to 2026-12-26T08:55:05.055Z, HTTP 200, SHA-256 062bf7628e9e78cd38e64c8bffec125e7cf87df778f6903d5369bdd9ffa44dc3
+Page 2: 2026-12-26T08:55:05.058Z to 2026-12-26T08:55:05.349Z, HTTP 200, SHA-256 591a5730d88ced0ae4d9f5679e24f9a5d7578f555ee75c54a58179fcbb5e2a32
+Private snapshot SHA-256 (uncompressed): bcc9d8978b8a6f81316a16132d50df6873a124c04cb059c08e462194810ee81d
