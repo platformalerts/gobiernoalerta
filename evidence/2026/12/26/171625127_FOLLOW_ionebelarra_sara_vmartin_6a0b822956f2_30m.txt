@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171625127_FOLLOW_ionebelarra_sara_vmartin_6a0b822956f2.txt
+Original SHA-256: 1062ebc4cf1ee1e2d55094da403d1b1af0786fd091aa11804988a05bd2dd2f69
+Change: FOLLOW @ionebelarra (ID 344739325) -> @sara_vmartin (ID 3022216029)
+Original observation (UTC): 2026-12-26T17:16:25.127Z
+Verified at (UTC): 2026-12-26T17:46:28.903Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T17:16:33.133Z
+Profile response SHA-256: 0aed9ca8195c43d97084e6f4ed896b90556f1c633372b770086ac2b657843239
+Latest visible post (UTC): 2026-12-15T12:42:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2895
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T17:46:27.594Z to 2026-12-26T17:46:27.985Z, HTTP 200, SHA-256 cb7a2efa62df81b03f306cecd1661739d6dd222a50cecc836dcd01020a1b5339
+Page 2: 2026-12-26T17:46:27.988Z to 2026-12-26T17:46:28.417Z, HTTP 200, SHA-256 c0a8bb0f50f5a754355a8234469142c051361331bcfeab2fb12341c95ced5d53
+Page 3: 2026-12-26T17:46:28.422Z to 2026-12-26T17:46:28.903Z, HTTP 200, SHA-256 e13844836d327d8557f687a9b5ef73850b65f23f7b42cf7e82c71444c5186f1e
+Private snapshot SHA-256 (uncompressed): d442a711eb206877a38a8f9491300dcb768fbed20f036d23265f237034c824d9
