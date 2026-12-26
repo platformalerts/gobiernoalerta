@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055308621_UNFOLLOW_ppsenado_JRDiezdeR_6db2c3facf01.txt
+Original SHA-256: 5e48152e7f3229d9098a2c98a40195e10a3aaf888e052ae41d6b37130a761af5
+Change: UNFOLLOW @ppsenado (ID 930142746752552960) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-26T05:53:08.621Z
+Verified at (UTC): 2026-12-26T06:23:14.491Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T05:53:16.068Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1035
+GET https://api.twitter.com/2/users/930142746752552960/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:23:13.898Z to 2026-12-26T06:23:14.271Z, HTTP 200, SHA-256 fad17e714f23530380937706323209a957101290865de95aae00f8641d145042
+Page 2: 2026-12-26T06:23:14.275Z to 2026-12-26T06:23:14.491Z, HTTP 200, SHA-256 108663139dd6e149684453b8fed4c71e0eff22bc96806943456644a206d66b34
+Private snapshot SHA-256 (uncompressed): dc01f4d33ef41f1ad8e508eaafd32b797d69c7a4c526a23e3654d4836bb7b237
