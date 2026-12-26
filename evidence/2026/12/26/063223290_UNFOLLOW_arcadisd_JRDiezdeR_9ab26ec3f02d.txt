@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 063223290_UNFOLLOW_arcadisd_JRDiezdeR_9ab26ec3f02d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @arcadisd (ID 631938963) https://x.com/arcadisd
+Target: @JRDiezdeR (ID 435251614) https://x.com/JRDiezdeR
+X account fields (JSON extract): {"id":"435251614","name":"JR Díez de Revenga 🇪🇸","username":"JRDiezdeR"}
+Observed at (UTC): 2026-12-26T06:32:23.290Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1632
+GET https://api.twitter.com/2/users/631938963/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T21:15:17.047Z to 2026-12-25T21:15:17.467Z, HTTP 200, SHA-256 ae567b3eb94866dd5cc8f1e888d5d7bf379d3a1b43ab3d4e1599000de2d7548b
+Page 2: 2026-12-25T21:15:17.469Z to 2026-12-25T21:15:18.011Z, HTTP 200, SHA-256 7c3e6cf6d62d2879aa35cd7728b7d2bfb6b8206976819890f4d82a294af165e4
+Private snapshot SHA-256 (uncompressed): b3d1448b4f28095fd5b3119e0cfd02c9e9fa8067b9157197c55e5334ee9f78b8
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1631
+GET https://api.twitter.com/2/users/631938963/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:32:22.566Z to 2026-12-26T06:32:22.948Z, HTTP 200, SHA-256 c27675cd8e1bffe62607c09e016f958d45bd395a02d29bcb55b7ae9fe2b994c6
+Page 2: 2026-12-26T06:32:22.949Z to 2026-12-26T06:32:23.290Z, HTTP 200, SHA-256 16762c6cb6ac31aee14b3457d6bf08454dc972af151be12c6df05436a3cd322a
+Private snapshot SHA-256 (uncompressed): f69b19030e00992057cb385c88c24f899b11965b1a5acc323fd9a41ce8a43b87
