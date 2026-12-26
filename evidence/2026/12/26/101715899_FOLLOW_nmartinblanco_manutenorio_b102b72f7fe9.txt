@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 101715899_FOLLOW_nmartinblanco_manutenorio_b102b72f7fe9
+Change: FOLLOW (inferred from account IDs)
+Source: @nmartinblanco (ID 852681528) https://x.com/nmartinblanco
+Target: @manutenorio (ID 97467741) https://x.com/manutenorio
+X account fields (JSON extract): {"id":"97467741","name":"Manu Tenorio","username":"manutenorio"}
+Observed at (UTC): 2026-12-26T10:17:15.899Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2167
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T23:37:14.258Z to 2026-12-25T23:37:14.663Z, HTTP 200, SHA-256 0372601ea7439d2b8ec7f7e13d60e6c0040def8ea5a1b64b0fc92e797cd80eca
+Page 2: 2026-12-25T23:37:14.668Z to 2026-12-25T23:37:15.115Z, HTTP 200, SHA-256 a2c468406839dc5ba6273a2af804ee5b130130960948979c18853009282c535f
+Page 3: 2026-12-25T23:37:15.117Z to 2026-12-25T23:37:15.363Z, HTTP 200, SHA-256 14b8a58e76326c2706e5f3c1501b73483f7c547047124c66479030dc0788034d
+Private snapshot SHA-256 (uncompressed): 9bf528179a24e3b98372c1848ab92ba462877a5331d5434196c5b9190ae50299
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2168
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T10:17:14.896Z to 2026-12-26T10:17:15.241Z, HTTP 200, SHA-256 5cc29ccfa2c3fe9f7d7b5ba4f18c252564cfd6bd95e29990e0a0e6c179030458
+Page 2: 2026-12-26T10:17:15.243Z to 2026-12-26T10:17:15.648Z, HTTP 200, SHA-256 59fa306860e590b0508aff05bc121b2d4e525143bce652c97e65a10a9dac090c
+Page 3: 2026-12-26T10:17:15.650Z to 2026-12-26T10:17:15.899Z, HTTP 200, SHA-256 236c936cd028160ca7c5f239bbae8ecd26ebe34729d355ca65c2a2ca0a56bcfb
+Private snapshot SHA-256 (uncompressed): 729b2da53366d651211468524ae6c2d896a57d61c4560c7ed6ed3f644bb9fb47
