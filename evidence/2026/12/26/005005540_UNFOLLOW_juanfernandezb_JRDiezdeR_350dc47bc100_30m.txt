@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005005540_UNFOLLOW_juanfernandezb_JRDiezdeR_350dc47bc100.txt
+Original SHA-256: 77fa54cb3227bf04554773a1d1ca6e265e8e10702a72f914e1646b60dbefe606
+Change: UNFOLLOW @juanfernandezb (ID 186380974) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-26T00:50:05.540Z
+Verified at (UTC): 2026-12-26T01:20:07.524Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T00:50:16.043Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1309
+GET https://api.twitter.com/2/users/186380974/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T01:20:06.837Z to 2026-12-26T01:20:07.240Z, HTTP 200, SHA-256 8c03d6f89a1e5db66123009b34392a21d056b91f268c5c11980f8a514d5b8ef4
+Page 2: 2026-12-26T01:20:07.243Z to 2026-12-26T01:20:07.524Z, HTTP 200, SHA-256 dde95f1a676f8b85c405e9236b1f0264c912d064042c8df5e9ed6a7a1c91ace9
+Private snapshot SHA-256 (uncompressed): f5bb1af9c1f0bacadf4ed604ee3b9c5d7b155abf37546a2e532c1cccb6078c86
