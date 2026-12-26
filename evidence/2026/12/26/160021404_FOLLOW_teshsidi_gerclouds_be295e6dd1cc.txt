@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 160021404_FOLLOW_teshsidi_gerclouds_be295e6dd1cc
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @gerclouds (ID 883433915926667265) https://x.com/gerclouds
+X account fields (JSON extract): {"id":"883433915926667265","name":"Pablo Batalla","username":"gerclouds"}
+Observed at (UTC): 2026-12-26T16:00:21.404Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2914
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:41:11.062Z to 2026-12-26T08:41:11.504Z, HTTP 200, SHA-256 099da1a23901b75539c2489f8147699ead0fb25547611404df75ec7772549a8e
+Page 2: 2026-12-26T08:41:11.506Z to 2026-12-26T08:41:11.840Z, HTTP 200, SHA-256 b1a132221af333b9aff1e77d5728ec31bf14faa6febb1994de19031c3c2ae2de
+Page 3: 2026-12-26T08:41:11.850Z to 2026-12-26T08:41:12.222Z, HTTP 200, SHA-256 f68114ca1a74ac3feb3b9fce7dde39208e55a05f92bb590432c45bfa51e448be
+Private snapshot SHA-256 (uncompressed): 7c3983a2878d1dbce5dcf7fa895b597dd44f32687375ed8589c7cdbbf54da125
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2915
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T16:00:20.189Z to 2026-12-26T16:00:20.597Z, HTTP 200, SHA-256 7215a2716ac63114765a48df9429dbe66a72ae223f5a9d930f861fa79c614b5b
+Page 2: 2026-12-26T16:00:20.600Z to 2026-12-26T16:00:21.012Z, HTTP 200, SHA-256 c241427c3ff9368d85d4f3bb5a1a9c8f8b9ce7223e4cf3594b226940ae7173e5
+Page 3: 2026-12-26T16:00:21.015Z to 2026-12-26T16:00:21.404Z, HTTP 200, SHA-256 96a9467d361f6fa1305da620ea5fe3713b46ba2cbce5c29f5daaf128d146175c
+Private snapshot SHA-256 (uncompressed): 128afbe06e239b7314c30980ef3b8cb3239410ae9c92d4dd7ed7739650b3d3b4
