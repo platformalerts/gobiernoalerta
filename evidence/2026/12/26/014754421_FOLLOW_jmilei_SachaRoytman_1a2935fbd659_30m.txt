@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014754421_FOLLOW_jmilei_SachaRoytman_1a2935fbd659.txt
+Original SHA-256: a31a2771ba30595f05d63b449e1d9c90f7c5892a29c441d503af7c8c332547a6
+Change: FOLLOW @jmilei (ID 4020276615) -> @SachaRoytman (ID 18479527)
+Original observation (UTC): 2026-12-26T01:47:54.421Z
+Verified at (UTC): 2026-12-26T02:18:04.584Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T01:47:57.801Z
+Profile response SHA-256: a849c67027e81262cc0e57689319505b8c8c5b578a22126ee6c91db56448364e
+Latest visible post (UTC): 2026-12-26T01:32:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1458
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:18:03.917Z to 2026-12-26T02:18:04.287Z, HTTP 200, SHA-256 483f83b533ae5ee92b33095027805b564f9112c34602c9ffb48a1e2423e02de2
+Page 2: 2026-12-26T02:18:04.290Z to 2026-12-26T02:18:04.584Z, HTTP 200, SHA-256 886c92468edeb19a6cc7ee146c9c6f46bbe0dd19fd069714e086973bcfa9b4db
+Private snapshot SHA-256 (uncompressed): 138e4abd20606eb7d58113a7f88db548e5460e54c9db8fc35b2c5cfcc75afb6f
