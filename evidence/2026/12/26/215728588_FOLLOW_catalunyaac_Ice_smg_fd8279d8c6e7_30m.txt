@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215728588_FOLLOW_catalunyaac_Ice_smg_fd8279d8c6e7.txt
+Original SHA-256: 9446b79a14697245bf670fed7a9b8f351bf43d9b68403fb7ab427367030fe417
+Change: FOLLOW @catalunyaac (ID 1242495397056204803) -> @Ice_smg (ID 471948612)
+Original observation (UTC): 2026-12-26T21:57:28.588Z
+Verified at (UTC): 2026-12-26T22:27:37.244Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T21:57:33.068Z
+Profile response SHA-256: af343fc9475d1e145de9d44dddf673e822b658639df071593714896af2b7892a
+Latest visible post (UTC): 2026-12-26T20:38:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 339
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:27:36.960Z to 2026-12-26T22:27:37.244Z, HTTP 200, SHA-256 13e432a5d126892590596c0947450bbfb7797ddfd77f6c5eccf83f0699a300fe
+Private snapshot SHA-256 (uncompressed): 96306566455b0d09038e94b8637c740f81a5a9403a19cbe77da771441f00e5c2
