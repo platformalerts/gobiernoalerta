@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134105349_UNFOLLOW_milagrostolon_Fantimar2_2428322eec59.txt
+Original SHA-256: ee94d00a9bd47e62b21353b710fa33ab781ebb1c77bb7335c64ee09b3bd69bec
+Change: UNFOLLOW @milagrostolon (ID 542031363) -> @Fantimar2 (ID 800745516006940672)
+Original observation (UTC): 2026-12-26T13:41:05.349Z
+Verified at (UTC): 2026-12-26T14:11:16.518Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T13:41:06.143Z
+Profile response SHA-256: 585f4d926b531b8cb8b515280590779414c37b3f71d3024c649a2e42d9e3cfa8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1199
+GET https://api.twitter.com/2/users/542031363/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T14:11:15.856Z to 2026-12-26T14:11:16.235Z, HTTP 200, SHA-256 5b6946127afb3d989907c217f3be4bd32dd389ae625e716290a277485a8cba39
+Page 2: 2026-12-26T14:11:16.238Z to 2026-12-26T14:11:16.518Z, HTTP 200, SHA-256 43229c545c3e712ceb408f7d57a11eb3426ac41cee24dde0bcb6c3d761fad07b
+Private snapshot SHA-256 (uncompressed): 9e85736a44d551099e8715ac22aec7f0206266c217f137459856b1b2d1bee9ea
