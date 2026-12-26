@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061909207_UNFOLLOW_pablocasado__JRDiezdeR_1b7a79fe94ba.txt
+Original SHA-256: 5241ecea487baa16c875414916d3b9ddefe874e1380c7969a6f001381f790bf6
+Change: UNFOLLOW @pablocasado_ (ID 523386042) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-26T06:19:09.207Z
+Verified at (UTC): 2026-12-26T06:49:18.659Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T06:19:16.044Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6381
+GET https://api.twitter.com/2/users/523386042/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-26T06:49:15.859Z to 2026-12-26T06:49:16.267Z, HTTP 200, SHA-256 730aac6c3dd5c7bc422a48597ab978bf7b98929b2eec7c33e569075d6ad38636
+Page 2: 2026-12-26T06:49:16.269Z to 2026-12-26T06:49:16.659Z, HTTP 200, SHA-256 3233ad0e61a7b073c14f829bfadcc2c568a78960017220b3578f8dc332c6bddd
+Page 3: 2026-12-26T06:49:16.664Z to 2026-12-26T06:49:17.114Z, HTTP 200, SHA-256 5227f4e5d8f2869e5005e853b0e8dba08a995bc7a0e3755b0ac5831bed1aa162
+Page 4: 2026-12-26T06:49:17.117Z to 2026-12-26T06:49:17.519Z, HTTP 200, SHA-256 cc8a370ac2216c82073bb63eca5e37575d584ed838e3c0cc9d3c46a4473ba67e
+Page 5: 2026-12-26T06:49:17.522Z to 2026-12-26T06:49:17.944Z, HTTP 200, SHA-256 387dcb0e592e084bf4a2b99f0a667bd6167fcbb8b361650dc47d6d186508aad9
+Page 6: 2026-12-26T06:49:17.949Z to 2026-12-26T06:49:18.316Z, HTTP 200, SHA-256 bf5e199a7b7adce8d750aeede9ca4b1138cb8e90910816e0ff688f7d178beee0
+Page 7: 2026-12-26T06:49:18.320Z to 2026-12-26T06:49:18.659Z, HTTP 200, SHA-256 0cfc24533b7fcbb22e2ebec5f5907f1a4b105573408de67cc5b9f38a4b7c562a
+Private snapshot SHA-256 (uncompressed): 1097cad65dc6073f2accfb4b1176a5165e881a4a6bf32514e3f14032bd8006c9
