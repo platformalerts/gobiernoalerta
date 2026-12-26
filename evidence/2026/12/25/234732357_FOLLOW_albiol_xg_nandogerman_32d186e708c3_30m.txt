@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234732357_FOLLOW_albiol_xg_nandogerman_32d186e708c3.txt
+Original SHA-256: 85b1857f4f4b91aa65c764c2e968d265030862e8d8f94aaccbf898e111b37df1
+Change: FOLLOW @albiol_xg (ID 243153735) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-25T23:47:32.357Z
+Verified at (UTC): 2026-12-26T00:17:37.724Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T23:47:39.609Z
+Profile response SHA-256: cd50d32a1fd750fa29d3f8af5c4f342bfef7d45f80d0bd155c699f75774b727a
+Latest visible post (UTC): 2026-12-25T19:22:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1522
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T00:17:36.970Z to 2026-12-26T00:17:37.434Z, HTTP 200, SHA-256 e10524a088eff618b45b973ba5513c3763cbc19719bea2c55733b70e44319f08
+Page 2: 2026-12-26T00:17:37.437Z to 2026-12-26T00:17:37.724Z, HTTP 200, SHA-256 b8d0f53fc5f26291c16dd13dbbec35b7e448756810adf9a2b767cdb5a19a1e0c
+Private snapshot SHA-256 (uncompressed): a8c0b91fff0d61360c8296a4a7fd521d459ad6ec90286ecee963a64b9fa04777
