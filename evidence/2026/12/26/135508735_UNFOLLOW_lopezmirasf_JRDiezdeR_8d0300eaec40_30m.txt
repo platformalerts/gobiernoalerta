@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135508735_UNFOLLOW_lopezmirasf_JRDiezdeR_8d0300eaec40.txt
+Original SHA-256: 6579bf34330eee72293e719a327bb36f3b2490778cc4d4bbaee8f729ff41bafd
+Change: UNFOLLOW @lopezmirasf (ID 252203942) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-26T13:55:08.735Z
+Verified at (UTC): 2026-12-26T14:25:17.873Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T13:55:14.485Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1907
+GET https://api.twitter.com/2/users/252203942/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T14:25:17.158Z to 2026-12-26T14:25:17.539Z, HTTP 200, SHA-256 f1bd6614b8585113e6bbd6934eadae2fa720b44ecf6328968bd295e9b594229f
+Page 2: 2026-12-26T14:25:17.542Z to 2026-12-26T14:25:17.873Z, HTTP 200, SHA-256 c88a4f58f815a00c43dbab05e657ee798942f4a068581e26bcb016d3f36c7ff7
+Private snapshot SHA-256 (uncompressed): 8f54650886b12c326cd9c1a48a970c09d9d2fcbd61fe9b49f867cebcf4edf8a2
