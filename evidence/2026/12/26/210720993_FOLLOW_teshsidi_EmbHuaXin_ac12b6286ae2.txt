@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 210720993_FOLLOW_teshsidi_EmbHuaXin_ac12b6286ae2
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @EmbHuaXin (ID 1814045700029816833) https://x.com/EmbHuaXin
+X account fields (JSON extract): {"id":"1814045700029816833","name":"Hua Xin 华昕","username":"EmbHuaXin"}
+Observed at (UTC): 2026-12-26T21:07:20.993Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2915
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T16:00:20.189Z to 2026-12-26T16:00:20.597Z, HTTP 200, SHA-256 7215a2716ac63114765a48df9429dbe66a72ae223f5a9d930f861fa79c614b5b
+Page 2: 2026-12-26T16:00:20.600Z to 2026-12-26T16:00:21.012Z, HTTP 200, SHA-256 c241427c3ff9368d85d4f3bb5a1a9c8f8b9ce7223e4cf3594b226940ae7173e5
+Page 3: 2026-12-26T16:00:21.015Z to 2026-12-26T16:00:21.404Z, HTTP 200, SHA-256 96a9467d361f6fa1305da620ea5fe3713b46ba2cbce5c29f5daaf128d146175c
+Private snapshot SHA-256 (uncompressed): 128afbe06e239b7314c30980ef3b8cb3239410ae9c92d4dd7ed7739650b3d3b4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2917
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T21:07:19.871Z to 2026-12-26T21:07:20.271Z, HTTP 200, SHA-256 9d5e730954e12510694a6eac2b558be50bc7d4115a6b7434cdab676fa3b964a4
+Page 2: 2026-12-26T21:07:20.275Z to 2026-12-26T21:07:20.629Z, HTTP 200, SHA-256 4d1488b3920fbfb4934ac54cc9270696297559a2ce75c2b212b4afd42b868a10
+Page 3: 2026-12-26T21:07:20.633Z to 2026-12-26T21:07:20.993Z, HTTP 200, SHA-256 f67c07c3f36bd7fdd1cfbdb04c16951b67e6d1fa8a56d2e3eec8d49c661d7bc2
+Private snapshot SHA-256 (uncompressed): 84aa3863f67d591cecae0242d3a60ebadb0bdada8a99392645067661034fe61a
