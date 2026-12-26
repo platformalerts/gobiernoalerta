@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081913314_FOLLOW_pabloechenique_elpolitoloko_0355c0cd8dcb.txt
+Original SHA-256: 97de9026c7f4c24495df77aa780e0f7f55cfff12646a4dd9786f2ebed2164cdf
+Change: FOLLOW @pabloechenique (ID 25555639) -> @elpolitoloko (ID 1281912353706082304)
+Original observation (UTC): 2026-12-26T08:19:13.314Z
+Verified at (UTC): 2026-12-26T08:49:22.291Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T08:19:15.716Z
+Profile response SHA-256: 15b38556d0ffb2fd26ca2c97c7e4b898a36357007e50f1a6835956ec6f0ad5bb
+Latest visible post (UTC): 2026-12-23T16:25:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2679
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:49:21.155Z to 2026-12-26T08:49:21.543Z, HTTP 200, SHA-256 79859deaae9fe162b1c8a4cbfa1e4428cb78f5020ce034418400a8051be09edd
+Page 2: 2026-12-26T08:49:21.545Z to 2026-12-26T08:49:21.940Z, HTTP 200, SHA-256 17177f70746670e07aeaeb79b04d7184f519e957b06dc9d4ad77e11d40c571a0
+Page 3: 2026-12-26T08:49:21.946Z to 2026-12-26T08:49:22.291Z, HTTP 200, SHA-256 2ef49ae827657570e2ee70c69dc39f84b0e52a164d525bf2e4c860bb278a35f1
+Private snapshot SHA-256 (uncompressed): 25e5001f3326bbc13a3466cb92f2e7c556c01cdb7729f6e113e371982dc31765
