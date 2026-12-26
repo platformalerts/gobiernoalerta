@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061815903_FOLLOW_begoabernal_SpKhan81249_8bba2181722c.txt
+Original SHA-256: d54645d8656a3cea4b424f773185868facccc95f3d26cea111a2696a46e8ff75
+Change: FOLLOW @begoabernal (ID 921361376) -> @SpKhan81249 (ID 1828880418659237888)
+Original observation (UTC): 2026-12-26T06:18:15.903Z
+Verified at (UTC): 2026-12-26T06:48:22.282Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T06:18:20.038Z
+Profile response SHA-256: 3241cb90e910afe63b824c270a05b3f1910a677dc1af41f2239d7a1e52029a61
+Latest visible post (UTC): 2026-12-26T05:52:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1233
+GET https://api.twitter.com/2/users/921361376/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:48:21.586Z to 2026-12-26T06:48:21.977Z, HTTP 200, SHA-256 d9bc783cd3e575b6d58c1135055f0b4b3ebe983f49f497b5c6910998807a1422
+Page 2: 2026-12-26T06:48:21.979Z to 2026-12-26T06:48:22.282Z, HTTP 200, SHA-256 929847e037419d5018f1c71d87c35096057fbfb6ace6b729f10a690ea9d9173c
+Private snapshot SHA-256 (uncompressed): 19cc5910c9ae270d43fa23d46aa31b4e820a542b03fafe27daf123df628e0bf5
