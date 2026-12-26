@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 014754421_FOLLOW_jmilei_SachaRoytman_1a2935fbd659
+Change: FOLLOW (inferred from account IDs)
+Source: @jmilei (ID 4020276615) https://x.com/jmilei
+Target: @SachaRoytman (ID 18479527) https://x.com/SachaRoytman
+X account fields (JSON extract): {"id":"18479527","name":"Sacha Roytman","username":"SachaRoytman"}
+Observed at (UTC): 2026-12-26T01:47:54.421Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1457
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T03:50:11.631Z to 2026-12-25T03:50:11.973Z, HTTP 200, SHA-256 8e2a43d3947a725b782dc58b0cf309b9418bfafff781f52f8a20f49f36ef5770
+Page 2: 2026-12-25T03:50:11.976Z to 2026-12-25T03:50:12.265Z, HTTP 200, SHA-256 c481b779ea7c3d3afb4c151bc3b11c48a8d667671f0ab4d6bcd9e3028132104f
+Private snapshot SHA-256 (uncompressed): 523f8fd036ab5cd628741da7a592848fd3b568e33349f4a5da99cbe7a7988530
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1458
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T01:47:53.740Z to 2026-12-26T01:47:54.120Z, HTTP 200, SHA-256 483f83b533ae5ee92b33095027805b564f9112c34602c9ffb48a1e2423e02de2
+Page 2: 2026-12-26T01:47:54.123Z to 2026-12-26T01:47:54.421Z, HTTP 200, SHA-256 886c92468edeb19a6cc7ee146c9c6f46bbe0dd19fd069714e086973bcfa9b4db
+Private snapshot SHA-256 (uncompressed): 8c054215cdf27c59bee9f880ece7aa7bbcba27f22087144ba48f26f6d4cfd797
