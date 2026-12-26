@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231027825_FOLLOW_adrianbarbon_elisadelanuez_69b47e520bd7.txt
+Original SHA-256: baff4762286f65a7e59c1719ce5a9deaa5e1f573f258cfe03e32167daf9c4275
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @elisadelanuez (ID 195056231)
+Original observation (UTC): 2026-12-26T23:10:27.825Z
+Verified at (UTC): 2026-12-26T23:40:36.401Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T23:10:30.542Z
+Profile response SHA-256: 117107f4178553f7218e398a5a3f70cc534a21da4a5ab3353a27cf68d3b05195
+Latest visible post (UTC): 2026-12-26T18:25:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5167
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T23:40:34.103Z to 2026-12-26T23:40:34.517Z, HTTP 200, SHA-256 f13a1ffd3b291bd2f4c92a1ce0c850b36aa6c5726f8f2cb33d80fd33f0c146ac
+Page 2: 2026-12-26T23:40:34.519Z to 2026-12-26T23:40:34.963Z, HTTP 200, SHA-256 64d435dbe872e7e58a70543e516e4efd349e88ec8eb3f719537ae653f4e1abcc
+Page 3: 2026-12-26T23:40:34.966Z to 2026-12-26T23:40:35.357Z, HTTP 200, SHA-256 f41af35f2fd79bf7e8ac65b3d3214ff73f9a1e6be28b641d8874e8467a925e8a
+Page 4: 2026-12-26T23:40:35.362Z to 2026-12-26T23:40:35.786Z, HTTP 200, SHA-256 6ade3673dd4613061bc2b5e93fd789dad1a2b393068e1828f64b3f6f9f6e96b0
+Page 5: 2026-12-26T23:40:35.788Z to 2026-12-26T23:40:36.139Z, HTTP 200, SHA-256 f9f94903a8a6705d836c1ed8448bfd0e19e0a0aa14789becccb9905276b00ced
+Page 6: 2026-12-26T23:40:36.144Z to 2026-12-26T23:40:36.401Z, HTTP 200, SHA-256 c38ad2b499334295e8aec0e69554094299a8fab455bf5794f7dc6aa2a5c6e97d
+Private snapshot SHA-256 (uncompressed): 87c7cefb3bb7307596f2a469f09394d5736ad37a4f842f10962cce81ad2d9e63
