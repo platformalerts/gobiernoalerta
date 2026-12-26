@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013426146_UNFOLLOW_jon_echeverria__Kumanazo_85d9ab5c3c16.txt
+Original SHA-256: 810af117003ef4728caf934fcc0ede14852612b07c76b3baaf39b0bba564ac6c
+Change: UNFOLLOW @jon_echeverria_ (ID 1184913506522546176) -> @Kumanazo (ID 1943724616372871169)
+Original observation (UTC): 2026-12-26T01:34:26.146Z
+Verified at (UTC): 2026-12-26T02:04:27.564Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T01:34:34.192Z
+Profile response SHA-256: 694ec7ad840927c8f51f37bf90741b7733b9044a83533847b145bdd6d5c145a3
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1109
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:04:26.933Z to 2026-12-26T02:04:27.329Z, HTTP 200, SHA-256 731dbefe9499b5efc7664ec6c4d51509366a0034f9ddc9901cecfd95373fd30d
+Page 2: 2026-12-26T02:04:27.331Z to 2026-12-26T02:04:27.564Z, HTTP 200, SHA-256 00b8c1ba4588539f89665ce0fc6a168613595afa0aced202187ce22e5274c013
+Private snapshot SHA-256 (uncompressed): 357e6710e72d5ae586f56fbc2ce3f32e6c33f3d2d3e7a284ae3e9690f2d8795f
