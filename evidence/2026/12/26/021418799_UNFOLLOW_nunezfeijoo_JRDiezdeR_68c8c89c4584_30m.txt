@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021418799_UNFOLLOW_nunezfeijoo_JRDiezdeR_68c8c89c4584.txt
+Original SHA-256: ea2b9574a9648bf7a243105a3ef0f62d05412337ef6bd410d1ec80be61a708c9
+Change: UNFOLLOW @nunezfeijoo (ID 579741408) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-26T02:14:18.799Z
+Verified at (UTC): 2026-12-26T02:44:24.136Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T02:14:28.946Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2311
+GET https://api.twitter.com/2/users/579741408/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T02:44:23.121Z to 2026-12-26T02:44:23.475Z, HTTP 200, SHA-256 d5cb48defe39ef6c7031d7fc936c912c7beae7af5fac147a3ace6cf42de255ce
+Page 2: 2026-12-26T02:44:23.478Z to 2026-12-26T02:44:23.846Z, HTTP 200, SHA-256 13e22dc2e5258c89ad928ee2406721aec90a1f2cb4df7a520c7c5f6b1ae6fdc5
+Page 3: 2026-12-26T02:44:23.849Z to 2026-12-26T02:44:24.136Z, HTTP 200, SHA-256 617bf7503509da437c550d9637097f2236b7f2d436aa5989522db29e2e0e787f
+Private snapshot SHA-256 (uncompressed): 39cb522d50cff5d42d003fa63b270c5745732205b8e6eaa4a463a3c4ad558286
