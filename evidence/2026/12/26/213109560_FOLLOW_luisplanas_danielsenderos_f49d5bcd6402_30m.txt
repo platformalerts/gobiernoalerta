@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213109560_FOLLOW_luisplanas_danielsenderos_f49d5bcd6402.txt
+Original SHA-256: 0affdc2a698209c786eebfc8f0120bb0f63c680493211fe9c2001a2a8ae033c7
+Change: FOLLOW @luisplanas (ID 1559212609) -> @danielsenderos (ID 2790857133)
+Original observation (UTC): 2026-12-26T21:31:09.560Z
+Verified at (UTC): 2026-12-26T22:01:12.251Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T21:31:12.058Z
+Profile response SHA-256: 6cddff43ebeaffa1f9e8fa40c737b3def44eb744d49b4e505fc93e1613fcce03
+Latest visible post (UTC): 2026-12-26T20:26:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 868
+GET https://api.twitter.com/2/users/1559212609/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:01:11.859Z to 2026-12-26T22:01:12.251Z, HTTP 200, SHA-256 f17446b25679cc45bcf97c543955527cd46d0e69033f9e66885a9d2d95eeb4ae
+Private snapshot SHA-256 (uncompressed): b545d8553e43db1e40d72f5b659b5648cbc91f89fbda4fcc8c74bd50a8ba31b6
