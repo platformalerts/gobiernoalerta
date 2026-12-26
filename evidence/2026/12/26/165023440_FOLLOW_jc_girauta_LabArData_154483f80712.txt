@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 165023440_FOLLOW_jc_girauta_LabArData_154483f80712
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @LabArData (ID 1233019266796072960) https://x.com/LabArData
+X account fields (JSON extract): {"id":"1233019266796072960","name":"Lab-Ar","username":"LabArData"}
+Observed at (UTC): 2026-12-26T16:50:23.440Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 924
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T08:04:05.519Z to 2026-12-26T08:04:05.892Z, HTTP 200, SHA-256 6cff8ff6aab2d9ef3125c0f272aa154881303b0136aef26685b419d36b5b3e75
+Private snapshot SHA-256 (uncompressed): 6891692f51bb7be3e0bdf538b8b1f95b0c3bfb469cdeacb494bc3e03ff383142
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T16:50:23.093Z to 2026-12-26T16:50:23.440Z, HTTP 200, SHA-256 57a932341080ec52f4020ee71fd283222d17e0f1e0384170996fd42d2cb11314
+Private snapshot SHA-256 (uncompressed): ac261845d7b3378ba159e1368b08800fd2c1798a1e822bd20220edc4df127b23
