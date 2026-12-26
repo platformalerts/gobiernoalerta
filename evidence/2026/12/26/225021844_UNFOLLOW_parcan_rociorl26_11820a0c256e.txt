@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 225021844_UNFOLLOW_parcan_rociorl26_11820a0c256e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @parcan (ID 14672623) https://x.com/parcan
+Target: @rociorl26 (ID 1271426462239854592) https://x.com/rociorl26
+X account fields (JSON extract): {"id":"1271426462239854592","name":"Rocío RL","username":"rociorl26"}
+Observed at (UTC): 2026-12-26T22:50:21.844Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 698
+GET https://api.twitter.com/2/users/14672623/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T19:27:13.486Z to 2026-12-25T19:27:13.960Z, HTTP 200, SHA-256 9ce36f482890ca48860b28fd14c9281d744c3b876605690a3935958e11643c66
+Private snapshot SHA-256 (uncompressed): a57c8e3e8a47c74a6e27b422b72154e2a2c2dbb8bb53703d1c2917fb47dde986
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 697
+GET https://api.twitter.com/2/users/14672623/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:50:21.453Z to 2026-12-26T22:50:21.844Z, HTTP 200, SHA-256 07aa12b707924df98d9aa28b57d6a75e6a047c99150cd844493f95b30396239e
+Private snapshot SHA-256 (uncompressed): d2656d36b853cf36e82c6b4fa7791de18349445ff657c9ba1540dd721e3c823a
