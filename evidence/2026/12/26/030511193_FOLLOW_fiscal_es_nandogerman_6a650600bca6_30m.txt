@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030511193_FOLLOW_fiscal_es_nandogerman_6a650600bca6.txt
+Original SHA-256: 54028ab01f8f52ac27af2deca9530cfdc9110cc862b827c5f3c8177fcdf4b74a
+Change: FOLLOW @fiscal_es (ID 969654082901299202) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-26T03:05:11.193Z
+Verified at (UTC): 2026-12-26T03:35:18.109Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T03:05:19.796Z
+Profile response SHA-256: cd50d32a1fd750fa29d3f8af5c4f342bfef7d45f80d0bd155c699f75774b727a
+Latest visible post (UTC): 2026-12-25T19:22:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 192
+GET https://api.twitter.com/2/users/969654082901299202/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T03:35:17.854Z to 2026-12-26T03:35:18.109Z, HTTP 200, SHA-256 5ef0cec7636cf082aaf88b0ef8225f9d9a5e5cbe769263f6e604148df83c8803
+Private snapshot SHA-256 (uncompressed): 455e633bec8e706e76e72f863ef79d2eb58fac4360246a2eddfcf65df6189472
