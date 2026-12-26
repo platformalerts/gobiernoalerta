@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121305153_FOLLOW_monasterior_usairforce_dcf128ed7bee.txt
+Original SHA-256: 656d9a556e30b403661c959e1a94516108e9c66266ac2328df9fe90b1f2ca3ef
+Change: FOLLOW @monasterior (ID 2216589010) -> @usairforce (ID 19611483)
+Original observation (UTC): 2026-12-26T12:13:05.153Z
+Verified at (UTC): 2026-12-26T12:43:14.890Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T12:13:09.472Z
+Profile response SHA-256: a97d7e78017ac47915675abb5ae87378666e72ef0fc7d9c1298554477809c154
+Latest visible post (UTC): 2026-12-25T23:32:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2129
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T12:43:13.740Z to 2026-12-26T12:43:14.202Z, HTTP 200, SHA-256 171696ada40cdaebab7f8f7efbdfdb27e206bfb414acf7c0142d41380513d2d7
+Page 2: 2026-12-26T12:43:14.206Z to 2026-12-26T12:43:14.605Z, HTTP 200, SHA-256 49ef8fe7f3ad22aa768c264000c476b41e9b0da84abe1b167fbb78d1a12e1b97
+Page 3: 2026-12-26T12:43:14.608Z to 2026-12-26T12:43:14.890Z, HTTP 200, SHA-256 98c2eb9da6e2b0348b961b8f7018631dec444b61790dadd887ecde413c06efd4
+Private snapshot SHA-256 (uncompressed): ad70fdc71356fdc6359a5be02b1d614fe23cc88330e46ece919c349a163dce40
