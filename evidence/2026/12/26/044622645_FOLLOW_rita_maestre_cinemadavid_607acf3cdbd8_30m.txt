@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044622645_FOLLOW_rita_maestre_cinemadavid_607acf3cdbd8.txt
+Original SHA-256: 1fd344ba7045f640f3fbb18dfe31ced3d908e86cf4b1b3eed650bb07c92a85e1
+Change: FOLLOW @rita_maestre (ID 2495032879) -> @cinemadavid (ID 1704861950)
+Original observation (UTC): 2026-12-26T04:46:22.645Z
+Verified at (UTC): 2026-12-26T05:16:29.211Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T04:46:25.347Z
+Profile response SHA-256: 07c444acb9c8683b22fbce330ad03b24443b3ef0f5f10a4eb60b8e4d0bd85ba1
+Latest visible post (UTC): 2026-12-07T00:07:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2547
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T05:16:28.166Z to 2026-12-26T05:16:28.512Z, HTTP 200, SHA-256 bcfc4134b99cc67275c0643baa373220d8b1cb1cb57bb84eb47922cd41f05dae
+Page 2: 2026-12-26T05:16:28.514Z to 2026-12-26T05:16:28.856Z, HTTP 200, SHA-256 61941d0557a2626b262e1ad27c224aec776b720c0f5f66c73314027a97722afc
+Page 3: 2026-12-26T05:16:28.858Z to 2026-12-26T05:16:29.211Z, HTTP 200, SHA-256 4333f274d2855c74372059f9586727f36bc2ee671689347bf673dbe2dec3350c
+Private snapshot SHA-256 (uncompressed): 87c71c71b32e91facb2337a1a1b6fef9ecba8dfa2d34072e2c23e52991c9a856
