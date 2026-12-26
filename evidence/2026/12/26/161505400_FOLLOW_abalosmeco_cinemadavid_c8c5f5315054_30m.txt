@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161505400_FOLLOW_abalosmeco_cinemadavid_c8c5f5315054.txt
+Original SHA-256: 13e03ee50f7ec3c08d2ee990303a1bfcb338c50af0880ffe4105265ac110710c
+Change: FOLLOW @abalosmeco (ID 202372417) -> @cinemadavid (ID 1704861950)
+Original observation (UTC): 2026-12-26T16:15:05.400Z
+Verified at (UTC): 2026-12-26T16:45:13.797Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T16:15:11.151Z
+Profile response SHA-256: c21e47c4236531fe9a49b5942b3e767192e49b25268a63a6ba2f1968be15e146
+Latest visible post (UTC): 2026-12-26T15:44:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1999
+GET https://api.twitter.com/2/users/202372417/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T16:45:12.836Z to 2026-12-26T16:45:13.225Z, HTTP 200, SHA-256 3fcab98cdbe450776c34f6275bec7424a7880da9b336d4016719052dd664b763
+Page 2: 2026-12-26T16:45:13.228Z to 2026-12-26T16:45:13.797Z, HTTP 200, SHA-256 8eb6246a37809d907189b4115be62b468dee637ece5596288e14fae29ceb8dec
+Private snapshot SHA-256 (uncompressed): 49e77164e13548a3143dd32d4778b60baade7dc288262a71079e77046d3d67eb
