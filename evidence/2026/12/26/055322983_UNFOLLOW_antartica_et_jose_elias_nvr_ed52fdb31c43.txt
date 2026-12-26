@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 055322983_UNFOLLOW_antartica_et_jose_elias_nvr_ed52fdb31c43
+Change: UNFOLLOW (inferred from account IDs)
+Source: @antartica_et (ID 1978112659) https://x.com/antartica_et
+Target: @jose_elias_nvr (ID 1778709867127033856) https://x.com/jose_elias_nvr
+X account fields (JSON extract): {"id":"1778709867127033856","name":"Jose Elías Navarro","username":"jose_elias_nvr"}
+Observed at (UTC): 2026-12-26T05:53:22.983Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 102
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T17:34:10.698Z to 2026-12-25T17:34:10.938Z, HTTP 200, SHA-256 a3d735c8ce9a2b260895f2480cac94abf081c2ca767bc92b1efb8d4bcb0f48f4
+Private snapshot SHA-256 (uncompressed): 9aaeba96a13c2375447a7ac8a4645c2373b905fa82fb5ed533e5925ebfd3d6c5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 101
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T05:53:22.746Z to 2026-12-26T05:53:22.983Z, HTTP 200, SHA-256 ec65ae49ae794ea9a7933f530b45b5a661d55c55ab66f0950a740894de1fad37
+Private snapshot SHA-256 (uncompressed): 35e78f8ace874dbcfee7b93b640aa2afd7802c70e3cd9c810d56bf54ce8e167d
