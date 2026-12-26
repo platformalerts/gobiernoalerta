@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 200511014_FOLLOW_estermunoz85_TORO_CT7_7195604d00d6
+Change: FOLLOW (inferred from account IDs)
+Source: @estermunoz85 (ID 96952331) https://x.com/estermunoz85
+Target: @TORO_CT7 (ID 267609648) https://x.com/TORO_CT7
+X account fields (JSON extract): {"id":"267609648","name":"Cristian Toro","username":"TORO_CT7"}
+Observed at (UTC): 2026-12-26T20:05:11.014Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2896
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T13:01:17.285Z to 2026-12-26T13:01:17.747Z, HTTP 200, SHA-256 266db2df1f6f5eba27d8d2a5a7ca5b353b97f92ad0317e38e04c2d0d89525b3e
+Page 2: 2026-12-26T13:01:17.750Z to 2026-12-26T13:01:18.106Z, HTTP 200, SHA-256 a3f72f24fdf8100f6bc3e1975e313fcab21476fcdbef684c1af07a3fc9c8bd36
+Page 3: 2026-12-26T13:01:18.111Z to 2026-12-26T13:01:18.477Z, HTTP 200, SHA-256 6f6adaf9a02b0f436b4c9bb95edd7f1d6a578a6a9c3cde6dcb38f7f1eda3cb1a
+Private snapshot SHA-256 (uncompressed): ffbf0fa0e3792d7bcebc04d077521708da5c3122c49c46c5e050f5f1f9093562
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2897
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T20:05:09.780Z to 2026-12-26T20:05:10.189Z, HTTP 200, SHA-256 0d5c9146389e7773ed2d0c35dea55b1b740f2b7bbcc21bc910dab3248b6eeab2
+Page 2: 2026-12-26T20:05:10.192Z to 2026-12-26T20:05:10.632Z, HTTP 200, SHA-256 c5e378cf0e7c85578c0f9336063236f89413bec3369264ac24e5e034e5c30561
+Page 3: 2026-12-26T20:05:10.638Z to 2026-12-26T20:05:11.014Z, HTTP 200, SHA-256 1fce50a69da0292030760920b1128949541cfd728917f589cd147b363f389cab
+Private snapshot SHA-256 (uncompressed): 067602d0c69860d66546da22712cdc89a3b7f999526f3616517eb83a4221d206
