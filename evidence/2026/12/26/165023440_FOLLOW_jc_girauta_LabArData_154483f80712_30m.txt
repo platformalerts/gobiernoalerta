@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165023440_FOLLOW_jc_girauta_LabArData_154483f80712.txt
+Original SHA-256: ce082d6a330ce35ce44045f4de36f0d919c114d6d3e33c95b65da485ad1d83b2
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @LabArData (ID 1233019266796072960)
+Original observation (UTC): 2026-12-26T16:50:23.440Z
+Verified at (UTC): 2026-12-26T17:20:31.166Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T16:50:28.061Z
+Profile response SHA-256: 0e171c2ee711d3877b6b2ec2a1ca7f11e252ece0fe90d8e4440c3a3337d63369
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T17:20:30.838Z to 2026-12-26T17:20:31.166Z, HTTP 200, SHA-256 57a932341080ec52f4020ee71fd283222d17e0f1e0384170996fd42d2cb11314
+Private snapshot SHA-256 (uncompressed): 46ca10f17222607f8635b253640a7baca6ecab58089eb55b2013f0c73891ed16
