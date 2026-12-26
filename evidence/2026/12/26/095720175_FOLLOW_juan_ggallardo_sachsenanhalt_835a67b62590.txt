@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 095720175_FOLLOW_juan_ggallardo_sachsenanhalt_835a67b62590
+Change: FOLLOW (inferred from account IDs)
+Source: @juan_ggallardo (ID 207116400) https://x.com/juan_ggallardo
+Target: @sachsenanhalt (ID 20368423) https://x.com/sachsenanhalt
+X account fields (JSON extract): {"id":"20368423","name":"Sachsen-Anhalt","username":"sachsenanhalt"}
+Observed at (UTC): 2026-12-26T09:57:20.175Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3434
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T04:00:15.844Z to 2026-12-26T04:00:16.300Z, HTTP 200, SHA-256 3a642e6234c3948abf7ec4c61f0247dc8833e889e44da440e54246e955567d4f
+Page 2: 2026-12-26T04:00:16.302Z to 2026-12-26T04:00:16.780Z, HTTP 200, SHA-256 da58106b8f3f427cd9a7e561f3587e7b2a8cfbb265b1daf3309304901658155a
+Page 3: 2026-12-26T04:00:16.788Z to 2026-12-26T04:00:17.287Z, HTTP 200, SHA-256 198b4e99c4667d3297ff30230e936dbf3f880d376fd531e1a7573b859ec2b968
+Page 4: 2026-12-26T04:00:17.290Z to 2026-12-26T04:00:17.598Z, HTTP 200, SHA-256 e6482061ea2820cc945aad1ba83a6f683cde307d3cf8835cbf532bed52bd14c9
+Private snapshot SHA-256 (uncompressed): fc37387d8b2a7a48b5de7a12147f1b2c995a5a4cb373fc359a22a9775e0c4911
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T09:57:18.694Z to 2026-12-26T09:57:19.051Z, HTTP 200, SHA-256 52caf183e1fac2f9c9b40345dce4b5d7f67b19e39514dcf4fad5561813ed546e
+Page 2: 2026-12-26T09:57:19.054Z to 2026-12-26T09:57:19.468Z, HTTP 200, SHA-256 6c98ce30b8a4a0a4c2a1a72fdadd5d25aa5637eb7c5c36d1302e4ae294b67a79
+Page 3: 2026-12-26T09:57:19.475Z to 2026-12-26T09:57:19.908Z, HTTP 200, SHA-256 e8acd3436c89925b20751845b1465b913dbe2c8d118ca31951c6acb5dd04d8b4
+Page 4: 2026-12-26T09:57:19.910Z to 2026-12-26T09:57:20.175Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): e21075e53c5b6c4d5e68eb0d3341c3d420f70bffb5bad264a060f7bd47478b0c
