@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 081913314_FOLLOW_pabloechenique_elpolitoloko_0355c0cd8dcb
+Change: FOLLOW (inferred from account IDs)
+Source: @pabloechenique (ID 25555639) https://x.com/pabloechenique
+Target: @elpolitoloko (ID 1281912353706082304) https://x.com/elpolitoloko
+X account fields (JSON extract): {"id":"1281912353706082304","name":"El Politoloko","username":"elpolitoloko"}
+Observed at (UTC): 2026-12-26T08:19:13.314Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2678
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T18:01:15.328Z to 2026-12-25T18:01:15.674Z, HTTP 200, SHA-256 c5deb4853d90f6b5a6b9ade54300ec47f03360e5244240144b2023016745b727
+Page 2: 2026-12-25T18:01:15.679Z to 2026-12-25T18:01:16.008Z, HTTP 200, SHA-256 1cba60522f19cbdddbd097b3d541c673c0fe875d3477ed05762387da9f2af91b
+Page 3: 2026-12-25T18:01:16.014Z to 2026-12-25T18:01:16.323Z, HTTP 200, SHA-256 c214ffc861e138d0856bef3c3cee9a06f058be9d815b5b2fbc0dc11fcce6e98b
+Private snapshot SHA-256 (uncompressed): 0c33ebb3c71455a7667045889144af981baf76c2907a4240294526274eeb93d3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2679
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T08:19:12.146Z to 2026-12-26T08:19:12.489Z, HTTP 200, SHA-256 79859deaae9fe162b1c8a4cbfa1e4428cb78f5020ce034418400a8051be09edd
+Page 2: 2026-12-26T08:19:12.492Z to 2026-12-26T08:19:12.914Z, HTTP 200, SHA-256 17177f70746670e07aeaeb79b04d7184f519e957b06dc9d4ad77e11d40c571a0
+Page 3: 2026-12-26T08:19:12.920Z to 2026-12-26T08:19:13.314Z, HTTP 200, SHA-256 2ef49ae827657570e2ee70c69dc39f84b0e52a164d525bf2e4c860bb278a35f1
+Private snapshot SHA-256 (uncompressed): 63912eacd9d44a9c02e567f0a234dc2a3afd32f2c5b2eb2b90030138bd18a908
