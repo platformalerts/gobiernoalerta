@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154822090_FOLLOW_ierrejon_RodriSurez1_cacf2c34dbc4.txt
+Original SHA-256: e61d5a81f8144b45b4b4f102606eafa6ebf50e1fccd0f598db200b7425dec393
+Change: FOLLOW @ierrejon (ID 482389606) -> @RodriSurez1 (ID 913872707527245824)
+Original observation (UTC): 2026-12-26T15:48:22.090Z
+Verified at (UTC): 2026-12-26T16:18:31.861Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T15:48:27.322Z
+Profile response SHA-256: 0c669d8fa460935bc83ba47c7731cefbd007bb9a94efe3d98d736a8f2d56d572
+Latest visible post (UTC): 2026-12-26T15:28:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5026
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T16:18:29.347Z to 2026-12-26T16:18:29.849Z, HTTP 200, SHA-256 eb6572846a90ed26acf0bb6608b1770749c3842cdcb054391476d3ebd865dd50
+Page 2: 2026-12-26T16:18:29.853Z to 2026-12-26T16:18:30.242Z, HTTP 200, SHA-256 d1361fab748550ad66d5544a77a2a94041522710ef58479fb0cdd3f34bfa891e
+Page 3: 2026-12-26T16:18:30.245Z to 2026-12-26T16:18:30.598Z, HTTP 200, SHA-256 ea186c74a314710460ec2dc970d32ee346ae658230995d744eccae95231c23c1
+Page 4: 2026-12-26T16:18:30.604Z to 2026-12-26T16:18:31.181Z, HTTP 200, SHA-256 be449146bc6cdf4c0b233f23965c1917e55de49efc6dca7c2b7df255d9f70549
+Page 5: 2026-12-26T16:18:31.184Z to 2026-12-26T16:18:31.595Z, HTTP 200, SHA-256 19c1babc94e46ac3dba760e12dbc6025c88936ca4dca768add2395a4a42104ff
+Page 6: 2026-12-26T16:18:31.600Z to 2026-12-26T16:18:31.861Z, HTTP 200, SHA-256 a38f6dcc3eff4b2b65522c276a65b693ca31722eae3f5ac178768be8c4ad0125
+Private snapshot SHA-256 (uncompressed): 7a6956b2da6d66893868b881f941bc27c62094ee4bba2788102c003a1fcfee83
