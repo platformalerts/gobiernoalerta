@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061014213_UNFOLLOW_isabelperezmoi1_cualoril_24d9cabe00d2.txt
+Original SHA-256: a9db1c3483d17c81aa959b93bc2c3659993fcf876718ceee38ddc985b29d7524
+Change: UNFOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @cualoril (ID 410306811)
+Original observation (UTC): 2026-12-26T06:10:14.213Z
+Verified at (UTC): 2026-12-26T06:40:20.113Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T06:10:23.009Z
+Profile response SHA-256: 48ab5c54bf6476571f18148741c43fb973f88ca83405cf804e8e52456b6645e1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4999
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-26T06:40:17.872Z to 2026-12-26T06:40:18.386Z, HTTP 200, SHA-256 dd77129ad380fafcabd7d917932dd3bc7d03e717594b18526fca1ea7ebab1ef2
+Page 2: 2026-12-26T06:40:18.390Z to 2026-12-26T06:40:18.777Z, HTTP 200, SHA-256 7b4d4503eb008568ff8817e25b995a51bb907dbfaddc2720e511c1744294ccf4
+Page 3: 2026-12-26T06:40:18.787Z to 2026-12-26T06:40:19.205Z, HTTP 200, SHA-256 4a292f9f243547937d11a5f48b5e9f8c7a727f3acda4f7a1995b8d8e5ecef92a
+Page 4: 2026-12-26T06:40:19.214Z to 2026-12-26T06:40:19.747Z, HTTP 200, SHA-256 e35dcba6336cc9434aaf8e846d19d8a6275350596b438d4388ae76033856c487
+Page 5: 2026-12-26T06:40:19.755Z to 2026-12-26T06:40:20.113Z, HTTP 200, SHA-256 176207232dcf4ad4568be2ac483eb0b4a8d28903606adfdf4aa8dbb4c78c3751
+Private snapshot SHA-256 (uncompressed): ae619b53c668b81f3a1d41d34a28486d271a22f6e5c3e70b971d73ad030e7a8c
