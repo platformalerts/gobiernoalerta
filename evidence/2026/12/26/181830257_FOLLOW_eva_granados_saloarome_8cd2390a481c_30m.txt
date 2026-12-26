@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181830257_FOLLOW_eva_granados_saloarome_8cd2390a481c.txt
+Original SHA-256: 5be1132db389006f24291197bb8f6d0dd9581f8933f515b5d4644ee40e646ba2
+Change: FOLLOW @eva_granados (ID 210607838) -> @saloarome (ID 222085084)
+Original observation (UTC): 2026-12-26T18:18:30.257Z
+Verified at (UTC): 2026-12-26T18:48:37.171Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-26T18:18:35.302Z
+Profile response SHA-256: bf2513426dc1171db3aa33b9782db2dbfde1b73811c070897e61b6703e6b3f5d
+Latest visible post (UTC): 2026-05-25T13:03:43Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5810
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T18:48:34.868Z to 2026-12-26T18:48:35.223Z, HTTP 200, SHA-256 230d7a5575a49bf3e401ce357f0c90a39da10e693cdd0d03b45b1868810dd3da
+Page 2: 2026-12-26T18:48:35.227Z to 2026-12-26T18:48:35.600Z, HTTP 200, SHA-256 1097f7cb0c808478d420fdab665133f44578761d869a273f75d1161dc168f9ae
+Page 3: 2026-12-26T18:48:35.606Z to 2026-12-26T18:48:35.970Z, HTTP 200, SHA-256 fc01d2d4f383bc3c7d392d3e53cf6a1418647bb3db66f6e0fa0f420d1a25f1af
+Page 4: 2026-12-26T18:48:35.975Z to 2026-12-26T18:48:36.407Z, HTTP 200, SHA-256 451e94d0105cfc976834fa88a9304fc2a2a2b7d40a875467ea8d009c16ea0207
+Page 5: 2026-12-26T18:48:36.411Z to 2026-12-26T18:48:36.773Z, HTTP 200, SHA-256 4af6473330dbd9f043f9a7ab3f26a3abee6baad01f4a69691f71ec54a97b60d7
+Page 6: 2026-12-26T18:48:36.778Z to 2026-12-26T18:48:37.171Z, HTTP 200, SHA-256 81cd38310a6c264e7e7fca1c05ee023c069d322282fd3807f866b94a205d2b59
+Private snapshot SHA-256 (uncompressed): 4ba3091e0ac048b75925ad48b14b4061d2030caffdf9f9d8a2e4f0025debe85c
