@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210720993_FOLLOW_teshsidi_DiazCanelB_dbbf69dc0522.txt
+Original SHA-256: 9d85b0ac7af14f6d16024d68b3e7c9c00789c2a4ed9ded50594bc9d237bdbc9b
+Change: FOLLOW @teshsidi (ID 1266577880) -> @DiazCanelB (ID 1025037163291914240)
+Original observation (UTC): 2026-12-26T21:07:20.993Z
+Verified at (UTC): 2026-12-26T21:37:32.233Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T21:07:29.699Z
+Profile response SHA-256: 24c8662d8ef0e8c2813b7d60ed84af2d9b93bb6967fd0d01fca8262334a186e1
+Latest visible post (UTC): 2026-12-26T20:51:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2917
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T21:37:30.855Z to 2026-12-26T21:37:31.425Z, HTTP 200, SHA-256 9d5e730954e12510694a6eac2b558be50bc7d4115a6b7434cdab676fa3b964a4
+Page 2: 2026-12-26T21:37:31.428Z to 2026-12-26T21:37:31.833Z, HTTP 200, SHA-256 4d1488b3920fbfb4934ac54cc9270696297559a2ce75c2b212b4afd42b868a10
+Page 3: 2026-12-26T21:37:31.839Z to 2026-12-26T21:37:32.233Z, HTTP 200, SHA-256 f67c07c3f36bd7fdd1cfbdb04c16951b67e6d1fa8a56d2e3eec8d49c661d7bc2
+Private snapshot SHA-256 (uncompressed): 414fcf405692551439159523e2319ec898aea60f54cc6d68c820636be8a22953
