@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063223290_UNFOLLOW_arcadisd_JRDiezdeR_9ab26ec3f02d.txt
+Original SHA-256: 0f6bc128a9ac558ec64e1aeb5b85e56fded1111e621f886f090aabd8a9c285f9
+Change: UNFOLLOW @arcadisd (ID 631938963) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-26T06:32:23.290Z
+Verified at (UTC): 2026-12-26T07:02:27.531Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T06:32:31.706Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1631
+GET https://api.twitter.com/2/users/631938963/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T07:02:26.841Z to 2026-12-26T07:02:27.213Z, HTTP 200, SHA-256 c27675cd8e1bffe62607c09e016f958d45bd395a02d29bcb55b7ae9fe2b994c6
+Page 2: 2026-12-26T07:02:27.215Z to 2026-12-26T07:02:27.531Z, HTTP 200, SHA-256 16762c6cb6ac31aee14b3457d6bf08454dc972af151be12c6df05436a3cd322a
+Private snapshot SHA-256 (uncompressed): 6efe5a8e4836aead02debb14fea61a6060a279c561d71d77455fd551d84108a3
