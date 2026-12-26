@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113327446_FOLLOW_ierrejon_cinemadavid_1433ed1c1f6d.txt
+Original SHA-256: e879b62b50176a602311693ca6ddb756709889b0197a36107f9214f801f18180
+Change: FOLLOW @ierrejon (ID 482389606) -> @cinemadavid (ID 1704861950)
+Original observation (UTC): 2026-12-26T11:33:27.446Z
+Verified at (UTC): 2026-12-26T12:03:34.029Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T11:33:30.342Z
+Profile response SHA-256: 07c444acb9c8683b22fbce330ad03b24443b3ef0f5f10a4eb60b8e4d0bd85ba1
+Latest visible post (UTC): 2026-12-07T00:07:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5025
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T12:03:31.860Z to 2026-12-26T12:03:32.322Z, HTTP 200, SHA-256 eb6572846a90ed26acf0bb6608b1770749c3842cdcb054391476d3ebd865dd50
+Page 2: 2026-12-26T12:03:32.324Z to 2026-12-26T12:03:32.729Z, HTTP 200, SHA-256 5d0d1d5d28f06ad48cfe08a89df229d4699fd30a7002108450d0c208eeeedfaf
+Page 3: 2026-12-26T12:03:32.733Z to 2026-12-26T12:03:33.071Z, HTTP 200, SHA-256 ad9f9f2a14d1fa9f21f9a4ccde5aedeb0523e39c7a51dcc31b20143e348c52c0
+Page 4: 2026-12-26T12:03:33.076Z to 2026-12-26T12:03:33.448Z, HTTP 200, SHA-256 17d96afe3534cbaa0c2df094e7eccef2b8b7e80427f03f650ccbb4f8d764faca
+Page 5: 2026-12-26T12:03:33.451Z to 2026-12-26T12:03:33.798Z, HTTP 200, SHA-256 049766ccb3b2599b53a791c1712969f798ab7b5f8343a2b8f5aeec0efe7173f5
+Page 6: 2026-12-26T12:03:33.801Z to 2026-12-26T12:03:34.029Z, HTTP 200, SHA-256 e77dfdf559f23be2d39d5c6d65a81b1132cb7b18e276c14b22260aa6f841bb79
+Private snapshot SHA-256 (uncompressed): dfd760a283943242f0595ddb17a658301c1609092bc23082e08c8da00b28a98c
