@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 104511233_UNFOLLOW_albiol_xg_nandogerman_9cafb02c513d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @albiol_xg (ID 243153735) https://x.com/albiol_xg
+Target: @nandogerman (ID 388222859) https://x.com/nandogerman
+X account fields (JSON extract): {"id":"388222859","name":"nandogerman","username":"nandogerman"}
+Observed at (UTC): 2026-12-26T10:45:11.233Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1522
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T07:29:08.322Z to 2026-12-26T07:29:08.691Z, HTTP 200, SHA-256 e10524a088eff618b45b973ba5513c3763cbc19719bea2c55733b70e44319f08
+Page 2: 2026-12-26T07:29:08.699Z to 2026-12-26T07:29:09.400Z, HTTP 200, SHA-256 b8d0f53fc5f26291c16dd13dbbec35b7e448756810adf9a2b767cdb5a19a1e0c
+Private snapshot SHA-256 (uncompressed): b321091e86cdd4847c17161ba6efd9b774ff7c596ef42c907775fad01913b8ff
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1521
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T10:45:10.581Z to 2026-12-26T10:45:10.951Z, HTTP 200, SHA-256 0669e83ec09d8fd2dfa6b8d674a275339c9883b5cd63967c014104fd5fd05c26
+Page 2: 2026-12-26T10:45:10.954Z to 2026-12-26T10:45:11.233Z, HTTP 200, SHA-256 96531d2f014f22427ebd04b1ca711edce25030fa493c9305758338668db1921b
+Private snapshot SHA-256 (uncompressed): 0498648f7f6158f12eac63466b9576edb54be82e2ba7f5e7804013b7daa8282d
