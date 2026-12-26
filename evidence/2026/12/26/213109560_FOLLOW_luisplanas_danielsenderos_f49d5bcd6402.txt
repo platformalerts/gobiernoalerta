@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 213109560_FOLLOW_luisplanas_danielsenderos_f49d5bcd6402
+Change: FOLLOW (inferred from account IDs)
+Source: @luisplanas (ID 1559212609) https://x.com/luisplanas
+Target: @danielsenderos (ID 2790857133) https://x.com/danielsenderos
+X account fields (JSON extract): {"id":"2790857133","name":"Daniel Senderos\/♥️","username":"danielsenderos"}
+Observed at (UTC): 2026-12-26T21:31:09.560Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 867
+GET https://api.twitter.com/2/users/1559212609/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T15:44:23.748Z to 2026-12-26T15:44:24.106Z, HTTP 200, SHA-256 7f85caea931d02c7376f052ad24af6c2c1f1e421d4aa2716e381d0e04580a5b5
+Private snapshot SHA-256 (uncompressed): d724ca2f1026b59bd235c6f948784ee6e975b608936132ac41ee0a4ab157f5ce
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 868
+GET https://api.twitter.com/2/users/1559212609/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T21:31:09.150Z to 2026-12-26T21:31:09.560Z, HTTP 200, SHA-256 f17446b25679cc45bcf97c543955527cd46d0e69033f9e66885a9d2d95eeb4ae
+Private snapshot SHA-256 (uncompressed): 6cebc09f7aebebf317bd19e6e908ecaaee6eb9839d357a3f893b0e6b48c299ba
