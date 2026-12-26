@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210720993_FOLLOW_teshsidi_EmbHuaXin_ac12b6286ae2.txt
+Original SHA-256: 11c931a2963594e4924b3f59d78708722ad488375ede8221f62aafc976f5564a
+Change: FOLLOW @teshsidi (ID 1266577880) -> @EmbHuaXin (ID 1814045700029816833)
+Original observation (UTC): 2026-12-26T21:07:20.993Z
+Verified at (UTC): 2026-12-26T21:37:32.233Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T21:07:30.758Z
+Profile response SHA-256: 2da3aa0a0d289773752082e11bccc7f6043340b7d28a5caa10ca7ec3efb590f1
+Latest visible post (UTC): 2026-12-25T15:16:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2917
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T21:37:30.855Z to 2026-12-26T21:37:31.425Z, HTTP 200, SHA-256 9d5e730954e12510694a6eac2b558be50bc7d4115a6b7434cdab676fa3b964a4
+Page 2: 2026-12-26T21:37:31.428Z to 2026-12-26T21:37:31.833Z, HTTP 200, SHA-256 4d1488b3920fbfb4934ac54cc9270696297559a2ce75c2b212b4afd42b868a10
+Page 3: 2026-12-26T21:37:31.839Z to 2026-12-26T21:37:32.233Z, HTTP 200, SHA-256 f67c07c3f36bd7fdd1cfbdb04c16951b67e6d1fa8a56d2e3eec8d49c661d7bc2
+Private snapshot SHA-256 (uncompressed): 414fcf405692551439159523e2319ec898aea60f54cc6d68c820636be8a22953
