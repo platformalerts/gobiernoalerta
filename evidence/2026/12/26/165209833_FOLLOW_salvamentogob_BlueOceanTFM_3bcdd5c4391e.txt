@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 165209833_FOLLOW_salvamentogob_BlueOceanTFM_3bcdd5c4391e
+Change: FOLLOW (inferred from account IDs)
+Source: @salvamentogob (ID 399345170) https://x.com/salvamentogob
+Target: @BlueOceanTFM (ID 536991714) https://x.com/BlueOceanTFM
+X account fields (JSON extract): {"id":"536991714","name":"Blue Ocean","username":"BlueOceanTFM"}
+Observed at (UTC): 2026-12-26T16:52:09.833Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2151
+GET https://api.twitter.com/2/users/399345170/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T16:00:08.377Z to 2026-12-25T16:00:08.944Z, HTTP 200, SHA-256 6335a000d8a0ff4f407d117143a3f26edd64bf17364d33179a58e6b90c77658b
+Page 2: 2026-12-25T16:00:08.949Z to 2026-12-25T16:00:09.356Z, HTTP 200, SHA-256 b454bc31738c18688c00aaadfce48bd316224a3ca044d05e6a8ec429fe40aaf0
+Page 3: 2026-12-25T16:00:09.362Z to 2026-12-25T16:00:09.695Z, HTTP 200, SHA-256 9b6979883f9f5dd769c5fe57aa8eb4712ae8a4b4185a89ee7f405ed387fb4557
+Private snapshot SHA-256 (uncompressed): 9cdd2f4c04d2f898dc94e28484646694330d0de1d1d884e32aabc7a7233813d1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2152
+GET https://api.twitter.com/2/users/399345170/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T16:52:08.806Z to 2026-12-26T16:52:09.194Z, HTTP 200, SHA-256 78477f7e974b96a51fcf1d2a0a3e1831d29e50ac23298bf9ba1ff4215d4e846d
+Page 2: 2026-12-26T16:52:09.197Z to 2026-12-26T16:52:09.573Z, HTTP 200, SHA-256 29e4326e6e9b73dfd8d4a8e7375410b117827f9550b27d2acf49b7a8119ff253
+Page 3: 2026-12-26T16:52:09.577Z to 2026-12-26T16:52:09.833Z, HTTP 200, SHA-256 eb91d8b3865f2c5234fb4843574710dad7cde3c35b17490807237143bea48382
+Private snapshot SHA-256 (uncompressed): 4862bd46bb0b39aa4cf68521ec956e39d521ad1041789d70d0738e78d31acfab
