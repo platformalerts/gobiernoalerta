@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 064543622_UNFOLLOW_psibpsoe_GemmaMarchena_b81dbdae800f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @psibpsoe (ID 36335926) https://x.com/psibpsoe
+Target: @GemmaMarchena (ID 242240839) https://x.com/GemmaMarchena
+X account fields (JSON extract): {"id":"242240839","name":"Gemma Marchena","username":"GemmaMarchena"}
+Observed at (UTC): 2026-12-26T06:45:43.622Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1542
+GET https://api.twitter.com/2/users/36335926/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T18:48:20.957Z to 2026-12-25T18:48:21.298Z, HTTP 200, SHA-256 3a00609bc2a5f41b7167ddf481ebe483f7c3eb74eded45bc374e4c8e1afadec9
+Page 2: 2026-12-25T18:48:21.300Z to 2026-12-25T18:48:21.603Z, HTTP 200, SHA-256 773f8598e326c7867575dc7007d218935ae5aebaa1f5fd1c08d90e415cc3c56c
+Private snapshot SHA-256 (uncompressed): 1bb168bf14ff8cfe26d11dbeccdbcab8448fa24bbbe54c427d2942fa9de35a77
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1541
+GET https://api.twitter.com/2/users/36335926/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:45:42.950Z to 2026-12-26T06:45:43.297Z, HTTP 200, SHA-256 f6e4c36f59befaf802b2e9d7ba412bcbd599801c947cece32b819e4d9eac9ade
+Page 2: 2026-12-26T06:45:43.300Z to 2026-12-26T06:45:43.622Z, HTTP 200, SHA-256 12af9bc0d0b06d92653a7975a9317e18ef9aca227f66944be6dcf3b582307fcd
+Private snapshot SHA-256 (uncompressed): 685a870146fc85a856c353ff957798d602a138fdca063a2bf91385666396fb43
