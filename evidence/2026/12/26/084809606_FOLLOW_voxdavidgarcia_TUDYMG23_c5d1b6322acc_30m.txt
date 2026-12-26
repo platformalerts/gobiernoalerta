@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084809606_FOLLOW_voxdavidgarcia_TUDYMG23_c5d1b6322acc.txt
+Original SHA-256: b6aba512de0398cc783f40514e1d9f922970fb166e3af16e2b990f6b0a6994ab
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @TUDYMG23 (ID 833752594052956160)
+Original observation (UTC): 2026-12-26T08:48:09.606Z
+Verified at (UTC): 2026-12-26T09:18:12.987Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T08:48:18.196Z
+Profile response SHA-256: 66c9ecff3b32d478bfcb0688fe67c1b5f9b7ddbcc4c37c863d9f43ba20173a6a
+Latest visible post (UTC): 2026-12-26T08:40:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2871
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T09:18:11.854Z to 2026-12-26T09:18:12.192Z, HTTP 200, SHA-256 8ebb820b0934958b80b9030277a9080f794242111df78d9034fba23045f04179
+Page 2: 2026-12-26T09:18:12.197Z to 2026-12-26T09:18:12.630Z, HTTP 200, SHA-256 0bc796411a251d7dd6970edbcc2f0b693c1b680a929c0fa2ea1ae639a10c5bb1
+Page 3: 2026-12-26T09:18:12.635Z to 2026-12-26T09:18:12.987Z, HTTP 200, SHA-256 6ed1ded169114faa9c0d1f7a99734c2a7ad6e222c026b813ec6c6e986c0ca6ca
+Private snapshot SHA-256 (uncompressed): fbc8f0422d0432ab8734692da1260db60cc99ec87049c712437678df2b5a82d4
