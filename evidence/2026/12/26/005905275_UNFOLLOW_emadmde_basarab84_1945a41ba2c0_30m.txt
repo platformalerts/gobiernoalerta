@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005905275_UNFOLLOW_emadmde_basarab84_1945a41ba2c0.txt
+Original SHA-256: e2233ad8db34a0d8f212e67f80dbf96552e57640028f8a9caafeecb60feee59e
+Change: UNFOLLOW @emadmde (ID 2330514919) -> @basarab84 (ID 811146985956900864)
+Original observation (UTC): 2026-12-26T00:59:05.275Z
+Verified at (UTC): 2026-12-26T01:29:16.126Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T00:59:08.708Z
+Profile response SHA-256: 368d015caa2bdfaedd142b5327d2df434e07fdd7d9cefd7014bfda8dcbb2a1b8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 339
+GET https://api.twitter.com/2/users/2330514919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T01:29:15.850Z to 2026-12-26T01:29:16.126Z, HTTP 200, SHA-256 4767982d92153e6e865199c08f322c78023c9082d1259ca528db1eb5d94d432f
+Private snapshot SHA-256 (uncompressed): 20991916732069828adc14184f34c3b687a99a8c2a1482f1ef64134b0b87be18
