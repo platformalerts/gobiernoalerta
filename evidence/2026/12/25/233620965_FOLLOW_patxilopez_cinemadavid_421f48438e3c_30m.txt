@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233620965_FOLLOW_patxilopez_cinemadavid_421f48438e3c.txt
+Original SHA-256: 9396d82e85d7484f8b9f178626e219a9ee1d3c881d25f364c198b614cd1f4eee
+Change: FOLLOW @patxilopez (ID 16084460) -> @cinemadavid (ID 1704861950)
+Original observation (UTC): 2026-12-25T23:36:20.965Z
+Verified at (UTC): 2026-12-26T00:06:23.123Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T23:36:22.059Z
+Profile response SHA-256: 07c444acb9c8683b22fbce330ad03b24443b3ef0f5f10a4eb60b8e4d0bd85ba1
+Latest visible post (UTC): 2026-12-07T00:07:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2632
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T00:06:21.895Z to 2026-12-26T00:06:22.331Z, HTTP 200, SHA-256 12c9b36119126c2051b135f6340033df07b05f11bd9beef077c2b8e3dd501d8a
+Page 2: 2026-12-26T00:06:22.335Z to 2026-12-26T00:06:22.768Z, HTTP 200, SHA-256 1856e7d1148625e7600043d4935821b9ad41af7706d239776cc564756c8da6b7
+Page 3: 2026-12-26T00:06:22.772Z to 2026-12-26T00:06:23.123Z, HTTP 200, SHA-256 8246c512d1a93e129424c022ecffdeb53115a90e0a43f300bfe2281d4a15e740
+Private snapshot SHA-256 (uncompressed): b83c60251becbfb85671b95155f9676d6f45a305670655968b14cc7999950460
