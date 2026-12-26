@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225021844_UNFOLLOW_parcan_rociorl26_11820a0c256e.txt
+Original SHA-256: 55ee09e75e8c9c6553bbe03f3023bd08d17768739f64e6362d397c7f706a1d5b
+Change: UNFOLLOW @parcan (ID 14672623) -> @rociorl26 (ID 1271426462239854592)
+Original observation (UTC): 2026-12-26T22:50:21.844Z
+Verified at (UTC): 2026-12-26T23:20:25.445Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T22:50:25.182Z
+Profile response SHA-256: cd9df99abe2cb403c9c96cadcca00000a610e06179d460743b928c34d62c6b29
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 697
+GET https://api.twitter.com/2/users/14672623/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T23:20:25.111Z to 2026-12-26T23:20:25.445Z, HTTP 200, SHA-256 07aa12b707924df98d9aa28b57d6a75e6a047c99150cd844493f95b30396239e
+Private snapshot SHA-256 (uncompressed): 733a8700b9b47069605e940c7595bc0baa721dca7c900e7414f79ef1eb5b5b9d
