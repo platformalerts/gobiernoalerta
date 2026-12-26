@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055322983_UNFOLLOW_antartica_et_jose_elias_nvr_ed52fdb31c43.txt
+Original SHA-256: 811ed7f3394c612f400e9d62cf0909617631a045965dda8d6739cfe72d105f66
+Change: UNFOLLOW @antartica_et (ID 1978112659) -> @jose_elias_nvr (ID 1778709867127033856)
+Original observation (UTC): 2026-12-26T05:53:22.983Z
+Verified at (UTC): 2026-12-26T06:23:25.566Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T05:53:27.061Z
+Profile response SHA-256: ed75b00cddc02d86ba7f20e9a73163e19292befa6d264914ce158dcfc3f0f310
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 101
+GET https://api.twitter.com/2/users/1978112659/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T06:23:25.351Z to 2026-12-26T06:23:25.566Z, HTTP 200, SHA-256 ec65ae49ae794ea9a7933f530b45b5a661d55c55ab66f0950a740894de1fad37
+Private snapshot SHA-256 (uncompressed): 0b6e8716c9ad9e534821347bbb9772e83057eda14d923e36485234d619b26eb3
