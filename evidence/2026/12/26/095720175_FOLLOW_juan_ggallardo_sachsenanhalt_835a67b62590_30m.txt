@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095720175_FOLLOW_juan_ggallardo_sachsenanhalt_835a67b62590.txt
+Original SHA-256: 53af7bf10955fa7fb816d8da60ab46e8efa2027f57b2cbb68d58d1b19dc95e88
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @sachsenanhalt (ID 20368423)
+Original observation (UTC): 2026-12-26T09:57:20.175Z
+Verified at (UTC): 2026-12-26T10:27:29.490Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T09:57:27.438Z
+Profile response SHA-256: 39ca8bf26a5afe07503e76070c3a2b2a62a691e93a0e8057dbe72e9364d1cff7
+Latest visible post (UTC): 2026-12-24T09:34:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T10:27:28.046Z to 2026-12-26T10:27:28.412Z, HTTP 200, SHA-256 52caf183e1fac2f9c9b40345dce4b5d7f67b19e39514dcf4fad5561813ed546e
+Page 2: 2026-12-26T10:27:28.415Z to 2026-12-26T10:27:28.779Z, HTTP 200, SHA-256 6c98ce30b8a4a0a4c2a1a72fdadd5d25aa5637eb7c5c36d1302e4ae294b67a79
+Page 3: 2026-12-26T10:27:28.786Z to 2026-12-26T10:27:29.207Z, HTTP 200, SHA-256 e8acd3436c89925b20751845b1465b913dbe2c8d118ca31951c6acb5dd04d8b4
+Page 4: 2026-12-26T10:27:29.210Z to 2026-12-26T10:27:29.490Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): 8272333c1c99e467aa15d300cffef52830720e75545bdb86b337eb2b69a7bb39
