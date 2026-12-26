@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200307720_FOLLOW_bea_fanjul_LabArData_bed0b462a611.txt
+Original SHA-256: 0ed35a1335b9799aec28323064818e222979e59f0eb670fe807bdbfef12e7d11
+Change: FOLLOW @bea_fanjul (ID 320145391) -> @LabArData (ID 1233019266796072960)
+Original observation (UTC): 2026-12-26T20:03:07.720Z
+Verified at (UTC): 2026-12-26T20:33:13.948Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T20:03:17.055Z
+Profile response SHA-256: 0e171c2ee711d3877b6b2ec2a1ca7f11e252ece0fe90d8e4440c3a3337d63369
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1971
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T20:33:12.954Z to 2026-12-26T20:33:13.396Z, HTTP 200, SHA-256 06f7f8c40783770c601bd8c7fb50d3f1abb2be196fd0b22acb94648757593acc
+Page 2: 2026-12-26T20:33:13.400Z to 2026-12-26T20:33:13.948Z, HTTP 200, SHA-256 9dd8d8cbaceb0e04cc9da96a408ea21447137a687ec5e20bae9672c4e25d911d
+Private snapshot SHA-256 (uncompressed): b8ab9ea434561ab7e0998d0bf8803d18e8513cec4e4041644f77fafd5def088a
