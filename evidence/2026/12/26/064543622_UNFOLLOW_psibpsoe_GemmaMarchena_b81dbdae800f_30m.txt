@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064543622_UNFOLLOW_psibpsoe_GemmaMarchena_b81dbdae800f.txt
+Original SHA-256: 0d731f2cf800d40d04c36a8bb96d688e324759e1ac42cd63f2165bf289ea6d5b
+Change: UNFOLLOW @psibpsoe (ID 36335926) -> @GemmaMarchena (ID 242240839)
+Original observation (UTC): 2026-12-26T06:45:43.622Z
+Verified at (UTC): 2026-12-26T07:15:52.582Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T06:45:47.661Z
+Profile response SHA-256: f7c8bfca8571c175ae4f5ba923968bbbae298b39ff57ec65fa4e48ae868467fb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1541
+GET https://api.twitter.com/2/users/36335926/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T07:15:51.900Z to 2026-12-26T07:15:52.302Z, HTTP 200, SHA-256 f6e4c36f59befaf802b2e9d7ba412bcbd599801c947cece32b819e4d9eac9ade
+Page 2: 2026-12-26T07:15:52.304Z to 2026-12-26T07:15:52.582Z, HTTP 200, SHA-256 12af9bc0d0b06d92653a7975a9317e18ef9aca227f66944be6dcf3b582307fcd
+Private snapshot SHA-256 (uncompressed): 6c7a84d9b929af162573debb1f53b94d2e55508fe6260ef865feace9bf443cc5
