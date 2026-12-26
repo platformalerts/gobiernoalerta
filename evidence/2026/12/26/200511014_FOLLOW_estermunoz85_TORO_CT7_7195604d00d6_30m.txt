@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200511014_FOLLOW_estermunoz85_TORO_CT7_7195604d00d6.txt
+Original SHA-256: e35c5be0b65845faa872ef7f2b3fe6edfcdbcdad1eb64c8c758622bac631df35
+Change: FOLLOW @estermunoz85 (ID 96952331) -> @TORO_CT7 (ID 267609648)
+Original observation (UTC): 2026-12-26T20:05:11.014Z
+Verified at (UTC): 2026-12-26T20:35:15.953Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T20:05:16.031Z
+Profile response SHA-256: c5825fb912bf1a604a8187e0f4834002403769b7b087b5029c3b825f9ee8c17c
+Latest visible post (UTC): 2026-11-26T14:39:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2897
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T20:35:14.878Z to 2026-12-26T20:35:15.246Z, HTTP 200, SHA-256 0d5c9146389e7773ed2d0c35dea55b1b740f2b7bbcc21bc910dab3248b6eeab2
+Page 2: 2026-12-26T20:35:15.250Z to 2026-12-26T20:35:15.605Z, HTTP 200, SHA-256 c5e378cf0e7c85578c0f9336063236f89413bec3369264ac24e5e034e5c30561
+Page 3: 2026-12-26T20:35:15.607Z to 2026-12-26T20:35:15.953Z, HTTP 200, SHA-256 1fce50a69da0292030760920b1128949541cfd728917f589cd147b363f389cab
+Private snapshot SHA-256 (uncompressed): 78754f72a67878f4711d95adc34cc73a210737be65974ea53c4a6c1d2b2cd4d5
