@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132929708_FOLLOW_oscarlopeztwit_cinemadavid_fe27d0edfc76.txt
+Original SHA-256: 4f7ab86434b5c61543c4fa3a53d3c206166b98e6e4812cb6b5be854870241af2
+Change: FOLLOW @oscarlopeztwit (ID 242080654) -> @cinemadavid (ID 1704861950)
+Original observation (UTC): 2026-12-26T13:29:29.708Z
+Verified at (UTC): 2026-12-26T13:59:33.690Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T13:29:37.672Z
+Profile response SHA-256: 65c269fa3981b9926c78b084f18319cd4ff93c594c9518597e460d036da36710
+Latest visible post (UTC): 2026-12-26T12:59:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1746
+GET https://api.twitter.com/2/users/242080654/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T13:59:32.855Z to 2026-12-26T13:59:33.367Z, HTTP 200, SHA-256 c33b6b0075f77c5e8d0e44911af585c08cc7062823504aefcf45d341850a4d39
+Page 2: 2026-12-26T13:59:33.370Z to 2026-12-26T13:59:33.690Z, HTTP 200, SHA-256 6189958979f03734cbafede75d8777754c61d91d4c043cf13b55ebc58c8afb66
+Private snapshot SHA-256 (uncompressed): 5d04870133238872ef0f757dc9946a119b3ba5fe99feb613222ecf3ffc70d631
