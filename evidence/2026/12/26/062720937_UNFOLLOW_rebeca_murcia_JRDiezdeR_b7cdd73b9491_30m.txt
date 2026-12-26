@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062720937_UNFOLLOW_rebeca_murcia_JRDiezdeR_b7cdd73b9491.txt
+Original SHA-256: dbf2c033bb03f3eb952590548c708d9a174a0069535ba679533ba8ed08d9791f
+Change: UNFOLLOW @rebeca_murcia (ID 3324579407) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-26T06:27:20.937Z
+Verified at (UTC): 2026-12-26T06:57:22.696Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T06:27:26.039Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1845
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:57:22.014Z to 2026-12-26T06:57:22.392Z, HTTP 200, SHA-256 a41b8edb9398319e2a1ccef4ad2e620c9af3e9a3b628d19df15799566e9a69c5
+Page 2: 2026-12-26T06:57:22.395Z to 2026-12-26T06:57:22.696Z, HTTP 200, SHA-256 044b26ae7b2bf44f8b5c0401a19da25f810821e8734107d3dfc3520f244228e0
+Private snapshot SHA-256 (uncompressed): c997b7ca6de8b11ec2ccffea17e6217cfbd2719ce608fe164d305b4c34ec3497
