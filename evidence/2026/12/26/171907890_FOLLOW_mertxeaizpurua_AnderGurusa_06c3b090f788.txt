@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 171907890_FOLLOW_mertxeaizpurua_AnderGurusa_06c3b090f788
+Change: FOLLOW (inferred from account IDs)
+Source: @mertxeaizpurua (ID 555326714) https://x.com/mertxeaizpurua
+Target: @AnderGurusa (ID 2605981251) https://x.com/AnderGurusa
+X account fields (JSON extract): {"id":"2605981251","name":"Ander Gurusa","username":"AnderGurusa"}
+Observed at (UTC): 2026-12-26T17:19:07.890Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1524
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T04:20:06.632Z to 2026-12-26T04:20:07.058Z, HTTP 200, SHA-256 a610fd4a9fbd5cef4ad39f990c6cb9668bc55bcda4a0d1ac91f8b0270b2fe57d
+Page 2: 2026-12-26T04:20:07.060Z to 2026-12-26T04:20:07.385Z, HTTP 200, SHA-256 643d23d9da03b1edf4c7a7f083cb7e834dddc75f3faa0ec9d9ee732a8fe3e6ad
+Private snapshot SHA-256 (uncompressed): 147c9d46de946d02c5473486de050eb991689e55560fc3c507636772426a3a6b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1525
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T17:19:07.184Z to 2026-12-26T17:19:07.570Z, HTTP 200, SHA-256 a610fd4a9fbd5cef4ad39f990c6cb9668bc55bcda4a0d1ac91f8b0270b2fe57d
+Page 2: 2026-12-26T17:19:07.575Z to 2026-12-26T17:19:07.890Z, HTTP 200, SHA-256 27be5dcae7e167a5ce615b48f8a177f7ed3dcab23101422e3620432258d57a2e
+Private snapshot SHA-256 (uncompressed): 7880051a3a5f93dbf9577ffbc4687b18f72f6f8634563d28e3a95afdb19972be
