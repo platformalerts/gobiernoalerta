@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165023440_FOLLOW_jc_girauta_TUDYMG23_6b3eb9e0535e.txt
+Original SHA-256: 5f79cb37eee1445b1833d6b3986afa1179e585d3a6ff0a5c2499349a98be0f7e
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @TUDYMG23 (ID 833752594052956160)
+Original observation (UTC): 2026-12-26T16:50:23.440Z
+Verified at (UTC): 2026-12-26T17:20:31.166Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T16:50:28.298Z
+Profile response SHA-256: 10feae0a7b8954e775f9fbec9a4eb0ea73e4b9e69e95eff5e30329986e6738a7
+Latest visible post (UTC): 2026-12-26T15:10:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T17:20:30.838Z to 2026-12-26T17:20:31.166Z, HTTP 200, SHA-256 57a932341080ec52f4020ee71fd283222d17e0f1e0384170996fd42d2cb11314
+Private snapshot SHA-256 (uncompressed): 46ca10f17222607f8635b253640a7baca6ecab58089eb55b2013f0c73891ed16
