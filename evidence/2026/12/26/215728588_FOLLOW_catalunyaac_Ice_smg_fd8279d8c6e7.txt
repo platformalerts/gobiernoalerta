@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 215728588_FOLLOW_catalunyaac_Ice_smg_fd8279d8c6e7
+Change: FOLLOW (inferred from account IDs)
+Source: @catalunyaac (ID 1242495397056204803) https://x.com/catalunyaac
+Target: @Ice_smg (ID 471948612) https://x.com/Ice_smg
+X account fields (JSON extract): {"id":"471948612","name":"Sheila","username":"Ice_smg"}
+Observed at (UTC): 2026-12-26T21:57:28.588Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 338
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T03:20:04.948Z to 2026-12-26T03:20:05.277Z, HTTP 200, SHA-256 d779c3f9105e5897312d4539dfd340450074dbf8229f0398075627a84cc98a7e
+Private snapshot SHA-256 (uncompressed): 2d361b5ce6581046b7ff39b4e379aa4fc94add4634d7cd1470eb0a9c5c1dc3f1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 339
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T21:57:28.260Z to 2026-12-26T21:57:28.588Z, HTTP 200, SHA-256 13e432a5d126892590596c0947450bbfb7797ddfd77f6c5eccf83f0699a300fe
+Private snapshot SHA-256 (uncompressed): 1b06ba689de1194e48d5712550ad95992072af6ab0f5334c0171968de481753f
