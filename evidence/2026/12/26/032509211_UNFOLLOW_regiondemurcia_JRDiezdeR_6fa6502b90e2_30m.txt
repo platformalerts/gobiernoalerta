@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032509211_UNFOLLOW_regiondemurcia_JRDiezdeR_6fa6502b90e2.txt
+Original SHA-256: 7566a0387c8723ff09733a8d49f78cf43eda6b9982942fc7ae5642f7bb097b38
+Change: UNFOLLOW @regiondemurcia (ID 99904689) -> @JRDiezdeR (ID 435251614)
+Original observation (UTC): 2026-12-26T03:25:09.211Z
+Verified at (UTC): 2026-12-26T03:55:19.532Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T03:25:19.837Z
+Profile response SHA-256: 622e16ce7d480688229941e9fd89396083600b997188adb96b572e8096138565
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1263
+GET https://api.twitter.com/2/users/99904689/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T03:55:18.857Z to 2026-12-26T03:55:19.233Z, HTTP 200, SHA-256 d50b77639939cb1221c9b09f082e577cb35a973b3f2cf22ed5237f9809238f13
+Page 2: 2026-12-26T03:55:19.236Z to 2026-12-26T03:55:19.532Z, HTTP 200, SHA-256 234cc066459c19b78d134ff39115c9313b3a7d2284d35d44c10218dbf5f8f553
+Private snapshot SHA-256 (uncompressed): 6c68bcab6602f24f17619eb5a9edabb5c0e4a594693a239673fb390326e222cd
