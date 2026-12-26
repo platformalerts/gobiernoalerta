@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 225512479_UNFOLLOW_joaquimboschgra_jairs1962_49f0fe9dcf45
+Change: UNFOLLOW (inferred from account IDs)
+Source: @joaquimboschgra (ID 337016752) https://x.com/joaquimboschgra
+Target: @jairs1962 (ID 1058420884879347714) https://x.com/jairs1962
+X account fields (JSON extract): {"id":"1058420884879347714","name":"jai Reyero 🦁","username":"jairs1962"}
+Observed at (UTC): 2026-12-26T22:55:12.479Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2566
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T09:22:20.008Z to 2026-12-26T09:22:20.366Z, HTTP 200, SHA-256 71af9a59e6a05ec80056a32b0fa5adcf35988b76404264d572e4a5fb30ba461c
+Page 2: 2026-12-26T09:22:20.369Z to 2026-12-26T09:22:20.751Z, HTTP 200, SHA-256 ba37e7c09fc36bd32469d7d169de45f94635555dabc1caec5749ae7c650f83d3
+Page 3: 2026-12-26T09:22:20.754Z to 2026-12-26T09:22:21.078Z, HTTP 200, SHA-256 4a650557dc734b1d476b88241ec85e924fdd9616cac776de1d58d8949af15809
+Private snapshot SHA-256 (uncompressed): d4945a58a270fdb98345e4e5d0bdada513b9c2d3c16541a4aac02c652077a6b4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2565
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T22:55:11.225Z to 2026-12-26T22:55:11.645Z, HTTP 200, SHA-256 acb6f606f3f872e5dd20d6a970a3dd6168816d5d2863a58ef5aa7a4d2da831cc
+Page 2: 2026-12-26T22:55:11.648Z to 2026-12-26T22:55:12.052Z, HTTP 200, SHA-256 16aa05555d1b675d3030a6daea8924402955b3b8fbab582ea385923cfd28c866
+Page 3: 2026-12-26T22:55:12.058Z to 2026-12-26T22:55:12.479Z, HTTP 200, SHA-256 0a6b39dd49bf716c12492386a491804eba15c9d8df2039a4ceb08b8b22a99e1d
+Private snapshot SHA-256 (uncompressed): 81039e414a2d38686b339ffadc6843a29a04eacd0a339a52e2743d72ddc57f7b
