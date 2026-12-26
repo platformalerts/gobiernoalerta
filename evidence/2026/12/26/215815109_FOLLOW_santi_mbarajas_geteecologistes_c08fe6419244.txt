@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215815109_FOLLOW_santi_mbarajas_geteecologistes_c08fe6419244
+Change: FOLLOW (inferred from account IDs)
+Source: @santi_mbarajas (ID 853997057656401921) https://x.com/santi_mbarajas
+Target: @geteecologistes (ID 2129181466294702080) https://x.com/geteecologistes
+X account fields (JSON extract): {"id":"2129181466294702080","name":"Gete - Ecologistes en Acció","username":"geteecologistes"}
+Observed at (UTC): 2026-12-26T21:58:15.109Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1244
+GET https://api.twitter.com/2/users/853997057656401921/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T17:15:04.657Z to 2026-12-26T17:15:05.067Z, HTTP 200, SHA-256 062bf7628e9e78cd38e64c8bffec125e7cf87df778f6903d5369bdd9ffa44dc3
+Page 2: 2026-12-26T17:15:05.069Z to 2026-12-26T17:15:05.339Z, HTTP 200, SHA-256 591a5730d88ced0ae4d9f5679e24f9a5d7578f555ee75c54a58179fcbb5e2a32
+Private snapshot SHA-256 (uncompressed): 5b8a0c5633ae48b3df2e0f0a74df0568a1c30f105617e380448dda6bb8480664
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1245
+GET https://api.twitter.com/2/users/853997057656401921/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T21:58:14.397Z to 2026-12-26T21:58:14.841Z, HTTP 200, SHA-256 7e6e1fdd6c8d6c9e9bd2780ad4ed741d7d68973a4ad39ec22a3a96d9f5d2ecc2
+Page 2: 2026-12-26T21:58:14.843Z to 2026-12-26T21:58:15.109Z, HTTP 200, SHA-256 48f5510874db63c447dad15d4594e1fbac26e651005ac7377e9b0f79bae62473
+Private snapshot SHA-256 (uncompressed): 1d44e0c9ddd0d02bab4917dd0c224faccb765e5876f972c9c5f2f7cad4e7cbf1
