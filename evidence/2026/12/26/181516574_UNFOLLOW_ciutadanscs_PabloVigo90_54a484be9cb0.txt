@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 181516574_UNFOLLOW_ciutadanscs_PabloVigo90_54a484be9cb0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ciutadanscs (ID 2785536912) https://x.com/ciutadanscs
+Target: @PabloVigo90 (ID 367788337) https://x.com/PabloVigo90
+X account fields (JSON extract): {"id":"367788337","name":"SC Vic","username":"PabloVigo90"}
+Observed at (UTC): 2026-12-26T18:15:16.574Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2305
+GET https://api.twitter.com/2/users/2785536912/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T07:33:08.878Z to 2026-12-26T07:33:09.312Z, HTTP 200, SHA-256 64b4923d17fc0486b01645d6391ef69c487fa1d47e6d9ad186b670339be5ab5a
+Page 2: 2026-12-26T07:33:09.315Z to 2026-12-26T07:33:09.709Z, HTTP 200, SHA-256 04d63a03d77f95fb7715310e5f9f1710f6af1430aa325efad97de63f47cd93c9
+Page 3: 2026-12-26T07:33:09.712Z to 2026-12-26T07:33:09.963Z, HTTP 200, SHA-256 b876c3ec732476064fc0161fc9695e41a09d5d03854d19fece777d46229e59ba
+Private snapshot SHA-256 (uncompressed): 17cab3531081199ea3744b83ec76084d8537e56cfa6a941637d97e003abd1060
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2304
+GET https://api.twitter.com/2/users/2785536912/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T18:15:15.415Z to 2026-12-26T18:15:15.747Z, HTTP 200, SHA-256 ad7a30b21839ae8ccf860c4f940f353b748de9b9a397cf1bfde3403e962b2128
+Page 2: 2026-12-26T18:15:15.752Z to 2026-12-26T18:15:16.284Z, HTTP 200, SHA-256 c272676d4f6bf30c068e435ce9e95f88f3fd3bd5c72adea9d0e5fdd27b21ddd7
+Page 3: 2026-12-26T18:15:16.285Z to 2026-12-26T18:15:16.574Z, HTTP 200, SHA-256 c4a69de56288b973242033cb86b0c01d33438ae7d77e897d63e5084a797d2b3e
+Private snapshot SHA-256 (uncompressed): 45236c910719bb2057a29f13de4900f6fb9b954138d92787737767fa7595f234
