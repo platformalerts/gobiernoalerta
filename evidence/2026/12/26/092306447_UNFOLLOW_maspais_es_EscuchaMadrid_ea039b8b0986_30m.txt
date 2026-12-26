@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092306447_UNFOLLOW_maspais_es_EscuchaMadrid_ea039b8b0986.txt
+Original SHA-256: ed3c6103b09324de8a92aaa561fb90035ec4e78005dbdbd7b7c9d742dc3605ea
+Change: UNFOLLOW @maspais_es (ID 1173373987726008321) -> @EscuchaMadrid (ID 1227520961920061446)
+Original observation (UTC): 2026-12-26T09:23:06.447Z
+Verified at (UTC): 2026-12-26T09:53:07.208Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T09:23:07.134Z
+Profile response SHA-256: de373a04212faa9d0341e86a2bf9f50cd7a8686aab07db2fde32b77407a215f6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 598
+GET https://api.twitter.com/2/users/1173373987726008321/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T09:53:06.845Z to 2026-12-26T09:53:07.208Z, HTTP 200, SHA-256 cb3ceb5dde132887861609ed656b1d85a6fa77554899cd5e249ac0cf9c24f403
+Private snapshot SHA-256 (uncompressed): 6895642925bc6295a5d3e891ae250c2a15a59ceca7e6594e2a5d4e263e4431a8
