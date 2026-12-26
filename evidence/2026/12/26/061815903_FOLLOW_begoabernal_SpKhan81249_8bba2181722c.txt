@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 061815903_FOLLOW_begoabernal_SpKhan81249_8bba2181722c
+Change: FOLLOW (inferred from account IDs)
+Source: @begoabernal (ID 921361376) https://x.com/begoabernal
+Target: @SpKhan81249 (ID 1828880418659237888) https://x.com/SpKhan81249
+X account fields (JSON extract): {"id":"1828880418659237888","name":"SALIM KHAN","username":"SpKhan81249"}
+Observed at (UTC): 2026-12-26T06:18:15.903Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1232
+GET https://api.twitter.com/2/users/921361376/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T23:02:27.844Z to 2026-12-25T23:02:28.200Z, HTTP 200, SHA-256 068ad800669049ce15a7054c02d4621249fa46e43345df5668fc95acd527a495
+Page 2: 2026-12-25T23:02:28.204Z to 2026-12-25T23:02:28.479Z, HTTP 200, SHA-256 180f824f25e8f1cbe3d558f8b1ce703383564a96b321da9952cab900dc78f18d
+Private snapshot SHA-256 (uncompressed): b786c48fc9914f7ebcb7eca4e8df93c21c7ad2a3e8f97ccd7128ebc1847fcc77
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1233
+GET https://api.twitter.com/2/users/921361376/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:18:15.297Z to 2026-12-26T06:18:15.654Z, HTTP 200, SHA-256 d9bc783cd3e575b6d58c1135055f0b4b3ebe983f49f497b5c6910998807a1422
+Page 2: 2026-12-26T06:18:15.656Z to 2026-12-26T06:18:15.903Z, HTTP 200, SHA-256 929847e037419d5018f1c71d87c35096057fbfb6ace6b729f10a690ea9d9173c
+Private snapshot SHA-256 (uncompressed): 5b42a056ffaef652af49ce2b08441eab5799e9af7a619275840133e6e758ae92
