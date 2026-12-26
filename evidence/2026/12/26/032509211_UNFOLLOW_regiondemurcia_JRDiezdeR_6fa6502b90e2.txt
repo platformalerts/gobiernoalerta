@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 032509211_UNFOLLOW_regiondemurcia_JRDiezdeR_6fa6502b90e2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @regiondemurcia (ID 99904689) https://x.com/regiondemurcia
+Target: @JRDiezdeR (ID 435251614) https://x.com/JRDiezdeR
+X account fields (JSON extract): {"id":"435251614","name":"JR Díez de Revenga 🇪🇸","username":"JRDiezdeR"}
+Observed at (UTC): 2026-12-26T03:25:09.211Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1264
+GET https://api.twitter.com/2/users/99904689/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T12:58:18.713Z to 2026-12-25T12:58:19.329Z, HTTP 200, SHA-256 ee113288abe69f46f0e6f35f9fdac18b08dd75ccbae0208d6fd8d1c7852569dd
+Page 2: 2026-12-25T12:58:19.334Z to 2026-12-25T12:58:19.651Z, HTTP 200, SHA-256 7e43a9a05b8f50387edfca3828d408fba68de4c10beedaf8d3d367717d111948
+Private snapshot SHA-256 (uncompressed): b91d3c53e76953f26f35c44aa615b8ea0eb81c8271a14921a84cae3928ac68eb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1263
+GET https://api.twitter.com/2/users/99904689/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T03:25:08.404Z to 2026-12-26T03:25:08.788Z, HTTP 200, SHA-256 d50b77639939cb1221c9b09f082e577cb35a973b3f2cf22ed5237f9809238f13
+Page 2: 2026-12-26T03:25:08.791Z to 2026-12-26T03:25:09.211Z, HTTP 200, SHA-256 234cc066459c19b78d134ff39115c9313b3a7d2284d35d44c10218dbf5f8f553
+Private snapshot SHA-256 (uncompressed): 6db19d6ec9cd71b55d61633fb3eeda338235488a48dca482c39451fd3897c987
