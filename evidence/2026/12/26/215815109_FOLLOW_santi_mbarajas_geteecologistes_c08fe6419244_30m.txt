@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215815109_FOLLOW_santi_mbarajas_geteecologistes_c08fe6419244.txt
+Original SHA-256: ffe6b5b06ef68393888a9c795059ceab1ec4dbf73caf8de01f1d208065789013
+Change: FOLLOW @santi_mbarajas (ID 853997057656401921) -> @geteecologistes (ID 2129181466294702080)
+Original observation (UTC): 2026-12-26T21:58:15.109Z
+Verified at (UTC): 2026-12-26T22:28:21.513Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T21:58:17.075Z
+Profile response SHA-256: 14fa6c5b30ee68b4f5ede36474217c6bdc733d83ddb0b5498c64c9b618e1162d
+Latest visible post (UTC): 2026-12-16T14:25:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1245
+GET https://api.twitter.com/2/users/853997057656401921/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T22:28:20.856Z to 2026-12-26T22:28:21.242Z, HTTP 200, SHA-256 7e6e1fdd6c8d6c9e9bd2780ad4ed741d7d68973a4ad39ec22a3a96d9f5d2ecc2
+Page 2: 2026-12-26T22:28:21.244Z to 2026-12-26T22:28:21.513Z, HTTP 200, SHA-256 48f5510874db63c447dad15d4594e1fbac26e651005ac7377e9b0f79bae62473
+Private snapshot SHA-256 (uncompressed): e3247bc8aab0a0a56c78254684b83a81edda565883d27a33c32520db8733bf2a
