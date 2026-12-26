@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 134105349_UNFOLLOW_milagrostolon_Fantimar2_2428322eec59
+Change: UNFOLLOW (inferred from account IDs)
+Source: @milagrostolon (ID 542031363) https://x.com/milagrostolon
+Target: @Fantimar2 (ID 800745516006940672) https://x.com/Fantimar2
+X account fields (JSON extract): {"id":"800745516006940672","name":"Fantimar","username":"Fantimar2"}
+Observed at (UTC): 2026-12-26T13:41:05.349Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1200
+GET https://api.twitter.com/2/users/542031363/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:01:04.980Z to 2026-12-26T02:01:05.349Z, HTTP 200, SHA-256 d8b919cd47f4f0b2e788d649f8cdca020508a2804160fa37a52da2873a81d4a2
+Page 2: 2026-12-26T02:01:05.352Z to 2026-12-26T02:01:05.603Z, HTTP 200, SHA-256 7f0a3868536ebd711897ae1115444ff437f0f2e8e2de19b804e4f60719bbebd4
+Private snapshot SHA-256 (uncompressed): 1021ac7a371a5a6b690b19f39f0318f68a9d33a2a590bd283a9f4914a3435b61
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1199
+GET https://api.twitter.com/2/users/542031363/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T13:41:04.676Z to 2026-12-26T13:41:05.093Z, HTTP 200, SHA-256 5b6946127afb3d989907c217f3be4bd32dd389ae625e716290a277485a8cba39
+Page 2: 2026-12-26T13:41:05.098Z to 2026-12-26T13:41:05.349Z, HTTP 200, SHA-256 43229c545c3e712ceb408f7d57a11eb3426ac41cee24dde0bcb6c3d761fad07b
+Private snapshot SHA-256 (uncompressed): 45c2c7178f999c16e014c546d668d9ef102b5388282317e8415baaa2ff94ae61
