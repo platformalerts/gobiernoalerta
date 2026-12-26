@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 092306447_UNFOLLOW_maspais_es_EscuchaMadrid_ea039b8b0986
+Change: UNFOLLOW (inferred from account IDs)
+Source: @maspais_es (ID 1173373987726008321) https://x.com/maspais_es
+Target: @EscuchaMadrid (ID 1227520961920061446) https://x.com/EscuchaMadrid
+X account fields (JSON extract): {"id":"1227520961920061446","name":"Escucha Madrid","username":"EscuchaMadrid"}
+Observed at (UTC): 2026-12-26T09:23:06.447Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 600
+GET https://api.twitter.com/2/users/1173373987726008321/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T16:27:17.684Z to 2026-12-25T16:27:17.992Z, HTTP 200, SHA-256 d370f36cc21c13938c56519bc1a1e31b660eac845c2bfb65abee4e174995068e
+Private snapshot SHA-256 (uncompressed): e463a727da3a92cd197ae8d8d5c0ede656dbf88bfc85cf15c1a79cbdae161684
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 598
+GET https://api.twitter.com/2/users/1173373987726008321/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T09:23:06.099Z to 2026-12-26T09:23:06.447Z, HTTP 200, SHA-256 cb3ceb5dde132887861609ed656b1d85a6fa77554899cd5e249ac0cf9c24f403
+Private snapshot SHA-256 (uncompressed): 54f00790fc8c80a36eb422e12b9e6950e280788aceec05c0a5e47eea3be5326f
