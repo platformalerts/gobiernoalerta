@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101715899_FOLLOW_nmartinblanco_manutenorio_b102b72f7fe9.txt
+Original SHA-256: a487f3b6f5e48efe157d58393b995b953b66da37ba033f60b7833a63d7de3be5
+Change: FOLLOW @nmartinblanco (ID 852681528) -> @manutenorio (ID 97467741)
+Original observation (UTC): 2026-12-26T10:17:15.899Z
+Verified at (UTC): 2026-12-26T10:47:19.953Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T10:17:21.315Z
+Profile response SHA-256: 11baa6751299612bd28d7a2c6e5a71b17c4fb15774d0070c61b385c9df9cdc6d
+Latest visible post (UTC): 2026-12-25T18:35:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2168
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T10:47:18.911Z to 2026-12-26T10:47:19.253Z, HTTP 200, SHA-256 5cc29ccfa2c3fe9f7d7b5ba4f18c252564cfd6bd95e29990e0a0e6c179030458
+Page 2: 2026-12-26T10:47:19.256Z to 2026-12-26T10:47:19.678Z, HTTP 200, SHA-256 59fa306860e590b0508aff05bc121b2d4e525143bce652c97e65a10a9dac090c
+Page 3: 2026-12-26T10:47:19.684Z to 2026-12-26T10:47:19.953Z, HTTP 200, SHA-256 236c936cd028160ca7c5f239bbae8ecd26ebe34729d355ca65c2a2ca0a56bcfb
+Private snapshot SHA-256 (uncompressed): 7dd3f246b33cb623a97852f7165f7307f5b829f2cb51a5d6ae8b752f4c540f22
