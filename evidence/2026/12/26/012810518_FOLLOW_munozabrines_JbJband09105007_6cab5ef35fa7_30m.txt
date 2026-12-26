@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012810518_FOLLOW_munozabrines_JbJband09105007_6cab5ef35fa7.txt
+Original SHA-256: bfaffb49c12230257971afa0d3baf632c0610ab2891a10099c29577d703e8787
+Change: FOLLOW @munozabrines (ID 1521793974008168448) -> @JbJband09105007 (ID 1462156587137650704)
+Original observation (UTC): 2026-12-26T01:28:10.518Z
+Verified at (UTC): 2026-12-26T01:58:15.276Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T01:28:18.786Z
+Profile response SHA-256: faf0155d8a21d53fcc160663eb4c330fb1836bacf76b958ed4813c24a599d5e0
+Latest visible post (UTC): 2026-12-25T20:44:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 648
+GET https://api.twitter.com/2/users/1521793974008168448/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T01:58:14.848Z to 2026-12-26T01:58:15.276Z, HTTP 200, SHA-256 e00f27049669b778a0fd72def465cbf3e44077fb7db8bd348f1e8edfde157dc0
+Private snapshot SHA-256 (uncompressed): 7d117925cbb26c43035f3a6b1a90e0fb8a0cd1c692bbe220f8e3424b2b95a738
