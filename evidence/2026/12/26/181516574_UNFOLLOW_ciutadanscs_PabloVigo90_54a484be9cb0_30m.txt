@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181516574_UNFOLLOW_ciutadanscs_PabloVigo90_54a484be9cb0.txt
+Original SHA-256: 0e970c246c8ac2afb0fe1cd4e20cc5187e6c5914a08580e145eda265b7640548
+Change: UNFOLLOW @ciutadanscs (ID 2785536912) -> @PabloVigo90 (ID 367788337)
+Original observation (UTC): 2026-12-26T18:15:16.574Z
+Verified at (UTC): 2026-12-26T18:45:19.247Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T18:15:22.059Z
+Profile response SHA-256: 765c7d109cb6746bb90e7a8e4ce221a2fba16f85ceac0dc02a6da7572457d1b2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2304
+GET https://api.twitter.com/2/users/2785536912/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T18:45:17.853Z to 2026-12-26T18:45:18.570Z, HTTP 200, SHA-256 ad7a30b21839ae8ccf860c4f940f353b748de9b9a397cf1bfde3403e962b2128
+Page 2: 2026-12-26T18:45:18.572Z to 2026-12-26T18:45:18.971Z, HTTP 200, SHA-256 c272676d4f6bf30c068e435ce9e95f88f3fd3bd5c72adea9d0e5fdd27b21ddd7
+Page 3: 2026-12-26T18:45:18.974Z to 2026-12-26T18:45:19.247Z, HTTP 200, SHA-256 c4a69de56288b973242033cb86b0c01d33438ae7d77e897d63e5084a797d2b3e
+Private snapshot SHA-256 (uncompressed): 461a021aea0df7b44c7d17b6a7f68dc6d9d09f56adad0e2abd1c4ed91068698d
