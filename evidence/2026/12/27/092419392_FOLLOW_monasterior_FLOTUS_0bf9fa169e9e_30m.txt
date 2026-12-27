@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092419392_FOLLOW_monasterior_FLOTUS_0bf9fa169e9e.txt
+Original SHA-256: f00db3dbe8623f8fc8db99438963e9ce1cfa291958384401a01e9970aeac86c9
+Change: FOLLOW @monasterior (ID 2216589010) -> @FLOTUS (ID 1879651867288018944)
+Original observation (UTC): 2026-12-27T09:24:19.392Z
+Verified at (UTC): 2026-12-27T09:54:31.252Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T09:24:23.086Z
+Profile response SHA-256: c4cda94ca78b9122dc4a0fa93314d5a35727b3bc65851b128d2d2a2c87a92928
+Latest visible post (UTC): 2026-12-26T15:26:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2130
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T09:54:29.866Z to 2026-12-27T09:54:30.420Z, HTTP 200, SHA-256 60fbba5383960c610d61ef366ff927beaa13f9ef9268cfa2b319dab7991d7906
+Page 2: 2026-12-27T09:54:30.424Z to 2026-12-27T09:54:30.916Z, HTTP 200, SHA-256 53514225d0664dcc0d7c4a76d14e1f29f1ea60eef66ab73b06e1990cebdde583
+Page 3: 2026-12-27T09:54:30.919Z to 2026-12-27T09:54:31.252Z, HTTP 200, SHA-256 f7f006e0a4c0dce431f9921b54eb608b645ba24ef4e0a82a8103e1baae2c5bd7
+Private snapshot SHA-256 (uncompressed): eb254d49e90d60451620a8ef0f07dd37ee69ced27493c3c08ffb0aa2caee96b8
