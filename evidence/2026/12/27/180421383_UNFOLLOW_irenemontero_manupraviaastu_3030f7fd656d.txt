@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 180421383_UNFOLLOW_irenemontero_manupraviaastu_3030f7fd656d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @irenemontero (ID 372812630) https://x.com/irenemontero
+Target: @manupraviaastu (ID 2114378451117359104) https://x.com/manupraviaastu
+X account fields (JSON extract): {"id":"2114378451117359104","name":"Manu Pravia | Candidato 29N","username":"manupraviaastu"}
+Observed at (UTC): 2026-12-27T18:04:21.383Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2298
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T14:10:05.485Z to 2026-12-26T14:10:05.873Z, HTTP 200, SHA-256 5dcf2c07dae8333dd6422b2dbf738cb19e724586873dd95c91f2d25525931919
+Page 2: 2026-12-26T14:10:05.875Z to 2026-12-26T14:10:06.229Z, HTTP 200, SHA-256 0f7cc04b97a92ef55e13b0fc54e2cfd9a608b0202dba23f34a637b03c599b857
+Page 3: 2026-12-26T14:10:06.231Z to 2026-12-26T14:10:06.580Z, HTTP 200, SHA-256 aafc6fd3af225b5c0ccf15044608d6ff0dd1776c31d997d10bdcf904428f8d4f
+Private snapshot SHA-256 (uncompressed): d3e2ccadd80d43ab8c331a3ccc5ef474218a5b6291534130bf063943af253f46
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2297
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T18:04:20.131Z to 2026-12-27T18:04:20.639Z, HTTP 200, SHA-256 22503cdb4e0cbd3b141d11d9fa53c7afd352847caa65ce8e6c5c8af1ffa8f4cf
+Page 2: 2026-12-27T18:04:20.643Z to 2026-12-27T18:04:21.055Z, HTTP 200, SHA-256 48f377307d0ee55bc6f15b310b1f9a16be260cb755644512a6dc3f7b8d5f2d1b
+Page 3: 2026-12-27T18:04:21.059Z to 2026-12-27T18:04:21.383Z, HTTP 200, SHA-256 79810511f8d6143f83c76af30d53e9ebfe47bcd8111a02a8e9c925bdb8cf4672
+Private snapshot SHA-256 (uncompressed): 342873ba05cef9ae9c0b00ca6654d6217ea107721bacdb3f2c96c8794710590d
