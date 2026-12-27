@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193820534_FOLLOW_jorditurull_Dihhxh_e1a756ad83da.txt
+Original SHA-256: ec9a534cde381a4e57402c113a8c3b9a82f000685f989056c147e341950cba00
+Change: FOLLOW @jorditurull (ID 1070697151) -> @Dihhxh (ID 2042857650073792512)
+Original observation (UTC): 2026-12-27T19:38:20.534Z
+Verified at (UTC): 2026-12-27T20:08:26.727Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T19:38:27.078Z
+Profile response SHA-256: 3805d032b0d66d365dce428bdb26709e46dfbd4b4d06d62f03638cd9d4f321ac
+Latest visible post (UTC): 2026-12-27T17:32:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4528
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T20:08:24.591Z to 2026-12-27T20:08:25.048Z, HTTP 200, SHA-256 7e487065832b6fa648c4fcdbf1d8459aa33c7fbabedd85865deab9fd49cdef7b
+Page 2: 2026-12-27T20:08:25.050Z to 2026-12-27T20:08:25.517Z, HTTP 200, SHA-256 750a58feb111897148925546cdf17c7f4e14375e89336e9ab97cb298b153e762
+Page 3: 2026-12-27T20:08:25.520Z to 2026-12-27T20:08:25.963Z, HTTP 200, SHA-256 897b8ef1cd4118f281e822c9dfb71d97ec07ec1091942264daf3dcdb6a2d333a
+Page 4: 2026-12-27T20:08:25.966Z to 2026-12-27T20:08:26.399Z, HTTP 200, SHA-256 1e69397f8a3330bc7663366a1038eeadfd40782d3c0d8d83203a670626192512
+Page 5: 2026-12-27T20:08:26.402Z to 2026-12-27T20:08:26.727Z, HTTP 200, SHA-256 f021e925d667232336b8c61b7dae3c53471db1aa48dd64ccd7da7ddb8342579e
+Private snapshot SHA-256 (uncompressed): 9f50abf7469eb8344cb8eafd489868e33c83b5b910bcef47c2e85ad1f15cf972
