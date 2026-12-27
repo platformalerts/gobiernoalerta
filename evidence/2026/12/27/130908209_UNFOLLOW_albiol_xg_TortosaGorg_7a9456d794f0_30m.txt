@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130908209_UNFOLLOW_albiol_xg_TortosaGorg_7a9456d794f0.txt
+Original SHA-256: 3bed27528dbe4bc36fec9599d67d6c1471de7d853e1f53c7c5036e8ba2bf8d7f
+Change: UNFOLLOW @albiol_xg (ID 243153735) -> @TortosaGorg (ID 836914986744229893)
+Original observation (UTC): 2026-12-27T13:09:08.209Z
+Verified at (UTC): 2026-12-27T13:39:15.981Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-27T13:09:11.347Z
+Profile response SHA-256: 384285c6d269cf48d3c43231b94ca602e6a78005c857b278823496997a4b1ce0
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1520
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T13:39:14.879Z to 2026-12-27T13:39:15.701Z, HTTP 200, SHA-256 86169474d96eb3b1d8e602264aa2039bba547e4c67e9a5d60e408d9cbbe8f0ad
+Page 2: 2026-12-27T13:39:15.703Z to 2026-12-27T13:39:15.981Z, HTTP 200, SHA-256 b642d6054116fcd26a0231347534bf22c32de5c52a655e951d0c995e5974c629
+Private snapshot SHA-256 (uncompressed): 9fd06c471d6dba326920338fcccb16f9d1c2e3222017666b4e1cc1deea9f50c6
