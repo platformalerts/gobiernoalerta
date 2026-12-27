@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 150407751_UNFOLLOW_andaluciajunta_9laLoma_d927bda127e5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @andaluciajunta (ID 384257137) https://x.com/andaluciajunta
+Target: @9laLoma (ID 71858165) https://x.com/9laLoma
+X account fields (JSON extract): {"id":"71858165","name":"9 La Loma TV","username":"9laLoma"}
+Observed at (UTC): 2026-12-27T15:04:07.751Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3682
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T04:27:11.929Z to 2026-12-27T04:27:12.301Z, HTTP 200, SHA-256 a672fe038c84092f6e698005f3af8d02e783c88a06cea1d34027b2f4add1c067
+Page 2: 2026-12-27T04:27:12.307Z to 2026-12-27T04:27:12.701Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-27T04:27:12.707Z to 2026-12-27T04:27:13.067Z, HTTP 200, SHA-256 621364dc1e137c1efe2e7b235adcd6076f473350d1a14f916a2d408c4cf53e86
+Page 4: 2026-12-27T04:27:13.069Z to 2026-12-27T04:27:13.421Z, HTTP 200, SHA-256 d3cc78b14dce4e40f022c8e9906ca7b92c45e30be4bcb6e065238de38651ca96
+Private snapshot SHA-256 (uncompressed): 1899d0897893826d6cc90610630a2473c2a08a7e65dfda17091de10d4eb72ac9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3681
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T15:04:06.208Z to 2026-12-27T15:04:06.616Z, HTTP 200, SHA-256 a672fe038c84092f6e698005f3af8d02e783c88a06cea1d34027b2f4add1c067
+Page 2: 2026-12-27T15:04:06.621Z to 2026-12-27T15:04:06.998Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-27T15:04:07.005Z to 2026-12-27T15:04:07.402Z, HTTP 200, SHA-256 312a9c270737b844559c23b264ef28f69850059a823bd9c671a554a462bf02ac
+Page 4: 2026-12-27T15:04:07.404Z to 2026-12-27T15:04:07.751Z, HTTP 200, SHA-256 0c8681dcee752a9798e99b8acc41feebc44e2ba1e117e45bc078d45255c4d6a2
+Private snapshot SHA-256 (uncompressed): 3c80f9173d59526760a78fb9cfb5a840ee871f5ffa8376d563fedbde91819003
