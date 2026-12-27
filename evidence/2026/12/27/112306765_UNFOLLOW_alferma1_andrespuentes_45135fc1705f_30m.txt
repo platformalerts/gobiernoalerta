@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112306765_UNFOLLOW_alferma1_andrespuentes_45135fc1705f.txt
+Original SHA-256: 18c6856264812086f1622a9647c18110e2c5b8471c2c618273bab11f3d1b2397
+Change: UNFOLLOW @alferma1 (ID 218094642) -> @andrespuentes (ID 327763)
+Original observation (UTC): 2026-12-27T11:23:06.765Z
+Verified at (UTC): 2026-12-27T11:53:15.713Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T11:23:16.597Z
+Profile response SHA-256: 2e2905464df8e214aa89f8164002fd5af816ea812b136d87f362a2a3d1d29b18
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2952
+GET https://api.twitter.com/2/users/218094642/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T11:53:14.555Z to 2026-12-27T11:53:14.914Z, HTTP 200, SHA-256 69b423b5cc753239acc1a7ea9dba76c7576340562a605c0d946d249b1b4376ca
+Page 2: 2026-12-27T11:53:14.917Z to 2026-12-27T11:53:15.361Z, HTTP 200, SHA-256 11868cfac226354222016b89b0eaedd06377ecfa5616a0e0095b415a310314da
+Page 3: 2026-12-27T11:53:15.363Z to 2026-12-27T11:53:15.713Z, HTTP 200, SHA-256 63cc3e7eeecf0fc6539aee04cebd17015f18c8798c6a8f212585bed4b57f7bfd
+Private snapshot SHA-256 (uncompressed): 44c22b85d6f9fe13dc4b8b33e1f6d4a24362c94c9e12712b6fa9ee0213d0b362
