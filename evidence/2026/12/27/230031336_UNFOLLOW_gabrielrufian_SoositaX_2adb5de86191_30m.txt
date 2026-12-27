@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230031336_UNFOLLOW_gabrielrufian_SoositaX_2adb5de86191.txt
+Original SHA-256: 4ab1e1bfa40057295ffd27c9c9393ea1b42ad1faab78d4cf0dfc7e00b868c03c
+Change: UNFOLLOW @gabrielrufian (ID 2904896141) -> @SoositaX (ID 37193965)
+Original observation (UTC): 2026-12-27T23:00:31.336Z
+Verified at (UTC): 2026-12-27T23:30:40.779Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-27T23:00:39.475Z
+Profile response SHA-256: adabe52a355574e98bcceb66b583ecd4bda3970518f710c622b1b01dc5929671
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4882
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T23:30:38.839Z to 2026-12-27T23:30:39.282Z, HTTP 200, SHA-256 99ede6ae3489c9b67a404fbc32e00dcee5858afade5d8180f36fdf67bb916a89
+Page 2: 2026-12-27T23:30:39.285Z to 2026-12-27T23:30:39.675Z, HTTP 200, SHA-256 a818ccddcdd10913c6523b2b7e4872f6d6dfee505b829c81b184d1349c7527d8
+Page 3: 2026-12-27T23:30:39.677Z to 2026-12-27T23:30:40.032Z, HTTP 200, SHA-256 9a7926dd9ab113092ba68a5aeef5acc8cfcaaae7c3b62714cbe4f205e03814ba
+Page 4: 2026-12-27T23:30:40.035Z to 2026-12-27T23:30:40.424Z, HTTP 200, SHA-256 6dbcd5fa22ff206826f9a1356cc33d1fb07ec97ecdb6ebd6c9201bb004bea581
+Page 5: 2026-12-27T23:30:40.428Z to 2026-12-27T23:30:40.779Z, HTTP 200, SHA-256 9ecf2b4d2508c8ad7db8c0227adc18ae3dd85e751359c20097e63f05c5b307e6
+Private snapshot SHA-256 (uncompressed): b371ec9d01ef26ce4c8e2c254c3e2f369ac106f1d968791a76e38c2f11656b8e
