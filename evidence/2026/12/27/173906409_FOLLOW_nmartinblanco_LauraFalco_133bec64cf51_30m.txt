@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173906409_FOLLOW_nmartinblanco_LauraFalco_133bec64cf51.txt
+Original SHA-256: f8bcaf812767cd083ecb03e784761c8524622ca42a1dc1aad337e7ee376f85ca
+Change: FOLLOW @nmartinblanco (ID 852681528) -> @LauraFalco (ID 267297293)
+Original observation (UTC): 2026-12-27T17:39:06.409Z
+Verified at (UTC): 2026-12-27T18:09:13.223Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T17:39:15.102Z
+Profile response SHA-256: fe9c164d1ffff51ddd73d7d6d2e3b9f1ddd92f9f8c518b2c073240573f315b60
+Latest visible post (UTC): 2026-12-27T12:26:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2169
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T18:09:11.852Z to 2026-12-27T18:09:12.532Z, HTTP 200, SHA-256 7e696ee5cb98e7d35d579c20965e3384f081c54b1a6cee992e96b9f0b0dadc4a
+Page 2: 2026-12-27T18:09:12.535Z to 2026-12-27T18:09:12.950Z, HTTP 200, SHA-256 048a526c734b4d673fbb3b75b32e37d8de1814a1632b62059c3bca167de93ffc
+Page 3: 2026-12-27T18:09:12.953Z to 2026-12-27T18:09:13.223Z, HTTP 200, SHA-256 99577869132ad3135cef25b4dceaea4c274a45d5d2bce4b4be4f3346cc0f1598
+Private snapshot SHA-256 (uncompressed): 4561c2297430e964d31fe795abad9f4d4c2b082534c89caeef2d38d6c5cd88c3
