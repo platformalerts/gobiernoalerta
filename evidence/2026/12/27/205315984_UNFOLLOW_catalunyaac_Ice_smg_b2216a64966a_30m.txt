@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205315984_UNFOLLOW_catalunyaac_Ice_smg_b2216a64966a.txt
+Original SHA-256: 2c836e3f6855f8330ed754250655ce9831ee7eed4e6e19184ba59c0b031f12fa
+Change: UNFOLLOW @catalunyaac (ID 1242495397056204803) -> @Ice_smg (ID 471948612)
+Original observation (UTC): 2026-12-27T20:53:15.984Z
+Verified at (UTC): 2026-12-27T21:23:18.213Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T20:53:19.032Z
+Profile response SHA-256: bcda2f5abc3d305f7ab9dbef97616860a889754856cd6d2b48a91615061c6754
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 338
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:23:17.869Z to 2026-12-27T21:23:18.213Z, HTTP 200, SHA-256 d779c3f9105e5897312d4539dfd340450074dbf8229f0398075627a84cc98a7e
+Private snapshot SHA-256 (uncompressed): 316dd4b00c2a49d67ab8d91b4e9627b947df9dfcd1e2f9e1f1d56c26717370d8
