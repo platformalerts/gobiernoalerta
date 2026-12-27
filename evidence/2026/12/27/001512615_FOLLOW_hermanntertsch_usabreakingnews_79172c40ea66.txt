@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 001512615_FOLLOW_hermanntertsch_usabreakingnews_79172c40ea66
+Change: FOLLOW (inferred from account IDs)
+Source: @hermanntertsch (ID 257332880) https://x.com/hermanntertsch
+Target: @usabreakingnews (ID 15716039) https://x.com/usabreakingnews
+X account fields (JSON extract): {"id":"15716039","name":"USA Breaking News","username":"usabreakingnews"}
+Observed at (UTC): 2026-12-27T00:15:12.615Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4792
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-26T20:06:12.984Z to 2026-12-26T20:06:13.401Z, HTTP 200, SHA-256 e61c476f27d774ec211fc7d41bace89e027a03d39014e9ad5c11110439965bb3
+Page 2: 2026-12-26T20:06:13.403Z to 2026-12-26T20:06:13.814Z, HTTP 200, SHA-256 b570a14b748d8fc36c66ad8103afe1f1f0a90528a517e0d71a1d3eba415d364a
+Page 3: 2026-12-26T20:06:13.818Z to 2026-12-26T20:06:14.184Z, HTTP 200, SHA-256 027060b8cb76245ff786454e5df8ce5ed2aea2b1df4f5ccf78745a8b27ed3c7c
+Page 4: 2026-12-26T20:06:14.187Z to 2026-12-26T20:06:15.458Z, HTTP 200, SHA-256 115d38236ef7fdbbf6963c69e64eaf384e23fab60e5d6a9b28acaab89015c56e
+Page 5: 2026-12-26T20:06:15.462Z to 2026-12-26T20:06:15.815Z, HTTP 200, SHA-256 da269d0685c7ad62692e286f0f8de9c654b8feb3523cb1b3246df114621492eb
+Private snapshot SHA-256 (uncompressed): dd8bd28092cf01997db2dc0fd8022d977801c5eb33ba3243f30cbbac0044a34c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4793
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T00:15:10.648Z to 2026-12-27T00:15:11.015Z, HTTP 200, SHA-256 e61c476f27d774ec211fc7d41bace89e027a03d39014e9ad5c11110439965bb3
+Page 2: 2026-12-27T00:15:11.021Z to 2026-12-27T00:15:11.449Z, HTTP 200, SHA-256 b570a14b748d8fc36c66ad8103afe1f1f0a90528a517e0d71a1d3eba415d364a
+Page 3: 2026-12-27T00:15:11.452Z to 2026-12-27T00:15:11.843Z, HTTP 200, SHA-256 027060b8cb76245ff786454e5df8ce5ed2aea2b1df4f5ccf78745a8b27ed3c7c
+Page 4: 2026-12-27T00:15:11.848Z to 2026-12-27T00:15:12.212Z, HTTP 200, SHA-256 115d38236ef7fdbbf6963c69e64eaf384e23fab60e5d6a9b28acaab89015c56e
+Page 5: 2026-12-27T00:15:12.216Z to 2026-12-27T00:15:12.615Z, HTTP 200, SHA-256 ed52da238be58d01554d5396a3d5a9fb2f405e15f630102dea86c29560e4d45a
+Private snapshot SHA-256 (uncompressed): 71f7dccf20a3def8e6689626a1e965f418547b6ae6e569aa74b8639885ae177d
