@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011652109_UNFOLLOW_jon_echeverria__ferreerrr_267d901697eb.txt
+Original SHA-256: 7f1aa23446e853777582a132c082e13883054fecdc1de9a795be138bf59024df
+Change: UNFOLLOW @jon_echeverria_ (ID 1184913506522546176) -> @ferreerrr (ID 1595209009946050566)
+Original observation (UTC): 2026-12-27T01:16:52.109Z
+Verified at (UTC): 2026-12-27T01:46:56.501Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T01:17:01.169Z
+Profile response SHA-256: 2198d2bb725d593b141ac6fcf88c43fe6a37ee6c81c6e47b90480e8f56dc205f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1093
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T01:46:55.853Z to 2026-12-27T01:46:56.274Z, HTTP 200, SHA-256 07515580ec55124e36f7666ed0e8434452a8ef8c49fa484e2d223bd3e2f2e21b
+Page 2: 2026-12-27T01:46:56.276Z to 2026-12-27T01:46:56.501Z, HTTP 200, SHA-256 1aa54dc4b20a9d9770989558763541b54e9549d9d3366bb04d1a5da75e5a78a2
+Private snapshot SHA-256 (uncompressed): 2231e9362719ce9052b52c5e71d8062408e563c3ae9ee030807151502652ed66
