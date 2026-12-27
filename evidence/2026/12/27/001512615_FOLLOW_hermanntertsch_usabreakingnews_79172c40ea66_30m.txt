@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001512615_FOLLOW_hermanntertsch_usabreakingnews_79172c40ea66.txt
+Original SHA-256: 692bae372f3882e4f03eb894aeac84e75823539577799708928eee3f4895a780
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @usabreakingnews (ID 15716039)
+Original observation (UTC): 2026-12-27T00:15:12.615Z
+Verified at (UTC): 2026-12-27T00:45:17.997Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T00:15:22.074Z
+Profile response SHA-256: 3e7a023a30bced05e83872005c3a6dc3e7af4ee8c5436dc2e7f1bb1aa7a36c8f
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4793
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T00:45:15.853Z to 2026-12-27T00:45:16.323Z, HTTP 200, SHA-256 e61c476f27d774ec211fc7d41bace89e027a03d39014e9ad5c11110439965bb3
+Page 2: 2026-12-27T00:45:16.326Z to 2026-12-27T00:45:16.824Z, HTTP 200, SHA-256 b570a14b748d8fc36c66ad8103afe1f1f0a90528a517e0d71a1d3eba415d364a
+Page 3: 2026-12-27T00:45:16.830Z to 2026-12-27T00:45:17.210Z, HTTP 200, SHA-256 027060b8cb76245ff786454e5df8ce5ed2aea2b1df4f5ccf78745a8b27ed3c7c
+Page 4: 2026-12-27T00:45:17.214Z to 2026-12-27T00:45:17.648Z, HTTP 200, SHA-256 115d38236ef7fdbbf6963c69e64eaf384e23fab60e5d6a9b28acaab89015c56e
+Page 5: 2026-12-27T00:45:17.653Z to 2026-12-27T00:45:17.997Z, HTTP 200, SHA-256 ed52da238be58d01554d5396a3d5a9fb2f405e15f630102dea86c29560e4d45a
+Private snapshot SHA-256 (uncompressed): 975a32a46f7aa8a4385d4f15d15a78a6aaad44494e4fcabfe5ee1dfa305c82d7
