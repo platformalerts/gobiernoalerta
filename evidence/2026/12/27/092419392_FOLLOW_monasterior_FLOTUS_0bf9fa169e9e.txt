@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 092419392_FOLLOW_monasterior_FLOTUS_0bf9fa169e9e
+Change: FOLLOW (inferred from account IDs)
+Source: @monasterior (ID 2216589010) https://x.com/monasterior
+Target: @FLOTUS (ID 1879651867288018944) https://x.com/FLOTUS
+X account fields (JSON extract): {"id":"1879651867288018944","name":"First Lady Melania Trump","username":"FLOTUS"}
+Observed at (UTC): 2026-12-27T09:24:19.392Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2129
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T04:52:11.275Z to 2026-12-27T04:52:11.743Z, HTTP 200, SHA-256 348592b318c9800ef65e2e899db3d59534f9ab01c60d8f6cfe92997f6763b270
+Page 2: 2026-12-27T04:52:11.748Z to 2026-12-27T04:52:12.250Z, HTTP 200, SHA-256 49ef8fe7f3ad22aa768c264000c476b41e9b0da84abe1b167fbb78d1a12e1b97
+Page 3: 2026-12-27T04:52:12.253Z to 2026-12-27T04:52:12.496Z, HTTP 200, SHA-256 98c2eb9da6e2b0348b961b8f7018631dec444b61790dadd887ecde413c06efd4
+Private snapshot SHA-256 (uncompressed): c85e49e1077a82b9f2c24b6164a990d88e2d1d662a18c14d84a946616127328a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2130
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T09:24:18.319Z to 2026-12-27T09:24:18.723Z, HTTP 200, SHA-256 60fbba5383960c610d61ef366ff927beaa13f9ef9268cfa2b319dab7991d7906
+Page 2: 2026-12-27T09:24:18.725Z to 2026-12-27T09:24:19.137Z, HTTP 200, SHA-256 53514225d0664dcc0d7c4a76d14e1f29f1ea60eef66ab73b06e1990cebdde583
+Page 3: 2026-12-27T09:24:19.140Z to 2026-12-27T09:24:19.392Z, HTTP 200, SHA-256 f7f006e0a4c0dce431f9921b54eb608b645ba24ef4e0a82a8103e1baae2c5bd7
+Private snapshot SHA-256 (uncompressed): 54da954aa247b764ec3552d857a93e94fbb4a9b5552cd5feabf72051cce4e378
