@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 230129589_UNFOLLOW_meerrocio_DEBORAHKAHAN1_687086ad38f5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @meerrocio (ID 4525423215) https://x.com/meerrocio
+Target: @DEBORAHKAHAN1 (ID 1300201440774848512) https://x.com/DEBORAHKAHAN1
+X account fields (JSON extract): {"id":"1300201440774848512","name":"♥︎DEBORAH KAHAN♥︎","username":"DEBORAHKAHAN1"}
+Observed at (UTC): 2026-12-27T23:01:29.589Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1948
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T10:39:14.120Z to 2026-12-27T10:39:14.527Z, HTTP 200, SHA-256 83455ce1c3091b56ee2f31e210690685919cce8ce6f97ed1083dba9e6f41e30f
+Page 2: 2026-12-27T10:39:14.530Z to 2026-12-27T10:39:15.069Z, HTTP 200, SHA-256 0dbc0aaa025eb8f5fd7c49a4e5058fae41a23358533e8e8f162658e8a6e2b869
+Private snapshot SHA-256 (uncompressed): ac1f3ea72a2076a3f509b36dbf799e55fe3f5f4a5862c7b2fa07b9d244867c23
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1947
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T23:01:28.821Z to 2026-12-27T23:01:29.227Z, HTTP 200, SHA-256 00babd4fe5849fb56c7bd3b97bb1181efb6104d8ffef0f1057af369faf04c035
+Page 2: 2026-12-27T23:01:29.229Z to 2026-12-27T23:01:29.589Z, HTTP 200, SHA-256 73e846721058ac138ed08f84d208a1b3de403383e5d9a6b73cf5efe48c95477e
+Private snapshot SHA-256 (uncompressed): 69d48e4755528c63b6e4d48cf1f5c917a09bd4dc0bf0f3a66f8a134251f29d78
