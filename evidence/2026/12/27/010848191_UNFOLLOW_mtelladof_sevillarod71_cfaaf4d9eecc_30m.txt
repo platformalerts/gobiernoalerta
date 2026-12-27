@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010848191_UNFOLLOW_mtelladof_sevillarod71_cfaaf4d9eecc.txt
+Original SHA-256: 2692fc8e4368169cd40b431a39a615cb7be5677befcab2f10de802854c313f13
+Change: UNFOLLOW @mtelladof (ID 294046649) -> @sevillarod71 (ID 306743939)
+Original observation (UTC): 2026-12-27T01:08:48.191Z
+Verified at (UTC): 2026-12-27T01:38:59.587Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T01:08:49.104Z
+Profile response SHA-256: c4c09359fb57d95ed0307dc18413b13f45c0818b613988c1cf47597b1e082abf
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6087
+GET https://api.twitter.com/2/users/294046649/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-27T01:38:56.957Z to 2026-12-27T01:38:57.325Z, HTTP 200, SHA-256 710b28adb0aae4dbcf1463582d6a1c2ae898d3e1d5fbc509b812ae4689df84cc
+Page 2: 2026-12-27T01:38:57.327Z to 2026-12-27T01:38:57.662Z, HTTP 200, SHA-256 8a6de71acf193f9e396af7d54454d7fc247cca5576691d0a1e4b2b689f09cb00
+Page 3: 2026-12-27T01:38:57.669Z to 2026-12-27T01:38:58.131Z, HTTP 200, SHA-256 573463d7a1245ce97ff265cfd237a43494e10a1640e58b423160006a065e473b
+Page 4: 2026-12-27T01:38:58.138Z to 2026-12-27T01:38:58.510Z, HTTP 200, SHA-256 feff1be08a7ce6a814425e1ac713077d426fde5a773418913d93dd9f330f5bc6
+Page 5: 2026-12-27T01:38:58.513Z to 2026-12-27T01:38:58.974Z, HTTP 200, SHA-256 37db1ae5458b2d815ff1b9295dbff3f568e57da194869f9f1028c4630601ed8d
+Page 6: 2026-12-27T01:38:58.977Z to 2026-12-27T01:38:59.350Z, HTTP 200, SHA-256 6a9a617b9062d041483cd87acf7c831e772da804c2d4fcbaf1033c107257461f
+Page 7: 2026-12-27T01:38:59.353Z to 2026-12-27T01:38:59.587Z, HTTP 200, SHA-256 ff06085fe0ffee9372a6873587cb0eeeb22e9fdb8d03d99c0988e00be7bbf7fd
+Private snapshot SHA-256 (uncompressed): 139d43e0723839f950faa00ad4a44b9cf75dd58504f7654b332ca830d61ebc33
