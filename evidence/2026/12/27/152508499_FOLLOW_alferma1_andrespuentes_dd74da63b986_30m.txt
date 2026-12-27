@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152508499_FOLLOW_alferma1_andrespuentes_dd74da63b986.txt
+Original SHA-256: 249ad86ee8f83c5878d42246421773dff52e361af6ba6db7b52ccef6e32a6b76
+Change: FOLLOW @alferma1 (ID 218094642) -> @andrespuentes (ID 327763)
+Original observation (UTC): 2026-12-27T15:25:08.499Z
+Verified at (UTC): 2026-12-27T15:55:12.351Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T15:25:12.038Z
+Profile response SHA-256: 1ba1316d71cdca4c09ddb65e8288ee18d06a3094f56cb2ef5d8f4d6218bc46e9
+Latest visible post (UTC): 2026-12-26T14:58:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2953
+GET https://api.twitter.com/2/users/218094642/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T15:55:10.978Z to 2026-12-27T15:55:11.461Z, HTTP 200, SHA-256 69b423b5cc753239acc1a7ea9dba76c7576340562a605c0d946d249b1b4376ca
+Page 2: 2026-12-27T15:55:11.464Z to 2026-12-27T15:55:11.910Z, HTTP 200, SHA-256 11868cfac226354222016b89b0eaedd06377ecfa5616a0e0095b415a310314da
+Page 3: 2026-12-27T15:55:11.917Z to 2026-12-27T15:55:12.351Z, HTTP 200, SHA-256 92157fbf9e62c2b52bc532e76ac2d5fd34f659420b64335e915049e30cc94173
+Private snapshot SHA-256 (uncompressed): 869cf56ee5d5d012805c8a95f9c0223b1b898ef5fff89cdfeeb843fb36e33275
