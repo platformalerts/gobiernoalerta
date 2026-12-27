@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 144413106_UNFOLLOW_ionebelarra_manupraviaastu_e9c14d21cf01
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ionebelarra (ID 344739325) https://x.com/ionebelarra
+Target: @manupraviaastu (ID 2114378451117359104) https://x.com/manupraviaastu
+X account fields (JSON extract): {"id":"2114378451117359104","name":"Manu Pravia | Candidato 29N","username":"manupraviaastu"}
+Observed at (UTC): 2026-12-27T14:44:13.106Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2894
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T08:33:08.685Z to 2026-12-27T08:33:09.045Z, HTTP 200, SHA-256 5b2229bfa8aee0b286654397bec5f4cdf3b4e743b4694777dd6e330faae7194a
+Page 2: 2026-12-27T08:33:09.050Z to 2026-12-27T08:33:09.415Z, HTTP 200, SHA-256 dc83f9e7dd291d0ebf8b45b3e939e2a94da470869b3379a7d76bc7144bb58073
+Page 3: 2026-12-27T08:33:09.424Z to 2026-12-27T08:33:09.793Z, HTTP 200, SHA-256 583fca71d36e0003a963068b4be60f85b3492058d23d855c88b9838e09ac7ea2
+Private snapshot SHA-256 (uncompressed): 32418e4a69e0d9fa1844a157bc5489112353dc99f408538da1949c5206daa490
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2893
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T14:44:11.777Z to 2026-12-27T14:44:12.219Z, HTTP 200, SHA-256 6886f684a1a77943ad4c16eee1afe11daed421149814a6af8698c2594e42fb61
+Page 2: 2026-12-27T14:44:12.223Z to 2026-12-27T14:44:12.605Z, HTTP 200, SHA-256 02eda03673b91244ef6544f7c9b2ceb6e65adf790bf8aed0bc3d389d333b6787
+Page 3: 2026-12-27T14:44:12.608Z to 2026-12-27T14:44:13.106Z, HTTP 200, SHA-256 b65342b5c3a4f21e20ecf1076a32b61256f6cd7786dba39852e95db528b6360d
+Private snapshot SHA-256 (uncompressed): 6ea0747792aa8784ff715e2e6021188dd862d7b152df3a25f070f0f45dea8a96
