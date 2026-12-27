@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100641873_UNFOLLOW_pabloiglesias_manupraviaastu_4c5675c6c4bf.txt
+Original SHA-256: d9738ed0a3647ebd41b54891be653db68c68057cd6587c14dc85b18a460a3f31
+Change: UNFOLLOW @pabloiglesias (ID 158342368) -> @manupraviaastu (ID 2114378451117359104)
+Original observation (UTC): 2026-12-27T10:06:41.873Z
+Verified at (UTC): 2026-12-27T10:36:49.287Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T10:06:43.630Z
+Profile response SHA-256: 66ae224cffa083784f1756759faf2a76746b895a96c55299e301e50e5c7ad3d8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7940
+GET https://api.twitter.com/2/users/158342368/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-27T10:36:45.863Z to 2026-12-27T10:36:46.217Z, HTTP 200, SHA-256 cbc8d438addc1151de07bf00965846db02ca6c25c61c3979ed3107eb366b3f37
+Page 2: 2026-12-27T10:36:46.220Z to 2026-12-27T10:36:46.640Z, HTTP 200, SHA-256 a52c840bde9ef20f1088ab899820c3622d599f27515db6cfd795d707940ffe43
+Page 3: 2026-12-27T10:36:46.647Z to 2026-12-27T10:36:47.050Z, HTTP 200, SHA-256 c2d03b1186051440be750e27a499e440adc1b00e76bbeb4272dfd09c82cd6fa9
+Page 4: 2026-12-27T10:36:47.058Z to 2026-12-27T10:36:47.617Z, HTTP 200, SHA-256 0aae754b5f4f5a73e873e7b117e62d3f11ed4d77fcd661a079d74197a3a01965
+Page 5: 2026-12-27T10:36:47.623Z to 2026-12-27T10:36:47.952Z, HTTP 200, SHA-256 2ce740d2a5e672bbd7ad26ccebac4d401a37359b59031d07070308460a0d95b8
+Page 6: 2026-12-27T10:36:47.955Z to 2026-12-27T10:36:48.330Z, HTTP 200, SHA-256 e30ad62c16c0f1118de149f48492dd7135b356583c2f5b23eacfab596557890d
+Page 7: 2026-12-27T10:36:48.333Z to 2026-12-27T10:36:48.729Z, HTTP 200, SHA-256 cafc4c697d54d6001dbfaf3a1adcb1ce0838b2453954d8c9050deb766cc69873
+Page 8: 2026-12-27T10:36:48.734Z to 2026-12-27T10:36:49.287Z, HTTP 200, SHA-256 49113819bc8313db66486314fff616a92f5353469c2f996b0033d4d9d17bdc07
+Private snapshot SHA-256 (uncompressed): 90277f7dbd0b88b520bbbae816c5e5d278d2c076ff211fa8a0f074070677fced
