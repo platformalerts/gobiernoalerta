@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151313463_FOLLOW_pilar_alegria_Jesus_9barris_2a3f5e1f305d.txt
+Original SHA-256: b7aabb9674b4f890cb87c4d7b16509892fed37b0c4bc93cfe418ef6ebc5c1a15
+Change: FOLLOW @pilar_alegria (ID 399370765) -> @Jesus_9barris (ID 257158724)
+Original observation (UTC): 2026-12-27T15:13:13.463Z
+Verified at (UTC): 2026-12-27T15:43:21.136Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T15:13:25.044Z
+Profile response SHA-256: 9f46c4e0a1523ea2484d1ed3264408738c319a20fc6803e422ea0f2360f310e5
+Latest visible post (UTC): 2026-12-27T13:29:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2265
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T15:43:19.836Z to 2026-12-27T15:43:20.282Z, HTTP 200, SHA-256 9d4d39c229b9714289b30079920ef2be7dd5a3b27a06b54a9568ad06a27dcfdb
+Page 2: 2026-12-27T15:43:20.285Z to 2026-12-27T15:43:20.842Z, HTTP 200, SHA-256 fbb1b1d098aaf76061173bb45bc14b21490d1b70e36694d1ab02628fac0c0916
+Page 3: 2026-12-27T15:43:20.849Z to 2026-12-27T15:43:21.136Z, HTTP 200, SHA-256 9b124988d0ee77c9080d82a0b81ac6872ebf766fa48fee831a94f61916770bde
+Private snapshot SHA-256 (uncompressed): 8f5360a5951407e74a04f0c39f69c3906855e54166c313d0d47eb263e43d6233
