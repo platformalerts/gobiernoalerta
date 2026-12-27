@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230031336_FOLLOW_gabrielrufian_eXtas1stv_83b2b0438c87.txt
+Original SHA-256: 37e59618c0bb9f0c24845187195b41e623b0f66f49ebfd3a602fc9af5d59f589
+Change: FOLLOW @gabrielrufian (ID 2904896141) -> @eXtas1stv (ID 1022660824907825153)
+Original observation (UTC): 2026-12-27T23:00:31.336Z
+Verified at (UTC): 2026-12-27T23:30:40.779Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T23:00:39.290Z
+Profile response SHA-256: c508a1573db0a0d14a30547b6ed4a7b309e9a8fe8c4864cc62301f8500b6d97a
+Latest visible post (UTC): 2026-12-27T20:07:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4882
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T23:30:38.839Z to 2026-12-27T23:30:39.282Z, HTTP 200, SHA-256 99ede6ae3489c9b67a404fbc32e00dcee5858afade5d8180f36fdf67bb916a89
+Page 2: 2026-12-27T23:30:39.285Z to 2026-12-27T23:30:39.675Z, HTTP 200, SHA-256 a818ccddcdd10913c6523b2b7e4872f6d6dfee505b829c81b184d1349c7527d8
+Page 3: 2026-12-27T23:30:39.677Z to 2026-12-27T23:30:40.032Z, HTTP 200, SHA-256 9a7926dd9ab113092ba68a5aeef5acc8cfcaaae7c3b62714cbe4f205e03814ba
+Page 4: 2026-12-27T23:30:40.035Z to 2026-12-27T23:30:40.424Z, HTTP 200, SHA-256 6dbcd5fa22ff206826f9a1356cc33d1fb07ec97ecdb6ebd6c9201bb004bea581
+Page 5: 2026-12-27T23:30:40.428Z to 2026-12-27T23:30:40.779Z, HTTP 200, SHA-256 9ecf2b4d2508c8ad7db8c0227adc18ae3dd85e751359c20097e63f05c5b307e6
+Private snapshot SHA-256 (uncompressed): b371ec9d01ef26ce4c8e2c254c3e2f369ac106f1d968791a76e38c2f11656b8e
