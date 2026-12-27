@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 210715519_UNFOLLOW_coe_es_RomeroGCarmen_4101e75901a9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @coe_es (ID 538339179) https://x.com/coe_es
+Target: @RomeroGCarmen (ID 388456695) https://x.com/RomeroGCarmen
+X account fields (JSON extract): {"id":"388456695","name":"Carmen Romero Gómez","username":"RomeroGCarmen"}
+Observed at (UTC): 2026-12-27T21:07:15.519Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2184
+GET https://api.twitter.com/2/users/538339179/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T13:26:30.788Z to 2026-12-27T13:26:31.279Z, HTTP 200, SHA-256 9ad6bf528c4cb263bb243914518655411c0727ea2f6cab89544796ed6ef621a9
+Page 2: 2026-12-27T13:26:31.280Z to 2026-12-27T13:26:31.669Z, HTTP 200, SHA-256 90e38950f5acc2773cbe1657418d3234f56803f89a4819ad8b9aebe4369259ad
+Page 3: 2026-12-27T13:26:31.674Z to 2026-12-27T13:26:31.962Z, HTTP 200, SHA-256 fcc7a50d24b7966a18a795aaa9a57c0248ef2399449136535e07642b8b712f95
+Private snapshot SHA-256 (uncompressed): 67a2967d0f863946bb71887c178d59a18d2e0b49127dbbda6081c7512162a996
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2183
+GET https://api.twitter.com/2/users/538339179/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T21:07:14.493Z to 2026-12-27T21:07:14.864Z, HTTP 200, SHA-256 07c25fe23e7a1f118cd97246bf288ca468b470d94f641844305533595d5b84af
+Page 2: 2026-12-27T21:07:14.865Z to 2026-12-27T21:07:15.237Z, HTTP 200, SHA-256 95ce25a77ca925214ce551356fed9e8d0d2dee1ec17719e3e2bd56f0be54a657
+Page 3: 2026-12-27T21:07:15.240Z to 2026-12-27T21:07:15.519Z, HTTP 200, SHA-256 f628bf67e7cf27be7cafbdabfb0fe585abca7c3e24a3d6b16d28ac59d0ab0fc8
+Private snapshot SHA-256 (uncompressed): 7f148bb19165c3a0dd93be15b2a2fe06b0bf8edcec52fca356cef1e45d414618
