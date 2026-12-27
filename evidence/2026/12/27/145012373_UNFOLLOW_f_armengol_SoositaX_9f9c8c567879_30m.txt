@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145012373_UNFOLLOW_f_armengol_SoositaX_9f9c8c567879.txt
+Original SHA-256: cb79af7e1fe4f9d30085e2e4cc12408410e6107fe285561d3ac2e66089d4f385
+Change: UNFOLLOW @f_armengol (ID 466593375) -> @SoositaX (ID 37193965)
+Original observation (UTC): 2026-12-27T14:50:12.373Z
+Verified at (UTC): 2026-12-27T15:20:19.350Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-27T14:50:13.206Z
+Profile response SHA-256: adabe52a355574e98bcceb66b583ecd4bda3970518f710c622b1b01dc5929671
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3133
+GET https://api.twitter.com/2/users/466593375/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T15:20:17.866Z to 2026-12-27T15:20:18.297Z, HTTP 200, SHA-256 7307066b20937893bfafaee893267a101951918a0a270cf0cfba4c88ca56099e
+Page 2: 2026-12-27T15:20:18.300Z to 2026-12-27T15:20:18.736Z, HTTP 200, SHA-256 532baa77966556563f37ebe18cd708ce10434a8fffe2b7bdddb41c1cb9a03ee1
+Page 3: 2026-12-27T15:20:18.742Z to 2026-12-27T15:20:19.079Z, HTTP 200, SHA-256 c7c7571301620155e7fa31b7500292fd84193b7ad14f469afed7a92b101c27a7
+Page 4: 2026-12-27T15:20:19.080Z to 2026-12-27T15:20:19.350Z, HTTP 200, SHA-256 0886db8ab9207c4db198264cbf9e15b9a2ff0bb16af55f1fbd5d8d4843c1ffd1
+Private snapshot SHA-256 (uncompressed): afa6ded1dd5a96b844fde4f3c9abb8f74d5ca247b7b531378c564f28b940cb20
