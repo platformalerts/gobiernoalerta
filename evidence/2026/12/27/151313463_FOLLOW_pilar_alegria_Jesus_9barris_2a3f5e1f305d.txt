@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 151313463_FOLLOW_pilar_alegria_Jesus_9barris_2a3f5e1f305d
+Change: FOLLOW (inferred from account IDs)
+Source: @pilar_alegria (ID 399370765) https://x.com/pilar_alegria
+Target: @Jesus_9barris (ID 257158724) https://x.com/Jesus_9barris
+X account fields (JSON extract): {"id":"257158724","name":"Jesús Turmo \/❤️","username":"Jesus_9barris"}
+Observed at (UTC): 2026-12-27T15:13:13.463Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2264
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T13:05:12.654Z to 2026-12-26T13:05:13.071Z, HTTP 200, SHA-256 d9748a96f35bc1ce3cd5bfa266bca32bd7666e6f5a2604457663c65f5375aa8b
+Page 2: 2026-12-26T13:05:13.074Z to 2026-12-26T13:05:13.486Z, HTTP 200, SHA-256 b6469c26edf4262fc79c72812c8b1f7e817a37a3fb2bcf0ace2a481756fe0acb
+Page 3: 2026-12-26T13:05:13.491Z to 2026-12-26T13:05:13.762Z, HTTP 200, SHA-256 3e738292b4d7081bbafe46bce818e5753a8610c5f224550a673311985c2dfa5a
+Private snapshot SHA-256 (uncompressed): 5ae6fdc8cc21f30757f26af75dde05d9cd14403f909f3d9e8d5cf87c4e8bb57d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2265
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T15:13:12.365Z to 2026-12-27T15:13:12.727Z, HTTP 200, SHA-256 9d4d39c229b9714289b30079920ef2be7dd5a3b27a06b54a9568ad06a27dcfdb
+Page 2: 2026-12-27T15:13:12.729Z to 2026-12-27T15:13:13.182Z, HTTP 200, SHA-256 fbb1b1d098aaf76061173bb45bc14b21490d1b70e36694d1ab02628fac0c0916
+Page 3: 2026-12-27T15:13:13.185Z to 2026-12-27T15:13:13.463Z, HTTP 200, SHA-256 9b124988d0ee77c9080d82a0b81ac6872ebf766fa48fee831a94f61916770bde
+Private snapshot SHA-256 (uncompressed): 92a264b39531f565c816173cb7a9b0128db2ca42a93009444ec4cc6c9d8a533e
