@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113518640_FOLLOW_juan_ggallardo_booneheritageRA_1dbaea1670d6.txt
+Original SHA-256: ad4c6df9aa89aff4cb96972d044f05655d00e63bda7da342e3d521635b9ddb55
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @booneheritageRA (ID 2071323335300907008)
+Original observation (UTC): 2026-12-27T11:35:18.640Z
+Verified at (UTC): 2026-12-27T12:05:29.764Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T11:35:19.149Z
+Profile response SHA-256: 28264cd9f8eb6240f14bbdd5f30e5513c15de6a0d7fb1a5425d07efef2fbb883
+Latest visible post (UTC): 2026-12-27T04:30:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3436
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T12:05:28.331Z to 2026-12-27T12:05:28.704Z, HTTP 200, SHA-256 8850a41b9ff6150165180b2671f7142861ed1df12c6629e3cb91f4ef66706f40
+Page 2: 2026-12-27T12:05:28.707Z to 2026-12-27T12:05:29.089Z, HTTP 200, SHA-256 c0af2839c2e8d670ccb67e8d61936fcb8f1f01f2379fbe4e94f68dd15efffb0f
+Page 3: 2026-12-27T12:05:29.093Z to 2026-12-27T12:05:29.448Z, HTTP 200, SHA-256 ac7725212c46c24d3dfb3e261789ce14eec2ebdcca1edf0e096941f402bf134e
+Page 4: 2026-12-27T12:05:29.453Z to 2026-12-27T12:05:29.764Z, HTTP 200, SHA-256 27fdc3d37196565031d2d7dca2c59f6d1a7300b168a73ecc796b26cd3078f344
+Private snapshot SHA-256 (uncompressed): 0bf8f4a2a8df6774080e2ad5ad6cfff3c24ba71c76088238035aefa92ac44fe5
