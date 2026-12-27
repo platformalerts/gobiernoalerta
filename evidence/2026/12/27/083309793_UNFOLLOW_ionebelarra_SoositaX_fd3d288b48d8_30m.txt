@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083309793_UNFOLLOW_ionebelarra_SoositaX_fd3d288b48d8.txt
+Original SHA-256: 844e3d1d52697cdb5e01507c0d3d02ca774d35abdb234e7e957c9a8e67732ff3
+Change: UNFOLLOW @ionebelarra (ID 344739325) -> @SoositaX (ID 37193965)
+Original observation (UTC): 2026-12-27T08:33:09.793Z
+Verified at (UTC): 2026-12-27T09:03:21.016Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-27T08:33:14.295Z
+Profile response SHA-256: adabe52a355574e98bcceb66b583ecd4bda3970518f710c622b1b01dc5929671
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2894
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T09:03:19.854Z to 2026-12-27T09:03:20.248Z, HTTP 200, SHA-256 5b2229bfa8aee0b286654397bec5f4cdf3b4e743b4694777dd6e330faae7194a
+Page 2: 2026-12-27T09:03:20.250Z to 2026-12-27T09:03:20.632Z, HTTP 200, SHA-256 dc83f9e7dd291d0ebf8b45b3e939e2a94da470869b3379a7d76bc7144bb58073
+Page 3: 2026-12-27T09:03:20.633Z to 2026-12-27T09:03:21.016Z, HTTP 200, SHA-256 583fca71d36e0003a963068b4be60f85b3492058d23d855c88b9838e09ac7ea2
+Private snapshot SHA-256 (uncompressed): 56f8a462e02e9e692960d15f03551c57703f8fb2d00317326cba9f1d8eb1dc50
