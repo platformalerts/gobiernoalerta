@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003351370_FOLLOW_imbrodamelilla_puffyflower222_5c2030bf09d5.txt
+Original SHA-256: 50df90e108cba48dae9f85fc8e7531d7816172dea4e7bff52fc8c7b62250c801
+Change: FOLLOW @imbrodamelilla (ID 274008249) -> @puffyflower222 (ID 1515388224667111427)
+Original observation (UTC): 2026-12-27T00:33:51.370Z
+Verified at (UTC): 2026-12-27T01:03:57.161Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T00:34:02.095Z
+Profile response SHA-256: 3d8953929b21cd76a6370bf821c2636d8d84961b3fbcd922ccad961b48ed8f2b
+Latest visible post (UTC): 2026-12-26T23:33:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 373
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T01:03:56.865Z to 2026-12-27T01:03:57.161Z, HTTP 200, SHA-256 6cd2e3651024af024363408565527337cf4144c907e38339b3d0deaecff2c273
+Private snapshot SHA-256 (uncompressed): ba45e79712b979497d4d66c301fc9c1e6a6954911bc0d4fb4006dc67c9930bae
