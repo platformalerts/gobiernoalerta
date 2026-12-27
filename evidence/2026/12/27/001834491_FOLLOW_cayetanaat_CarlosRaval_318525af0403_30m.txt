@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001834491_FOLLOW_cayetanaat_CarlosRaval_318525af0403.txt
+Original SHA-256: 5525fe719d07513a3e291e479685ccc73d2e5ed4cbdb1e4a16d55a5e4ec72166
+Change: FOLLOW @cayetanaat (ID 303168830) -> @CarlosRaval (ID 1998810426335965185)
+Original observation (UTC): 2026-12-27T00:18:34.491Z
+Verified at (UTC): 2026-12-27T00:48:44.259Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T00:18:42.039Z
+Profile response SHA-256: 5ccf2b3f600d74203c526d927638b9724360259c80251012b56466b41ccf2358
+Latest visible post (UTC): 2026-12-26T22:22:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 755
+GET https://api.twitter.com/2/users/303168830/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T00:48:43.849Z to 2026-12-27T00:48:44.259Z, HTTP 200, SHA-256 0f99771b4006ca5c081e68132928b1ec3e7c25ee61440dd5c32ce85e14f8dd98
+Private snapshot SHA-256 (uncompressed): f838923f34703d7516608b8ebb9763b6894bf52c6b2448b7eac88bfe6870c7ea
