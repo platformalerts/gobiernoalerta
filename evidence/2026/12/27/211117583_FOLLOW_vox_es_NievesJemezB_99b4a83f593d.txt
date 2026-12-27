@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 211117583_FOLLOW_vox_es_NievesJemezB_99b4a83f593d
+Change: FOLLOW (inferred from account IDs)
+Source: @vox_es (ID 2201623465) https://x.com/vox_es
+Target: @NievesJemezB (ID 1222673754) https://x.com/NievesJemezB
+X account fields (JSON extract): {"id":"1222673754","name":"Nieves B Jiménez","username":"NievesJemezB"}
+Observed at (UTC): 2026-12-27T21:11:17.583Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1915
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T08:10:23.225Z to 2026-12-27T08:10:23.615Z, HTTP 200, SHA-256 641de6727205d5c05934f34ad60ae34fe71df05a6a7172980c4095c8118a7dc3
+Page 2: 2026-12-27T08:10:23.625Z to 2026-12-27T08:10:24.177Z, HTTP 200, SHA-256 ccb304962ff9b8bfe865475e9424ab66089d3189fddb1caaf3a2357ee0b2557a
+Private snapshot SHA-256 (uncompressed): c666cb6dfb843e7e69fa043d048bfc1dff7d3a1ad5f32deb7b9d3d7488b523d8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T21:11:16.794Z to 2026-12-27T21:11:17.219Z, HTTP 200, SHA-256 2ebb271dac58ce4f21a63c0936fd8b434794275b6faa37b369ef25e2386e313f
+Page 2: 2026-12-27T21:11:17.222Z to 2026-12-27T21:11:17.583Z, HTTP 200, SHA-256 79a635dc932df2c6e2abf12364042af399a1f4d83e66d0ab4c89d400ff91237c
+Private snapshot SHA-256 (uncompressed): 1f70eb799a1c16cd8d5439e8a9396c67072904ad958a06c2014c2b86bed9f86b
