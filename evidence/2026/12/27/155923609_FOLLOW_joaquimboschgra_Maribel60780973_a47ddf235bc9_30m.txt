@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155923609_FOLLOW_joaquimboschgra_Maribel60780973_a47ddf235bc9.txt
+Original SHA-256: 7d3ee416849cd2eba8338499ccf3b72bd6c33b1d3eb60e15fc918f87a73980c5
+Change: FOLLOW @joaquimboschgra (ID 337016752) -> @Maribel60780973 (ID 1257333393777405952)
+Original observation (UTC): 2026-12-27T15:59:23.609Z
+Verified at (UTC): 2026-12-27T16:29:32.790Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T15:59:32.447Z
+Profile response SHA-256: e764603177343c6d3b9da26a9ff791cc19e47c61a7a05786525d6ff724a80852
+Latest visible post (UTC): 2026-12-27T13:23:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2567
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T16:29:31.596Z to 2026-12-27T16:29:32.054Z, HTTP 200, SHA-256 41a81001c7270cd99788b6e6cf2a5b3225802aff6e1acd75d8e52210f2e42447
+Page 2: 2026-12-27T16:29:32.059Z to 2026-12-27T16:29:32.411Z, HTTP 200, SHA-256 20d09467cb3273909cb1fb514071525ccd4114c0aa3c23d7a53161f15926219e
+Page 3: 2026-12-27T16:29:32.417Z to 2026-12-27T16:29:32.790Z, HTTP 200, SHA-256 41b34848167fae86525f8f2c593c73019869f929551558b884dbe4d8b9f86fec
+Private snapshot SHA-256 (uncompressed): 184172d4617c2027de9285a0bf01e5aeaeabdca5176c277fadfbb97b04e9c214
