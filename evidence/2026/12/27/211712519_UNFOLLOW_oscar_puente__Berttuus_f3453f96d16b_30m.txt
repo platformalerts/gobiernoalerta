@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211712519_UNFOLLOW_oscar_puente__Berttuus_f3453f96d16b.txt
+Original SHA-256: ec7b4ca26fbf4bf95803e25b4e3aaa8a4ffb1abd69e81f012d0a2400940f7735
+Change: UNFOLLOW @oscar_puente_ (ID 215792549) -> @Berttuus (ID 1358084911)
+Original observation (UTC): 2026-12-27T21:17:12.519Z
+Verified at (UTC): 2026-12-27T21:47:17.718Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T21:17:17.082Z
+Profile response SHA-256: bda8fdf90de9d7ed72e1511c2e5f1a416795389a3503ffdaca6a78f93a5b815b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 9549
+GET https://api.twitter.com/2/users/215792549/following?max_results=1000
+Pages: 10 (no further token)
+Page 1: 2026-12-27T21:47:13.940Z to 2026-12-27T21:47:14.318Z, HTTP 200, SHA-256 749a9af3d6027f5da55ddcd4b9a90a2566ce83359aae01c59b73802665d7bc63
+Page 2: 2026-12-27T21:47:14.322Z to 2026-12-27T21:47:14.752Z, HTTP 200, SHA-256 49ad6d14d565371c0ad64cc54ed58f5c19de38dcd150dbfa20d0a4bb1a5a881c
+Page 3: 2026-12-27T21:47:14.757Z to 2026-12-27T21:47:15.128Z, HTTP 200, SHA-256 09a1b8ebe310460c415d6163578b1f6d4e0b03dec5e79b8dc9b8ccb2af8981b4
+Page 4: 2026-12-27T21:47:15.131Z to 2026-12-27T21:47:15.497Z, HTTP 200, SHA-256 f9d5b3c02598891727e5f21dfd55c1ef61d7c7b4d8a8f84932e0448c55364fd7
+Page 5: 2026-12-27T21:47:15.504Z to 2026-12-27T21:47:15.873Z, HTTP 200, SHA-256 72ecdbff60ff9d137a1cdf1226871ff6a91fef80a0d271f55893b4c817a90b66
+Page 6: 2026-12-27T21:47:15.877Z to 2026-12-27T21:47:16.213Z, HTTP 200, SHA-256 b639007e49f56e544e3b438c1f42fda4122ebf2c60b9951220b64f296bda9969
+Page 7: 2026-12-27T21:47:16.218Z to 2026-12-27T21:47:16.592Z, HTTP 200, SHA-256 35daf9444352994c580099bf0db0a9231e132f90a6a750deb32fde75043cf523
+Page 8: 2026-12-27T21:47:16.594Z to 2026-12-27T21:47:17.005Z, HTTP 200, SHA-256 7a14dc8941fd2f5e9da86a925c5547ccd15c7355820770768ea9552958fd86ca
+Page 9: 2026-12-27T21:47:17.008Z to 2026-12-27T21:47:17.367Z, HTTP 200, SHA-256 b9d28033e26f10c66063c5c40d7e8c64bc1566229279fa55437a251beffbf41c
+Page 10: 2026-12-27T21:47:17.371Z to 2026-12-27T21:47:17.718Z, HTTP 200, SHA-256 d4fdd75d31564e306b3a75f1daa0d9304a2cc1f66bdb2e0daba480f5c8511c9a
+Private snapshot SHA-256 (uncompressed): aba6e2aefdc61beac4b80d091a58eb0ac3cbd8fe6f7cf746d32f2b96db54de02
