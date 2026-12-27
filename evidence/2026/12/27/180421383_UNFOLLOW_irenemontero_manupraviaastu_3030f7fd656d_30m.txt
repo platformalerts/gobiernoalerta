@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180421383_UNFOLLOW_irenemontero_manupraviaastu_3030f7fd656d.txt
+Original SHA-256: 0930888925282603cf27859ffd085f9c5168383409a444a19839d8c19d7da5f3
+Change: UNFOLLOW @irenemontero (ID 372812630) -> @manupraviaastu (ID 2114378451117359104)
+Original observation (UTC): 2026-12-27T18:04:21.383Z
+Verified at (UTC): 2026-12-27T18:34:23.063Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T18:04:22.786Z
+Profile response SHA-256: 66ae224cffa083784f1756759faf2a76746b895a96c55299e301e50e5c7ad3d8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2297
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T18:34:21.898Z to 2026-12-27T18:34:22.358Z, HTTP 200, SHA-256 22503cdb4e0cbd3b141d11d9fa53c7afd352847caa65ce8e6c5c8af1ffa8f4cf
+Page 2: 2026-12-27T18:34:22.360Z to 2026-12-27T18:34:22.768Z, HTTP 200, SHA-256 48f377307d0ee55bc6f15b310b1f9a16be260cb755644512a6dc3f7b8d5f2d1b
+Page 3: 2026-12-27T18:34:22.773Z to 2026-12-27T18:34:23.063Z, HTTP 200, SHA-256 79810511f8d6143f83c76af30d53e9ebfe47bcd8111a02a8e9c925bdb8cf4672
+Private snapshot SHA-256 (uncompressed): bbb66ed69e271bc258b1bfa50904ced2da90b0ecf35b36889dd3d2227e32abc1
