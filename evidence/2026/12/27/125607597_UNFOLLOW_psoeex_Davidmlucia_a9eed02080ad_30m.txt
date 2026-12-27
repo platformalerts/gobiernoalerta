@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125607597_UNFOLLOW_psoeex_Davidmlucia_a9eed02080ad.txt
+Original SHA-256: 5ed9cca33265402a22471998f0249a6e87b19f88e4af3279a218d813b4af35b2
+Change: UNFOLLOW @psoeex (ID 17804233) -> @Davidmlucia (ID 248015501)
+Original observation (UTC): 2026-12-27T12:56:07.597Z
+Verified at (UTC): 2026-12-27T13:26:11.810Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T12:56:14.050Z
+Profile response SHA-256: c1036ec5239204758f6224c81cc40759fab6fe74af419ca12c55a5d9c91340b5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1833
+GET https://api.twitter.com/2/users/17804233/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T13:26:10.849Z to 2026-12-27T13:26:11.303Z, HTTP 200, SHA-256 d0792792a6fa262a76ba7cb13dd2309ddae7fea553a636937692795da23576fc
+Page 2: 2026-12-27T13:26:11.306Z to 2026-12-27T13:26:11.810Z, HTTP 200, SHA-256 426bf7b5349355fb5ce06b9a15bbba472db64c761b3822afd58a78bfd1b5cfe2
+Private snapshot SHA-256 (uncompressed): bf157bea11acd6a9452e57cb6c9dc281af4388008c0797e9a46d0922d87bf08a
