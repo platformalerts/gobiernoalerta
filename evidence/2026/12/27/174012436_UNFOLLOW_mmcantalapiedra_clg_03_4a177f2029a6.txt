@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 174012436_UNFOLLOW_mmcantalapiedra_clg_03_4a177f2029a6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mmcantalapiedra (ID 1202914915763269632) https://x.com/mmcantalapiedra
+Target: @clg_03 (ID 1120425249848418305) https://x.com/clg_03
+X account fields (JSON extract): {"id":"1120425249848418305","name":"Caminando","username":"clg_03"}
+Observed at (UTC): 2026-12-27T17:40:12.436Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2718
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T22:12:08.622Z to 2026-12-26T22:12:09.055Z, HTTP 200, SHA-256 45a15c36328f7ebbbe3883ce6e9433eeb80028ad608705a07da7fe2fa4f3bd1f
+Page 2: 2026-12-26T22:12:09.058Z to 2026-12-26T22:12:09.418Z, HTTP 200, SHA-256 8a794aead846b13b6a0c859cb237654f5767be9dd6aab397866367603ecbce77
+Page 3: 2026-12-26T22:12:09.424Z to 2026-12-26T22:12:09.825Z, HTTP 200, SHA-256 2605572f400caa317fe905950a00c253232289a236eaef2d129882172974938a
+Private snapshot SHA-256 (uncompressed): cd41cf43153c5bbfc0e4ae711ad83cc1393b7d572752af312fefe12b93d9eeef
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2717
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T17:40:11.315Z to 2026-12-27T17:40:11.729Z, HTTP 200, SHA-256 4c7b8f7271a386e16fc51490dab5f8d131d14234d3b4a6a59a5354cc618959fc
+Page 2: 2026-12-27T17:40:11.733Z to 2026-12-27T17:40:12.108Z, HTTP 200, SHA-256 24a422ece67636e7c3286f8658eaa9c9d0a7a42b77e00acebe713cc536edd13a
+Page 3: 2026-12-27T17:40:12.112Z to 2026-12-27T17:40:12.436Z, HTTP 200, SHA-256 ea0de3a429d032fa4859153443b793ac74ab8e49b713675ebed74b3ce6dc9793
+Private snapshot SHA-256 (uncompressed): a88de4446f3851030ac8ce41a87b6b079409f9e256371e310206e399bb4d72a1
