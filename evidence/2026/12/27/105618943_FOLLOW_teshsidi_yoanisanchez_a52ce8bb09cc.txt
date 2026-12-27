@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 105618943_FOLLOW_teshsidi_yoanisanchez_a52ce8bb09cc
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @yoanisanchez (ID 15973392) https://x.com/yoanisanchez
+X account fields (JSON extract): {"id":"15973392","name":"Yoani Sánchez","username":"yoanisanchez"}
+Observed at (UTC): 2026-12-27T10:56:18.943Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2930
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T05:38:08.170Z to 2026-12-27T05:38:08.527Z, HTTP 200, SHA-256 adb4d85bfbcec70718bfa1a06ed04238f9b3a56019fda3e568a0cc156e51b4be
+Page 2: 2026-12-27T05:38:08.529Z to 2026-12-27T05:38:09.027Z, HTTP 200, SHA-256 a57ca3ba730696e2a72cc3de93452b77da0f29e3fa63f63901a0180b068dcc48
+Page 3: 2026-12-27T05:38:09.033Z to 2026-12-27T05:38:09.415Z, HTTP 200, SHA-256 7d4a6aba5b189afcc735fce491916495a2b7e394247813d4de30ffd9754392a8
+Private snapshot SHA-256 (uncompressed): eb6bdfaea1aa344fd35248cb40f067a7f968393530a3b8b304382ff162d5fb43
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2931
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T10:56:17.744Z to 2026-12-27T10:56:18.166Z, HTTP 200, SHA-256 0f98a7f80c4016fbe9b2c52393c05a4ddf062ae2915c5e30f5ea7505ead06227
+Page 2: 2026-12-27T10:56:18.168Z to 2026-12-27T10:56:18.527Z, HTTP 200, SHA-256 e2199e2b5fd72ce6bf3bc5dd221a9a8b8f843ab7756c177d769d7e154d2a1534
+Page 3: 2026-12-27T10:56:18.533Z to 2026-12-27T10:56:18.943Z, HTTP 200, SHA-256 6901425736d2507b28228bf15d25fe81b2a8aefa32d11bc30c465886f004bec8
+Private snapshot SHA-256 (uncompressed): c23498b9524796637dd5104131c662d46669186826fa26823a084e21331da1e2
