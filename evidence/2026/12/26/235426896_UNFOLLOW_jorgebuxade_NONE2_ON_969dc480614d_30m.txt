@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235426896_UNFOLLOW_jorgebuxade_NONE2_ON_969dc480614d.txt
+Original SHA-256: 37c4ba107e958e2a87794a5febb67a507f59bfe3f852ab5ccc106d0abbaf97d2
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @NONE2_ON (ID 459202451)
+Original observation (UTC): 2026-12-26T23:54:26.896Z
+Verified at (UTC): 2026-12-27T00:24:39.492Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T23:54:35.961Z
+Profile response SHA-256: 3cfd55b6d7f46e1297ad2b8f20233000e25ab3cffa0f3ba240c1752d2b313fc1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6323
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-27T00:24:36.849Z to 2026-12-27T00:24:37.160Z, HTTP 200, SHA-256 be5de6fe73b8bf1bffeb81cc5775cff4beaa637491b2beaee65aa62868927c4e
+Page 2: 2026-12-27T00:24:37.164Z to 2026-12-27T00:24:37.534Z, HTTP 200, SHA-256 2f7a3fd8ba12e49d69844472fdda0305d0842ee877f9405935a1dd4266909189
+Page 3: 2026-12-27T00:24:37.541Z to 2026-12-27T00:24:37.913Z, HTTP 200, SHA-256 14e85440d6fe6f7f598f5c6c45b59cb3adb6594e26a80f57cdaa4440f8b7c9b9
+Page 4: 2026-12-27T00:24:37.919Z to 2026-12-27T00:24:38.314Z, HTTP 200, SHA-256 345014139e5640a17b847abeb44a6ba3aec1275eb11b13e84dd98370fca3b4b2
+Page 5: 2026-12-27T00:24:38.323Z to 2026-12-27T00:24:38.745Z, HTTP 200, SHA-256 d256010648f8e5bf379e70ab2a0e305260d3081a06353a14984843b7f60e22b0
+Page 6: 2026-12-27T00:24:38.748Z to 2026-12-27T00:24:39.216Z, HTTP 200, SHA-256 cd63e39291d24fcbcafc42aa95cb53fd846ac14ae2e34b5aadbea8d18128ac53
+Page 7: 2026-12-27T00:24:39.220Z to 2026-12-27T00:24:39.492Z, HTTP 200, SHA-256 2d857ca3297cb64d22a26e4f899eb571c57a58e1a08d647c78f2b8a78c33c5bf
+Private snapshot SHA-256 (uncompressed): a66335e5fce6b66f3492133da5ebc5aa355dc330d21a8c2f91b9cfc7862044e1
