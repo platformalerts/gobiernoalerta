@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015605776_FOLLOW_bsemper_benedictosolson_22372504981d.txt
+Original SHA-256: 63e2f1da64ccebeba764b5373213b2ac71f2e316cca88722e29635bcb50def3e
+Change: FOLLOW @bsemper (ID 1151557338) -> @benedictosolson (ID 94383557)
+Original observation (UTC): 2026-12-27T01:56:05.776Z
+Verified at (UTC): 2026-12-27T02:26:07.129Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T01:56:09.298Z
+Profile response SHA-256: 01429039f95d951179735c8bc6b69d39dc6f14c82cb7e25b3fe8b462eb09f20f
+Latest visible post (UTC): 2026-12-26T22:30:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2829
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T02:26:05.849Z to 2026-12-27T02:26:06.369Z, HTTP 200, SHA-256 21f0a9c184eda6e1157c8b863d8ed6e455720ae9e5b715fa796cd47f72349dbe
+Page 2: 2026-12-27T02:26:06.371Z to 2026-12-27T02:26:06.707Z, HTTP 200, SHA-256 57d2894a5f3a5365588d250221054aa02c27e4b3da21a8336569b95160aeb526
+Page 3: 2026-12-27T02:26:06.710Z to 2026-12-27T02:26:07.129Z, HTTP 200, SHA-256 beb5e3c347198e1578670b946ace631a456428c4730f670388b4ace95a7fb3c8
+Private snapshot SHA-256 (uncompressed): 4b253d7689e5bfc8e79762f64ee517944a3d5699356662ad3de3c077a8c6bc9c
