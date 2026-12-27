@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211017055_FOLLOW_andaluciajunta_9laLoma_f649f1ccdaea.txt
+Original SHA-256: c1fb2248615fd9ef3a3ecc917d7bad1fb03cce98479a5e9a026a0676f972b9bb
+Change: FOLLOW @andaluciajunta (ID 384257137) -> @9laLoma (ID 71858165)
+Original observation (UTC): 2026-12-27T21:10:17.055Z
+Verified at (UTC): 2026-12-27T21:40:24.298Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T21:10:21.175Z
+Profile response SHA-256: c2cacdccb5a225c179fde3027c20367817092c98a244c76e32cc9d17b4877695
+Latest visible post (UTC): 2026-12-27T12:34:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3682
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T21:40:22.844Z to 2026-12-27T21:40:23.191Z, HTTP 200, SHA-256 a672fe038c84092f6e698005f3af8d02e783c88a06cea1d34027b2f4add1c067
+Page 2: 2026-12-27T21:40:23.193Z to 2026-12-27T21:40:23.568Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-27T21:40:23.570Z to 2026-12-27T21:40:23.948Z, HTTP 200, SHA-256 621364dc1e137c1efe2e7b235adcd6076f473350d1a14f916a2d408c4cf53e86
+Page 4: 2026-12-27T21:40:23.950Z to 2026-12-27T21:40:24.298Z, HTTP 200, SHA-256 d3cc78b14dce4e40f022c8e9906ca7b92c45e30be4bcb6e065238de38651ca96
+Private snapshot SHA-256 (uncompressed): 1d8f030f5c33676f5217e2f229c401a290e2e41f6106cf9432affa85e5716d66
