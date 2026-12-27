@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 133320821_FOLLOW_junqueras_ladepechedumidi_83c05350ea40
+Change: FOLLOW (inferred from account IDs)
+Source: @junqueras (ID 31416615) https://x.com/junqueras
+Target: @ladepechedumidi (ID 16884402) https://x.com/ladepechedumidi
+X account fields (JSON extract): {"id":"16884402","name":"La Dépêche du Midi","username":"ladepechedumidi"}
+Observed at (UTC): 2026-12-27T13:33:20.821Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1365
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T11:03:13.839Z to 2026-12-26T11:03:14.181Z, HTTP 200, SHA-256 d1a04f71cc0a93eebe61f928b5f3f3fa0def16db2f58c6e1bcd8955d4e8c934e
+Page 2: 2026-12-26T11:03:14.185Z to 2026-12-26T11:03:14.463Z, HTTP 200, SHA-256 e4076630ffc82148e24c62d4ed007f36c0365cf382ae2248478959114163d01c
+Private snapshot SHA-256 (uncompressed): 058cb2b8481f328bfce2e8f5af3c5bd2cdf4942b33e92de02d6d2dd45c97d638
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1366
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T13:33:20.179Z to 2026-12-27T13:33:20.558Z, HTTP 200, SHA-256 c8d9ef6f6675dc2c1403708d7e7f7e01b3f6b3e78b80ffa683e3e614ff2553fc
+Page 2: 2026-12-27T13:33:20.562Z to 2026-12-27T13:33:20.821Z, HTTP 200, SHA-256 155e3c142c768050d04bd1c3c9287691430731af36594e30af7ab193d1235505
+Private snapshot SHA-256 (uncompressed): 4778bb8c0aa9b52d0c1453bf638dcba114131524ab766f033d7acde888aa97c9
