@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 194837438_UNFOLLOW_voxdavidgarcia_SofiaMaisonC_1c94130496df
+Change: UNFOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @SofiaMaisonC (ID 1897984994582155264) https://x.com/SofiaMaisonC
+X account fields (JSON extract): {"id":"1897984994582155264","name":"Sofia Maison","username":"SofiaMaisonC"}
+Observed at (UTC): 2026-12-27T19:48:37.438Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2871
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T08:22:11.458Z to 2026-12-27T08:22:11.948Z, HTTP 200, SHA-256 8ebb820b0934958b80b9030277a9080f794242111df78d9034fba23045f04179
+Page 2: 2026-12-27T08:22:11.954Z to 2026-12-27T08:22:12.307Z, HTTP 200, SHA-256 0d572b58dec0c4747dbcd0c7b3ca3db76b4b849657a50e0f296d7a84c072b7d5
+Page 3: 2026-12-27T08:22:12.312Z to 2026-12-27T08:22:12.653Z, HTTP 200, SHA-256 6ed1ded169114faa9c0d1f7a99734c2a7ad6e222c026b813ec6c6e986c0ca6ca
+Private snapshot SHA-256 (uncompressed): 0f3484495ff4d2597f302a86837b8b5f2986a242d9d7a6596935946dec27d9a7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2869
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T19:48:36.188Z to 2026-12-27T19:48:36.712Z, HTTP 200, SHA-256 1dade82b901561b844c443a5851fab0a997c73159d647c405bd9159adbb6f06b
+Page 2: 2026-12-27T19:48:36.716Z to 2026-12-27T19:48:37.068Z, HTTP 200, SHA-256 c26c820cd0dc714885d76d613609738b036de88baa7fa1d687895bc1752782b9
+Page 3: 2026-12-27T19:48:37.072Z to 2026-12-27T19:48:37.438Z, HTTP 200, SHA-256 e0aaf36f3d55e02dd7fbafc3f42945f1020b6ebf6b48e7d6c507b844d5457baf
+Private snapshot SHA-256 (uncompressed): bf18759f9f07b080da4d5da6a09083c22ffb0731aa27d97a8d15e0283896bd4d
