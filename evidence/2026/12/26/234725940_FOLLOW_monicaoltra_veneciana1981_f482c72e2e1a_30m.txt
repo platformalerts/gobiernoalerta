@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234725940_FOLLOW_monicaoltra_veneciana1981_f482c72e2e1a.txt
+Original SHA-256: d43ba614d89c00d453e0d21d4c08438efa82b9bfbeb23d43a2b373a1922fabcd
+Change: FOLLOW @monicaoltra (ID 197863865) -> @veneciana1981 (ID 2328866569)
+Original observation (UTC): 2026-12-26T23:47:25.940Z
+Verified at (UTC): 2026-12-27T00:17:36.755Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T23:47:31.042Z
+Profile response SHA-256: 5b4119a5d0f9c227a5c69a6826596f304bc928378d4dd2912f466e9155cbf537
+Latest visible post (UTC): 2026-12-23T13:35:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4354
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T00:17:34.851Z to 2026-12-27T00:17:35.276Z, HTTP 200, SHA-256 7bbf796d8954ab5ecb159c7313d0ed87a047c78abbf47685eff77be4737e0adc
+Page 2: 2026-12-27T00:17:35.279Z to 2026-12-27T00:17:35.690Z, HTTP 200, SHA-256 6baae36ef2bf76cfe02165dfdbd9fd84bee4a4bb33df4c92b33c0ff112a8f13a
+Page 3: 2026-12-27T00:17:35.696Z to 2026-12-27T00:17:36.052Z, HTTP 200, SHA-256 a162979cbeb949eb02e1e885cb6908d6305f0f429aa5b7d4bcee914a85b7bd2f
+Page 4: 2026-12-27T00:17:36.057Z to 2026-12-27T00:17:36.473Z, HTTP 200, SHA-256 1aefcb1dc81378977e3a7979cd8dad61a7bd16efade702477ff23c629ca1ab24
+Page 5: 2026-12-27T00:17:36.477Z to 2026-12-27T00:17:36.755Z, HTTP 200, SHA-256 1296a16c6fc20a2d3ef2726653bddf10843e7fbc6ac9b5d5bbc147ad93b5f13b
+Private snapshot SHA-256 (uncompressed): f3472488056ea33271ad8266239d97d07db7d6583d965bdb2b886c876ec42cc8
