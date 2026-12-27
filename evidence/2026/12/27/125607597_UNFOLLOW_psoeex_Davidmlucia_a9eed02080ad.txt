@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 125607597_UNFOLLOW_psoeex_Davidmlucia_a9eed02080ad
+Change: UNFOLLOW (inferred from account IDs)
+Source: @psoeex (ID 17804233) https://x.com/psoeex
+Target: @Davidmlucia (ID 248015501) https://x.com/Davidmlucia
+X account fields (JSON extract): {"id":"248015501","name":"davidMlucía","username":"Davidmlucia"}
+Observed at (UTC): 2026-12-27T12:56:07.597Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1834
+GET https://api.twitter.com/2/users/17804233/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T23:04:22.743Z to 2026-12-26T23:04:23.124Z, HTTP 200, SHA-256 d0792792a6fa262a76ba7cb13dd2309ddae7fea553a636937692795da23576fc
+Page 2: 2026-12-26T23:04:23.130Z to 2026-12-26T23:04:23.536Z, HTTP 200, SHA-256 07b143d08cf41f15daf5d8419d2011a9225a88ca56f00ea584bff478a2d5614e
+Private snapshot SHA-256 (uncompressed): 75046076d8381ab7152bb7deb5ae45f1ee9c072d491bdb8b7049765faaff7ec9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1833
+GET https://api.twitter.com/2/users/17804233/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T12:56:06.671Z to 2026-12-27T12:56:07.165Z, HTTP 200, SHA-256 d0792792a6fa262a76ba7cb13dd2309ddae7fea553a636937692795da23576fc
+Page 2: 2026-12-27T12:56:07.167Z to 2026-12-27T12:56:07.597Z, HTTP 200, SHA-256 426bf7b5349355fb5ce06b9a15bbba472db64c761b3822afd58a78bfd1b5cfe2
+Private snapshot SHA-256 (uncompressed): 7cbd8c03bac070422757c9e545253ece2e1bba73d08779eb5f4ee763a6427262
