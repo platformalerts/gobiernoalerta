@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 015605776_FOLLOW_bsemper_benedictosolson_22372504981d
+Change: FOLLOW (inferred from account IDs)
+Source: @bsemper (ID 1151557338) https://x.com/bsemper
+Target: @benedictosolson (ID 94383557) https://x.com/benedictosolson
+X account fields (JSON extract): {"id":"94383557","name":"Miguel A. Benedicto","username":"benedictosolson"}
+Observed at (UTC): 2026-12-27T01:56:05.776Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2828
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T18:12:12.174Z to 2026-12-26T18:12:12.652Z, HTTP 200, SHA-256 02a351046f1ae06abcdb35d2b98502364309cc87f19338f5a3fe13c5e4e6a3a8
+Page 2: 2026-12-26T18:12:12.654Z to 2026-12-26T18:12:13.060Z, HTTP 200, SHA-256 13cb17cede7780e7b0e99e5ddeec9758f18f1876a18c53892a98c0939ed90dd0
+Page 3: 2026-12-26T18:12:13.070Z to 2026-12-26T18:12:13.690Z, HTTP 200, SHA-256 a05bf4670cdbb0dfbe4ee801360fbb979012522df0dcb68ed375a22547aaccb9
+Private snapshot SHA-256 (uncompressed): a69b27bac8677f55811d18539622b33ae55b6d617fae9c17ccbfbebcf5eef44a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2829
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T01:56:04.480Z to 2026-12-27T01:56:05.011Z, HTTP 200, SHA-256 21f0a9c184eda6e1157c8b863d8ed6e455720ae9e5b715fa796cd47f72349dbe
+Page 2: 2026-12-27T01:56:05.013Z to 2026-12-27T01:56:05.429Z, HTTP 200, SHA-256 57d2894a5f3a5365588d250221054aa02c27e4b3da21a8336569b95160aeb526
+Page 3: 2026-12-27T01:56:05.437Z to 2026-12-27T01:56:05.776Z, HTTP 200, SHA-256 beb5e3c347198e1578670b946ace631a456428c4730f670388b4ace95a7fb3c8
+Private snapshot SHA-256 (uncompressed): 6f0e491f4fbb156e6fe20869f317f8e7c6657d2b65a837f5a823526fc82fe723
