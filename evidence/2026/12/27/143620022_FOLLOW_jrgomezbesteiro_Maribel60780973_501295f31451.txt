@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 143620022_FOLLOW_jrgomezbesteiro_Maribel60780973_501295f31451
+Change: FOLLOW (inferred from account IDs)
+Source: @jrgomezbesteiro (ID 388247359) https://x.com/jrgomezbesteiro
+Target: @Maribel60780973 (ID 1257333393777405952) https://x.com/Maribel60780973
+X account fields (JSON extract): {"id":"1257333393777405952","name":"Maribel","username":"Maribel60780973"}
+Observed at (UTC): 2026-12-27T14:36:20.022Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1472
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T15:37:19.329Z to 2026-12-26T15:37:19.705Z, HTTP 200, SHA-256 6ad53639cb7fcf27b6d44eeb9b17e6ce296f611043d28894a0ab62f4f8af0af2
+Page 2: 2026-12-26T15:37:19.709Z to 2026-12-26T15:37:20.030Z, HTTP 200, SHA-256 0ae2e0e99455a4d3720f9ec9263a05c2ef5ac55a95c24a78e8b139c67eebd328
+Private snapshot SHA-256 (uncompressed): c0445dd18072916608127ab85f2f93e5f933522e9cefb2edf9ada5d86a5f376a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1473
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T14:36:19.286Z to 2026-12-27T14:36:19.684Z, HTTP 200, SHA-256 3970f97fe634f6fbf75953c492053c372b781aa579dbb95a8c7ecffc8588f634
+Page 2: 2026-12-27T14:36:19.689Z to 2026-12-27T14:36:20.022Z, HTTP 200, SHA-256 7210511da65f172910a735145a8557fd6987ec5628ad0beb3eb2d486209c2506
+Private snapshot SHA-256 (uncompressed): b1b4231e7550bdedb3c56427d1cf796b1e483cd569167f01ee4df88357b6f5bc
