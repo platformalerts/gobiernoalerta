@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142110913_FOLLOW_quimtorraipla_DarkVynl_12da9e22a04b.txt
+Original SHA-256: 6b1417a1b89ebb15c86287ae217dce2f19b326d772daaa08d3a89213c51983b4
+Change: FOLLOW @quimtorraipla (ID 4703390322) -> @DarkVynl (ID 3256289232)
+Original observation (UTC): 2026-12-27T14:21:10.913Z
+Verified at (UTC): 2026-12-27T14:51:18.908Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T14:21:19.565Z
+Profile response SHA-256: f84ae8a7c06adcddf24aa26a5371f247aa86fe7d0425fe947f2298705a953313
+Latest visible post (UTC): 2026-12-27T10:10:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1536
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T14:51:18.151Z to 2026-12-27T14:51:18.605Z, HTTP 200, SHA-256 8fb46f2a1e6de144b186f348e89dfaf15d6720d8de1ae60000d758b9d4fe2603
+Page 2: 2026-12-27T14:51:18.607Z to 2026-12-27T14:51:18.908Z, HTTP 200, SHA-256 909710e512de27424f540a3d764808bc4ab2808a2f9d2a19c05482fd1ee0ae65
+Private snapshot SHA-256 (uncompressed): f95387f1bc61019dd8e5c8bcaa9f296ca25e45bba1105c21a3b7bcae62987350
