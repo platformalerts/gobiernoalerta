@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 011652109_UNFOLLOW_jon_echeverria__josu_itu_ec37691904be
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jon_echeverria_ (ID 1184913506522546176) https://x.com/jon_echeverria_
+Target: @josu_itu (ID 1469649147527630849) https://x.com/josu_itu
+X account fields (JSON extract): {"id":"1469649147527630849","name":"Josu Iturrioz","username":"josu_itu"}
+Observed at (UTC): 2026-12-27T01:16:52.109Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1098
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T14:58:22.199Z to 2026-12-26T14:58:22.580Z, HTTP 200, SHA-256 c8b57e9f118bfa975a8a655acb0bf1971ec65f42a04a90824acc24ab29bff69d
+Page 2: 2026-12-26T14:58:22.582Z to 2026-12-26T14:58:22.847Z, HTTP 200, SHA-256 a27e26f7e3293eb51135611bc85f18239f85119abef63ffbe5e1f554bbfb74fa
+Private snapshot SHA-256 (uncompressed): c2a59061ae92e7abcb89d6058df3f1ceb2e0f7770f3fb936d532e990d84daeb9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1093
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T01:16:51.454Z to 2026-12-27T01:16:51.847Z, HTTP 200, SHA-256 07515580ec55124e36f7666ed0e8434452a8ef8c49fa484e2d223bd3e2f2e21b
+Page 2: 2026-12-27T01:16:51.852Z to 2026-12-27T01:16:52.109Z, HTTP 200, SHA-256 1aa54dc4b20a9d9770989558763541b54e9549d9d3366bb04d1a5da75e5a78a2
+Private snapshot SHA-256 (uncompressed): b0479836c8f77748e5a5e82264ab00b32983e1685f27d80d3fc34007dd7b7e0b
