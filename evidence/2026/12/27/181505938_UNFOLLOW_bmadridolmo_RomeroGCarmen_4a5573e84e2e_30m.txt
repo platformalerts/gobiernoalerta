@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181505938_UNFOLLOW_bmadridolmo_RomeroGCarmen_4a5573e84e2e.txt
+Original SHA-256: df8edecb64a9e19b90859a511d1c23e18b4d1428cbfaeb66f8e5e01d5b16446f
+Change: UNFOLLOW @bmadridolmo (ID 2385496428) -> @RomeroGCarmen (ID 388456695)
+Original observation (UTC): 2026-12-27T18:15:05.938Z
+Verified at (UTC): 2026-12-27T18:45:13.305Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-27T18:15:11.102Z
+Profile response SHA-256: 1a3d3f4165613340e8024cc50d415d4c6dcdec93ae6f126734a226660a261c93
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 913
+GET https://api.twitter.com/2/users/2385496428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T18:45:12.874Z to 2026-12-27T18:45:13.305Z, HTTP 200, SHA-256 bc10a84b96459670a71aa3d4c122e4466fbc570e287894b6963c72c1d7f23aad
+Private snapshot SHA-256 (uncompressed): dfd921f95d6ef4aaccded841ba4edba16693c43c0d236785950c41e317736f06
