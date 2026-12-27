@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174012436_UNFOLLOW_mmcantalapiedra_clg_03_4a177f2029a6.txt
+Original SHA-256: 9afa02f29d45a3a55c71c806391a8f8018629e3482dda19357db4ce95da888e8
+Change: UNFOLLOW @mmcantalapiedra (ID 1202914915763269632) -> @clg_03 (ID 1120425249848418305)
+Original observation (UTC): 2026-12-27T17:40:12.436Z
+Verified at (UTC): 2026-12-27T18:10:19.136Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T17:40:20.733Z
+Profile response SHA-256: f501d4311ee5fb6fa4a87b18e957bacc004bdf14bfab2c60da7eddbc9c731d2e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2717
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T18:10:17.876Z to 2026-12-27T18:10:18.283Z, HTTP 200, SHA-256 4c7b8f7271a386e16fc51490dab5f8d131d14234d3b4a6a59a5354cc618959fc
+Page 2: 2026-12-27T18:10:18.287Z to 2026-12-27T18:10:18.762Z, HTTP 200, SHA-256 24a422ece67636e7c3286f8658eaa9c9d0a7a42b77e00acebe713cc536edd13a
+Page 3: 2026-12-27T18:10:18.768Z to 2026-12-27T18:10:19.136Z, HTTP 200, SHA-256 ea0de3a429d032fa4859153443b793ac74ab8e49b713675ebed74b3ce6dc9793
+Private snapshot SHA-256 (uncompressed): 2d90bcc6a15fdcdb5048805da7eae54482a7464a1addad636a0868fca0954447
