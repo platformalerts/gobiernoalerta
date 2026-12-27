@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144413106_UNFOLLOW_ionebelarra_manupraviaastu_e9c14d21cf01.txt
+Original SHA-256: 9c22d31794c2031b201036a44c8de72dfbbde6a6dffb1c7a56e576c61118b3d5
+Change: UNFOLLOW @ionebelarra (ID 344739325) -> @manupraviaastu (ID 2114378451117359104)
+Original observation (UTC): 2026-12-27T14:44:13.106Z
+Verified at (UTC): 2026-12-27T15:14:20.070Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T14:44:16.295Z
+Profile response SHA-256: 66ae224cffa083784f1756759faf2a76746b895a96c55299e301e50e5c7ad3d8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2893
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T15:14:18.854Z to 2026-12-27T15:14:19.288Z, HTTP 200, SHA-256 6886f684a1a77943ad4c16eee1afe11daed421149814a6af8698c2594e42fb61
+Page 2: 2026-12-27T15:14:19.290Z to 2026-12-27T15:14:19.707Z, HTTP 200, SHA-256 02eda03673b91244ef6544f7c9b2ceb6e65adf790bf8aed0bc3d389d333b6787
+Page 3: 2026-12-27T15:14:19.710Z to 2026-12-27T15:14:20.070Z, HTTP 200, SHA-256 b65342b5c3a4f21e20ecf1076a32b61256f6cd7786dba39852e95db528b6360d
+Private snapshot SHA-256 (uncompressed): 94498a50083af2909d85b98ee65b9aef719d20a8635f0c066d1c1c832ecbc6c4
