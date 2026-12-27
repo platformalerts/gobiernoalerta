@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085525911_FOLLOW_adrianbarbon_MaralaPortugue3_978e0198c87f.txt
+Original SHA-256: 4349c9b3b1d39781983c824d51de8d095a1b18b86c87e24ea30c8eae3c486eed
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @MaralaPortugue3 (ID 1271412724183052301)
+Original observation (UTC): 2026-12-27T08:55:25.911Z
+Verified at (UTC): 2026-12-27T09:25:29.792Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T08:55:33.427Z
+Profile response SHA-256: f767bbf1c4955777dacd4a983f03770129df246e61c3fc7b4d5968ada2a8ac5e
+Latest visible post (UTC): 2026-12-27T08:44:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5168
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-27T09:25:27.375Z to 2026-12-27T09:25:27.770Z, HTTP 200, SHA-256 8e3ef44e56232d9ea2e906d6aa57c36405ecada5f8a87d8889617f6d38a973db
+Page 2: 2026-12-27T09:25:27.773Z to 2026-12-27T09:25:28.219Z, HTTP 200, SHA-256 1f3dcc487e2c88fb1e81bab1d499360ae0ad254eab7029529ef0f034a6152ae0
+Page 3: 2026-12-27T09:25:28.222Z to 2026-12-27T09:25:28.565Z, HTTP 200, SHA-256 19e7b4e8a281465fb203ccae56f6024659c3e70f5233f78c5623b5a90e87796d
+Page 4: 2026-12-27T09:25:28.572Z to 2026-12-27T09:25:28.930Z, HTTP 200, SHA-256 eed1a121f133b4056d7bf9d101737d252fec9137cd8c3af815aa2de0a4c23e9e
+Page 5: 2026-12-27T09:25:28.933Z to 2026-12-27T09:25:29.542Z, HTTP 200, SHA-256 371cdd62fd744544fd7fac821d85e0761f505be4277a8f160d0697e8c5bbb2ba
+Page 6: 2026-12-27T09:25:29.545Z to 2026-12-27T09:25:29.792Z, HTTP 200, SHA-256 c494536efaecb380ad8bc248ec2ac5365d6a692c1338176aec9ef8b3947d46bb
+Private snapshot SHA-256 (uncompressed): 2e7403f71f7d9874b05d08e7fa20453821e6ef43f460d720234b593393fa3c95
