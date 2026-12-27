@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210715519_UNFOLLOW_coe_es_RomeroGCarmen_4101e75901a9.txt
+Original SHA-256: 7f0fcd626cfb30431f687c2cd6d6c5f6c8d8da27acb7a90537dbef0fef44f38e
+Change: UNFOLLOW @coe_es (ID 538339179) -> @RomeroGCarmen (ID 388456695)
+Original observation (UTC): 2026-12-27T21:07:15.519Z
+Verified at (UTC): 2026-12-27T21:37:17.624Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-27T21:07:26.038Z
+Profile response SHA-256: 1a3d3f4165613340e8024cc50d415d4c6dcdec93ae6f126734a226660a261c93
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2183
+GET https://api.twitter.com/2/users/538339179/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T21:37:16.637Z to 2026-12-27T21:37:16.967Z, HTTP 200, SHA-256 07c25fe23e7a1f118cd97246bf288ca468b470d94f641844305533595d5b84af
+Page 2: 2026-12-27T21:37:16.969Z to 2026-12-27T21:37:17.361Z, HTTP 200, SHA-256 95ce25a77ca925214ce551356fed9e8d0d2dee1ec17719e3e2bd56f0be54a657
+Page 3: 2026-12-27T21:37:17.364Z to 2026-12-27T21:37:17.624Z, HTTP 200, SHA-256 f628bf67e7cf27be7cafbdabfb0fe585abca7c3e24a3d6b16d28ac59d0ab0fc8
+Private snapshot SHA-256 (uncompressed): 36eb7e96092c2a743c949d4a2e8cc0069428b8bbebbf83441b25fe0237e3d7c2
