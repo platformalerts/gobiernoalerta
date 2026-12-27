@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222510089_UNFOLLOW_patxilopez_Ottoblasito_0f992faaec63.txt
+Original SHA-256: c3476bd214a86a69f02843582cd6b47e0fc16ec48755b66030085789f4757270
+Change: UNFOLLOW @patxilopez (ID 16084460) -> @Ottoblasito (ID 328648992)
+Original observation (UTC): 2026-12-27T22:25:10.089Z
+Verified at (UTC): 2026-12-27T22:55:14.913Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T22:25:15.839Z
+Profile response SHA-256: 71320df0430c4b33e0b5b706930541640bb5c0b61f797ca0beac26e8471adfb8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2631
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T22:55:13.837Z to 2026-12-27T22:55:14.208Z, HTTP 200, SHA-256 12c9b36119126c2051b135f6340033df07b05f11bd9beef077c2b8e3dd501d8a
+Page 2: 2026-12-27T22:55:14.211Z to 2026-12-27T22:55:14.570Z, HTTP 200, SHA-256 26532cf42d618ac98264fb53fe91dc4798d535a139f30e82f890f48908899ad9
+Page 3: 2026-12-27T22:55:14.574Z to 2026-12-27T22:55:14.913Z, HTTP 200, SHA-256 9d267d06cb86b31b2b59335b42b7502799f5ccff96690b9642891965efac26c5
+Private snapshot SHA-256 (uncompressed): 71bf7c964183ed02136695d21c016cbe2579c5c39e3c88a93af24475c9dd75f1
