@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211117583_FOLLOW_vox_es_NievesJemezB_99b4a83f593d.txt
+Original SHA-256: 1bc2d77714f4b58d47cb3de2f84861240967ca272e41be8438bd78a9856a97f4
+Change: FOLLOW @vox_es (ID 2201623465) -> @NievesJemezB (ID 1222673754)
+Original observation (UTC): 2026-12-27T21:11:17.583Z
+Verified at (UTC): 2026-12-27T21:41:18.923Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T21:11:26.303Z
+Profile response SHA-256: b9b4ef10f53d7a7a2094cf16a45ec7188357e7cd41c91347fc8ddbdd1cc2409c
+Latest visible post (UTC): 2026-12-27T20:10:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T21:41:18.029Z to 2026-12-27T21:41:18.461Z, HTTP 200, SHA-256 2ebb271dac58ce4f21a63c0936fd8b434794275b6faa37b369ef25e2386e313f
+Page 2: 2026-12-27T21:41:18.465Z to 2026-12-27T21:41:18.923Z, HTTP 200, SHA-256 79a635dc932df2c6e2abf12364042af399a1f4d83e66d0ab4c89d400ff91237c
+Private snapshot SHA-256 (uncompressed): 2e83c9a0b26e8148238e7b90f614a26875da7368d86041d3879ada3c10547ffc
