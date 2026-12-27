@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121526601_FOLLOW_pabloiglesias_atzur_858c24bda489.txt
+Original SHA-256: 183d1dd301927975c58c397460d43749a6338e3c15f7281dc455e0e783774954
+Change: FOLLOW @pabloiglesias (ID 158342368) -> @atzur (ID 3310491)
+Original observation (UTC): 2026-12-27T12:15:26.601Z
+Verified at (UTC): 2026-12-27T12:45:32.068Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T12:15:35.088Z
+Profile response SHA-256: 11d9f53e18dbd9e0750218eea12325fce492fe9c5de056dc6c564f2bbe8e801a
+Latest visible post (UTC): 2023-06-29T17:20:19Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7940
+GET https://api.twitter.com/2/users/158342368/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-27T12:45:28.841Z to 2026-12-27T12:45:29.224Z, HTTP 200, SHA-256 3bc867cd0b7f529e9e05b99d0f3dcb0c0e91df4a446d3bf26cba6f5247eb91f4
+Page 2: 2026-12-27T12:45:29.227Z to 2026-12-27T12:45:29.620Z, HTTP 200, SHA-256 a52c840bde9ef20f1088ab899820c3622d599f27515db6cfd795d707940ffe43
+Page 3: 2026-12-27T12:45:29.623Z to 2026-12-27T12:45:30.018Z, HTTP 200, SHA-256 c2d03b1186051440be750e27a499e440adc1b00e76bbeb4272dfd09c82cd6fa9
+Page 4: 2026-12-27T12:45:30.020Z to 2026-12-27T12:45:30.433Z, HTTP 200, SHA-256 0aae754b5f4f5a73e873e7b117e62d3f11ed4d77fcd661a079d74197a3a01965
+Page 5: 2026-12-27T12:45:30.438Z to 2026-12-27T12:45:30.861Z, HTTP 200, SHA-256 2ce740d2a5e672bbd7ad26ccebac4d401a37359b59031d07070308460a0d95b8
+Page 6: 2026-12-27T12:45:30.867Z to 2026-12-27T12:45:31.223Z, HTTP 200, SHA-256 e30ad62c16c0f1118de149f48492dd7135b356583c2f5b23eacfab596557890d
+Page 7: 2026-12-27T12:45:31.230Z to 2026-12-27T12:45:31.649Z, HTTP 200, SHA-256 cafc4c697d54d6001dbfaf3a1adcb1ce0838b2453954d8c9050deb766cc69873
+Page 8: 2026-12-27T12:45:31.651Z to 2026-12-27T12:45:32.068Z, HTTP 200, SHA-256 49113819bc8313db66486314fff616a92f5353469c2f996b0033d4d9d17bdc07
+Private snapshot SHA-256 (uncompressed): 093cc9ad530cc09989db68cbf76e26c9da23747cefa39ebc310dbbaac900577e
