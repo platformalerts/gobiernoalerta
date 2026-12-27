@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133320821_FOLLOW_junqueras_ladepechedumidi_83c05350ea40.txt
+Original SHA-256: c36c1907449e2afceb26d790e7429e341f4c90d10f2a90ed93cd720c751b2015
+Change: FOLLOW @junqueras (ID 31416615) -> @ladepechedumidi (ID 16884402)
+Original observation (UTC): 2026-12-27T13:33:20.821Z
+Verified at (UTC): 2026-12-27T14:03:26.640Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T13:33:26.777Z
+Profile response SHA-256: ae8c9c03cdb51ab22514dc14d21abae7b4dbf30870188327a99bb884ce76e222
+Latest visible post (UTC): 2026-12-27T13:23:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1366
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T14:03:25.909Z to 2026-12-27T14:03:26.345Z, HTTP 200, SHA-256 c8d9ef6f6675dc2c1403708d7e7f7e01b3f6b3e78b80ffa683e3e614ff2553fc
+Page 2: 2026-12-27T14:03:26.348Z to 2026-12-27T14:03:26.640Z, HTTP 200, SHA-256 155e3c142c768050d04bd1c3c9287691430731af36594e30af7ab193d1235505
+Private snapshot SHA-256 (uncompressed): f82981429932884ac49f1650130288ee3f1e2cb393462e2ed84c35f367834621
