@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 124314166_FOLLOW_hermanntertsch_FeliMore31_082580bf0bc0
+Change: FOLLOW (inferred from account IDs)
+Source: @hermanntertsch (ID 257332880) https://x.com/hermanntertsch
+Target: @FeliMore31 (ID 840318929729908736) https://x.com/FeliMore31
+X account fields (JSON extract): {"id":"840318929729908736","name":"Paco Fernández","username":"FeliMore31"}
+Observed at (UTC): 2026-12-27T12:43:14.166Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4793
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T03:11:54.148Z to 2026-12-27T03:11:54.607Z, HTTP 200, SHA-256 e61c476f27d774ec211fc7d41bace89e027a03d39014e9ad5c11110439965bb3
+Page 2: 2026-12-27T03:11:54.612Z to 2026-12-27T03:11:55.030Z, HTTP 200, SHA-256 b570a14b748d8fc36c66ad8103afe1f1f0a90528a517e0d71a1d3eba415d364a
+Page 3: 2026-12-27T03:11:55.037Z to 2026-12-27T03:11:55.401Z, HTTP 200, SHA-256 027060b8cb76245ff786454e5df8ce5ed2aea2b1df4f5ccf78745a8b27ed3c7c
+Page 4: 2026-12-27T03:11:55.404Z to 2026-12-27T03:11:55.738Z, HTTP 200, SHA-256 115d38236ef7fdbbf6963c69e64eaf384e23fab60e5d6a9b28acaab89015c56e
+Page 5: 2026-12-27T03:11:55.740Z to 2026-12-27T03:11:56.074Z, HTTP 200, SHA-256 ed52da238be58d01554d5396a3d5a9fb2f405e15f630102dea86c29560e4d45a
+Private snapshot SHA-256 (uncompressed): 6d41d01ea44b8cda1a6650ea05181ce7732f808b0319df905bc23a24e2b58e6b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4795
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T12:43:11.783Z to 2026-12-27T12:43:12.141Z, HTTP 200, SHA-256 0cc68c3a37cd5eec1a2c0185fb83d71ba99664a0556701cd217f9cf6bea6ee4d
+Page 2: 2026-12-27T12:43:12.147Z to 2026-12-27T12:43:12.531Z, HTTP 200, SHA-256 baa2ce555327807d24761f9c2c7b5f2ca213c2ccaf80bb6277c40cf19fa17dfe
+Page 3: 2026-12-27T12:43:12.537Z to 2026-12-27T12:43:13.107Z, HTTP 200, SHA-256 6c144bf5898f5967224397470da345f7a72a04a056ae935120c10d806977ffc0
+Page 4: 2026-12-27T12:43:13.111Z to 2026-12-27T12:43:13.828Z, HTTP 200, SHA-256 0d5e6578e93fd13bc9dcd7d54b2c1a3fe696247751c496c0e82cfe97b64d69dd
+Page 5: 2026-12-27T12:43:13.831Z to 2026-12-27T12:43:14.166Z, HTTP 200, SHA-256 adc77eff356efd319487d98d065bfdfbf73b1709d57d76b2b2c901ded3ea3f23
+Private snapshot SHA-256 (uncompressed): 5a98031e2f8e54986e9a1d1d9c9ddeeab242a79038e609fb4c9e6499f0e91ae5
