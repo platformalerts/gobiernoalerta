@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105618943_FOLLOW_teshsidi_yoanisanchez_a52ce8bb09cc.txt
+Original SHA-256: fa8b4e38df3e7d83307dcd278e75c57d62aa75266c6b63e861ad0257aca51eb1
+Change: FOLLOW @teshsidi (ID 1266577880) -> @yoanisanchez (ID 15973392)
+Original observation (UTC): 2026-12-27T10:56:18.943Z
+Verified at (UTC): 2026-12-27T11:26:30.290Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T10:56:21.952Z
+Profile response SHA-256: 138d56daebe656ca836ab2d8696893815a3d8556abea88edb6888c57086086f6
+Latest visible post (UTC): 2026-12-27T09:29:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2931
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T11:26:28.863Z to 2026-12-27T11:26:29.310Z, HTTP 200, SHA-256 0f98a7f80c4016fbe9b2c52393c05a4ddf062ae2915c5e30f5ea7505ead06227
+Page 2: 2026-12-27T11:26:29.312Z to 2026-12-27T11:26:29.829Z, HTTP 200, SHA-256 e2199e2b5fd72ce6bf3bc5dd221a9a8b8f843ab7756c177d769d7e154d2a1534
+Page 3: 2026-12-27T11:26:29.835Z to 2026-12-27T11:26:30.290Z, HTTP 200, SHA-256 6901425736d2507b28228bf15d25fe81b2a8aefa32d11bc30c465886f004bec8
+Private snapshot SHA-256 (uncompressed): c5919ed056e80eec3fbb7a0bc73df4fb51a6ed90630bda0023c318ab6547136b
