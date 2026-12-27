@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011652109_UNFOLLOW_jon_echeverria__worldoftardiz_7adf87e62dec.txt
+Original SHA-256: dffb0de99b428c326608cfa020d69d782d2a52c261fa2d683ba5bfb314c9a8fd
+Change: UNFOLLOW @jon_echeverria_ (ID 1184913506522546176) -> @worldoftardiz (ID 1560171222977101824)
+Original observation (UTC): 2026-12-27T01:16:52.109Z
+Verified at (UTC): 2026-12-27T01:46:56.501Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T01:17:01.953Z
+Profile response SHA-256: b82e592c8f74eb065a63ff76a2860ea171447950fb9b61bf9700a9b9323b28e2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1093
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T01:46:55.853Z to 2026-12-27T01:46:56.274Z, HTTP 200, SHA-256 07515580ec55124e36f7666ed0e8434452a8ef8c49fa484e2d223bd3e2f2e21b
+Page 2: 2026-12-27T01:46:56.276Z to 2026-12-27T01:46:56.501Z, HTTP 200, SHA-256 1aa54dc4b20a9d9770989558763541b54e9549d9d3366bb04d1a5da75e5a78a2
+Private snapshot SHA-256 (uncompressed): 2231e9362719ce9052b52c5e71d8062408e563c3ae9ee030807151502652ed66
