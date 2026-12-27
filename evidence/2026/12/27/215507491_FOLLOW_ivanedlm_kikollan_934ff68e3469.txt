@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 215507491_FOLLOW_ivanedlm_kikollan_934ff68e3469
+Change: FOLLOW (inferred from account IDs)
+Source: @ivanedlm (ID 48976307) https://x.com/ivanedlm
+Target: @kikollan (ID 10361342) https://x.com/kikollan
+X account fields (JSON extract): {"id":"10361342","name":"Kiko Llaneras","username":"kikollan"}
+Observed at (UTC): 2026-12-27T21:55:07.491Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4340
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T06:37:09.533Z to 2026-12-27T06:37:10.048Z, HTTP 200, SHA-256 73f8e0bc89afa46c6c14feea752ec1bed53f4fde0709d8ddaf01d2cf6772438b
+Page 2: 2026-12-27T06:37:10.050Z to 2026-12-27T06:37:10.422Z, HTTP 200, SHA-256 9fdc2f3d17c06568441c13b064672b2fd6b806c5afb90503ebdf9c0f88140b5c
+Page 3: 2026-12-27T06:37:10.432Z to 2026-12-27T06:37:10.865Z, HTTP 200, SHA-256 a4f9250e939328adcf54fb06f6d79f82b12aded612a3c3f837d467c620530d22
+Page 4: 2026-12-27T06:37:10.868Z to 2026-12-27T06:37:11.231Z, HTTP 200, SHA-256 42ab8bf8ec1e84e9c585521784697e49623d65ace6420528f09a2b0e3fb03f34
+Page 5: 2026-12-27T06:37:11.233Z to 2026-12-27T06:37:11.519Z, HTTP 200, SHA-256 b8c72ac1c0267374f33dfc0d423ce7ed2cf31eb2cc3faf5209eac15b2dff4611
+Private snapshot SHA-256 (uncompressed): 6555766cdf915b25d74baed02a1278fe547658d5fa30053c5d632ccd018f8b25
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4341
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T21:55:05.497Z to 2026-12-27T21:55:05.873Z, HTTP 200, SHA-256 b988edc04816714e2903ef1fcff283904888899c0b1adad2c2eba046dff6f23c
+Page 2: 2026-12-27T21:55:05.875Z to 2026-12-27T21:55:06.309Z, HTTP 200, SHA-256 811c866892a836b32de12257d980d42bfe457f4c61e3cbe5d8be20880a982e07
+Page 3: 2026-12-27T21:55:06.314Z to 2026-12-27T21:55:06.729Z, HTTP 200, SHA-256 81103e879132156111ab6ad5d83cae41d63717774f7cc79bd29f4ffd9b1a42f9
+Page 4: 2026-12-27T21:55:06.734Z to 2026-12-27T21:55:07.172Z, HTTP 200, SHA-256 e55bcef8aadf44bcad916b3c28d9c063afaede99f61a923f088be3ce3e265007
+Page 5: 2026-12-27T21:55:07.176Z to 2026-12-27T21:55:07.491Z, HTTP 200, SHA-256 a9dbaacb4ef77753abbec2873714722cdb38492bf8bf93f6338baafd86ea3b85
+Private snapshot SHA-256 (uncompressed): dc8b6ab5f86f901738c4326644bb15c13e39adeeed48a25f97e4eb22e6d8d4c4
