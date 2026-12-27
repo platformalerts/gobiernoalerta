@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 234231113_FOLLOW_teshsidi_CritiComica_a88c9c597af8
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @CritiComica (ID 1772952017142464512) https://x.com/CritiComica
+X account fields (JSON extract): {"id":"1772952017142464512","name":"CritiComica","username":"CritiComica"}
+Observed at (UTC): 2026-12-27T23:42:31.113Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2931
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T10:56:17.744Z to 2026-12-27T10:56:18.166Z, HTTP 200, SHA-256 0f98a7f80c4016fbe9b2c52393c05a4ddf062ae2915c5e30f5ea7505ead06227
+Page 2: 2026-12-27T10:56:18.168Z to 2026-12-27T10:56:18.527Z, HTTP 200, SHA-256 e2199e2b5fd72ce6bf3bc5dd221a9a8b8f843ab7756c177d769d7e154d2a1534
+Page 3: 2026-12-27T10:56:18.533Z to 2026-12-27T10:56:18.943Z, HTTP 200, SHA-256 6901425736d2507b28228bf15d25fe81b2a8aefa32d11bc30c465886f004bec8
+Private snapshot SHA-256 (uncompressed): c23498b9524796637dd5104131c662d46669186826fa26823a084e21331da1e2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2932
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T23:42:29.958Z to 2026-12-27T23:42:30.346Z, HTTP 200, SHA-256 421db5ecc51df8f0c3e0f3e8cd72ab1a9147064d1e5b7718a2fe583eac87aa34
+Page 2: 2026-12-27T23:42:30.350Z to 2026-12-27T23:42:30.707Z, HTTP 200, SHA-256 0097030a752133b3f4701bafff616571203417763a570cec3a3a01566e4dbce5
+Page 3: 2026-12-27T23:42:30.712Z to 2026-12-27T23:42:31.113Z, HTTP 200, SHA-256 ab998187aebe842e8e755d8a7c6ba7b513d530b7742cb77b104021cb4a9c72a1
+Private snapshot SHA-256 (uncompressed): 07f3308e19dd208399537cca23cefb8697479901376d0e4847a3d134eff6ad7c
