@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194837438_UNFOLLOW_voxdavidgarcia_BenYaniv1_a7c7e7af5cee.txt
+Original SHA-256: a8ac293af21fbeca3dd384f623c8c4a2b5c3c2d1296bcfc919026d4efe8e9ea5
+Change: UNFOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @BenYaniv1 (ID 1127500408295964672)
+Original observation (UTC): 2026-12-27T19:48:37.438Z
+Verified at (UTC): 2026-12-27T20:18:46.390Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T19:48:43.257Z
+Profile response SHA-256: e873c3379e4a9704f1403d035fa6adf58878ab36cad697ab3490ee3f83dbefe8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2869
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T20:18:44.929Z to 2026-12-27T20:18:45.339Z, HTTP 200, SHA-256 1dade82b901561b844c443a5851fab0a997c73159d647c405bd9159adbb6f06b
+Page 2: 2026-12-27T20:18:45.342Z to 2026-12-27T20:18:45.831Z, HTTP 200, SHA-256 c26c820cd0dc714885d76d613609738b036de88baa7fa1d687895bc1752782b9
+Page 3: 2026-12-27T20:18:45.836Z to 2026-12-27T20:18:46.390Z, HTTP 200, SHA-256 e0aaf36f3d55e02dd7fbafc3f42945f1020b6ebf6b48e7d6c507b844d5457baf
+Private snapshot SHA-256 (uncompressed): e4473b72c4d105b38313b5c21031572c1d0dc46bf9ff01b765559f41ac42bd5c
