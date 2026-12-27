@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085122689_FOLLOW_jorgebuxade_gardiensdc_147d6cafbfa9.txt
+Original SHA-256: 04cfa87426149702f41edeaec3ce0e0e4fe8d14c0695ad650794d2ac4613d271
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @gardiensdc (ID 2128267644302249984)
+Original observation (UTC): 2026-12-27T08:51:22.689Z
+Verified at (UTC): 2026-12-27T09:21:29.881Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T08:51:26.321Z
+Profile response SHA-256: d045a221a9b1bd74e02af27a2fb5c54d349f0adf1b44503bee2dd8ddc864bf8d
+Latest visible post (UTC): 2026-12-26T15:46:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6324
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-27T09:21:26.859Z to 2026-12-27T09:21:27.493Z, HTTP 200, SHA-256 e3319f66df1728fa3dad93d09cb313842a0c483f653ac4680d54dc959bfde37f
+Page 2: 2026-12-27T09:21:27.497Z to 2026-12-27T09:21:27.842Z, HTTP 200, SHA-256 a76b2be9bd509ed01537e78f21d125ed9d5d36fb843bf8d0bc45a51bc9129017
+Page 3: 2026-12-27T09:21:27.849Z to 2026-12-27T09:21:28.278Z, HTTP 200, SHA-256 76f8abac6bc09ac276fe3f804eab18048d6763822358e8093eef8a493cf57fa1
+Page 4: 2026-12-27T09:21:28.288Z to 2026-12-27T09:21:28.738Z, HTTP 200, SHA-256 07546b416ac58773ba869d1eaeea5fcad9782ca38420147f07f27126500c1c99
+Page 5: 2026-12-27T09:21:28.748Z to 2026-12-27T09:21:29.100Z, HTTP 200, SHA-256 43107db929144d21d03cabf5719c754c6bbb4196e0c4954b0637e19f689c2147
+Page 6: 2026-12-27T09:21:29.104Z to 2026-12-27T09:21:29.610Z, HTTP 200, SHA-256 695efa8f099da3a1b89cbc6502c0ecb050e8506ced8e866e7df088b7968aa030
+Page 7: 2026-12-27T09:21:29.618Z to 2026-12-27T09:21:29.881Z, HTTP 200, SHA-256 b6de1ab3336733ef5b722cc21e0d2cad15d221186f8f861e5a1518ed7d130f74
+Private snapshot SHA-256 (uncompressed): f512373196095396781f17bc8e94bb1c99abf365608cbc416d221510f403d3c7
