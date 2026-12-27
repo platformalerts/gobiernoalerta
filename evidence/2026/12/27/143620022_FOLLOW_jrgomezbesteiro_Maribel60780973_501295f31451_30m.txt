@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143620022_FOLLOW_jrgomezbesteiro_Maribel60780973_501295f31451.txt
+Original SHA-256: 6698ef42993dc29f5f5f9596e853dfc6df6e779ded72fc90a06fd202b222fff3
+Change: FOLLOW @jrgomezbesteiro (ID 388247359) -> @Maribel60780973 (ID 1257333393777405952)
+Original observation (UTC): 2026-12-27T14:36:20.022Z
+Verified at (UTC): 2026-12-27T15:06:22.821Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T14:36:29.417Z
+Profile response SHA-256: e764603177343c6d3b9da26a9ff791cc19e47c61a7a05786525d6ff724a80852
+Latest visible post (UTC): 2026-12-27T13:23:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1473
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T15:06:22.094Z to 2026-12-27T15:06:22.516Z, HTTP 200, SHA-256 3970f97fe634f6fbf75953c492053c372b781aa579dbb95a8c7ecffc8588f634
+Page 2: 2026-12-27T15:06:22.519Z to 2026-12-27T15:06:22.821Z, HTTP 200, SHA-256 7210511da65f172910a735145a8557fd6987ec5628ad0beb3eb2d486209c2506
+Private snapshot SHA-256 (uncompressed): 9488e7967d06ada3f5405dbf80773631e638c391a69e9f8990689b1c8f595275
