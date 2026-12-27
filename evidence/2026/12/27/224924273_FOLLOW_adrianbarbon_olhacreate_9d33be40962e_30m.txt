@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224924273_FOLLOW_adrianbarbon_olhacreate_9d33be40962e.txt
+Original SHA-256: b7cca87cb3ff9f19a44a89e3197d19e49e6523b2d123808b173390c5ee4f11c5
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @olhacreate (ID 2037537820919672833)
+Original observation (UTC): 2026-12-27T22:49:24.273Z
+Verified at (UTC): 2026-12-27T23:19:30.312Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T22:49:27.441Z
+Profile response SHA-256: a1b9f86868a18b0683e1bff3692b5f45a6c4e8dbc4e4b94dbec98dee1e033ff6
+Latest visible post (UTC): 2026-12-27T15:06:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5172
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-27T23:19:27.838Z to 2026-12-27T23:19:28.329Z, HTTP 200, SHA-256 06df91bc832f8a870f75a7af19214cb739f969d3f49c5d4116f4ac87cfb6b05b
+Page 2: 2026-12-27T23:19:28.331Z to 2026-12-27T23:19:28.765Z, HTTP 200, SHA-256 e5ed66855f3b8cbfb6551b8f8f23fab8ae895d57bbeea76e21638ff9a0a94a16
+Page 3: 2026-12-27T23:19:28.768Z to 2026-12-27T23:19:29.241Z, HTTP 200, SHA-256 ebea4b1aca751fc1cc7b7d6d87f2cae08d84ef9baae0cbbe85d9212570399c4c
+Page 4: 2026-12-27T23:19:29.246Z to 2026-12-27T23:19:29.648Z, HTTP 200, SHA-256 e9f7fb6328152dfe053293084d29929f270643d7e2c84923a7fb813b229319f3
+Page 5: 2026-12-27T23:19:29.650Z to 2026-12-27T23:19:30.042Z, HTTP 200, SHA-256 a5a99ee1af0c4ef62f6dded46666d854388787e223ce10a81b4151bda22cc83d
+Page 6: 2026-12-27T23:19:30.044Z to 2026-12-27T23:19:30.312Z, HTTP 200, SHA-256 a8dec42f5488eabe03e9d281d92086f5df84898d0762d1c3799071761394400a
+Private snapshot SHA-256 (uncompressed): 444c04f7f71f27b12ef7ebe8a56344fe9307083785bf8b19d2eeb2d30cbc482b
