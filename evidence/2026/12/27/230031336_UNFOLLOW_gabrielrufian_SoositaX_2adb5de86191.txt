@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 230031336_UNFOLLOW_gabrielrufian_SoositaX_2adb5de86191
+Change: UNFOLLOW (inferred from account IDs)
+Source: @gabrielrufian (ID 2904896141) https://x.com/gabrielrufian
+Target: @SoositaX (ID 37193965) https://x.com/SoositaX
+X account fields (JSON extract): {"id":"37193965","name":"La Lo (Caffeine & rage) 🇵🇸☭🏳️‍🌈🎗️🏳️‍⚧️","username":"SoositaX"}
+Observed at (UTC): 2026-12-27T23:00:31.336Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4882
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T01:39:03.898Z to 2026-12-27T01:39:04.268Z, HTTP 200, SHA-256 4bd880f48f09835e4f2213da14b2a0c41f2b6c6724e29a76d89683e2c731e76e
+Page 2: 2026-12-27T01:39:04.272Z to 2026-12-27T01:39:04.659Z, HTTP 200, SHA-256 b292abb560fd051961960ec4db9edf4d05a847631af4e649289fa5da964056d6
+Page 3: 2026-12-27T01:39:04.662Z to 2026-12-27T01:39:05.023Z, HTTP 200, SHA-256 baacdc6d0921a02ddfd85985e4b1212a69322549420f4061d67b30034a4617ab
+Page 4: 2026-12-27T01:39:05.027Z to 2026-12-27T01:39:05.472Z, HTTP 200, SHA-256 18ff34bb6eeb5bfd5014bca2a30cb27a702a802c8b941c148c8f2dba3d143f5b
+Page 5: 2026-12-27T01:39:05.476Z to 2026-12-27T01:39:05.813Z, HTTP 200, SHA-256 8d2f7a6c2c8b7693788096a8c272f97f372d03fe43000b80364fbff49a9ab610
+Private snapshot SHA-256 (uncompressed): 8509ad649b7110b8d660dfb53aa6db94223ea01cfcab24402775f5d368b2b5a6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4882
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T23:00:29.288Z to 2026-12-27T23:00:29.726Z, HTTP 200, SHA-256 99ede6ae3489c9b67a404fbc32e00dcee5858afade5d8180f36fdf67bb916a89
+Page 2: 2026-12-27T23:00:29.728Z to 2026-12-27T23:00:30.140Z, HTTP 200, SHA-256 a818ccddcdd10913c6523b2b7e4872f6d6dfee505b829c81b184d1349c7527d8
+Page 3: 2026-12-27T23:00:30.144Z to 2026-12-27T23:00:30.590Z, HTTP 200, SHA-256 9a7926dd9ab113092ba68a5aeef5acc8cfcaaae7c3b62714cbe4f205e03814ba
+Page 4: 2026-12-27T23:00:30.595Z to 2026-12-27T23:00:30.940Z, HTTP 200, SHA-256 6dbcd5fa22ff206826f9a1356cc33d1fb07ec97ecdb6ebd6c9201bb004bea581
+Page 5: 2026-12-27T23:00:30.943Z to 2026-12-27T23:00:31.336Z, HTTP 200, SHA-256 9ecf2b4d2508c8ad7db8c0227adc18ae3dd85e751359c20097e63f05c5b307e6
+Private snapshot SHA-256 (uncompressed): 9a5c53494251f162bafeecd149256a743ea8e5c098b8ad43f1f8267b51e0b743
