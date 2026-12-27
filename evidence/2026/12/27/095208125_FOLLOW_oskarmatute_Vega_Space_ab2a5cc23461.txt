@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 095208125_FOLLOW_oskarmatute_Vega_Space_ab2a5cc23461
+Change: FOLLOW (inferred from account IDs)
+Source: @oskarmatute (ID 27675374) https://x.com/oskarmatute
+Target: @Vega_Space (ID 199193271) https://x.com/Vega_Space
+X account fields (JSON extract): {"id":"199193271","name":"Vega_space","username":"Vega_Space"}
+Observed at (UTC): 2026-12-27T09:52:08.125Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4117
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-26T21:15:23.601Z to 2026-12-26T21:15:23.966Z, HTTP 200, SHA-256 0e4e989ff6f25ec42ee24e2c798eb1c33f0d75225977ae163cfc64945321381d
+Page 2: 2026-12-26T21:15:23.971Z to 2026-12-26T21:15:24.351Z, HTTP 200, SHA-256 9bf47dcf9b66f4870160d7b5d4914ecfb2b6418479cbe8602b3672056da1e3f8
+Page 3: 2026-12-26T21:15:24.355Z to 2026-12-26T21:15:29.769Z, HTTP 200, SHA-256 0fd76d7ab30cd8466fe936bb79099b03f8f960f89254a47a0e4ba631535e5898
+Page 4: 2026-12-26T21:15:29.773Z to 2026-12-26T21:15:30.198Z, HTTP 200, SHA-256 faf12e9e3c798aa18deaaa7472a350501083a38571c064998d78c22542fcf355
+Page 5: 2026-12-26T21:15:30.199Z to 2026-12-26T21:15:30.463Z, HTTP 200, SHA-256 daf3f67c9bdbe03f464eb95afcc5cf3ef47edf8259005cedc31093f8d4d53be4
+Private snapshot SHA-256 (uncompressed): 56836f272dabc0143dd5aeee32a22c311057ab06e72015ff7e78e15bc7be1290
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4118
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T09:52:06.333Z to 2026-12-27T09:52:06.726Z, HTTP 200, SHA-256 c93cec1bcd134a59e490e0e3f774bc5b7fa9b3105f8ca9b8af4d420a90371387
+Page 2: 2026-12-27T09:52:06.727Z to 2026-12-27T09:52:07.138Z, HTTP 200, SHA-256 e4cbb8d1af04351005b422c6b4b4d585b5c95a8d669a48e8f2b03abcb61f5480
+Page 3: 2026-12-27T09:52:07.141Z to 2026-12-27T09:52:07.551Z, HTTP 200, SHA-256 015006e6dd201f83533d11e809868e3a09b39567eabee35f1db13eb8d8caaa13
+Page 4: 2026-12-27T09:52:07.554Z to 2026-12-27T09:52:07.901Z, HTTP 200, SHA-256 93a7aac2dec8d33f0866ab8e2ffa3c6dc2e29579c694d747a3ee7d6fb2532494
+Page 5: 2026-12-27T09:52:07.902Z to 2026-12-27T09:52:08.125Z, HTTP 200, SHA-256 745e8cfea802b41fe51cfb848272335ad20c2a4e10329d446a368033458885fd
+Private snapshot SHA-256 (uncompressed): 6d27b3b345c20a1896da68cc13bbb4ac0775934c856095b65a45d2581461c9b5
