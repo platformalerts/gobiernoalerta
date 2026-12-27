@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 234013759_FOLLOW_andaluciajunta_JLRiegoLuque_3e067b8d0698
+Change: FOLLOW (inferred from account IDs)
+Source: @andaluciajunta (ID 384257137) https://x.com/andaluciajunta
+Target: @JLRiegoLuque (ID 317035801) https://x.com/JLRiegoLuque
+X account fields (JSON extract): {"id":"317035801","name":"José Luis Riego","username":"JLRiegoLuque"}
+Observed at (UTC): 2026-12-27T23:40:13.759Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3682
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T22:18:28.588Z to 2026-12-27T22:18:28.954Z, HTTP 200, SHA-256 a672fe038c84092f6e698005f3af8d02e783c88a06cea1d34027b2f4add1c067
+Page 2: 2026-12-27T22:18:28.957Z to 2026-12-27T22:18:29.302Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-27T22:18:29.305Z to 2026-12-27T22:18:29.732Z, HTTP 200, SHA-256 621364dc1e137c1efe2e7b235adcd6076f473350d1a14f916a2d408c4cf53e86
+Page 4: 2026-12-27T22:18:29.736Z to 2026-12-27T22:18:30.065Z, HTTP 200, SHA-256 d3cc78b14dce4e40f022c8e9906ca7b92c45e30be4bcb6e065238de38651ca96
+Private snapshot SHA-256 (uncompressed): 720bb80fa26654923d12f8a0a70b37c4e062f1f57bd3fdb10688a7387ebae523
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3683
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T23:40:12.033Z to 2026-12-27T23:40:12.452Z, HTTP 200, SHA-256 a672fe038c84092f6e698005f3af8d02e783c88a06cea1d34027b2f4add1c067
+Page 2: 2026-12-27T23:40:12.455Z to 2026-12-27T23:40:12.843Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-27T23:40:12.846Z to 2026-12-27T23:40:13.307Z, HTTP 200, SHA-256 7d6b646b2b4168d42e22338317478faabf1cda9e708d57f12b17bd331c39f494
+Page 4: 2026-12-27T23:40:13.310Z to 2026-12-27T23:40:13.759Z, HTTP 200, SHA-256 46607fc7238293a7ecc0b93c6c9922530c02d3de027f95b663ca13188d598edd
+Private snapshot SHA-256 (uncompressed): 21416d5b5cf88cb65d4568036592b7e99d6656abb0aa3550efbecfa62001bda7
