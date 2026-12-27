@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 145012373_UNFOLLOW_f_armengol_SoositaX_9f9c8c567879
+Change: UNFOLLOW (inferred from account IDs)
+Source: @f_armengol (ID 466593375) https://x.com/f_armengol
+Target: @SoositaX (ID 37193965) https://x.com/SoositaX
+X account fields (JSON extract): {"id":"37193965","name":"La Lo (Caffeine & rage) 🇵🇸☭🏳️‍🌈🎗️🏳️‍⚧️","username":"SoositaX"}
+Observed at (UTC): 2026-12-27T14:50:12.373Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3134
+GET https://api.twitter.com/2/users/466593375/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T02:54:28.173Z to 2026-12-27T02:54:28.595Z, HTTP 200, SHA-256 7307066b20937893bfafaee893267a101951918a0a270cf0cfba4c88ca56099e
+Page 2: 2026-12-27T02:54:28.600Z to 2026-12-27T02:54:29.192Z, HTTP 200, SHA-256 532baa77966556563f37ebe18cd708ce10434a8fffe2b7bdddb41c1cb9a03ee1
+Page 3: 2026-12-27T02:54:29.195Z to 2026-12-27T02:54:29.563Z, HTTP 200, SHA-256 b4a55f6436aedddacfe150a420819ea4c2b5c409e9b8787d2636e884d540074a
+Page 4: 2026-12-27T02:54:29.565Z to 2026-12-27T02:54:29.796Z, HTTP 200, SHA-256 3416f4bcd4da1a1b509cf5fb99a0752de868e6f942ced8f1ca561794fb655389
+Private snapshot SHA-256 (uncompressed): 1b039ee7842d27fa42eabfaa536ba7708c555d9b4a66ab5724e10bf50aabfded
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3133
+GET https://api.twitter.com/2/users/466593375/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T14:50:10.693Z to 2026-12-27T14:50:11.079Z, HTTP 200, SHA-256 7307066b20937893bfafaee893267a101951918a0a270cf0cfba4c88ca56099e
+Page 2: 2026-12-27T14:50:11.084Z to 2026-12-27T14:50:11.503Z, HTTP 200, SHA-256 532baa77966556563f37ebe18cd708ce10434a8fffe2b7bdddb41c1cb9a03ee1
+Page 3: 2026-12-27T14:50:11.508Z to 2026-12-27T14:50:11.882Z, HTTP 200, SHA-256 c7c7571301620155e7fa31b7500292fd84193b7ad14f469afed7a92b101c27a7
+Page 4: 2026-12-27T14:50:11.886Z to 2026-12-27T14:50:12.373Z, HTTP 200, SHA-256 0886db8ab9207c4db198264cbf9e15b9a2ff0bb16af55f1fbd5d8d4843c1ffd1
+Private snapshot SHA-256 (uncompressed): caa9ded0547e1aad757c7b343bf006cd6814d3f9e32bf0d689b7773aea4b99e6
