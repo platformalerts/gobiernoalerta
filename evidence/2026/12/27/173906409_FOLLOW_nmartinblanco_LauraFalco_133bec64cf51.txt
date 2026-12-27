@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 173906409_FOLLOW_nmartinblanco_LauraFalco_133bec64cf51
+Change: FOLLOW (inferred from account IDs)
+Source: @nmartinblanco (ID 852681528) https://x.com/nmartinblanco
+Target: @LauraFalco (ID 267297293) https://x.com/LauraFalco
+X account fields (JSON extract): {"id":"267297293","name":"Laura Falcó","username":"LauraFalco"}
+Observed at (UTC): 2026-12-27T17:39:06.409Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2168
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T15:32:05.625Z to 2026-12-27T15:32:06.041Z, HTTP 200, SHA-256 66e0cc0c5f6488dd5147e05bb751747d87af29421ca3f725479cdc565331ae5e
+Page 2: 2026-12-27T15:32:06.047Z to 2026-12-27T15:32:06.407Z, HTTP 200, SHA-256 eba04f5186e7d70abfe21b112e22f893c96eba2e071ce4fea8a3050f00587bef
+Page 3: 2026-12-27T15:32:06.411Z to 2026-12-27T15:32:06.681Z, HTTP 200, SHA-256 236c936cd028160ca7c5f239bbae8ecd26ebe34729d355ca65c2a2ca0a56bcfb
+Private snapshot SHA-256 (uncompressed): 0226e186fc4d9f412f3e032b2ae5a9ba6875c813eb2fe944838e82994076f3c2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2169
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T17:39:04.956Z to 2026-12-27T17:39:05.368Z, HTTP 200, SHA-256 7e696ee5cb98e7d35d579c20965e3384f081c54b1a6cee992e96b9f0b0dadc4a
+Page 2: 2026-12-27T17:39:05.370Z to 2026-12-27T17:39:05.854Z, HTTP 200, SHA-256 048a526c734b4d673fbb3b75b32e37d8de1814a1632b62059c3bca167de93ffc
+Page 3: 2026-12-27T17:39:05.857Z to 2026-12-27T17:39:06.409Z, HTTP 200, SHA-256 99577869132ad3135cef25b4dceaea4c274a45d5d2bce4b4be4f3346cc0f1598
+Private snapshot SHA-256 (uncompressed): 87edef3f85da31bd95c60401a9ac5e2ac7e0f1c90fceccdcb42133bdd45fa04a
