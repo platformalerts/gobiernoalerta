@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 112306765_UNFOLLOW_alferma1_andrespuentes_45135fc1705f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @alferma1 (ID 218094642) https://x.com/alferma1
+Target: @andrespuentes (ID 327763) https://x.com/andrespuentes
+X account fields (JSON extract): {"id":"327763","name":"Andrés","username":"andrespuentes"}
+Observed at (UTC): 2026-12-27T11:23:06.765Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2953
+GET https://api.twitter.com/2/users/218094642/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T23:05:10.650Z to 2026-12-26T23:05:11.065Z, HTTP 200, SHA-256 69b423b5cc753239acc1a7ea9dba76c7576340562a605c0d946d249b1b4376ca
+Page 2: 2026-12-26T23:05:11.068Z to 2026-12-26T23:05:11.424Z, HTTP 200, SHA-256 11868cfac226354222016b89b0eaedd06377ecfa5616a0e0095b415a310314da
+Page 3: 2026-12-26T23:05:11.427Z to 2026-12-26T23:05:11.831Z, HTTP 200, SHA-256 92157fbf9e62c2b52bc532e76ac2d5fd34f659420b64335e915049e30cc94173
+Private snapshot SHA-256 (uncompressed): eefbebf6b5112f80667e1a21f10713cf9e0f780bfe70032261f5f5e0b13ddcf2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2952
+GET https://api.twitter.com/2/users/218094642/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T11:23:05.692Z to 2026-12-27T11:23:06.091Z, HTTP 200, SHA-256 69b423b5cc753239acc1a7ea9dba76c7576340562a605c0d946d249b1b4376ca
+Page 2: 2026-12-27T11:23:06.098Z to 2026-12-27T11:23:06.438Z, HTTP 200, SHA-256 11868cfac226354222016b89b0eaedd06377ecfa5616a0e0095b415a310314da
+Page 3: 2026-12-27T11:23:06.441Z to 2026-12-27T11:23:06.765Z, HTTP 200, SHA-256 63cc3e7eeecf0fc6539aee04cebd17015f18c8798c6a8f212585bed4b57f7bfd
+Private snapshot SHA-256 (uncompressed): 4f1c43aca1e7ccb6d6b16e2352b3d45c2c37f34abe36a86b7cde25fc9213a9ef
