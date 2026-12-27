@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124314166_FOLLOW_hermanntertsch_FeliMore31_082580bf0bc0.txt
+Original SHA-256: 3236460a35138a5f7d155cfd141d96a9ac432a16704dbbd5c3ae03e23a067bf0
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @FeliMore31 (ID 840318929729908736)
+Original observation (UTC): 2026-12-27T12:43:14.166Z
+Verified at (UTC): 2026-12-27T13:13:26.004Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T12:43:18.929Z
+Profile response SHA-256: 4b7648b16a6da05c572b4ab2d9e6cd14c73f51ee47d5df6724ff0a5abfbde4c0
+Latest visible post (UTC): 2026-12-27T12:43:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4795
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T13:13:23.853Z to 2026-12-27T13:13:24.258Z, HTTP 200, SHA-256 0cc68c3a37cd5eec1a2c0185fb83d71ba99664a0556701cd217f9cf6bea6ee4d
+Page 2: 2026-12-27T13:13:24.261Z to 2026-12-27T13:13:24.677Z, HTTP 200, SHA-256 baa2ce555327807d24761f9c2c7b5f2ca213c2ccaf80bb6277c40cf19fa17dfe
+Page 3: 2026-12-27T13:13:24.681Z to 2026-12-27T13:13:25.190Z, HTTP 200, SHA-256 6c144bf5898f5967224397470da345f7a72a04a056ae935120c10d806977ffc0
+Page 4: 2026-12-27T13:13:25.194Z to 2026-12-27T13:13:25.654Z, HTTP 200, SHA-256 0d5e6578e93fd13bc9dcd7d54b2c1a3fe696247751c496c0e82cfe97b64d69dd
+Page 5: 2026-12-27T13:13:25.656Z to 2026-12-27T13:13:26.004Z, HTTP 200, SHA-256 adc77eff356efd319487d98d065bfdfbf73b1709d57d76b2b2c901ded3ea3f23
+Private snapshot SHA-256 (uncompressed): 18adfccb6c52ffc177a2c3bb86ec64372d98f8712ce7838bd2b56cd8948b1dc3
