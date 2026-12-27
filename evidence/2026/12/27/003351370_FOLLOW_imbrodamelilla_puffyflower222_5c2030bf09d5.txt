@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 003351370_FOLLOW_imbrodamelilla_puffyflower222_5c2030bf09d5
+Change: FOLLOW (inferred from account IDs)
+Source: @imbrodamelilla (ID 274008249) https://x.com/imbrodamelilla
+Target: @puffyflower222 (ID 1515388224667111427) https://x.com/puffyflower222
+X account fields (JSON extract): {"id":"1515388224667111427","name":"ミア@PR","username":"puffyflower222"}
+Observed at (UTC): 2026-12-27T00:33:51.370Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 372
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T01:30:33.838Z to 2026-12-26T01:30:34.102Z, HTTP 200, SHA-256 df1568546fb95fa5937b74c4cbdaa1170557e21cbe8fb73de29ffa51d9641f17
+Private snapshot SHA-256 (uncompressed): f3bdfb8930e9b05fd0bbbcdbaca58a4a82449c5f14f4cb7f647a4d2ad0f0870f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 373
+GET https://api.twitter.com/2/users/274008249/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T00:33:51.103Z to 2026-12-27T00:33:51.370Z, HTTP 200, SHA-256 6cd2e3651024af024363408565527337cf4144c907e38339b3d0deaecff2c273
+Private snapshot SHA-256 (uncompressed): 8f0235f5ac6c85bf0d2cceff81e7acacc76df595e10f6cc86001e886ff29170b
