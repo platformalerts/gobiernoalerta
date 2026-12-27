@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095208125_FOLLOW_oskarmatute_Vega_Space_ab2a5cc23461.txt
+Original SHA-256: 7176f1f74e5496352cecedd3f4cdc85f492009401976663b4c86002ceea6c38b
+Change: FOLLOW @oskarmatute (ID 27675374) -> @Vega_Space (ID 199193271)
+Original observation (UTC): 2026-12-27T09:52:08.125Z
+Verified at (UTC): 2026-12-27T10:22:15.537Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T09:52:19.369Z
+Profile response SHA-256: e4d412bd21defbb30cf43e1a14465a0b2c0c86f99f300bf8d1ee00b4d0e207b6
+Latest visible post (UTC): 2026-12-27T09:47:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4118
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T10:22:13.850Z to 2026-12-27T10:22:14.167Z, HTTP 200, SHA-256 c93cec1bcd134a59e490e0e3f774bc5b7fa9b3105f8ca9b8af4d420a90371387
+Page 2: 2026-12-27T10:22:14.169Z to 2026-12-27T10:22:14.552Z, HTTP 200, SHA-256 e4cbb8d1af04351005b422c6b4b4d585b5c95a8d669a48e8f2b03abcb61f5480
+Page 3: 2026-12-27T10:22:14.554Z to 2026-12-27T10:22:14.925Z, HTTP 200, SHA-256 015006e6dd201f83533d11e809868e3a09b39567eabee35f1db13eb8d8caaa13
+Page 4: 2026-12-27T10:22:14.927Z to 2026-12-27T10:22:15.282Z, HTTP 200, SHA-256 93a7aac2dec8d33f0866ab8e2ffa3c6dc2e29579c694d747a3ee7d6fb2532494
+Page 5: 2026-12-27T10:22:15.283Z to 2026-12-27T10:22:15.537Z, HTTP 200, SHA-256 745e8cfea802b41fe51cfb848272335ad20c2a4e10329d446a368033458885fd
+Private snapshot SHA-256 (uncompressed): a1c2126041e5bfa683ab2c9842fa868d782c8feeb45dc125fae105c2487ff398
