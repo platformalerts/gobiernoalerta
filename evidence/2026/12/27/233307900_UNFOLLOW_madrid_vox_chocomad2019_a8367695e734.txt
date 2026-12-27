@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 233307900_UNFOLLOW_madrid_vox_chocomad2019_a8367695e734
+Change: UNFOLLOW (inferred from account IDs)
+Source: @madrid_vox (ID 2379309613) https://x.com/madrid_vox
+Target: @chocomad2019 (ID 1150799531090558976) https://x.com/chocomad2019
+X account fields (JSON extract): {"id":"1150799531090558976","name":"Salón Internacional del Chocolate de Madrid","username":"chocomad2019"}
+Observed at (UTC): 2026-12-27T23:33:07.900Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1710
+GET https://api.twitter.com/2/users/2379309613/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T09:21:06.623Z to 2026-12-27T09:21:07.144Z, HTTP 200, SHA-256 61908afd1023bfef4686357d32cc702d4a87d6b6061bb3f0afb0dc19fbd653b3
+Page 2: 2026-12-27T09:21:07.149Z to 2026-12-27T09:21:07.582Z, HTTP 200, SHA-256 be07f495878032577adefd81c17d445de1e0e8dc86969ee3ce45a9a1321a6465
+Private snapshot SHA-256 (uncompressed): df62072faa829da04969274fa42febe22037dde38798b297ce4e0c704b014b56
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1709
+GET https://api.twitter.com/2/users/2379309613/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T23:33:07.167Z to 2026-12-27T23:33:07.584Z, HTTP 200, SHA-256 2f4551d7d7b901cde75546fc51e1a022c78dbd358d8e2b5df3d411e194ea38ad
+Page 2: 2026-12-27T23:33:07.589Z to 2026-12-27T23:33:07.900Z, HTTP 200, SHA-256 fbc0193a76f4c9f72aa36b52bdb0e36e76e654a6febf705c4a462ccdd28de9c5
+Private snapshot SHA-256 (uncompressed): 15d1f6d8ff4fe830a912f38ba3774095a8f25d4cb595061ec2a973a6c23a6b32
