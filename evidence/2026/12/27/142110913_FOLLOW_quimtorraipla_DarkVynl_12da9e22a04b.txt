@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 142110913_FOLLOW_quimtorraipla_DarkVynl_12da9e22a04b
+Change: FOLLOW (inferred from account IDs)
+Source: @quimtorraipla (ID 4703390322) https://x.com/quimtorraipla
+Target: @DarkVynl (ID 3256289232) https://x.com/DarkVynl
+X account fields (JSON extract): {"id":"3256289232","name":"Rosalie💫","username":"DarkVynl"}
+Observed at (UTC): 2026-12-27T14:21:10.913Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1535
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T10:25:20.137Z to 2026-12-27T10:25:20.572Z, HTTP 200, SHA-256 c94079e2fe50094fc549278815141ca6b2fca0946f0a6df6a8192dd639698b67
+Page 2: 2026-12-27T10:25:20.581Z to 2026-12-27T10:25:20.896Z, HTTP 200, SHA-256 de53c62484e5e188f77082a2808335600367258a69c1f65c8611ffd1ed8ce64d
+Private snapshot SHA-256 (uncompressed): b0804c1bcd4a32acda44c2bb8f9a2923b6ec835bcff53e9dc17e5876a6867662
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1536
+GET https://api.twitter.com/2/users/4703390322/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T14:21:10.221Z to 2026-12-27T14:21:10.580Z, HTTP 200, SHA-256 8fb46f2a1e6de144b186f348e89dfaf15d6720d8de1ae60000d758b9d4fe2603
+Page 2: 2026-12-27T14:21:10.585Z to 2026-12-27T14:21:10.913Z, HTTP 200, SHA-256 909710e512de27424f540a3d764808bc4ab2808a2f9d2a19c05482fd1ee0ae65
+Private snapshot SHA-256 (uncompressed): cc77f25d97b56ee60e5bd1f0c357a7c0a52fed225b0c623af61548047ceefed5
