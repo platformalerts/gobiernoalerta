@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083825431_UNFOLLOW_hermanntertsch_DEBORAHKAHAN1_2471c19e8328.txt
+Original SHA-256: a5f151f3b9e79986666b956853f849982cb8b8a356e3dca91e41dd6c590f6fb0
+Change: UNFOLLOW @hermanntertsch (ID 257332880) -> @DEBORAHKAHAN1 (ID 1300201440774848512)
+Original observation (UTC): 2026-12-28T08:38:25.431Z
+Verified at (UTC): 2026-12-28T09:08:35.209Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T08:38:34.223Z
+Profile response SHA-256: 485e67b04573144d53e81c1570e7e6d6480b79dcb3bb6739bfd5278c2bbd5dbd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4796
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T09:08:33.108Z to 2026-12-28T09:08:33.663Z, HTTP 200, SHA-256 96cde7d5ba1da471060de9acad270f49cbf2ec79f96f2d96adee8676aa6ec632
+Page 2: 2026-12-28T09:08:33.666Z to 2026-12-28T09:08:34.138Z, HTTP 200, SHA-256 baa2ce555327807d24761f9c2c7b5f2ca213c2ccaf80bb6277c40cf19fa17dfe
+Page 3: 2026-12-28T09:08:34.141Z to 2026-12-28T09:08:34.485Z, HTTP 200, SHA-256 6c144bf5898f5967224397470da345f7a72a04a056ae935120c10d806977ffc0
+Page 4: 2026-12-28T09:08:34.488Z to 2026-12-28T09:08:34.827Z, HTTP 200, SHA-256 dc273cea68b809413d7ccfb56676cfa49de955f9ae9fe843dca9999d531ffbae
+Page 5: 2026-12-28T09:08:34.829Z to 2026-12-28T09:08:35.209Z, HTTP 200, SHA-256 4f0bff30ed18c5826237ca85e1eb3ed04b0b0a623452abdc2151d9f3d422f0b5
+Private snapshot SHA-256 (uncompressed): fcc24c9d52b76af4ebfeae9d5b6b10b886668b4487270b6543f1013eb2ed0178
