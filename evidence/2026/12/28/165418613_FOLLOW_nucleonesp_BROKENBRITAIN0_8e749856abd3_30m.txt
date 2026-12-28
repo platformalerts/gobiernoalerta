@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165418613_FOLLOW_nucleonesp_BROKENBRITAIN0_8e749856abd3.txt
+Original SHA-256: 580c215fceaae8239541f62f784254c3f13a301231f59728df657c51ff283af5
+Change: FOLLOW @nucleonesp (ID 1567928927225618433) -> @BROKENBRITAIN0 (ID 1516232567556657156)
+Original observation (UTC): 2026-12-28T16:54:18.613Z
+Verified at (UTC): 2026-12-28T17:24:24.102Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T16:54:27.404Z
+Profile response SHA-256: 8c3244e5e37df1f8c9be0e9206271bdc481119386e1666a4bbfe84e463c6aec0
+Latest visible post (UTC): 2026-12-28T13:07:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 207
+GET https://api.twitter.com/2/users/1567928927225618433/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T17:24:23.851Z to 2026-12-28T17:24:24.102Z, HTTP 200, SHA-256 df8faf4a0f07f8cbbfdec71cd60e5a64c153933396a9f7523b9185bcf1715b6e
+Private snapshot SHA-256 (uncompressed): f8ac218731ce723213258ec6cf42d7cb08c22bbc3ec0b839db719ad6a6a3375d
