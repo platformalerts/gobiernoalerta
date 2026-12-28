@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181922736_UNFOLLOW_albiol_xg_Ralarcon1808_1fac657ce153.txt
+Original SHA-256: f2041c5c16e84e6ac7988271ca79e70dfb2f4aa7c92f7537a00bd1b60259906c
+Change: UNFOLLOW @albiol_xg (ID 243153735) -> @Ralarcon1808 (ID 1303593269415284736)
+Original observation (UTC): 2026-12-28T18:19:22.736Z
+Verified at (UTC): 2026-12-28T18:49:28.821Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T18:19:24.293Z
+Profile response SHA-256: c135f81bcf4b67785cd8ee7058476d546ab8810d4c0d36d08472f3dba0158dde
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1520
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T18:49:28.049Z to 2026-12-28T18:49:28.508Z, HTTP 200, SHA-256 d70b93c32fc41624f697b5c34b50953449fb495686829787527cdb6e80bcf7a4
+Page 2: 2026-12-28T18:49:28.510Z to 2026-12-28T18:49:28.821Z, HTTP 200, SHA-256 b642d6054116fcd26a0231347534bf22c32de5c52a655e951d0c995e5974c629
+Private snapshot SHA-256 (uncompressed): 7055cc303bb9edd71c415fef02739b94fa86e6c188cab9a898b053c2d1f1d994
