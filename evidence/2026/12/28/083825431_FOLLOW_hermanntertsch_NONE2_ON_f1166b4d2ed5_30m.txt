@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083825431_FOLLOW_hermanntertsch_NONE2_ON_f1166b4d2ed5.txt
+Original SHA-256: aa7cb21b10db84141bb367601da5ca477e674f874f0778cee586694ba0a0eba6
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @NONE2_ON (ID 459202451)
+Original observation (UTC): 2026-12-28T08:38:25.431Z
+Verified at (UTC): 2026-12-28T09:08:35.209Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T08:38:33.442Z
+Profile response SHA-256: 70d6bd1b80f36e6fb958de56154581bf68a8f1dfa530a52f9c4a42683d51c2bc
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4796
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T09:08:33.108Z to 2026-12-28T09:08:33.663Z, HTTP 200, SHA-256 96cde7d5ba1da471060de9acad270f49cbf2ec79f96f2d96adee8676aa6ec632
+Page 2: 2026-12-28T09:08:33.666Z to 2026-12-28T09:08:34.138Z, HTTP 200, SHA-256 baa2ce555327807d24761f9c2c7b5f2ca213c2ccaf80bb6277c40cf19fa17dfe
+Page 3: 2026-12-28T09:08:34.141Z to 2026-12-28T09:08:34.485Z, HTTP 200, SHA-256 6c144bf5898f5967224397470da345f7a72a04a056ae935120c10d806977ffc0
+Page 4: 2026-12-28T09:08:34.488Z to 2026-12-28T09:08:34.827Z, HTTP 200, SHA-256 dc273cea68b809413d7ccfb56676cfa49de955f9ae9fe843dca9999d531ffbae
+Page 5: 2026-12-28T09:08:34.829Z to 2026-12-28T09:08:35.209Z, HTTP 200, SHA-256 4f0bff30ed18c5826237ca85e1eb3ed04b0b0a623452abdc2151d9f3d422f0b5
+Private snapshot SHA-256 (uncompressed): fcc24c9d52b76af4ebfeae9d5b6b10b886668b4487270b6543f1013eb2ed0178
