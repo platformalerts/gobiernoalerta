@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020241636_FOLLOW_mjmonteroc_JLRiegoLuque_6c8f7a908e51.txt
+Original SHA-256: fb1e54baf0fc86e59542ff6291aae754a9d4fe1752e9828123d326799b6bcec9
+Change: FOLLOW @mjmonteroc (ID 310187114) -> @JLRiegoLuque (ID 317035801)
+Original observation (UTC): 2026-12-28T02:02:41.636Z
+Verified at (UTC): 2026-12-28T02:32:50.260Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T02:02:51.809Z
+Profile response SHA-256: b3cc7a36393317d518e6779ba877b788623a6eee0effd2420f14f80fe3b6c91c
+Latest visible post (UTC): 2026-04-29T21:16:05Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 570
+GET https://api.twitter.com/2/users/310187114/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T02:32:49.856Z to 2026-12-28T02:32:50.260Z, HTTP 200, SHA-256 46222db9e29bdc14a87246c5fdd3bb21d667ebfe436b4ec620956b1674d28c85
+Private snapshot SHA-256 (uncompressed): 27d3dead96af443aad2ee2b1455d91164243f3a0f29de417615430f2882f6ebf
