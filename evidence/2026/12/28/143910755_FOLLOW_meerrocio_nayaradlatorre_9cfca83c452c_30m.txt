@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143910755_FOLLOW_meerrocio_nayaradlatorre_9cfca83c452c.txt
+Original SHA-256: 756288c243565964d662db9740c3aa4c354d26dba17a1a47d6e01381f7956f52
+Change: FOLLOW @meerrocio (ID 4525423215) -> @nayaradlatorre (ID 1683445392149475331)
+Original observation (UTC): 2026-12-28T14:39:10.755Z
+Verified at (UTC): 2026-12-28T15:09:14.672Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T14:39:14.058Z
+Profile response SHA-256: 2cac3766294f55ad1ebe36b721c0c457048f67e9878bdff02bd58bdf987d2cbf
+Latest visible post (UTC): 2026-12-23T12:41:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1948
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T15:09:13.889Z to 2026-12-28T15:09:14.268Z, HTTP 200, SHA-256 0271dd22ca9c3589e3ae4e61c2d235ec7cb9da00e2439c2f4741d35f24b301fc
+Page 2: 2026-12-28T15:09:14.272Z to 2026-12-28T15:09:14.672Z, HTTP 200, SHA-256 f012968a58cf93e952f8d86d1917158116237198b32e5fc82791d865cf5e2a4d
+Private snapshot SHA-256 (uncompressed): 8205ed7c7f4e2fb18ba7f3cb97103f15591cdce74ec5e658f0e2594967e79c60
