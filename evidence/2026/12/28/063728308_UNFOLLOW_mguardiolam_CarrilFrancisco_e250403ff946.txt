@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 063728308_UNFOLLOW_mguardiolam_CarrilFrancisco_e250403ff946
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mguardiolam (ID 1490631187232178177) https://x.com/mguardiolam
+Target: @CarrilFrancisco (ID 2868130671) https://x.com/CarrilFrancisco
+X account fields (JSON extract): {"id":"2868130671","name":"Fco Carrero-Barril","username":"CarrilFrancisco"}
+Observed at (UTC): 2026-12-28T06:37:28.308Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3256
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T03:02:29.942Z to 2026-12-27T03:02:30.358Z, HTTP 200, SHA-256 18b1747681cd7e015521a4df000362dcaefe83e2f28b932ccd82ae49a276889f
+Page 2: 2026-12-27T03:02:30.362Z to 2026-12-27T03:02:30.778Z, HTTP 200, SHA-256 70da8f0c207c37655dc16a8cd4261543aba055a92d327e6011e407219389debc
+Page 3: 2026-12-27T03:02:30.780Z to 2026-12-27T03:02:31.163Z, HTTP 200, SHA-256 570b1d59cbbebe33c440cdf4ed27ebc424616605d863a573963154a8e0e21ee3
+Page 4: 2026-12-27T03:02:31.166Z to 2026-12-27T03:02:31.420Z, HTTP 200, SHA-256 762cef50ae0488995d5286ff07fc033e01593385b325ab57a1c1eb1b4ed77242
+Private snapshot SHA-256 (uncompressed): 3e33db2bfe2d5a4cb3c3e267f29382a0e618dba4efe99484194f644d61e5858b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3254
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T06:37:26.824Z to 2026-12-28T06:37:27.252Z, HTTP 200, SHA-256 18b1747681cd7e015521a4df000362dcaefe83e2f28b932ccd82ae49a276889f
+Page 2: 2026-12-28T06:37:27.254Z to 2026-12-28T06:37:27.629Z, HTTP 200, SHA-256 af899187c6decb4db0d5aa9da9608c0de18c9c3b6a48fdb47afed960b9c8aa19
+Page 3: 2026-12-28T06:37:27.636Z to 2026-12-28T06:37:28.015Z, HTTP 200, SHA-256 69ec8db927cc8673c171a651be81bf457346485144ca4894ddeb56470d0c81e1
+Page 4: 2026-12-28T06:37:28.018Z to 2026-12-28T06:37:28.308Z, HTTP 200, SHA-256 27e077cb246f037c16a6e556d313230169786e6b4ca058cd928d1368b2c7536d
+Private snapshot SHA-256 (uncompressed): c92a34a4e76a09b507c23c73c47aba4dfbb3d24c62c22a7e219fc2b8ec94986f
