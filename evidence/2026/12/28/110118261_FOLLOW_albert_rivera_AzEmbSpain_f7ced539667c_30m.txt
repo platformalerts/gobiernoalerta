@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110118261_FOLLOW_albert_rivera_AzEmbSpain_f7ced539667c.txt
+Original SHA-256: f8d0ace6bc956b215e4138b0aacaa8c38ed170af1438480eae01d027565da4f9
+Change: FOLLOW @albert_rivera (ID 108994652) -> @AzEmbSpain (ID 1582844419)
+Original observation (UTC): 2026-12-28T11:01:18.261Z
+Verified at (UTC): 2026-12-28T11:31:19.914Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T11:01:22.043Z
+Profile response SHA-256: 35d5f782e6f62b5b88ddcccbfbc731dc9fb494bae992c2a003fa0992acee82ab
+Latest visible post (UTC): 2026-12-25T14:00:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2473
+GET https://api.twitter.com/2/users/108994652/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T11:31:18.872Z to 2026-12-28T11:31:19.255Z, HTTP 200, SHA-256 a32317d411470af8430e2a91af4743d99928c1c20cece9e6088a565ef27804c3
+Page 2: 2026-12-28T11:31:19.258Z to 2026-12-28T11:31:19.623Z, HTTP 200, SHA-256 e64ceb6a1a5a84d91ff196f632aacf245677c4fd3e6059dc7179d61cff581a0e
+Page 3: 2026-12-28T11:31:19.625Z to 2026-12-28T11:31:19.914Z, HTTP 200, SHA-256 13e6a6615cf04f0d6cb3be8454ecb9f9fd7e59d089f8b4fc4797c140da619990
+Private snapshot SHA-256 (uncompressed): 763be240d0d18f940625bcd2d1de3368d0349b9e6f5aa614c42c158b14d850d3
