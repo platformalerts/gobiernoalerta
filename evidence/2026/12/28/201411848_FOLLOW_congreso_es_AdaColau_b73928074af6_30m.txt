@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201411848_FOLLOW_congreso_es_AdaColau_b73928074af6.txt
+Original SHA-256: e3ca38ea3efafe98a572ebbede17d95ca41b9f2ff0810c2d2d2ab238aa7fa0c5
+Change: FOLLOW @congreso_es (ID 44091448) -> @AdaColau (ID 102095809)
+Original observation (UTC): 2026-12-28T20:14:11.848Z
+Verified at (UTC): 2026-12-28T20:44:16.529Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:14:13.485Z
+Profile response SHA-256: c84e54602c0a77d5a98f53d294c08f7e94732ec0eefeb3023a4476faee36c733
+Latest visible post (UTC): 2026-12-28T09:03:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1352
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T20:44:15.854Z to 2026-12-28T20:44:16.250Z, HTTP 200, SHA-256 7477e472ba51b610ad21fb9e980a41a3d1774d0988e70671112c0ba430be83d8
+Page 2: 2026-12-28T20:44:16.253Z to 2026-12-28T20:44:16.529Z, HTTP 200, SHA-256 8eb09db05413c30f5a1f9d73c2b65cca3945b98559cd88ff1f3be00fa49e9784
+Private snapshot SHA-256 (uncompressed): 197ebb19ee51a2bbf66e0a78c5612834342767c508a4a452d3d338149b467cfb
