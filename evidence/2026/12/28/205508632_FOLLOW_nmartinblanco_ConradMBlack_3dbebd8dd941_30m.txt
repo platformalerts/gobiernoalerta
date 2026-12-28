@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205508632_FOLLOW_nmartinblanco_ConradMBlack_3dbebd8dd941.txt
+Original SHA-256: 39b381a2d0c2e91dead0d628e77b395ccf5b8ba78c7ff5c472485540e8341d29
+Change: FOLLOW @nmartinblanco (ID 852681528) -> @ConradMBlack (ID 2381246233)
+Original observation (UTC): 2026-12-28T20:55:08.632Z
+Verified at (UTC): 2026-12-28T21:25:20.122Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:55:18.184Z
+Profile response SHA-256: f9fdbfb5670cdec4c9551b4e6fec3fd06e014c15a845848d0cc6ced49caa39db
+Latest visible post (UTC): 2026-12-25T15:21:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2170
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T21:25:18.956Z to 2026-12-28T21:25:19.423Z, HTTP 200, SHA-256 0a398ca2db79c6a3df643bdf759c2a61b6917171347329c002aa5f77aab1a5ea
+Page 2: 2026-12-28T21:25:19.427Z to 2026-12-28T21:25:19.871Z, HTTP 200, SHA-256 13e1dbdc7f2e5b07be6640e75cd37893dae19ccdfe74ebebdf090524823b66a9
+Page 3: 2026-12-28T21:25:19.873Z to 2026-12-28T21:25:20.122Z, HTTP 200, SHA-256 02243dbd7bafccbdb694dfa9683b02d5277544cb4c5fbadafc44585552c0c5ea
+Private snapshot SHA-256 (uncompressed): 33a361f944db602d0c13f920aa4034db91a094d05c7571254975089e94ff2838
