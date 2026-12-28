@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061414284_UNFOLLOW_jg_opihe_guillose_2c692d256f53.txt
+Original SHA-256: 044635f7b2d5c032dc4ac01ff95accb7782669b037b1c0feaae97d99ea2828c4
+Change: UNFOLLOW @jg_opihe (ID 985537280) -> @guillose (ID 311001836)
+Original observation (UTC): 2026-12-28T06:14:14.284Z
+Verified at (UTC): 2026-12-28T06:44:19.621Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-28T06:14:25.046Z
+Profile response SHA-256: 60d3c1d33258486aca3197c346acf272a3ae7593c98c48d9d07f234f813c5972
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1526
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:44:18.898Z to 2026-12-28T06:44:19.310Z, HTTP 200, SHA-256 c010d265aedbcebbad822253e07b52e27e60b768bd3d18481c092e67ab3618a5
+Page 2: 2026-12-28T06:44:19.313Z to 2026-12-28T06:44:19.621Z, HTTP 200, SHA-256 fa57c74f687314dad8e99868ca4593b376f2090396e7afa4f2f3a4fdb5712808
+Private snapshot SHA-256 (uncompressed): 04eb5349f1b75eaadc660bf41b98354ae26fe963e34fe37275bc7d8f45449f80
