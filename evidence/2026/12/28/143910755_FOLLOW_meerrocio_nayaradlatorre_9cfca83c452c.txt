@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 143910755_FOLLOW_meerrocio_nayaradlatorre_9cfca83c452c
+Change: FOLLOW (inferred from account IDs)
+Source: @meerrocio (ID 4525423215) https://x.com/meerrocio
+Target: @nayaradlatorre (ID 1683445392149475331) https://x.com/nayaradlatorre
+X account fields (JSON extract): {"id":"1683445392149475331","name":"Nayara","username":"nayaradlatorre"}
+Observed at (UTC): 2026-12-28T14:39:10.755Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1947
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T23:01:28.821Z to 2026-12-27T23:01:29.227Z, HTTP 200, SHA-256 00babd4fe5849fb56c7bd3b97bb1181efb6104d8ffef0f1057af369faf04c035
+Page 2: 2026-12-27T23:01:29.229Z to 2026-12-27T23:01:29.589Z, HTTP 200, SHA-256 73e846721058ac138ed08f84d208a1b3de403383e5d9a6b73cf5efe48c95477e
+Private snapshot SHA-256 (uncompressed): 69d48e4755528c63b6e4d48cf1f5c917a09bd4dc0bf0f3a66f8a134251f29d78
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1948
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T14:39:09.890Z to 2026-12-28T14:39:10.346Z, HTTP 200, SHA-256 0271dd22ca9c3589e3ae4e61c2d235ec7cb9da00e2439c2f4741d35f24b301fc
+Page 2: 2026-12-28T14:39:10.350Z to 2026-12-28T14:39:10.755Z, HTTP 200, SHA-256 f012968a58cf93e952f8d86d1917158116237198b32e5fc82791d865cf5e2a4d
+Private snapshot SHA-256 (uncompressed): cf8ef4f0c3afc89a6a4cc4bb1260436f5f500a66205a9a552e256bbc3db5a3eb
