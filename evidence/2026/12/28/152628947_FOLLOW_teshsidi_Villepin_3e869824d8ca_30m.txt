@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152628947_FOLLOW_teshsidi_Villepin_3e869824d8ca.txt
+Original SHA-256: 2726e92656cfb3316b8491b299e0021f3351b2113f62fa041a7f941123c2b1f2
+Change: FOLLOW @teshsidi (ID 1266577880) -> @Villepin (ID 29499020)
+Original observation (UTC): 2026-12-28T15:26:28.947Z
+Verified at (UTC): 2026-12-28T15:56:31.150Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T15:26:31.386Z
+Profile response SHA-256: 5709395d6d921c52df59db565bc3049d40a713fc3899e71378d7b2f0c557b383
+Latest visible post (UTC): 2026-12-28T13:06:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2936
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T15:56:29.841Z to 2026-12-28T15:56:30.313Z, HTTP 200, SHA-256 4b1945a481b38fcb1d6618eec40a7647450d9e8b1a015db0f6bcace79aa768e5
+Page 2: 2026-12-28T15:56:30.315Z to 2026-12-28T15:56:30.713Z, HTTP 200, SHA-256 77ccb76fe34ab781a27dcdd05e7b9169ce0edbbe2cbb93e5d42f08132d405426
+Page 3: 2026-12-28T15:56:30.719Z to 2026-12-28T15:56:31.150Z, HTTP 200, SHA-256 64aa80d2f3e30999533de10df374cd86f0d401383d32dc42b2c458d15ee6f6e5
+Private snapshot SHA-256 (uncompressed): 5fd2e7b103799100896396f77de825580d26bdb441c20ba6aee20833d15515e2
