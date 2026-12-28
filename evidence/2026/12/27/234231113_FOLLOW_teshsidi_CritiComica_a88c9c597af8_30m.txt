@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234231113_FOLLOW_teshsidi_CritiComica_a88c9c597af8.txt
+Original SHA-256: 80a03b519bd0a09cb1c5079f7d36e0c6e21753b10094bec6ca73fa1f11f452c2
+Change: FOLLOW @teshsidi (ID 1266577880) -> @CritiComica (ID 1772952017142464512)
+Original observation (UTC): 2026-12-27T23:42:31.113Z
+Verified at (UTC): 2026-12-28T00:12:43.052Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T23:42:36.053Z
+Profile response SHA-256: 8375f507c5d7716a69e46d26a44680932c6954589d48605487976f14797b0be9
+Latest visible post (UTC): 2026-12-27T23:33:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2932
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T00:12:41.876Z to 2026-12-28T00:12:42.348Z, HTTP 200, SHA-256 421db5ecc51df8f0c3e0f3e8cd72ab1a9147064d1e5b7718a2fe583eac87aa34
+Page 2: 2026-12-28T00:12:42.350Z to 2026-12-28T00:12:42.689Z, HTTP 200, SHA-256 0097030a752133b3f4701bafff616571203417763a570cec3a3a01566e4dbce5
+Page 3: 2026-12-28T00:12:42.691Z to 2026-12-28T00:12:43.052Z, HTTP 200, SHA-256 ab998187aebe842e8e755d8a7c6ba7b513d530b7742cb77b104021cb4a9c72a1
+Private snapshot SHA-256 (uncompressed): 99c0c0a272a65b99d21c898ce3c9290b9989e45efc4ebb2678d9469eaa85f9b1
