@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124806421_FOLLOW_pabloechenique_irezugasti_c27ca7623c8d.txt
+Original SHA-256: bb37c34d66c7eaa4fe6fbfc1c8e54a99b52780e406cf14c257649ebab353c5f5
+Change: FOLLOW @pabloechenique (ID 25555639) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-28T12:48:06.421Z
+Verified at (UTC): 2026-12-28T13:18:08.170Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T12:48:16.094Z
+Profile response SHA-256: 07836170d2bd9df243d21a6142091033f124de60f26e081710c57c307255e8b6
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2599
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T13:18:06.870Z to 2026-12-28T13:18:07.302Z, HTTP 200, SHA-256 d8f631ef2fe14262a3d6379c1a04703c54e6d4be4ec42821a8e0db8f07dc8ecb
+Page 2: 2026-12-28T13:18:07.304Z to 2026-12-28T13:18:07.696Z, HTTP 200, SHA-256 fdd4ac976f457eb808f61b605fe1d1f381f5261192c48edd432a8d39e1e51377
+Page 3: 2026-12-28T13:18:07.700Z to 2026-12-28T13:18:08.170Z, HTTP 200, SHA-256 03f85e58b1dc3dcc9edbacd27696b942f4fc2bfe340f2088fb8cb5cc44f750ff
+Private snapshot SHA-256 (uncompressed): 16505645b2d33510cb90cd079ab14d09d27a895a3293583eaf2518f83c8b193c
