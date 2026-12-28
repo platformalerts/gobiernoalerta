@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 100311459_FOLLOW_cepcgob_vicchur_e6c8ba0c5e9d
+Change: FOLLOW (inferred from account IDs)
+Source: @cepcgob (ID 538513844) https://x.com/cepcgob
+Target: @vicchur (ID 75158017) https://x.com/vicchur
+X account fields (JSON extract): {"id":"75158017","name":"victor colli ek","username":"vicchur"}
+Observed at (UTC): 2026-12-28T10:03:11.459Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1763
+GET https://api.twitter.com/2/users/538513844/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T13:41:18.745Z to 2026-12-27T13:41:19.292Z, HTTP 200, SHA-256 faa5f6602e0ddc4533bc881711c124b9bad958350f9458372ad8081140b0f802
+Page 2: 2026-12-27T13:41:19.295Z to 2026-12-27T13:41:19.781Z, HTTP 200, SHA-256 c1534ace05ec895ef65769b742f124c53bc2f6a8834b6e5954fc7461b05cd414
+Private snapshot SHA-256 (uncompressed): 33d92a661952ae62e86128d1fd0c663ea513671fed5720494071331edf2244cc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1765
+GET https://api.twitter.com/2/users/538513844/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T10:03:10.661Z to 2026-12-28T10:03:11.106Z, HTTP 200, SHA-256 881b2de9df859d636a8d0dac5df93b7d3e3bd87899a282908340474d2983c9f1
+Page 2: 2026-12-28T10:03:11.108Z to 2026-12-28T10:03:11.459Z, HTTP 200, SHA-256 ccdd13ba86f695e24db5fea03bdddeeff04898e6eac49cbe351169063cb1411d
+Private snapshot SHA-256 (uncompressed): bb6386c4b1fb41f55ece5ebd0cd5e01832cef4a3f1005a2937c5f9689ed13dc8
