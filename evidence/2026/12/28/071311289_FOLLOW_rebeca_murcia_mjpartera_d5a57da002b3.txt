@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 071311289_FOLLOW_rebeca_murcia_mjpartera_d5a57da002b3
+Change: FOLLOW (inferred from account IDs)
+Source: @rebeca_murcia (ID 3324579407) https://x.com/rebeca_murcia
+Target: @mjpartera (ID 282168528) https://x.com/mjpartera
+X account fields (JSON extract): {"id":"282168528","name":"♀MªJosé","username":"mjpartera"}
+Observed at (UTC): 2026-12-28T07:13:11.289Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1845
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T11:59:16.306Z to 2026-12-27T11:59:16.653Z, HTTP 200, SHA-256 a41b8edb9398319e2a1ccef4ad2e620c9af3e9a3b628d19df15799566e9a69c5
+Page 2: 2026-12-27T11:59:16.655Z to 2026-12-27T11:59:16.991Z, HTTP 200, SHA-256 044b26ae7b2bf44f8b5c0401a19da25f810821e8734107d3dfc3520f244228e0
+Private snapshot SHA-256 (uncompressed): 61e394cd453b1edbf17be3c8e3e56baae68b12aa58d680ee6762f53c9a8a2a43
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1847
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T07:13:10.545Z to 2026-12-28T07:13:10.929Z, HTTP 200, SHA-256 92710cf3ee77723f37ed312cb68383c438760d86806c3397f6b7125666ea11a1
+Page 2: 2026-12-28T07:13:10.932Z to 2026-12-28T07:13:11.289Z, HTTP 200, SHA-256 f8560e784a47e16c7a67b2adff30ea1050d7d9377026afb29f4ae9a0d51abffe
+Private snapshot SHA-256 (uncompressed): 0c7f9a27c43285441268583ac281d054fa9ee669041477454a5b0e0b6f053ab7
