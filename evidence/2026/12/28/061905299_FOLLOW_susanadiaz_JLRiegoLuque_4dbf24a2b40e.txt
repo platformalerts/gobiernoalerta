@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 061905299_FOLLOW_susanadiaz_JLRiegoLuque_4dbf24a2b40e
+Change: FOLLOW (inferred from account IDs)
+Source: @susanadiaz (ID 911000017) https://x.com/susanadiaz
+Target: @JLRiegoLuque (ID 317035801) https://x.com/JLRiegoLuque
+X account fields (JSON extract): {"id":"317035801","name":"José Luis Riego","username":"JLRiegoLuque"}
+Observed at (UTC): 2026-12-28T06:19:05.299Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2190
+GET https://api.twitter.com/2/users/911000017/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T09:47:25.360Z to 2026-12-27T09:47:25.685Z, HTTP 200, SHA-256 a1e3213a655f7f6f177e12a0e31bbb15ec08b6d37acdfe5cfd8e0eaeeb05f856
+Page 2: 2026-12-27T09:47:25.689Z to 2026-12-27T09:47:26.092Z, HTTP 200, SHA-256 07649ad9a180a199cad2a440f6a03c3a93ad8cbd951af8937c4adb69864dbb00
+Page 3: 2026-12-27T09:47:26.095Z to 2026-12-27T09:47:26.332Z, HTTP 200, SHA-256 30cfe97971ecf1949a7c3a169c1e06dfcc4a4e34d96106537e7c19bdf0683695
+Private snapshot SHA-256 (uncompressed): 8b91e4f54da71319a62e367bec7212413c1bf4aa0cbe122d8158904cdb27cf40
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2191
+GET https://api.twitter.com/2/users/911000017/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T06:19:04.307Z to 2026-12-28T06:19:04.710Z, HTTP 200, SHA-256 a1e3213a655f7f6f177e12a0e31bbb15ec08b6d37acdfe5cfd8e0eaeeb05f856
+Page 2: 2026-12-28T06:19:04.712Z to 2026-12-28T06:19:05.055Z, HTTP 200, SHA-256 f8115c8da0cddab3d076fce12a9f47c8932499ea7a2a18fa8a087baf4a7187d9
+Page 3: 2026-12-28T06:19:05.057Z to 2026-12-28T06:19:05.299Z, HTTP 200, SHA-256 bc540a3581111416d95f452b06098131a4a931274219a2d8df88ca7800ca34de
+Private snapshot SHA-256 (uncompressed): 15450cc0235180a022a3628796adfa20a7900172d8a1c79bc476703a4c930880
