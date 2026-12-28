@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 131209581_FOLLOW_monederojc_irezugasti_1fea536d7a94
+Change: FOLLOW (inferred from account IDs)
+Source: @monederojc (ID 108670198) https://x.com/monederojc
+Target: @irezugasti (ID 1191065291050102785) https://x.com/irezugasti
+X account fields (JSON extract): {"id":"1191065291050102785","name":"Zugasti","username":"irezugasti"}
+Observed at (UTC): 2026-12-28T13:12:09.581Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1725
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T23:14:13.823Z to 2026-12-27T23:14:14.198Z, HTTP 200, SHA-256 962fd76fe171c2ad5f94e5ed91eccd1a941737b1f0fdcdbef24636d5f4573f59
+Page 2: 2026-12-27T23:14:14.201Z to 2026-12-27T23:14:14.661Z, HTTP 200, SHA-256 930b16fefdb6832dbdbdc90920357bbbd50b7b9fd5cef37679f2183820e738bb
+Private snapshot SHA-256 (uncompressed): e1360d295dcf2e0bec4f4a0da1d46eb401086d437bccf7659bbe9ca0e26aca40
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1726
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T13:12:08.832Z to 2026-12-28T13:12:09.237Z, HTTP 200, SHA-256 08edf8d0a5ed2ed910739d11c2d7458b7a52cb48e1d3ea3d56f3fd8ac8e3c02f
+Page 2: 2026-12-28T13:12:09.239Z to 2026-12-28T13:12:09.581Z, HTTP 200, SHA-256 80918c71bc82bf4784b482310057d6445901115d9831ce9f73990660a6da1f9f
+Private snapshot SHA-256 (uncompressed): 8276b6aca1f4e33964c8467e369ce80f398168918294583ca4365d33a73e4779
