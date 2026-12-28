@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 010840473_UNFOLLOW_monica_garcia_g_IbonGutierrez_a313625d8194
+Change: UNFOLLOW (inferred from account IDs)
+Source: @monica_garcia_g (ID 561857372) https://x.com/monica_garcia_g
+Target: @IbonGutierrez (ID 2889443158) https://x.com/IbonGutierrez
+X account fields (JSON extract): {"id":"2889443158","name":"Ibnn","username":"IbonGutierrez"}
+Observed at (UTC): 2026-12-28T01:08:40.473Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3246
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T23:39:12.630Z to 2026-12-27T23:39:13.033Z, HTTP 200, SHA-256 09c4710554a50e3d51e24b4e0f00e345070a75db408be4d51eeb988f70a90a5d
+Page 2: 2026-12-27T23:39:13.035Z to 2026-12-27T23:39:13.473Z, HTTP 200, SHA-256 c976721698c1a77cfb90d06e51aa237f1ec59613fc9e47f58275daa6c63c6392
+Page 3: 2026-12-27T23:39:13.475Z to 2026-12-27T23:39:13.896Z, HTTP 200, SHA-256 776ab3e6404d8579cc63448b0a224f7555b70adf7fb835727c000ad98ca31b00
+Page 4: 2026-12-27T23:39:13.900Z to 2026-12-27T23:39:14.153Z, HTTP 200, SHA-256 f866866c812d5d0cd19dd18ed180d1ec79e144dc3e8e1e9b2145def5bafb7543
+Private snapshot SHA-256 (uncompressed): 31671ca1790572852c0ac2fdacd95b553bfe843f51c15e733ccc63e5cd7c4829
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3245
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T01:08:39.009Z to 2026-12-28T01:08:39.409Z, HTTP 200, SHA-256 8ac049ad50ed6264450a9e1055efa754f4d84e14975746601afd85b8c66578fc
+Page 2: 2026-12-28T01:08:39.414Z to 2026-12-28T01:08:39.763Z, HTTP 200, SHA-256 f2b96de30b3c93a05fc357f75fee5d84b7832e706d4b5491f40bf704c2b80d4e
+Page 3: 2026-12-28T01:08:39.771Z to 2026-12-28T01:08:40.203Z, HTTP 200, SHA-256 3f1d16359d3e328b1f5fc3a593db6a83570ec7de49031d6e055a8d47f2d4785b
+Page 4: 2026-12-28T01:08:40.207Z to 2026-12-28T01:08:40.473Z, HTTP 200, SHA-256 c9b51d9b070172bb6689b02ff16010cb9a45ea8f8577abdbf39c2a0e59c57ed5
+Private snapshot SHA-256 (uncompressed): a0b3538d1e7a80adf6c1fde827aaa23de4f8c34485e61b10dd4fffbf678b4541
