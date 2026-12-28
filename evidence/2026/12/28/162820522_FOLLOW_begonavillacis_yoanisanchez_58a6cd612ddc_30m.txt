@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162820522_FOLLOW_begonavillacis_yoanisanchez_58a6cd612ddc.txt
+Original SHA-256: 05ecd981523ff239510f8bf16251f14c1b4e622c5a6d9b0067d1dfb09ccc843f
+Change: FOLLOW @begonavillacis (ID 2765834914) -> @yoanisanchez (ID 15973392)
+Original observation (UTC): 2026-12-28T16:28:20.522Z
+Verified at (UTC): 2026-12-28T16:58:27.384Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T16:28:23.315Z
+Profile response SHA-256: 0ab55adfa8cbd5e507edde63f016ab8ced28c0179a654c77d70da5f832cd8225
+Latest visible post (UTC): 2026-12-28T16:26:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2011
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T16:58:26.374Z to 2026-12-28T16:58:26.737Z, HTTP 200, SHA-256 43ea5ff30f5db786a185180550431584e8a3ac672621d5c694e6e8fa3005ca31
+Page 2: 2026-12-28T16:58:26.739Z to 2026-12-28T16:58:27.142Z, HTTP 200, SHA-256 65b39d1d0d6d84434282bcdf36086c3cc5f4d9067bdad17db93c39beb75b8431
+Page 3: 2026-12-28T16:58:27.144Z to 2026-12-28T16:58:27.384Z, HTTP 200, SHA-256 f2025b16df4f78727405ff2f3ab76e1e97dcca61a8aaa30d325e28ef89185fb3
+Private snapshot SHA-256 (uncompressed): 89e78758d51b3b0beb56a1cc0e633bb40876278637c684d47fd34e436408cfb6
