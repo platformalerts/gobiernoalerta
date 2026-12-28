@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130812240_FOLLOW_joaquimboschgra_irezugasti_a3db502c2e5c.txt
+Original SHA-256: 9b1300cc7876e64efc13d1aece6ad758e34bb5b83705279b6524a2998ac741e4
+Change: FOLLOW @joaquimboschgra (ID 337016752) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-28T13:08:12.240Z
+Verified at (UTC): 2026-12-28T13:38:19.183Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T13:08:13.101Z
+Profile response SHA-256: 07836170d2bd9df243d21a6142091033f124de60f26e081710c57c307255e8b6
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2568
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T13:38:17.847Z to 2026-12-28T13:38:18.306Z, HTTP 200, SHA-256 41a81001c7270cd99788b6e6cf2a5b3225802aff6e1acd75d8e52210f2e42447
+Page 2: 2026-12-28T13:38:18.308Z to 2026-12-28T13:38:18.788Z, HTTP 200, SHA-256 997a0236aff24120019c1db8d8eb299c3fefd1df9b542c96aad7179b0d2b56a2
+Page 3: 2026-12-28T13:38:18.794Z to 2026-12-28T13:38:19.183Z, HTTP 200, SHA-256 993fa10ba8cde110d2b7c43c9bb1b72817723a3a80b3e401acfbfbaf12eb14f0
+Private snapshot SHA-256 (uncompressed): 962f4f95ad243e4fa0a037d0087f60560d6a221424e19866c27ff425c812b2d7
