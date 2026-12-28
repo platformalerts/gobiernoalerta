@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122124809_FOLLOW_ierrejon_elvin_calcano24_af2d2cf364da.txt
+Original SHA-256: ae5629b7e98acd0288550cfe1f08ac0ce378efd1700291c51fe56994319690e4
+Change: FOLLOW @ierrejon (ID 482389606) -> @elvin_calcano24 (ID 1216407463018352641)
+Original observation (UTC): 2026-12-28T12:21:24.809Z
+Verified at (UTC): 2026-12-28T12:51:35.151Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T12:21:30.563Z
+Profile response SHA-256: d872f1c4f9a0a83ca48f2c37ace9d3b9993b7282022ecc7b3807dbd1d28a1c96
+Latest visible post (UTC): 2026-12-28T12:11:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5028
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T12:51:32.869Z to 2026-12-28T12:51:33.250Z, HTTP 200, SHA-256 66bb11899fdabcd46b43dcd280f5de449981b89be117b8daebef6196285ee01c
+Page 2: 2026-12-28T12:51:33.252Z to 2026-12-28T12:51:33.650Z, HTTP 200, SHA-256 8986e087189dbe792e851c59cfc79ae7718f17317a59ea419902f82b1ea94cf4
+Page 3: 2026-12-28T12:51:33.653Z to 2026-12-28T12:51:34.048Z, HTTP 200, SHA-256 b29d9461410ee3a1955f8b2096b2bf38bb29fe673997652aa53d0a2025d80869
+Page 4: 2026-12-28T12:51:34.053Z to 2026-12-28T12:51:34.438Z, HTTP 200, SHA-256 c9229752f4aed8464ee4fb3cb839df78bfa54aa6ccef39d842f6ed37cb15cc73
+Page 5: 2026-12-28T12:51:34.446Z to 2026-12-28T12:51:34.926Z, HTTP 200, SHA-256 9c575571df833176b88857f052dcc6058708e67d526e7383689ae99102ae40a1
+Page 6: 2026-12-28T12:51:34.931Z to 2026-12-28T12:51:35.151Z, HTTP 200, SHA-256 cf6a7f49c29bc7763273700480d4e22a9e2daa05e16707d1b5ef42b062d93894
+Private snapshot SHA-256 (uncompressed): f3e4b6540dca168d6d68c58ab8d811a6c76fd8156f8ea5f3d2500a68f2fb6228
