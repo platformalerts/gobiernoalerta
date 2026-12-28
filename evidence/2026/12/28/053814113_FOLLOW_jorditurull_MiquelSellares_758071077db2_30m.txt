@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053814113_FOLLOW_jorditurull_MiquelSellares_758071077db2.txt
+Original SHA-256: 4494068a92a36f7e21daff37aece044624ee627a611dc279b4ec038c150dd8ba
+Change: FOLLOW @jorditurull (ID 1070697151) -> @MiquelSellares (ID 1492979324)
+Original observation (UTC): 2026-12-28T05:38:14.113Z
+Verified at (UTC): 2026-12-28T06:08:19.931Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:38:17.069Z
+Profile response SHA-256: 488e3d5e6d2c6b0f8fd8aa214cdf21549c68cf23177798ec159124e8e969b9c9
+Latest visible post (UTC): 2026-12-28T00:21:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4529
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T06:08:18.101Z to 2026-12-28T06:08:18.513Z, HTTP 200, SHA-256 619add072610ccb1ac14b9a6558fc38d70e68a2e826e3207939947383dddbe28
+Page 2: 2026-12-28T06:08:18.516Z to 2026-12-28T06:08:18.852Z, HTTP 200, SHA-256 e6bc3f1ee1f387ffe74325d3695b0293f3965535f73a3850409048899802da94
+Page 3: 2026-12-28T06:08:18.854Z to 2026-12-28T06:08:19.214Z, HTTP 200, SHA-256 a9fe5d1e869a17896e4d86287e5e1e109bcae4603f64ef3f96fed9bdd65fabea
+Page 4: 2026-12-28T06:08:19.218Z to 2026-12-28T06:08:19.603Z, HTTP 200, SHA-256 a7cdbcf98192f1ccb555c91f721ba7820d811e7d2a687d2d349d89ec27dfd158
+Page 5: 2026-12-28T06:08:19.606Z to 2026-12-28T06:08:19.931Z, HTTP 200, SHA-256 169d00c7571537e066d452af4826d8eafc1193eccdb68e575481af67e7f58756
+Private snapshot SHA-256 (uncompressed): f3b3f1f508dc3f3ac8af7965861389c4681bf96be3ab5da729f86df068ea7db3
