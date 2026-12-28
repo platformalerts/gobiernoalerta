@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013237810_FOLLOW_instcervantes_srchinarro_044f7471f908.txt
+Original SHA-256: 6508ba6505ae6d686c7fc86e02c8a3e8ee0cc86b6599c5c5cc47e5e9e321afb2
+Change: FOLLOW @instcervantes (ID 267110606) -> @srchinarro (ID 719856027)
+Original observation (UTC): 2026-12-28T01:32:37.810Z
+Verified at (UTC): 2026-12-28T02:02:40.928Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T01:32:48.943Z
+Profile response SHA-256: cdb189b626a3382f6bd9b44160f069ba77441e30d70dfcb918bc184b1b9fc851
+Latest visible post (UTC): 2026-11-27T21:49:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2234
+GET https://api.twitter.com/2/users/267110606/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T02:02:39.842Z to 2026-12-28T02:02:40.288Z, HTTP 200, SHA-256 07570fd82637abe55dff0171563de200fbc7294ea4b3ae0acb7dba7331015d67
+Page 2: 2026-12-28T02:02:40.290Z to 2026-12-28T02:02:40.665Z, HTTP 200, SHA-256 f7066601f76d66144633b76fa6a6893d5359003ab66e283c97187cb81afa6276
+Page 3: 2026-12-28T02:02:40.667Z to 2026-12-28T02:02:40.928Z, HTTP 200, SHA-256 c3ef0cb6ef3e6aa9b0989b545ec6b3206e38a665d13901da5fb7d4755a25edca
+Private snapshot SHA-256 (uncompressed): 6d0f40887522bf6ba3b642dc1cc90043bdca84673f675090354e7f2af21cbc1d
