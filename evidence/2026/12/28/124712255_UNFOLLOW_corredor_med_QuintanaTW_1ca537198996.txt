@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 124712255_UNFOLLOW_corredor_med_QuintanaTW_1ca537198996
+Change: UNFOLLOW (inferred from account IDs)
+Source: @corredor_med (ID 793575920950992897) https://x.com/corredor_med
+Target: @QuintanaTW (ID 981937280607817733) https://x.com/QuintanaTW
+X account fields (JSON extract): {"id":"981937280607817733","name":"Quintana 🚜🌾🌹🇪🇸🇪🇺","username":"QuintanaTW"}
+Observed at (UTC): 2026-12-28T12:47:12.255Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 731
+GET https://api.twitter.com/2/users/793575920950992897/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T18:05:16.162Z to 2026-12-27T18:05:16.527Z, HTTP 200, SHA-256 35188f3c3816e4c7a940ddc99a9d5f0d509330b6e05c42bc298ad4a1673962cf
+Private snapshot SHA-256 (uncompressed): e70ed5c95f47317bbb6883c516af2568eb7795410baf13e79eb48d5eef623646
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 730
+GET https://api.twitter.com/2/users/793575920950992897/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T12:47:11.924Z to 2026-12-28T12:47:12.255Z, HTTP 200, SHA-256 d2996dce9538aa94af2a8015ec2a7c3de6cffe1ac9a809cc73fa1aec660e6677
+Private snapshot SHA-256 (uncompressed): 09f46eb2cf9395bed80e94ebd0dc99dce58b58b5f31b66e53199a918df509be3
