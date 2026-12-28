@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 130812240_FOLLOW_joaquimboschgra_irezugasti_a3db502c2e5c
+Change: FOLLOW (inferred from account IDs)
+Source: @joaquimboschgra (ID 337016752) https://x.com/joaquimboschgra
+Target: @irezugasti (ID 1191065291050102785) https://x.com/irezugasti
+X account fields (JSON extract): {"id":"1191065291050102785","name":"Zugasti","username":"irezugasti"}
+Observed at (UTC): 2026-12-28T13:08:12.240Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2567
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T00:37:09.994Z to 2026-12-28T00:37:10.375Z, HTTP 200, SHA-256 41a81001c7270cd99788b6e6cf2a5b3225802aff6e1acd75d8e52210f2e42447
+Page 2: 2026-12-28T00:37:10.381Z to 2026-12-28T00:37:10.766Z, HTTP 200, SHA-256 20d09467cb3273909cb1fb514071525ccd4114c0aa3c23d7a53161f15926219e
+Page 3: 2026-12-28T00:37:10.772Z to 2026-12-28T00:37:11.192Z, HTTP 200, SHA-256 41b34848167fae86525f8f2c593c73019869f929551558b884dbe4d8b9f86fec
+Private snapshot SHA-256 (uncompressed): cc694102eb5edf9395fff922c1e1d737770c0ab3e610960ff022d91bbdfbb947
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2568
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T13:08:11.089Z to 2026-12-28T13:08:11.487Z, HTTP 200, SHA-256 41a81001c7270cd99788b6e6cf2a5b3225802aff6e1acd75d8e52210f2e42447
+Page 2: 2026-12-28T13:08:11.491Z to 2026-12-28T13:08:11.890Z, HTTP 200, SHA-256 997a0236aff24120019c1db8d8eb299c3fefd1df9b542c96aad7179b0d2b56a2
+Page 3: 2026-12-28T13:08:11.897Z to 2026-12-28T13:08:12.240Z, HTTP 200, SHA-256 993fa10ba8cde110d2b7c43c9bb1b72817723a3a80b3e401acfbfbaf12eb14f0
+Private snapshot SHA-256 (uncompressed): 22a075090d18025ac01dfecae630137e0af870c6b020706c132c5d1ffd893218
