@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201411848_FOLLOW_congreso_es_1_canarias_5c30a8a19dc0.txt
+Original SHA-256: f743544a96b419ade6b7bbf23e88c0c16ecc965bdfbd392c4d50e4c8c9adcdf9
+Change: FOLLOW @congreso_es (ID 44091448) -> @1_canarias (ID 1924410559501373441)
+Original observation (UTC): 2026-12-28T20:14:11.848Z
+Verified at (UTC): 2026-12-28T20:44:16.529Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:14:13.124Z
+Profile response SHA-256: ec447d5281ab4462b48c1697e1eeb4d6f53b85548116156b46b82627158fff64
+Latest visible post (UTC): 2026-12-28T12:40:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1352
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T20:44:15.854Z to 2026-12-28T20:44:16.250Z, HTTP 200, SHA-256 7477e472ba51b610ad21fb9e980a41a3d1774d0988e70671112c0ba430be83d8
+Page 2: 2026-12-28T20:44:16.253Z to 2026-12-28T20:44:16.529Z, HTTP 200, SHA-256 8eb09db05413c30f5a1f9d73c2b65cca3945b98559cd88ff1f3be00fa49e9784
+Private snapshot SHA-256 (uncompressed): 197ebb19ee51a2bbf66e0a78c5612834342767c508a4a452d3d338149b467cfb
