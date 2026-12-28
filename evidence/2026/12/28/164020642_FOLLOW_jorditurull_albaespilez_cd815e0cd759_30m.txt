@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164020642_FOLLOW_jorditurull_albaespilez_cd815e0cd759.txt
+Original SHA-256: 3180c1f2ef28ae97b2ef438bd6c029dfddb5bda73ac3a3fc2c5aa9cbedc59d8c
+Change: FOLLOW @jorditurull (ID 1070697151) -> @albaespilez (ID 2316913536)
+Original observation (UTC): 2026-12-28T16:40:20.642Z
+Verified at (UTC): 2026-12-28T17:10:26.357Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T16:40:30.738Z
+Profile response SHA-256: 82d5a5518fa41de5f386f1aaa873dd61bbdf6b8f77316550402bc9aca27467cc
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4530
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T17:10:24.241Z to 2026-12-28T17:10:24.566Z, HTTP 200, SHA-256 619add072610ccb1ac14b9a6558fc38d70e68a2e826e3207939947383dddbe28
+Page 2: 2026-12-28T17:10:24.574Z to 2026-12-28T17:10:25.133Z, HTTP 200, SHA-256 c425b42ff246c3f759ea5622d39b7c88327aa4fd1361ca2a3cd4440bbf766e8d
+Page 3: 2026-12-28T17:10:25.135Z to 2026-12-28T17:10:25.588Z, HTTP 200, SHA-256 c611c69cb6c2d3ec984aa1b4630f10cba421786b2d3a21d36c9e6ce2e9320a1e
+Page 4: 2026-12-28T17:10:25.593Z to 2026-12-28T17:10:26.010Z, HTTP 200, SHA-256 a3def11dea09e90756b2b9f6cfc688d045f84960d24b4a90da1cf9bcafa66c48
+Page 5: 2026-12-28T17:10:26.015Z to 2026-12-28T17:10:26.357Z, HTTP 200, SHA-256 5ae4c1ac36fca1bc2a943afa7df955f2d28208550aa72039611a374c8a08310c
+Private snapshot SHA-256 (uncompressed): 3eb5a9e5c647c4df2064d5ed66b0afb00450b0a85fd37d3f3be7fb40b5baec7f
