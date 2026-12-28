@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 082754084_UNFOLLOW_teshsidi_rhosking252_0f01fff0afd6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @rhosking252 (ID 952636350158819328) https://x.com/rhosking252
+X account fields (JSON extract): {"id":"952636350158819328","name":"Robert Redmayne Hosking 🎤🔥🌊🌿🌸🌼","username":"rhosking252"}
+Observed at (UTC): 2026-12-28T08:27:54.084Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2932
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T06:31:15.834Z to 2026-12-28T06:31:16.186Z, HTTP 200, SHA-256 421db5ecc51df8f0c3e0f3e8cd72ab1a9147064d1e5b7718a2fe583eac87aa34
+Page 2: 2026-12-28T06:31:16.189Z to 2026-12-28T06:31:16.539Z, HTTP 200, SHA-256 0097030a752133b3f4701bafff616571203417763a570cec3a3a01566e4dbce5
+Page 3: 2026-12-28T06:31:16.542Z to 2026-12-28T06:31:16.922Z, HTTP 200, SHA-256 ab998187aebe842e8e755d8a7c6ba7b513d530b7742cb77b104021cb4a9c72a1
+Private snapshot SHA-256 (uncompressed): 50a91991a723c589ba43319fb43689ae742e2463d44fb63c76b64e67a3b00433
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2931
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T08:27:52.794Z to 2026-12-28T08:27:53.307Z, HTTP 200, SHA-256 421db5ecc51df8f0c3e0f3e8cd72ab1a9147064d1e5b7718a2fe583eac87aa34
+Page 2: 2026-12-28T08:27:53.311Z to 2026-12-28T08:27:53.713Z, HTTP 200, SHA-256 0097030a752133b3f4701bafff616571203417763a570cec3a3a01566e4dbce5
+Page 3: 2026-12-28T08:27:53.715Z to 2026-12-28T08:27:54.084Z, HTTP 200, SHA-256 d53cae10b5bb24a0ccdf5a23a49473f82907a4971d253c2635158fc4d75974a7
+Private snapshot SHA-256 (uncompressed): e1aaa26b27e270bf927e9f85aba9f39729b8cca1aa73ce5e510f08d116157633
