@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170024355_UNFOLLOW_andaluciajunta_pedrodominguezf_b2be67e84d89.txt
+Original SHA-256: 463789917b960eeb921f3172f2bcf2727b82b217eb18d0da3d5d12059f76123c
+Change: UNFOLLOW @andaluciajunta (ID 384257137) -> @pedrodominguezf (ID 207097281)
+Original observation (UTC): 2026-12-28T17:00:24.355Z
+Verified at (UTC): 2026-12-28T17:30:31.559Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T17:00:30.083Z
+Profile response SHA-256: 45a446f50a1273790021cdfa4f7489423ed21afdce95fb1ec79d968b4f0d7125
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3682
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T17:30:29.847Z to 2026-12-28T17:30:30.198Z, HTTP 200, SHA-256 a672fe038c84092f6e698005f3af8d02e783c88a06cea1d34027b2f4add1c067
+Page 2: 2026-12-28T17:30:30.201Z to 2026-12-28T17:30:30.752Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-28T17:30:30.757Z to 2026-12-28T17:30:31.197Z, HTTP 200, SHA-256 1b1d8b6d9d3d09ca1f06772d9f893971c91ccc57447c7c8df2f9e6ac2c998d63
+Page 4: 2026-12-28T17:30:31.199Z to 2026-12-28T17:30:31.559Z, HTTP 200, SHA-256 d3cc78b14dce4e40f022c8e9906ca7b92c45e30be4bcb6e065238de38651ca96
+Private snapshot SHA-256 (uncompressed): 0ed0f9f045487ff515adbd09913242ebde42f45746f3834ddc8e82f5f63755c0
