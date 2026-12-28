@@ -1,0 +1,32 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035412645_FOLLOW_alejandrotgn_Ramon_Samchez_695286279213.txt
+Original SHA-256: 423ca24838403d36004b23310e1ea0a751358e8a0bec1e6dca15c67757825e6b
+Change: FOLLOW @alejandrotgn (ID 241043904) -> @Ramon_Samchez (ID 2233561986)
+Original observation (UTC): 2026-12-28T03:54:12.645Z
+Verified at (UTC): 2026-12-28T04:24:23.805Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T03:54:20.863Z
+Profile response SHA-256: eafecc0b5c2a6110ae972293998afeac3bc7e7068bf4174d7108e2ba23849c12
+Latest visible post (UTC): 2023-03-18T07:34:51Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7101
+GET https://api.twitter.com/2/users/241043904/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-28T04:24:20.871Z to 2026-12-28T04:24:21.277Z, HTTP 200, SHA-256 ec64c43c80fb2f26110cfbcb6d92bb2a7fc593b6e2513a4492e865b608eb46bd
+Page 2: 2026-12-28T04:24:21.280Z to 2026-12-28T04:24:21.618Z, HTTP 200, SHA-256 75ed3fb7a563a84576f0adc1e55454155c1c31dfa92a6bfa582bf172f20fecd2
+Page 3: 2026-12-28T04:24:21.621Z to 2026-12-28T04:24:21.996Z, HTTP 200, SHA-256 460d497953113bc79ca31c0d6cd0a65e47a694ce42cd4d03b5392ebd58dc2a86
+Page 4: 2026-12-28T04:24:21.998Z to 2026-12-28T04:24:22.356Z, HTTP 200, SHA-256 1ae5b426ea2aeef504fd4ed39ad35bdc108e12402ad2f4f69bf8176f76f86f4f
+Page 5: 2026-12-28T04:24:22.360Z to 2026-12-28T04:24:22.774Z, HTTP 200, SHA-256 2d6b66dd0c1b16fa389fa41f8e9a5e65d4c457ad2074725c5c278815e36ea897
+Page 6: 2026-12-28T04:24:22.777Z to 2026-12-28T04:24:23.177Z, HTTP 200, SHA-256 8a2e70e552390ba1091c505c99bdd2c149ceee5b24c1e9ca415553288a66830f
+Page 7: 2026-12-28T04:24:23.182Z to 2026-12-28T04:24:23.567Z, HTTP 200, SHA-256 19e2bf4e095d6def040ff6a74fc0f246553e247d595b9d28d4804d2d91628017
+Page 8: 2026-12-28T04:24:23.570Z to 2026-12-28T04:24:23.805Z, HTTP 200, SHA-256 4622c23201ebc1bc98daadf9425b49e5204c82fb9bfaa0e1142d8c5bf6166367
+Private snapshot SHA-256 (uncompressed): 68085e6c4db65ec66bbad4579cca47a63c38b080eb1029fe2b9d3c35ad197282
