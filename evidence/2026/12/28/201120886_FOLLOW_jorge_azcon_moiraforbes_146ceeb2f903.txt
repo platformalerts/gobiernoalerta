@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 201120886_FOLLOW_jorge_azcon_moiraforbes_146ceeb2f903
+Change: FOLLOW (inferred from account IDs)
+Source: @jorge_azcon (ID 270827206) https://x.com/jorge_azcon
+Target: @moiraforbes (ID 42212356) https://x.com/moiraforbes
+X account fields (JSON extract): {"id":"42212356","name":"Moira Forbes","username":"moiraforbes"}
+Observed at (UTC): 2026-12-28T20:11:20.886Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1151
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T18:56:05.731Z to 2026-12-27T18:56:06.481Z, HTTP 200, SHA-256 35c9da6e49e2cf9a8d388b2fe42c08fff33d3859c286f210d9f53293de8240c1
+Page 2: 2026-12-27T18:56:06.485Z to 2026-12-27T18:56:06.806Z, HTTP 200, SHA-256 6f25366c48db10d626fabf9f235e612db34720fff5ae00cf42eed8220dc3c0ca
+Private snapshot SHA-256 (uncompressed): 374f405f9a6ebdb5212cb7d88ca02f3c4503f8c38328a9a8b6f7c5eb0326a008
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1152
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T20:11:20.238Z to 2026-12-28T20:11:20.600Z, HTTP 200, SHA-256 d64e5aa7302e50c5acebc24f44f1e2ae9be37a1673074341ad8b628a6a3e1741
+Page 2: 2026-12-28T20:11:20.603Z to 2026-12-28T20:11:20.886Z, HTTP 200, SHA-256 58c469449f8713ddcc6f1824593cc587c21b32a6d8f7619b4d6bc66b2cca0511
+Private snapshot SHA-256 (uncompressed): ce48f5352ad84bfb3075493480f80ceb715b75c1fee0561d19e4804eaecac2fe
