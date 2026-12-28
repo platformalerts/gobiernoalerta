@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063728308_UNFOLLOW_mguardiolam_CarrilFrancisco_e250403ff946.txt
+Original SHA-256: f2a3f44584787593c007d66a8a4e6b700649b820f108285117d36b7f26e79033
+Change: UNFOLLOW @mguardiolam (ID 1490631187232178177) -> @CarrilFrancisco (ID 2868130671)
+Original observation (UTC): 2026-12-28T06:37:28.308Z
+Verified at (UTC): 2026-12-28T07:07:37.381Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T06:37:29.306Z
+Profile response SHA-256: 401716bd3b6a6b0e689041f34cb3f5e90458018b569c41b4beff587b72e33512
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3254
+GET https://api.twitter.com/2/users/1490631187232178177/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T07:07:35.873Z to 2026-12-28T07:07:36.427Z, HTTP 200, SHA-256 18b1747681cd7e015521a4df000362dcaefe83e2f28b932ccd82ae49a276889f
+Page 2: 2026-12-28T07:07:36.430Z to 2026-12-28T07:07:36.782Z, HTTP 200, SHA-256 af899187c6decb4db0d5aa9da9608c0de18c9c3b6a48fdb47afed960b9c8aa19
+Page 3: 2026-12-28T07:07:36.785Z to 2026-12-28T07:07:37.111Z, HTTP 200, SHA-256 69ec8db927cc8673c171a651be81bf457346485144ca4894ddeb56470d0c81e1
+Page 4: 2026-12-28T07:07:37.114Z to 2026-12-28T07:07:37.381Z, HTTP 200, SHA-256 27e077cb246f037c16a6e556d313230169786e6b4ca058cd928d1368b2c7536d
+Private snapshot SHA-256 (uncompressed): bed1e5830162cffb775c84ae019a2a7e0341adf524020cb77d4d6e8130e1ec21
