@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172133198_FOLLOW_jmcruset_FMontecruz_e55389fec81d.txt
+Original SHA-256: 62b75db87bb7688b812ea356f628a9bee8482358ddb1ec7f1b1774f41987743e
+Change: FOLLOW @jmcruset (ID 894032443) -> @FMontecruz (ID 318953493)
+Original observation (UTC): 2026-12-28T17:21:33.198Z
+Verified at (UTC): 2026-12-28T17:51:38.941Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T17:21:40.031Z
+Profile response SHA-256: f52e25b517e9b9b72d79e5c9c340a33fa4edfa5fba2e93dcc602e3a89b24bde5
+Latest visible post (UTC): 2026-12-28T17:19:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3570
+GET https://api.twitter.com/2/users/894032443/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T17:51:37.346Z to 2026-12-28T17:51:37.779Z, HTTP 200, SHA-256 f576df5e40d29190a730fde071e96dfc27577331dbfa494824c65cf69d0b2cc3
+Page 2: 2026-12-28T17:51:37.782Z to 2026-12-28T17:51:38.263Z, HTTP 200, SHA-256 1f2f9d0cc674e557ff3f3d11630eb9a3591e52c17a798c6fe91154dee43306c7
+Page 3: 2026-12-28T17:51:38.267Z to 2026-12-28T17:51:38.629Z, HTTP 200, SHA-256 cbf8f61de9d57f59ded140dae6a1d8d21fd08fc3eca0dd01abff20ca0d79c600
+Page 4: 2026-12-28T17:51:38.635Z to 2026-12-28T17:51:38.941Z, HTTP 200, SHA-256 61386695374f01cbc75b0682a64bc468ce9dad9028c6529ca1f7f6487ab8e5b6
+Private snapshot SHA-256 (uncompressed): ab4faaf3b790b4ffd6bf2cfba4486327390baf8bfb106f7f672f010d90a323da
