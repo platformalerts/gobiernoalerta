@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084911428_FOLLOW_estermunoz85_EviiLai_aaade5a87df0.txt
+Original SHA-256: d5a37ea03db5c19c9f9f89c9b3751827bd8d8cbe6ca0cbeb4464104fae39c4d6
+Change: FOLLOW @estermunoz85 (ID 96952331) -> @EviiLai (ID 2622049038)
+Original observation (UTC): 2026-12-28T08:49:11.428Z
+Verified at (UTC): 2026-12-28T09:19:15.061Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T08:49:18.108Z
+Profile response SHA-256: 1ef70d6b97e32266f74a942911e114d119c8cc27ca1f04f78132ea7bacb18eeb
+Latest visible post (UTC): 2026-12-28T00:30:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2899
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T09:19:13.847Z to 2026-12-28T09:19:14.249Z, HTTP 200, SHA-256 e5c716069b08ff72158e9e779a5135c09b6d60f430acc1fd558ce93147a24195
+Page 2: 2026-12-28T09:19:14.253Z to 2026-12-28T09:19:14.715Z, HTTP 200, SHA-256 8f390a8d9295a0a29f30e4fad248a1390ea2cceac80b845ede7e1be06c3f9773
+Page 3: 2026-12-28T09:19:14.717Z to 2026-12-28T09:19:15.061Z, HTTP 200, SHA-256 d15f43982af476e9069ae2a4a0b227be7ec1b23e6dda68c7c2496084fbedc595
+Private snapshot SHA-256 (uncompressed): d49e2eb9950ea4bc6db0e8004fc93893b5a3abd87b28ce596969bc26585c443c
