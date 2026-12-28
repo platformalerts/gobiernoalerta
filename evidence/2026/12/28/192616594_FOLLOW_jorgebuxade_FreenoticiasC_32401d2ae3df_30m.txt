@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192616594_FOLLOW_jorgebuxade_FreenoticiasC_32401d2ae3df.txt
+Original SHA-256: 456d8eae82d270af30138b68d31da7f9cf67951cd133705a6ceb1ce8f24f8ec1
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @FreenoticiasC (ID 1252136327581229062)
+Original observation (UTC): 2026-12-28T19:26:16.594Z
+Verified at (UTC): 2026-12-28T19:56:26.820Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:26:19.103Z
+Profile response SHA-256: 7aa948f6d370817a1077a0647287e9f984ab5a4ae015e0ebb3c8f4df885c6f2c
+Latest visible post (UTC): 2026-12-28T18:46:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6328
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-28T19:56:23.861Z to 2026-12-28T19:56:24.237Z, HTTP 200, SHA-256 e2942ee0d54fb18d1a9fe3ebf97b4815683653cc311a9fd3e049365b7f1139f3
+Page 2: 2026-12-28T19:56:24.241Z to 2026-12-28T19:56:24.641Z, HTTP 200, SHA-256 3361870aff5317988869a4ac7ecd841742238923a9c5103d9124367966ea1c54
+Page 3: 2026-12-28T19:56:24.646Z to 2026-12-28T19:56:25.050Z, HTTP 200, SHA-256 bbe1c8d9218ab0473c6cf182e94c26d2399c64a0fb6ee250723d6e9739112847
+Page 4: 2026-12-28T19:56:25.057Z to 2026-12-28T19:56:25.432Z, HTTP 200, SHA-256 e80d1ee2d8d213efb26df7297a3a04b72522d694a62e5418e67732db0993b6aa
+Page 5: 2026-12-28T19:56:25.436Z to 2026-12-28T19:56:25.883Z, HTTP 200, SHA-256 f60911a62679ba769719bf7af8872b5b6fcef1d5daa4d5eeaeb1f32e5e23b08a
+Page 6: 2026-12-28T19:56:25.896Z to 2026-12-28T19:56:26.459Z, HTTP 200, SHA-256 11ab6cd26220b0e191bf391090f59c53919be28b146d39da7e8d36904d04dc79
+Page 7: 2026-12-28T19:56:26.466Z to 2026-12-28T19:56:26.820Z, HTTP 200, SHA-256 d42e7516b6a139e50d46ba6d5775c2ec70d4144420589bf1588d78ed1af319cd
+Private snapshot SHA-256 (uncompressed): 88fb2407f0a978693200ccacefcaee4340c9487efc48b62e42bafe3120a9d002
