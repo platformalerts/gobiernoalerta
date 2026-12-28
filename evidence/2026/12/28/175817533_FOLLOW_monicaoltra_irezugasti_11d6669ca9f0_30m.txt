@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175817533_FOLLOW_monicaoltra_irezugasti_11d6669ca9f0.txt
+Original SHA-256: f6434895ec82d01e928a3d0420d260a8515f6180e63a7764d2c90e5144df7e1a
+Change: FOLLOW @monicaoltra (ID 197863865) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-28T17:58:17.533Z
+Verified at (UTC): 2026-12-28T18:28:21.815Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T17:58:27.108Z
+Profile response SHA-256: 07836170d2bd9df243d21a6142091033f124de60f26e081710c57c307255e8b6
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4354
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T18:28:19.496Z to 2026-12-28T18:28:20.080Z, HTTP 200, SHA-256 27be36134c8c05f37d306da3bcdce217748a466faf2844e577b85f391ccdbf63
+Page 2: 2026-12-28T18:28:20.083Z to 2026-12-28T18:28:20.566Z, HTTP 200, SHA-256 6baae36ef2bf76cfe02165dfdbd9fd84bee4a4bb33df4c92b33c0ff112a8f13a
+Page 3: 2026-12-28T18:28:20.573Z to 2026-12-28T18:28:20.967Z, HTTP 200, SHA-256 d57ab470ff00ddd2cb2648cfb01218702536b36cb0386d1c72ae4856f2dd3f4e
+Page 4: 2026-12-28T18:28:20.972Z to 2026-12-28T18:28:21.476Z, HTTP 200, SHA-256 1aefcb1dc81378977e3a7979cd8dad61a7bd16efade702477ff23c629ca1ab24
+Page 5: 2026-12-28T18:28:21.478Z to 2026-12-28T18:28:21.815Z, HTTP 200, SHA-256 1296a16c6fc20a2d3ef2726653bddf10843e7fbc6ac9b5d5bbc147ad93b5f13b
+Private snapshot SHA-256 (uncompressed): 3b0a57b02c40a20f45501427fe972d84c4e2a8780509b5a61ca06f016ecf2f11
