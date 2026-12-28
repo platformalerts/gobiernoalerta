@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082754084_UNFOLLOW_teshsidi_rhosking252_0f01fff0afd6.txt
+Original SHA-256: c2bf8cca5fb37ff6eb71109c88a1011d8fe0751083fc35fab57efcd315e59cc6
+Change: UNFOLLOW @teshsidi (ID 1266577880) -> @rhosking252 (ID 952636350158819328)
+Original observation (UTC): 2026-12-28T08:27:54.084Z
+Verified at (UTC): 2026-12-28T08:58:00.113Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T08:28:02.884Z
+Profile response SHA-256: 3fdee3c25746136a1c50524e583bb7547caf1bfccc0d6cdaef0d697b61bd4e0d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2931
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T08:57:58.850Z to 2026-12-28T08:57:59.402Z, HTTP 200, SHA-256 421db5ecc51df8f0c3e0f3e8cd72ab1a9147064d1e5b7718a2fe583eac87aa34
+Page 2: 2026-12-28T08:57:59.405Z to 2026-12-28T08:57:59.747Z, HTTP 200, SHA-256 0097030a752133b3f4701bafff616571203417763a570cec3a3a01566e4dbce5
+Page 3: 2026-12-28T08:57:59.750Z to 2026-12-28T08:58:00.113Z, HTTP 200, SHA-256 d53cae10b5bb24a0ccdf5a23a49473f82907a4971d253c2635158fc4d75974a7
+Private snapshot SHA-256 (uncompressed): 450a5f647f75ef1f009aaff8ac70dfb83c51b8c627296022c7521f055b4347bf
