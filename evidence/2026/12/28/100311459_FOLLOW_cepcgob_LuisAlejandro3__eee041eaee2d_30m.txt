@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100311459_FOLLOW_cepcgob_LuisAlejandro3__eee041eaee2d.txt
+Original SHA-256: 78cd14c28a4f97d445c3229d69471d900bc5f44b86702b3fa00230ed9efebf2e
+Change: FOLLOW @cepcgob (ID 538513844) -> @LuisAlejandro3_ (ID 916737741592956936)
+Original observation (UTC): 2026-12-28T10:03:11.459Z
+Verified at (UTC): 2026-12-28T10:33:18.359Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T10:03:13.585Z
+Profile response SHA-256: cb4d3afff8f69ef7d5b049c4c6c1f7dfd9d0b11c988d8ed06dc64ee85f534d61
+Latest visible post (UTC): 2026-12-18T19:04:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1765
+GET https://api.twitter.com/2/users/538513844/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T10:33:17.632Z to 2026-12-28T10:33:18.027Z, HTTP 200, SHA-256 881b2de9df859d636a8d0dac5df93b7d3e3bd87899a282908340474d2983c9f1
+Page 2: 2026-12-28T10:33:18.029Z to 2026-12-28T10:33:18.359Z, HTTP 200, SHA-256 ccdd13ba86f695e24db5fea03bdddeeff04898e6eac49cbe351169063cb1411d
+Private snapshot SHA-256 (uncompressed): 5a1aadabbb33b2d7df84b3d757cefb4ca5b196b6ff308ecde8f24dbe5a434b20
