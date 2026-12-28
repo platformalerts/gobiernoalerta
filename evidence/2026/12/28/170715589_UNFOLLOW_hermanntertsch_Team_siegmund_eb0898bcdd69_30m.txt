@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170715589_UNFOLLOW_hermanntertsch_Team_siegmund_eb0898bcdd69.txt
+Original SHA-256: 6364b8dcfed0dd96839fba9c1d801b60b9b10d25f8642e27fffab383c828baa1
+Change: UNFOLLOW @hermanntertsch (ID 257332880) -> @Team_siegmund (ID 2075524813687246848)
+Original observation (UTC): 2026-12-28T17:07:15.589Z
+Verified at (UTC): 2026-12-28T17:37:19.185Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-28T17:07:18.981Z
+Profile response SHA-256: d40fc63a67482d78bf8824c0003366e45f87f9cde694136c131879e61fcb7eee
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4795
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T17:37:16.847Z to 2026-12-28T17:37:17.311Z, HTTP 200, SHA-256 1cb65b1b302d8e9acbc58225d8983a7a383b6a04064f0102d692c21419bf6f6a
+Page 2: 2026-12-28T17:37:17.315Z to 2026-12-28T17:37:17.866Z, HTTP 200, SHA-256 07e24ae696df7a7256f816f5d298e4f7cb8a2cc9eb29f1bb5b244ed014ba3fff
+Page 3: 2026-12-28T17:37:17.874Z to 2026-12-28T17:37:18.405Z, HTTP 200, SHA-256 ec9169ea2f5f13f0385836e051c2f82556db4ccbc80606f8527cb341be71bd8a
+Page 4: 2026-12-28T17:37:18.410Z to 2026-12-28T17:37:18.789Z, HTTP 200, SHA-256 ed548c1734e19f3deff5892a7b9b29febc3f12f5f740860004d5805a5f3d3a50
+Page 5: 2026-12-28T17:37:18.794Z to 2026-12-28T17:37:19.185Z, HTTP 200, SHA-256 adc77eff356efd319487d98d065bfdfbf73b1709d57d76b2b2c901ded3ea3f23
+Private snapshot SHA-256 (uncompressed): b8f06ee95d9decd335b4801434309528a8182076b85e3cfb5d3ec88f09f2b8ad
