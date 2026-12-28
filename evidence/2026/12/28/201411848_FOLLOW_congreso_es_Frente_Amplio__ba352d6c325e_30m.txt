@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201411848_FOLLOW_congreso_es_Frente_Amplio__ba352d6c325e.txt
+Original SHA-256: d27a08bf3620144e84989f17baba721591b3a9f0c44d4f462cdd3772db62ff4e
+Change: FOLLOW @congreso_es (ID 44091448) -> @Frente_Amplio_ (ID 2074823412938096640)
+Original observation (UTC): 2026-12-28T20:14:11.848Z
+Verified at (UTC): 2026-12-28T20:44:16.529Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:14:14.138Z
+Profile response SHA-256: 642136cea7ccbe6456c193a8f9aaf5adc0c4795f7657acf2f93ddceb7014c575
+Latest visible post (UTC): 2026-12-28T20:01:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1352
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T20:44:15.854Z to 2026-12-28T20:44:16.250Z, HTTP 200, SHA-256 7477e472ba51b610ad21fb9e980a41a3d1774d0988e70671112c0ba430be83d8
+Page 2: 2026-12-28T20:44:16.253Z to 2026-12-28T20:44:16.529Z, HTTP 200, SHA-256 8eb09db05413c30f5a1f9d73c2b65cca3945b98559cd88ff1f3be00fa49e9784
+Private snapshot SHA-256 (uncompressed): 197ebb19ee51a2bbf66e0a78c5612834342767c508a4a452d3d338149b467cfb
