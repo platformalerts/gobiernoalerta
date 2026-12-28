@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235730200_UNFOLLOW_gonzalezpons__robertosuarez_2920bd9f82c7.txt
+Original SHA-256: 4526ff6e7b83837d52979b13150897d30dd2ab3fd5c5bf870347b147397d2880
+Change: UNFOLLOW @gonzalezpons (ID 106231214) -> @_robertosuarez (ID 210869421)
+Original observation (UTC): 2026-12-27T23:57:30.200Z
+Verified at (UTC): 2026-12-28T00:27:37.417Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T23:57:39.058Z
+Profile response SHA-256: 717ddf86711d1b523324bfde5417ecf4b5772eec52c0a368e880eda6573eba3c
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5523
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T00:27:34.855Z to 2026-12-28T00:27:35.366Z, HTTP 200, SHA-256 fdb1fee933eb53865c1575d229c68541d9d7b56142d3c8a8d10e951286938f4a
+Page 2: 2026-12-28T00:27:35.368Z to 2026-12-28T00:27:35.786Z, HTTP 200, SHA-256 6474ec30a713c5ec1f66e10fbe8bc583f698b992d37ccb6a46356171c0f60954
+Page 3: 2026-12-28T00:27:35.789Z to 2026-12-28T00:27:36.206Z, HTTP 200, SHA-256 26d1eca521335dfb1f5ab84475883c5079856248e0454717e189c6242705e973
+Page 4: 2026-12-28T00:27:36.211Z to 2026-12-28T00:27:36.603Z, HTTP 200, SHA-256 228bf0cd2767210b2d333c894c7140c026341b7aa7208e390f98ec5850d9f9b5
+Page 5: 2026-12-28T00:27:36.607Z to 2026-12-28T00:27:37.026Z, HTTP 200, SHA-256 45491760867f670b19471f38a8ac5a3bcb1908ef9d4ed61910163a6ea254e011
+Page 6: 2026-12-28T00:27:37.030Z to 2026-12-28T00:27:37.417Z, HTTP 200, SHA-256 a3340a695ecab3b7b075a9f82837492054ac21e2771dfeaa0aa767ff301b1ff7
+Private snapshot SHA-256 (uncompressed): beab2b97b3cbdfa12b0f3b2048c63507f03c52980921786ea314bbb140ff8e9c
