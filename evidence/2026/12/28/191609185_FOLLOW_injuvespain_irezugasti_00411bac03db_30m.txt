@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191609185_FOLLOW_injuvespain_irezugasti_00411bac03db.txt
+Original SHA-256: d498da962b6b3d6b99ff1f7abe54c6ce9a36cfbabe6a6be556a9fcf9c0f97e06
+Change: FOLLOW @injuvespain (ID 70967375) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-28T19:16:09.185Z
+Verified at (UTC): 2026-12-28T19:46:12.556Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T19:16:10.047Z
+Profile response SHA-256: 51649f8f17074357ac40acdc0c42b11f6d93249b333070f66a9d6381fc461943
+Latest visible post (UTC): 2026-12-28T18:41:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1292
+GET https://api.twitter.com/2/users/70967375/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:46:11.842Z to 2026-12-28T19:46:12.248Z, HTTP 200, SHA-256 b1b1b36175a198e914ef95b8652a697bb56e6b7d4e28df6881fa2283946d7edf
+Page 2: 2026-12-28T19:46:12.250Z to 2026-12-28T19:46:12.556Z, HTTP 200, SHA-256 6bb2fa1397d666ee61baf213ccfcf95889c4d692d9398cb6f496abe7d1c5652d
+Private snapshot SHA-256 (uncompressed): 3dbf33cf37ed4473a912e5c07d63a3cac568c0d3b87507ece4c944d5c62c677a
