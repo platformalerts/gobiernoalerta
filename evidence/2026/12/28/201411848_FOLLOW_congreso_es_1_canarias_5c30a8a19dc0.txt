@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 201411848_FOLLOW_congreso_es_1_canarias_5c30a8a19dc0
+Change: FOLLOW (inferred from account IDs)
+Source: @congreso_es (ID 44091448) https://x.com/congreso_es
+Target: @1_canarias (ID 1924410559501373441) https://x.com/1_canarias
+X account fields (JSON extract): {"id":"1924410559501373441","name":"Municipalistas Primero Canarias","username":"1_canarias"}
+Observed at (UTC): 2026-12-28T20:14:11.848Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1348
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T14:24:11.336Z to 2026-12-28T14:24:11.777Z, HTTP 200, SHA-256 17ad8c93ffc20ce69083a0392a7baa2c2a2effa91c02f68618aa1054f26558a4
+Page 2: 2026-12-28T14:24:11.780Z to 2026-12-28T14:24:12.067Z, HTTP 200, SHA-256 4e26d68daf1c1ea1f4749326aed64b566c10cd523d63ceeff8a3eaa9359d0d77
+Private snapshot SHA-256 (uncompressed): f0bd657e182c192760c4a153e15012f435fc3c9423ac9a263923b54c48abc27e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1352
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T20:14:11.095Z to 2026-12-28T20:14:11.555Z, HTTP 200, SHA-256 7477e472ba51b610ad21fb9e980a41a3d1774d0988e70671112c0ba430be83d8
+Page 2: 2026-12-28T20:14:11.556Z to 2026-12-28T20:14:11.848Z, HTTP 200, SHA-256 8eb09db05413c30f5a1f9d73c2b65cca3945b98559cd88ff1f3be00fa49e9784
+Private snapshot SHA-256 (uncompressed): 2c6eb71b005706567dcad05a2840bd6b40704f24a4018b86f2556e35e00f9683
