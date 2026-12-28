@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064218263_FOLLOW_instrabajoyss_aparadekti_1_077b2e41373e.txt
+Original SHA-256: 3e8f404f7262b2006717ace230455fb74a2a04b92addf45a24631e5babaa19a2
+Change: FOLLOW @instrabajoyss (ID 827258953926995969) -> @aparadekti_1 (ID 1615092445632466944)
+Original observation (UTC): 2026-12-28T06:42:18.263Z
+Verified at (UTC): 2026-12-28T07:12:30.665Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T06:42:19.363Z
+Profile response SHA-256: 8518e42a7a0d6040af7b6573b923b69c6c9b4b1204d5d001cf43cbd5c473274c
+Latest visible post (UTC): 2026-12-27T20:23:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4320
+GET https://api.twitter.com/2/users/827258953926995969/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T07:12:28.869Z to 2026-12-28T07:12:29.235Z, HTTP 200, SHA-256 22a3532a97590de294a99174c29417753d05cc99277fa12c2d872e08c6ff380f
+Page 2: 2026-12-28T07:12:29.238Z to 2026-12-28T07:12:29.603Z, HTTP 200, SHA-256 48aad9143fb48b9ad419760133e7298d87c8705be2091ac43a603d1595176693
+Page 3: 2026-12-28T07:12:29.607Z to 2026-12-28T07:12:29.973Z, HTTP 200, SHA-256 87917d56d5adc1b6f5087cb8a94c0f20fb298f54701ab84c081b6727f823dee2
+Page 4: 2026-12-28T07:12:29.979Z to 2026-12-28T07:12:30.399Z, HTTP 200, SHA-256 3d02b6a3dc0143a1597978ac15314198fd233ebab0bce2907f6910e03424db8c
+Page 5: 2026-12-28T07:12:30.403Z to 2026-12-28T07:12:30.665Z, HTTP 200, SHA-256 9df10131f103e119adccce03bae644087d0ab6d13f143232b377e4d135090e83
+Private snapshot SHA-256 (uncompressed): fb1fdbd8792f47cd27f97a4d2e9d01269ee096da1412f10535dfe6ff7626eb7a
