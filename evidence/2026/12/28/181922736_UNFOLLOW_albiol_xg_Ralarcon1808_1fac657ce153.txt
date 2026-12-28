@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 181922736_UNFOLLOW_albiol_xg_Ralarcon1808_1fac657ce153
+Change: UNFOLLOW (inferred from account IDs)
+Source: @albiol_xg (ID 243153735) https://x.com/albiol_xg
+Target: @Ralarcon1808 (ID 1303593269415284736) https://x.com/Ralarcon1808
+X account fields (JSON extract): {"id":"1303593269415284736","name":"Racista del comportamiento humano.","username":"Ralarcon1808"}
+Observed at (UTC): 2026-12-28T18:19:22.736Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1520
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:54:29.835Z to 2026-12-28T05:54:30.262Z, HTTP 200, SHA-256 86169474d96eb3b1d8e602264aa2039bba547e4c67e9a5d60e408d9cbbe8f0ad
+Page 2: 2026-12-28T05:54:30.263Z to 2026-12-28T05:54:30.537Z, HTTP 200, SHA-256 b642d6054116fcd26a0231347534bf22c32de5c52a655e951d0c995e5974c629
+Private snapshot SHA-256 (uncompressed): 4d8bcaf93bfbb1aa1abdcb69d1a8db319593384840f0cfaaf0dad374bb54ad06
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1520
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T18:19:21.987Z to 2026-12-28T18:19:22.376Z, HTTP 200, SHA-256 d70b93c32fc41624f697b5c34b50953449fb495686829787527cdb6e80bcf7a4
+Page 2: 2026-12-28T18:19:22.381Z to 2026-12-28T18:19:22.736Z, HTTP 200, SHA-256 b642d6054116fcd26a0231347534bf22c32de5c52a655e951d0c995e5974c629
+Private snapshot SHA-256 (uncompressed): e855c3e46b2effc90abf7675670d1715c127ed4ec6fd9441897277ec1a191046
