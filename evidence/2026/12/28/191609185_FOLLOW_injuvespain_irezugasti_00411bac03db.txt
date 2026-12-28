@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 191609185_FOLLOW_injuvespain_irezugasti_00411bac03db
+Change: FOLLOW (inferred from account IDs)
+Source: @injuvespain (ID 70967375) https://x.com/injuvespain
+Target: @irezugasti (ID 1191065291050102785) https://x.com/irezugasti
+X account fields (JSON extract): {"id":"1191065291050102785","name":"Zugasti","username":"irezugasti"}
+Observed at (UTC): 2026-12-28T19:16:09.185Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1291
+GET https://api.twitter.com/2/users/70967375/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T11:01:05.098Z to 2026-12-28T11:01:05.482Z, HTTP 200, SHA-256 1720b837e9c3243a9073e378d3d753526b39aac30ba2519aad02dc5d971c9099
+Page 2: 2026-12-28T11:01:05.483Z to 2026-12-28T11:01:05.809Z, HTTP 200, SHA-256 3578dda70ead4edee5fdaf43b00ff39b38d67aaa78ac7980c0aacbce553f85f6
+Private snapshot SHA-256 (uncompressed): be97ac4ec15314e570927e1a396a8200dd541584da67a6d5db325b04bede7ec4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1292
+GET https://api.twitter.com/2/users/70967375/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T19:16:08.466Z to 2026-12-28T19:16:08.844Z, HTTP 200, SHA-256 b1b1b36175a198e914ef95b8652a697bb56e6b7d4e28df6881fa2283946d7edf
+Page 2: 2026-12-28T19:16:08.851Z to 2026-12-28T19:16:09.185Z, HTTP 200, SHA-256 6bb2fa1397d666ee61baf213ccfcf95889c4d692d9398cb6f496abe7d1c5652d
+Private snapshot SHA-256 (uncompressed): 931c1fefacf6fffcd263c606a7c8f09db20a4a6c324c5304db7b9468c6f811da
