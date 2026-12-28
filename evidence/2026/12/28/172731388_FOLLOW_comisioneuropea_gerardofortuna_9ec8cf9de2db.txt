@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 172731388_FOLLOW_comisioneuropea_gerardofortuna_9ec8cf9de2db
+Change: FOLLOW (inferred from account IDs)
+Source: @comisioneuropea (ID 39727960) https://x.com/comisioneuropea
+Target: @gerardofortuna (ID 2445029131) https://x.com/gerardofortuna
+X account fields (JSON extract): {"id":"2445029131","name":"Gerardo Fortuna","username":"gerardofortuna"}
+Observed at (UTC): 2026-12-28T17:27:31.388Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2521
+GET https://api.twitter.com/2/users/39727960/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T15:08:32.139Z to 2026-12-27T15:08:32.606Z, HTTP 200, SHA-256 35f35b8beaf12f8d831e34b364bbea5d3abc2b67b28225cb5833cadffafa2e4d
+Page 2: 2026-12-27T15:08:32.608Z to 2026-12-27T15:08:32.983Z, HTTP 200, SHA-256 383da3a2922966260ed9e800416459992d7f7a1cf5000402efe6da63fb71b6dc
+Page 3: 2026-12-27T15:08:32.985Z to 2026-12-27T15:08:33.286Z, HTTP 200, SHA-256 42de7b38aacb8996978ee76ef7c79ae392faadac6658346229391034a32ec87f
+Private snapshot SHA-256 (uncompressed): 490e135b03d48246f3f9454d7c5bcfd9a640cffda872ceeb675387e6c9197e86
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2522
+GET https://api.twitter.com/2/users/39727960/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T17:27:30.029Z to 2026-12-28T17:27:30.547Z, HTTP 200, SHA-256 44c877e79365b8c7ced301ea195ea17ca9e1bfcd149586882f402f12b3ceb7e7
+Page 2: 2026-12-28T17:27:30.549Z to 2026-12-28T17:27:30.957Z, HTTP 200, SHA-256 8be33b7266588462105bd32291afced38d04cefaf5036d6ba0807c690df293b3
+Page 3: 2026-12-28T17:27:30.960Z to 2026-12-28T17:27:31.388Z, HTTP 200, SHA-256 e850ea3a555e991ba68f53beb2c7584cf4b5131072316dccf6e89096f8b79784
+Private snapshot SHA-256 (uncompressed): 190e8e5dc1ef88e111413e46b2249c974f82ae9cdcf5d40c776c31e1c10571e8
