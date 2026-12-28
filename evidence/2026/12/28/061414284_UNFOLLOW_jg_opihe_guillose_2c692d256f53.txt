@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 061414284_UNFOLLOW_jg_opihe_guillose_2c692d256f53
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jg_opihe (ID 985537280) https://x.com/jg_opihe
+Target: @guillose (ID 311001836) https://x.com/guillose
+X account fields (JSON extract): {"id":"311001836","name":"Guillermo Llopis","username":"guillose"}
+Observed at (UTC): 2026-12-28T06:14:14.284Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1527
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T18:05:09.240Z to 2026-12-27T18:05:09.836Z, HTTP 200, SHA-256 81aa44aaebc4364faf2d2d62d57b69e38959390615da98eb865918f0d0351b82
+Page 2: 2026-12-27T18:05:09.840Z to 2026-12-27T18:05:10.132Z, HTTP 200, SHA-256 1e190ac870e8a5bf4f0a949613ef1d16d42a329fcbbf0fa60be197d44637a8fb
+Private snapshot SHA-256 (uncompressed): b68bc58d9a9bf1e204491bc0388d5c359c86a2603855058f9590988d09f179ef
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1526
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:14:13.472Z to 2026-12-28T06:14:13.934Z, HTTP 200, SHA-256 c010d265aedbcebbad822253e07b52e27e60b768bd3d18481c092e67ab3618a5
+Page 2: 2026-12-28T06:14:13.938Z to 2026-12-28T06:14:14.284Z, HTTP 200, SHA-256 fa57c74f687314dad8e99868ca4593b376f2090396e7afa4f2f3a4fdb5712808
+Private snapshot SHA-256 (uncompressed): 296273ace2a5f3e52f658187b25ed81665a157ee499306b5801c10e67567f371
