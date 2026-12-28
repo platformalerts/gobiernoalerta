@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002911673_FOLLOW_ppmadrid_Bart045603771_934cce872726.txt
+Original SHA-256: 1fff7dc224cc72eedb52d041c90a3bb1f5c09b8285ef7574d26593c500549ddc
+Change: FOLLOW @ppmadrid (ID 18979745) -> @Bart045603771 (ID 1535242346727620609)
+Original observation (UTC): 2026-12-28T00:29:11.673Z
+Verified at (UTC): 2026-12-28T00:59:24.531Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T00:29:15.239Z
+Profile response SHA-256: 803b84471c50767e9dc28b48a29f8b0b41d76c907d91db50232e3c023c3123e0
+Latest visible post (UTC): 2026-12-27T21:42:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6131
+GET https://api.twitter.com/2/users/18979745/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-28T00:59:21.888Z to 2026-12-28T00:59:22.377Z, HTTP 200, SHA-256 f0457b7bb2d45e7e33332bcb9932a749ac8803107e5142b46d6b7849da7786c3
+Page 2: 2026-12-28T00:59:22.379Z to 2026-12-28T00:59:22.752Z, HTTP 200, SHA-256 772f8e22cb35ab4d806c1e7d8d295847ab463a347fea784c033ccb203172ae62
+Page 3: 2026-12-28T00:59:22.756Z to 2026-12-28T00:59:23.154Z, HTTP 200, SHA-256 855312468bb730637f96cae55e9bc6e26f05eee1a09149bee1437a9ea8ca8282
+Page 4: 2026-12-28T00:59:23.157Z to 2026-12-28T00:59:23.506Z, HTTP 200, SHA-256 391ba48baac60b2da69e8ff48601daed80173b80ebd6aa1de7c2facf1602785e
+Page 5: 2026-12-28T00:59:23.509Z to 2026-12-28T00:59:23.885Z, HTTP 200, SHA-256 3f98ef36fdb1ace8ed037ab05e2af73b4ac4e961447af26fdced614a26125446
+Page 6: 2026-12-28T00:59:23.888Z to 2026-12-28T00:59:24.293Z, HTTP 200, SHA-256 dc1dede6c7aa821d26c7cdcb6dda663677b4dde102a54f6de4beb49d50994e4a
+Page 7: 2026-12-28T00:59:24.296Z to 2026-12-28T00:59:24.531Z, HTTP 200, SHA-256 42f8311cac40e7dc9a92dcadac2b21221892902447335da898f7a487468017d5
+Private snapshot SHA-256 (uncompressed): df229638e797710e5451872526faf91fcaa9d9288f065b2172d62d35b1c4261c
