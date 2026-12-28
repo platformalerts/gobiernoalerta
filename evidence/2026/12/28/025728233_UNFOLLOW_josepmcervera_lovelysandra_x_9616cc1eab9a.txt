@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 025728233_UNFOLLOW_josepmcervera_lovelysandra_x_9616cc1eab9a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @josepmcervera (ID 25165268) https://x.com/josepmcervera
+Target: @lovelysandra_x (ID 14090717) https://x.com/lovelysandra_x
+X account fields (JSON extract): {"id":"14090717","name":"Sandra A. Bullock","username":"lovelysandra_x"}
+Observed at (UTC): 2026-12-28T02:57:28.233Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3219
+GET https://api.twitter.com/2/users/25165268/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T21:17:24.600Z to 2026-12-26T21:17:25.020Z, HTTP 200, SHA-256 8f36720e522a24e355d875c48cbf48994af3ad7fb809ad2b9c830f5d7d6cb473
+Page 2: 2026-12-26T21:17:25.025Z to 2026-12-26T21:17:25.369Z, HTTP 200, SHA-256 30d9171508847670df981feeebac85cd577ad5de719baa5f0a7e5b48f5c51d22
+Page 3: 2026-12-26T21:17:25.373Z to 2026-12-26T21:17:25.811Z, HTTP 200, SHA-256 46d59eb8db7b3f4ec221fe2c5e79d1e99440e71a5a86e499fce518738a7da6ee
+Page 4: 2026-12-26T21:17:25.815Z to 2026-12-26T21:17:26.062Z, HTTP 200, SHA-256 13dc8e5cd3c5ebd9c585e66595bc781625cd8eab2344e5aaf506c11f10417abb
+Private snapshot SHA-256 (uncompressed): 37d60a86873171dd0abbb4c3f84fa5aaf14c552e01950b05074849df583caa7b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3218
+GET https://api.twitter.com/2/users/25165268/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T02:57:26.884Z to 2026-12-28T02:57:27.233Z, HTTP 200, SHA-256 8f36720e522a24e355d875c48cbf48994af3ad7fb809ad2b9c830f5d7d6cb473
+Page 2: 2026-12-28T02:57:27.237Z to 2026-12-28T02:57:27.587Z, HTTP 200, SHA-256 30d9171508847670df981feeebac85cd577ad5de719baa5f0a7e5b48f5c51d22
+Page 3: 2026-12-28T02:57:27.591Z to 2026-12-28T02:57:27.977Z, HTTP 200, SHA-256 8453885187f2d6475e9133a479bfe940859f57e246d782f4f1513452e5bda5cd
+Page 4: 2026-12-28T02:57:27.981Z to 2026-12-28T02:57:28.233Z, HTTP 200, SHA-256 d3a60807d5f13a4f49bb29fc48fec19ff70c99d1eb4d1dc847720887d286f93d
+Private snapshot SHA-256 (uncompressed): 6f7910955ff8c3cd3184d65e9d0de57ee8b9cb92b934efcc3ac5e2a730e914f5
