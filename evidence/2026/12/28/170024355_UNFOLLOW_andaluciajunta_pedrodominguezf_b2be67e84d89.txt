@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 170024355_UNFOLLOW_andaluciajunta_pedrodominguezf_b2be67e84d89
+Change: UNFOLLOW (inferred from account IDs)
+Source: @andaluciajunta (ID 384257137) https://x.com/andaluciajunta
+Target: @pedrodominguezf (ID 207097281) https://x.com/pedrodominguezf
+X account fields (JSON extract): {"id":"207097281","name":"Pedro Domínguez","username":"pedrodominguezf"}
+Observed at (UTC): 2026-12-28T17:00:24.355Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3683
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T11:43:17.497Z to 2026-12-28T11:43:17.965Z, HTTP 200, SHA-256 a672fe038c84092f6e698005f3af8d02e783c88a06cea1d34027b2f4add1c067
+Page 2: 2026-12-28T11:43:17.969Z to 2026-12-28T11:43:18.323Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-28T11:43:18.327Z to 2026-12-28T11:43:18.742Z, HTTP 200, SHA-256 7d6b646b2b4168d42e22338317478faabf1cda9e708d57f12b17bd331c39f494
+Page 4: 2026-12-28T11:43:18.745Z to 2026-12-28T11:43:19.099Z, HTTP 200, SHA-256 46607fc7238293a7ecc0b93c6c9922530c02d3de027f95b663ca13188d598edd
+Private snapshot SHA-256 (uncompressed): 71ec0f34b749bbe6ff8068248d4b4efcff5169c81a0ae9e36ffafc37777fa1c2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3682
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T17:00:22.552Z to 2026-12-28T17:00:23.065Z, HTTP 200, SHA-256 a672fe038c84092f6e698005f3af8d02e783c88a06cea1d34027b2f4add1c067
+Page 2: 2026-12-28T17:00:23.070Z to 2026-12-28T17:00:23.569Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-28T17:00:23.574Z to 2026-12-28T17:00:24.003Z, HTTP 200, SHA-256 1b1d8b6d9d3d09ca1f06772d9f893971c91ccc57447c7c8df2f9e6ac2c998d63
+Page 4: 2026-12-28T17:00:24.007Z to 2026-12-28T17:00:24.355Z, HTTP 200, SHA-256 d3cc78b14dce4e40f022c8e9906ca7b92c45e30be4bcb6e065238de38651ca96
+Private snapshot SHA-256 (uncompressed): 92381e6addeb3b15979dc6ce562ecb2cfc4915d3aea5626b66a4b6d9e780d5e0
