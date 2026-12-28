@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222818426_FOLLOW_oskarmatute_Cex_xxec_d24732b24a5d.txt
+Original SHA-256: 75acc93c60fc0a1cfc9f7261ef02106444232115e5a5438d52e414f9c6059465
+Change: FOLLOW @oskarmatute (ID 27675374) -> @Cex_xxec (ID 2030724302048468992)
+Original observation (UTC): 2026-12-28T22:28:18.426Z
+Verified at (UTC): 2026-12-28T22:58:25.687Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T22:28:20.039Z
+Profile response SHA-256: bfb39a4cdb04960d1b892b6e46bedff6371e55a343b8a1684ea35c086be1127d
+Latest visible post (UTC): 2026-12-28T22:26:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4119
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T22:58:23.857Z to 2026-12-28T22:58:24.261Z, HTTP 200, SHA-256 68d0c58b40455033a68b9b98fe28f135b7989ee8f24b5e639697f29a031d10d8
+Page 2: 2026-12-28T22:58:24.265Z to 2026-12-28T22:58:24.622Z, HTTP 200, SHA-256 c42d0591bfb447c530401b356bbe83c98f802c5f6135e782c7f73bf705092711
+Page 3: 2026-12-28T22:58:24.627Z to 2026-12-28T22:58:25.038Z, HTTP 200, SHA-256 c90a640312b0ff0f98d8acae2633e591704be60b571b3c46f05491e429421f3c
+Page 4: 2026-12-28T22:58:25.042Z to 2026-12-28T22:58:25.412Z, HTTP 200, SHA-256 8d6084213732a9bcc7d64edca040f7e974e902f8cc6eefc03574a8b59b656160
+Page 5: 2026-12-28T22:58:25.417Z to 2026-12-28T22:58:25.687Z, HTTP 200, SHA-256 8e67a9f155ab6ca3ed44746a0cc5c85bd059f0c9e14a07c8aae7e2c38b787d51
+Private snapshot SHA-256 (uncompressed): 36576b9c68c94748b5d9035cffdf032cc81a9507822b3aad5dc98f07c23aa1b6
