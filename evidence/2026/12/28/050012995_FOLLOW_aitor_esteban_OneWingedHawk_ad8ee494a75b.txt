@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 050012995_FOLLOW_aitor_esteban_OneWingedHawk_ad8ee494a75b
+Change: FOLLOW (inferred from account IDs)
+Source: @aitor_esteban (ID 158442670) https://x.com/aitor_esteban
+Target: @OneWingedHawk (ID 1742659148368465921) https://x.com/OneWingedHawk
+X account fields (JSON extract): {"id":"1742659148368465921","name":"Franck ♱ ✠","username":"OneWingedHawk"}
+Observed at (UTC): 2026-12-28T05:00:12.995Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1979
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T18:14:21.207Z to 2026-12-27T18:14:21.639Z, HTTP 200, SHA-256 92a7a44a0ec9ee237b41d9628711b4f4fcceefcb940d3c5d021b440cef802a0c
+Page 2: 2026-12-27T18:14:21.644Z to 2026-12-27T18:14:22.067Z, HTTP 200, SHA-256 2df3cf0c49326adcdc0aedfcaa4b9c791d0f36cc29c41fa9cbdeb332f87d514b
+Private snapshot SHA-256 (uncompressed): e41bc7cf74e0c84094a0640576da7ab674d7da942bbdc9278a7f5a96f2ac7178
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1980
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:00:12.196Z to 2026-12-28T05:00:12.600Z, HTTP 200, SHA-256 2b3c77b267be782ef304338cc8a2ea65f3370d335e11dfb2640721e3041f966b
+Page 2: 2026-12-28T05:00:12.602Z to 2026-12-28T05:00:12.995Z, HTTP 200, SHA-256 146ce600e708644ff22a2f21bb5f6fbdf71913bc3c4043b158649dfe0dc01d21
+Private snapshot SHA-256 (uncompressed): 24eda197404a44e4434fb1d811d11883b0e2b9e92459ba416145b6b71382982c
