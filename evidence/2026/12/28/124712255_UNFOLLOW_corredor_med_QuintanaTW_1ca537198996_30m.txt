@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124712255_UNFOLLOW_corredor_med_QuintanaTW_1ca537198996.txt
+Original SHA-256: 0c0edbd0d67f31d58f01cff1cd62dbe7ae58d749368cf5c519e8bbd9e6e9e218
+Change: UNFOLLOW @corredor_med (ID 793575920950992897) -> @QuintanaTW (ID 981937280607817733)
+Original observation (UTC): 2026-12-28T12:47:12.255Z
+Verified at (UTC): 2026-12-28T13:17:13.195Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T12:47:21.133Z
+Profile response SHA-256: 2f4a17812ea4c1ee8f7ce27c85b478cbd116380287574ad6b86a71c4a48a724d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 730
+GET https://api.twitter.com/2/users/793575920950992897/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T13:17:12.842Z to 2026-12-28T13:17:13.195Z, HTTP 200, SHA-256 d2996dce9538aa94af2a8015ec2a7c3de6cffe1ac9a809cc73fa1aec660e6677
+Private snapshot SHA-256 (uncompressed): be978da0386358499695507b5f92f5768d2d2c77683e0648fbe10be22672f66e
