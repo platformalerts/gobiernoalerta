@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094310709_FOLLOW_mtelladof_marcorubio_c88afaf5ee6a.txt
+Original SHA-256: 18a3e3132f7fc25d0508131c52138b9c46f6e598e194c062852f63d0b7f7eb8f
+Change: FOLLOW @mtelladof (ID 294046649) -> @marcorubio (ID 15745368)
+Original observation (UTC): 2026-12-28T09:43:10.709Z
+Verified at (UTC): 2026-12-28T10:13:19.558Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T09:43:15.061Z
+Profile response SHA-256: e4b50ba76f7a185d42603c7a5f55f8e1b758b38870fe5c5a043ea371c4e5068f
+Latest visible post (UTC): 2026-12-28T07:33:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6088
+GET https://api.twitter.com/2/users/294046649/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-28T10:13:16.887Z to 2026-12-28T10:13:17.269Z, HTTP 200, SHA-256 5902fed85410f3da20d39a0199a45a4b437ebd6905c4319fd4ee66a95df144f0
+Page 2: 2026-12-28T10:13:17.274Z to 2026-12-28T10:13:17.686Z, HTTP 200, SHA-256 4223a5585c22eb560733d797ac680a378a9d8253839b8bb07c31bcdf9fa0dc79
+Page 3: 2026-12-28T10:13:17.689Z to 2026-12-28T10:13:18.019Z, HTTP 200, SHA-256 d8414fb2c720b059655a529ad06ce36850662ef4247df73acd279cb882d1006d
+Page 4: 2026-12-28T10:13:18.022Z to 2026-12-28T10:13:18.353Z, HTTP 200, SHA-256 b1617e0b70470871b55ee0ae12e94a847a89ac7aa13766c9c44c92b06103971c
+Page 5: 2026-12-28T10:13:18.356Z to 2026-12-28T10:13:18.892Z, HTTP 200, SHA-256 c06b772af61b3e173f1859c42b914ce3b1183130831113786e9bfa30b1d9aee9
+Page 6: 2026-12-28T10:13:18.895Z to 2026-12-28T10:13:19.317Z, HTTP 200, SHA-256 e2f34e132d83bd365a63ddccf500374b89a8df22d4812712465b8b2fe41f4770
+Page 7: 2026-12-28T10:13:19.322Z to 2026-12-28T10:13:19.558Z, HTTP 200, SHA-256 3c9cf84626aa0aefb10fe329ce63bd97b9f6f81e18746a6898cc4aadd0927c60
+Private snapshot SHA-256 (uncompressed): de7814dbbfb77f4a359364f3245d2c18f8a5a228f307fae062574c5da499c888
