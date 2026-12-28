@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 124806421_FOLLOW_pabloechenique_irezugasti_c27ca7623c8d
+Change: FOLLOW (inferred from account IDs)
+Source: @pabloechenique (ID 25555639) https://x.com/pabloechenique
+Target: @irezugasti (ID 1191065291050102785) https://x.com/irezugasti
+X account fields (JSON extract): {"id":"1191065291050102785","name":"Zugasti","username":"irezugasti"}
+Observed at (UTC): 2026-12-28T12:48:06.421Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2598
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T09:24:21.789Z to 2026-12-28T09:24:22.117Z, HTTP 200, SHA-256 79859deaae9fe162b1c8a4cbfa1e4428cb78f5020ce034418400a8051be09edd
+Page 2: 2026-12-28T09:24:22.120Z to 2026-12-28T09:24:22.509Z, HTTP 200, SHA-256 ad9052fbe6edc2cba264eeb2a94d86d092c2ba9632d25ff52e0b1935bf4ba0f9
+Page 3: 2026-12-28T09:24:22.513Z to 2026-12-28T09:24:22.853Z, HTTP 200, SHA-256 3fbb6e2dc4151acac53fa05f34f399fd98aa61487a24411c35c5c9d3c95077f3
+Private snapshot SHA-256 (uncompressed): f009676258ceb41c932f02510eb7d84b4e6d10be8e9087f37ba4a54c4805aac3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2599
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T12:48:05.255Z to 2026-12-28T12:48:05.627Z, HTTP 200, SHA-256 d8f631ef2fe14262a3d6379c1a04703c54e6d4be4ec42821a8e0db8f07dc8ecb
+Page 2: 2026-12-28T12:48:05.630Z to 2026-12-28T12:48:06.053Z, HTTP 200, SHA-256 fdd4ac976f457eb808f61b605fe1d1f381f5261192c48edd432a8d39e1e51377
+Page 3: 2026-12-28T12:48:06.056Z to 2026-12-28T12:48:06.421Z, HTTP 200, SHA-256 03f85e58b1dc3dcc9edbacd27696b942f4fc2bfe340f2088fb8cb5cc44f750ff
+Private snapshot SHA-256 (uncompressed): f969fe66ffa90d0fd4dcbfe67fa19abfa99e92acce3813008d609bde108c010c
