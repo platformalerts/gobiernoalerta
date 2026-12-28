@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025728233_UNFOLLOW_josepmcervera_lovelysandra_x_9616cc1eab9a.txt
+Original SHA-256: 1c23a9ad1b6fa463ffc800801b680b11da40c5758e7932138326a9ec50e06f5c
+Change: UNFOLLOW @josepmcervera (ID 25165268) -> @lovelysandra_x (ID 14090717)
+Original observation (UTC): 2026-12-28T02:57:28.233Z
+Verified at (UTC): 2026-12-28T03:27:33.272Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-28T02:57:35.824Z
+Profile response SHA-256: 60e9b00ad6b97728c99597f4be1f5231d8bc2cedeeb09bc1347641974cb88068
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3218
+GET https://api.twitter.com/2/users/25165268/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T03:27:31.916Z to 2026-12-28T03:27:32.270Z, HTTP 200, SHA-256 8f36720e522a24e355d875c48cbf48994af3ad7fb809ad2b9c830f5d7d6cb473
+Page 2: 2026-12-28T03:27:32.274Z to 2026-12-28T03:27:32.633Z, HTTP 200, SHA-256 30d9171508847670df981feeebac85cd577ad5de719baa5f0a7e5b48f5c51d22
+Page 3: 2026-12-28T03:27:32.636Z to 2026-12-28T03:27:33.007Z, HTTP 200, SHA-256 8453885187f2d6475e9133a479bfe940859f57e246d782f4f1513452e5bda5cd
+Page 4: 2026-12-28T03:27:33.009Z to 2026-12-28T03:27:33.272Z, HTTP 200, SHA-256 d3a60807d5f13a4f49bb29fc48fec19ff70c99d1eb4d1dc847720887d286f93d
+Private snapshot SHA-256 (uncompressed): 0f428a6dfe65003f7d065bab2e30b3480926a46e83f2976ebe105e3e250be8af
