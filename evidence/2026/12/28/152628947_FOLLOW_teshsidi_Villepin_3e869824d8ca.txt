@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 152628947_FOLLOW_teshsidi_Villepin_3e869824d8ca
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @Villepin (ID 29499020) https://x.com/Villepin
+X account fields (JSON extract): {"id":"29499020","name":"Dominique de Villepin","username":"Villepin"}
+Observed at (UTC): 2026-12-28T15:26:28.947Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2933
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T12:39:25.487Z to 2026-12-28T12:39:25.922Z, HTTP 200, SHA-256 0e20358a282428a649e814e747ff9b62bc612d7b7ab6afcc77be24ba0ee68030
+Page 2: 2026-12-28T12:39:25.925Z to 2026-12-28T12:39:26.346Z, HTTP 200, SHA-256 c859d3ab237e6a4dcdae62455c20decefd08fe9b2b64130c88dfeb1f16deec79
+Page 3: 2026-12-28T12:39:26.353Z to 2026-12-28T12:39:26.867Z, HTTP 200, SHA-256 d04b41fd5d60dd1a03888e6b8560f3f58eca4e3815e04d4c8bbf101b11051c0e
+Private snapshot SHA-256 (uncompressed): d56ab6af7d0422115f5eaa4573cced42f033bbca2c6429b3139deed3501ec1ff
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2936
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T15:26:27.667Z to 2026-12-28T15:26:28.019Z, HTTP 200, SHA-256 4b1945a481b38fcb1d6618eec40a7647450d9e8b1a015db0f6bcace79aa768e5
+Page 2: 2026-12-28T15:26:28.021Z to 2026-12-28T15:26:28.561Z, HTTP 200, SHA-256 77ccb76fe34ab781a27dcdd05e7b9169ce0edbbe2cbb93e5d42f08132d405426
+Page 3: 2026-12-28T15:26:28.563Z to 2026-12-28T15:26:28.947Z, HTTP 200, SHA-256 64aa80d2f3e30999533de10df374cd86f0d401383d32dc42b2c458d15ee6f6e5
+Private snapshot SHA-256 (uncompressed): 7d3acd3d44419ee218ecc92ceb0bc61c5de0b8bae39e06836f108e8cad28a76f
