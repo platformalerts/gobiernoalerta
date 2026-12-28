@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181826933_FOLLOW_juan_ggallardo_nayaradlatorre_204c4423b35b.txt
+Original SHA-256: bfd1e77f023f2cb5f41352667e4c6a3a7754a3c87043528c972516941744f2bf
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @nayaradlatorre (ID 1683445392149475331)
+Original observation (UTC): 2026-12-28T18:18:26.933Z
+Verified at (UTC): 2026-12-28T18:48:34.406Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T18:18:30.356Z
+Profile response SHA-256: 2cac3766294f55ad1ebe36b721c0c457048f67e9878bdff02bd58bdf987d2cbf
+Latest visible post (UTC): 2026-12-23T12:41:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3437
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T18:48:32.850Z to 2026-12-28T18:48:33.282Z, HTTP 200, SHA-256 af373d741897d2a6d6a6390a852c1d31bb2d7919d00f3305454c5f9ad2455fe8
+Page 2: 2026-12-28T18:48:33.285Z to 2026-12-28T18:48:33.698Z, HTTP 200, SHA-256 46b144f3285d97cde010567f44ea7d9b247fb8300bc4c6e1f6720f932907e7dc
+Page 3: 2026-12-28T18:48:33.704Z to 2026-12-28T18:48:34.125Z, HTTP 200, SHA-256 9f90a44968c7d8ed20f42dfdbabe9cf6e84a5bc34a302d009ad79f9e79b002af
+Page 4: 2026-12-28T18:48:34.129Z to 2026-12-28T18:48:34.406Z, HTTP 200, SHA-256 49d2e00c13c6c408d35a092d11bd961715477d9c5276bc597429354b50c6bac1
+Private snapshot SHA-256 (uncompressed): ec2a63d159564f569ca284c99f562f26443e993159f1bf56f2bea11398cc29c8
