@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 023335475_FOLLOW_margaprohens_IBSalut__e8437f06d7ef
+Change: FOLLOW (inferred from account IDs)
+Source: @margaprohens (ID 361322719) https://x.com/margaprohens
+Target: @IBSalut_ (ID 2033849820012802048) https://x.com/IBSalut_
+X account fields (JSON extract): {"id":"2033849820012802048","name":"IBSalut","username":"IBSalut_"}
+Observed at (UTC): 2026-12-28T02:33:35.475Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1799
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:52:10.257Z to 2026-12-26T06:52:10.651Z, HTTP 200, SHA-256 b10a2c2dee9f619047b836ba784a945c681cc169d3f6a8c034a125fd87f00051
+Page 2: 2026-12-26T06:52:10.654Z to 2026-12-26T06:52:11.102Z, HTTP 200, SHA-256 396e012b5a99242407340e1a1a039ed75d18e4297856cde32ca7b449103f2acf
+Private snapshot SHA-256 (uncompressed): 5fd35fa7e541a19fe4c028486bbdf187686f7863fa059972a75e888f9cb699a0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1800
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T02:33:34.742Z to 2026-12-28T02:33:35.109Z, HTTP 200, SHA-256 e4f191080f19fd0400745e72f5edacac6b9ac2ddc1d5f4de6135b444466dd7e1
+Page 2: 2026-12-28T02:33:35.114Z to 2026-12-28T02:33:35.475Z, HTTP 200, SHA-256 8cb6e79250e326e02755de6edbad0094657efe2104bd9e4915702406fcd30e11
+Private snapshot SHA-256 (uncompressed): 51453c2b5380dc912f9b3628d3aff86dc2bef26638b97c09fc4bf190c5aea61c
