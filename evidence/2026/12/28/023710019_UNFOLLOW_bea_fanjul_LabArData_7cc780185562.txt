@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 023710019_UNFOLLOW_bea_fanjul_LabArData_7cc780185562
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bea_fanjul (ID 320145391) https://x.com/bea_fanjul
+Target: @LabArData (ID 1233019266796072960) https://x.com/LabArData
+X account fields (JSON extract): {"id":"1233019266796072960","name":"Lab-Ar","username":"LabArData"}
+Observed at (UTC): 2026-12-28T02:37:10.019Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1971
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T16:01:19.145Z to 2026-12-27T16:01:19.544Z, HTTP 200, SHA-256 06f7f8c40783770c601bd8c7fb50d3f1abb2be196fd0b22acb94648757593acc
+Page 2: 2026-12-27T16:01:19.547Z to 2026-12-27T16:01:19.909Z, HTTP 200, SHA-256 9dd8d8cbaceb0e04cc9da96a408ea21447137a687ec5e20bae9672c4e25d911d
+Private snapshot SHA-256 (uncompressed): dc19acf3bcf2e978619f09dfee8e528e672674242756e5a51fc73fbbe6b6fe34
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1970
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T02:37:09.296Z to 2026-12-28T02:37:09.666Z, HTTP 200, SHA-256 24c12e250c1975861ea2f9462a42edfa4bdc8a8422a742ab030aae3c5642e343
+Page 2: 2026-12-28T02:37:09.669Z to 2026-12-28T02:37:10.019Z, HTTP 200, SHA-256 afb03bd2139292ab3ad1c13bbbee4d54cbbd61b053484465988d956c29e30390
+Private snapshot SHA-256 (uncompressed): 9ad481d3dfc960be286b3e3629c66a80ef32a98f1bde6c8cccbac6e4fa43f11a
