@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175817533_UNFOLLOW_monicaoltra_tzanquol_fadde2f744cf.txt
+Original SHA-256: c90e77fe8f7b0122564f6f8403fdc02c76d36e48490d22f0d77522d7ce6ee1db
+Change: UNFOLLOW @monicaoltra (ID 197863865) -> @tzanquol (ID 1070324638247542784)
+Original observation (UTC): 2026-12-28T17:58:17.533Z
+Verified at (UTC): 2026-12-28T18:28:21.815Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T17:58:27.330Z
+Profile response SHA-256: e5adbe0a8831a69c7812f9fa9cc15ba6b3f3195b8a2453bd8784021a48dd276a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4354
+GET https://api.twitter.com/2/users/197863865/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T18:28:19.496Z to 2026-12-28T18:28:20.080Z, HTTP 200, SHA-256 27be36134c8c05f37d306da3bcdce217748a466faf2844e577b85f391ccdbf63
+Page 2: 2026-12-28T18:28:20.083Z to 2026-12-28T18:28:20.566Z, HTTP 200, SHA-256 6baae36ef2bf76cfe02165dfdbd9fd84bee4a4bb33df4c92b33c0ff112a8f13a
+Page 3: 2026-12-28T18:28:20.573Z to 2026-12-28T18:28:20.967Z, HTTP 200, SHA-256 d57ab470ff00ddd2cb2648cfb01218702536b36cb0386d1c72ae4856f2dd3f4e
+Page 4: 2026-12-28T18:28:20.972Z to 2026-12-28T18:28:21.476Z, HTTP 200, SHA-256 1aefcb1dc81378977e3a7979cd8dad61a7bd16efade702477ff23c629ca1ab24
+Page 5: 2026-12-28T18:28:21.478Z to 2026-12-28T18:28:21.815Z, HTTP 200, SHA-256 1296a16c6fc20a2d3ef2726653bddf10843e7fbc6ac9b5d5bbc147ad93b5f13b
+Private snapshot SHA-256 (uncompressed): 3b0a57b02c40a20f45501427fe972d84c4e2a8780509b5a61ca06f016ecf2f11
