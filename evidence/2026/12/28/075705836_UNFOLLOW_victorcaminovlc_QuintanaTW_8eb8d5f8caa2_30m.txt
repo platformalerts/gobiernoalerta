@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075705836_UNFOLLOW_victorcaminovlc_QuintanaTW_8eb8d5f8caa2.txt
+Original SHA-256: 1abce50f1b9f2b08b7eae952017fc13f22c61f7a50eb5caed750b83e8dcaf67e
+Change: UNFOLLOW @victorcaminovlc (ID 295284777) -> @QuintanaTW (ID 981937280607817733)
+Original observation (UTC): 2026-12-28T07:57:05.836Z
+Verified at (UTC): 2026-12-28T08:27:09.371Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T07:57:09.305Z
+Profile response SHA-256: 2f4a17812ea4c1ee8f7ce27c85b478cbd116380287574ad6b86a71c4a48a724d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3620
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T08:27:07.931Z to 2026-12-28T08:27:08.285Z, HTTP 200, SHA-256 54e603ef0e06f391ea9d786acc369257f70dceee13a5b6fcc2865aa9ea91bfed
+Page 2: 2026-12-28T08:27:08.288Z to 2026-12-28T08:27:08.680Z, HTTP 200, SHA-256 a802926758b1f694697bdf657af6704030bfd6b86c5baabc50eb129e0af1357e
+Page 3: 2026-12-28T08:27:08.683Z to 2026-12-28T08:27:09.035Z, HTTP 200, SHA-256 80ad56ddaecba8a8cd99ed8af5dea4017a29fba936b217692e7c448b06792012
+Page 4: 2026-12-28T08:27:09.038Z to 2026-12-28T08:27:09.371Z, HTTP 200, SHA-256 583c24d5bd7bd7a0e10ffa71177da43c498c4928881f189f731271e4c588321b
+Private snapshot SHA-256 (uncompressed): adbb762aee38a92ee17f526eebb463ec989b05c8d5e29b06c429082fe06666e6
