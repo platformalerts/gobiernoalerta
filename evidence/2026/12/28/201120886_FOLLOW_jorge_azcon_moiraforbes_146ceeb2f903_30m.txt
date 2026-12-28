@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201120886_FOLLOW_jorge_azcon_moiraforbes_146ceeb2f903.txt
+Original SHA-256: 19d735a83149cfd6665149049cbc1a12a3bbb6704dc9927731e39390044f71c2
+Change: FOLLOW @jorge_azcon (ID 270827206) -> @moiraforbes (ID 42212356)
+Original observation (UTC): 2026-12-28T20:11:20.886Z
+Verified at (UTC): 2026-12-28T20:41:22.748Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T20:11:22.126Z
+Profile response SHA-256: 87290fc5b45a6e0100122452469d112a7a6d34eb81e53291671d81ede5d88b85
+Latest visible post (UTC): 2025-10-03T22:31:23Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1152
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T20:41:21.985Z to 2026-12-28T20:41:22.476Z, HTTP 200, SHA-256 d64e5aa7302e50c5acebc24f44f1e2ae9be37a1673074341ad8b628a6a3e1741
+Page 2: 2026-12-28T20:41:22.479Z to 2026-12-28T20:41:22.748Z, HTTP 200, SHA-256 58c469449f8713ddcc6f1824593cc587c21b32a6d8f7619b4d6bc66b2cca0511
+Private snapshot SHA-256 (uncompressed): 4aee28efad87c7352f78c1aafd268902f863b7c59a4cbb3ec24e19f33be3793d
