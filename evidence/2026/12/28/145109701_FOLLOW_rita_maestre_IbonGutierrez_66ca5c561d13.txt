@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 145109701_FOLLOW_rita_maestre_IbonGutierrez_66ca5c561d13
+Change: FOLLOW (inferred from account IDs)
+Source: @rita_maestre (ID 2495032879) https://x.com/rita_maestre
+Target: @IbonGutierrez (ID 2889443158) https://x.com/IbonGutierrez
+X account fields (JSON extract): {"id":"2889443158","name":"Ibnn","username":"IbonGutierrez"}
+Observed at (UTC): 2026-12-28T14:51:09.701Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2547
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T08:05:04.529Z to 2026-12-28T08:05:04.991Z, HTTP 200, SHA-256 bcfc4134b99cc67275c0643baa373220d8b1cb1cb57bb84eb47922cd41f05dae
+Page 2: 2026-12-28T08:05:04.994Z to 2026-12-28T08:05:05.402Z, HTTP 200, SHA-256 61941d0557a2626b262e1ad27c224aec776b720c0f5f66c73314027a97722afc
+Page 3: 2026-12-28T08:05:05.408Z to 2026-12-28T08:05:06.031Z, HTTP 200, SHA-256 4333f274d2855c74372059f9586727f36bc2ee671689347bf673dbe2dec3350c
+Private snapshot SHA-256 (uncompressed): 147237f6a1aab1403e3682ac440877abfa831d0c354fe0ab7aeb91618e5a0603
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2548
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T14:51:08.585Z to 2026-12-28T14:51:09.006Z, HTTP 200, SHA-256 2cca80931330d3f59dc872962606f85403b99e99923eda9eadfca46a67eb94bf
+Page 2: 2026-12-28T14:51:09.008Z to 2026-12-28T14:51:09.370Z, HTTP 200, SHA-256 c240d6a1798b8640b2b606b56c604a5b3fd4e28cf7cc27f98c0fdc87ce8d70d3
+Page 3: 2026-12-28T14:51:09.373Z to 2026-12-28T14:51:09.701Z, HTTP 200, SHA-256 7f803e595a2cf326a7d02ade9b1b361b6ab39645063e8a1303c550d5565159f9
+Private snapshot SHA-256 (uncompressed): eb796673d70931c7fae6c85bd7c5793467e8390088b15ff1de038a854008957d
