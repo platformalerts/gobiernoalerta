@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 174625841_FOLLOW_jon_echeverria__worldoftardiz_bcecdcba4d10
+Change: FOLLOW (inferred from account IDs)
+Source: @jon_echeverria_ (ID 1184913506522546176) https://x.com/jon_echeverria_
+Target: @worldoftardiz (ID 1560171222977101824) https://x.com/worldoftardiz
+X account fields (JSON extract): {"id":"1560171222977101824","name":"Aritzzzz","username":"worldoftardiz"}
+Observed at (UTC): 2026-12-28T17:46:25.841Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1093
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T02:57:18.284Z to 2026-12-28T02:57:18.634Z, HTTP 200, SHA-256 bbc7f7cd582973739aa3088b28a657f921bae8f4bbfbfb4264190f235bf65122
+Page 2: 2026-12-28T02:57:18.635Z to 2026-12-28T02:57:18.834Z, HTTP 200, SHA-256 1aa54dc4b20a9d9770989558763541b54e9549d9d3366bb04d1a5da75e5a78a2
+Private snapshot SHA-256 (uncompressed): 44a4ba2d3f530bd6d8a6383ca1f1fa2c000911da320eb3ac94e38db5cce34399
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1095
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T17:46:25.168Z to 2026-12-28T17:46:25.553Z, HTTP 200, SHA-256 c503fc03a901525b19a9c276a47a2a840d9844c8a2f80f42ef62206a31160094
+Page 2: 2026-12-28T17:46:25.558Z to 2026-12-28T17:46:25.841Z, HTTP 200, SHA-256 b8352c385e4e39f91e83e341691a98547a66a9e8802fa30e2b881cd34065e114
+Private snapshot SHA-256 (uncompressed): b0cd9ec109a16d6a19d6fdf54797dcbbd46729265c6375b7b2402dcc44f0d4b0
