@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172731388_FOLLOW_comisioneuropea_gerardofortuna_9ec8cf9de2db.txt
+Original SHA-256: 251e100f6efa752680d0a787bcf57a5bad7eb61230aff8149c77804d37240006
+Change: FOLLOW @comisioneuropea (ID 39727960) -> @gerardofortuna (ID 2445029131)
+Original observation (UTC): 2026-12-28T17:27:31.388Z
+Verified at (UTC): 2026-12-28T17:57:32.905Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T17:27:38.768Z
+Profile response SHA-256: f49882624e955ca1af9625e4926a0874332a4cc35993a4e896ad1ff09deb32ec
+Latest visible post (UTC): 2026-12-28T15:41:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2522
+GET https://api.twitter.com/2/users/39727960/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T17:57:31.844Z to 2026-12-28T17:57:32.225Z, HTTP 200, SHA-256 44c877e79365b8c7ced301ea195ea17ca9e1bfcd149586882f402f12b3ceb7e7
+Page 2: 2026-12-28T17:57:32.230Z to 2026-12-28T17:57:32.601Z, HTTP 200, SHA-256 8be33b7266588462105bd32291afced38d04cefaf5036d6ba0807c690df293b3
+Page 3: 2026-12-28T17:57:32.604Z to 2026-12-28T17:57:32.905Z, HTTP 200, SHA-256 e850ea3a555e991ba68f53beb2c7584cf4b5131072316dccf6e89096f8b79784
+Private snapshot SHA-256 (uncompressed): 36c389cc06faef5e682eefcd02b108291f2430996129e3f1f31307993cbeb3ee
