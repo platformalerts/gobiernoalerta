@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152628947_FOLLOW_teshsidi_ecodiuku_f9e3491aafe1.txt
+Original SHA-256: 1db5ad9e4feb5aa43abc99fc9ba2bdcb1650c7519e8c9310df678f83172f6c11
+Change: FOLLOW @teshsidi (ID 1266577880) -> @ecodiuku (ID 214232273)
+Original observation (UTC): 2026-12-28T15:26:28.947Z
+Verified at (UTC): 2026-12-28T15:56:31.150Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T15:26:31.596Z
+Profile response SHA-256: 0cde88a576c797da3624d8a484be74d4fa4eb408c6092bad930ef5f87842482b
+Latest visible post (UTC): 2026-12-28T09:52:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2936
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T15:56:29.841Z to 2026-12-28T15:56:30.313Z, HTTP 200, SHA-256 4b1945a481b38fcb1d6618eec40a7647450d9e8b1a015db0f6bcace79aa768e5
+Page 2: 2026-12-28T15:56:30.315Z to 2026-12-28T15:56:30.713Z, HTTP 200, SHA-256 77ccb76fe34ab781a27dcdd05e7b9169ce0edbbe2cbb93e5d42f08132d405426
+Page 3: 2026-12-28T15:56:30.719Z to 2026-12-28T15:56:31.150Z, HTTP 200, SHA-256 64aa80d2f3e30999533de10df374cd86f0d401383d32dc42b2c458d15ee6f6e5
+Private snapshot SHA-256 (uncompressed): 5fd2e7b103799100896396f77de825580d26bdb441c20ba6aee20833d15515e2
