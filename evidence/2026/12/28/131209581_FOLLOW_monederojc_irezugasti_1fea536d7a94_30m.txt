@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131209581_FOLLOW_monederojc_irezugasti_1fea536d7a94.txt
+Original SHA-256: 3d5311551c5d227d5625e190a7bd63fd0ad8ba57ac175b5d39da549e97a030a0
+Change: FOLLOW @monederojc (ID 108670198) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-28T13:12:09.581Z
+Verified at (UTC): 2026-12-28T13:42:17.634Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T13:12:17.301Z
+Profile response SHA-256: 07836170d2bd9df243d21a6142091033f124de60f26e081710c57c307255e8b6
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1726
+GET https://api.twitter.com/2/users/108670198/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T13:42:16.849Z to 2026-12-28T13:42:17.293Z, HTTP 200, SHA-256 08edf8d0a5ed2ed910739d11c2d7458b7a52cb48e1d3ea3d56f3fd8ac8e3c02f
+Page 2: 2026-12-28T13:42:17.297Z to 2026-12-28T13:42:17.634Z, HTTP 200, SHA-256 80918c71bc82bf4784b482310057d6445901115d9831ce9f73990660a6da1f9f
+Private snapshot SHA-256 (uncompressed): 10027a35eaeacbbc5f63b04b69a50319cd3270d469e3421b4c1bd0ce9cf3e307
