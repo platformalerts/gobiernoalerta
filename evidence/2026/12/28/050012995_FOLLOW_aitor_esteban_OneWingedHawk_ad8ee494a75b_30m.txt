@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050012995_FOLLOW_aitor_esteban_OneWingedHawk_ad8ee494a75b.txt
+Original SHA-256: 410578de44ba40b244bbcfb57a6aadb0708fab76306019786696d2a2398603b5
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @OneWingedHawk (ID 1742659148368465921)
+Original observation (UTC): 2026-12-28T05:00:12.995Z
+Verified at (UTC): 2026-12-28T05:30:20.682Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T05:00:18.480Z
+Profile response SHA-256: a7fe72617179cb8a1958d23f5e28d8342fdc1d890894bcb14f9ae42d5e3c06d5
+Latest visible post (UTC): 2026-12-28T03:04:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1980
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:30:19.860Z to 2026-12-28T05:30:20.296Z, HTTP 200, SHA-256 2b3c77b267be782ef304338cc8a2ea65f3370d335e11dfb2640721e3041f966b
+Page 2: 2026-12-28T05:30:20.299Z to 2026-12-28T05:30:20.682Z, HTTP 200, SHA-256 146ce600e708644ff22a2f21bb5f6fbdf71913bc3c4043b158649dfe0dc01d21
+Private snapshot SHA-256 (uncompressed): 73a57f1eed11662b8e4493b41e65b2f06071b0aed9e481046b483f3dc5371715
