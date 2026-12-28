@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174625841_FOLLOW_jon_echeverria__victorguinot_29ad10f7a454.txt
+Original SHA-256: bb69094cfa077e1d824f32d0073e9d90b788ac0e76e70d0a551c409964189f0e
+Change: FOLLOW @jon_echeverria_ (ID 1184913506522546176) -> @victorguinot (ID 130892872)
+Original observation (UTC): 2026-12-28T17:46:25.841Z
+Verified at (UTC): 2026-12-28T18:16:31.449Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T17:46:32.907Z
+Profile response SHA-256: a45f47500c385f17f81962c02359e5a988279150e7d11c40f95d0933c60ef144
+Latest visible post (UTC): 2026-12-27T21:17:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1095
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T18:16:30.844Z to 2026-12-28T18:16:31.184Z, HTTP 200, SHA-256 c503fc03a901525b19a9c276a47a2a840d9844c8a2f80f42ef62206a31160094
+Page 2: 2026-12-28T18:16:31.187Z to 2026-12-28T18:16:31.449Z, HTTP 200, SHA-256 b8352c385e4e39f91e83e341691a98547a66a9e8802fa30e2b881cd34065e114
+Private snapshot SHA-256 (uncompressed): 0736075dae427ded94dad92e0962a5682af27dd2a44d96981b9e416ecb5efb0d
