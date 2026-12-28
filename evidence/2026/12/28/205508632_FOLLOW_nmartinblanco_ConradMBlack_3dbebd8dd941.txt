@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 205508632_FOLLOW_nmartinblanco_ConradMBlack_3dbebd8dd941
+Change: FOLLOW (inferred from account IDs)
+Source: @nmartinblanco (ID 852681528) https://x.com/nmartinblanco
+Target: @ConradMBlack (ID 2381246233) https://x.com/ConradMBlack
+X account fields (JSON extract): {"id":"2381246233","name":"Conrad Black","username":"ConradMBlack"}
+Observed at (UTC): 2026-12-28T20:55:08.632Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2169
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T07:31:57.108Z to 2026-12-28T07:31:57.520Z, HTTP 200, SHA-256 7e696ee5cb98e7d35d579c20965e3384f081c54b1a6cee992e96b9f0b0dadc4a
+Page 2: 2026-12-28T07:31:57.523Z to 2026-12-28T07:31:57.876Z, HTTP 200, SHA-256 048a526c734b4d673fbb3b75b32e37d8de1814a1632b62059c3bca167de93ffc
+Page 3: 2026-12-28T07:31:57.878Z to 2026-12-28T07:31:58.100Z, HTTP 200, SHA-256 99577869132ad3135cef25b4dceaea4c274a45d5d2bce4b4be4f3346cc0f1598
+Private snapshot SHA-256 (uncompressed): 3aaeaed5f2896f5763bf0e071afa68f4786c707f6e94846c2932a7865a02fbc6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2170
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T20:55:07.588Z to 2026-12-28T20:55:07.983Z, HTTP 200, SHA-256 0a398ca2db79c6a3df643bdf759c2a61b6917171347329c002aa5f77aab1a5ea
+Page 2: 2026-12-28T20:55:07.985Z to 2026-12-28T20:55:08.365Z, HTTP 200, SHA-256 13e1dbdc7f2e5b07be6640e75cd37893dae19ccdfe74ebebdf090524823b66a9
+Page 3: 2026-12-28T20:55:08.367Z to 2026-12-28T20:55:08.632Z, HTTP 200, SHA-256 02243dbd7bafccbdb694dfa9683b02d5277544cb4c5fbadafc44585552c0c5ea
+Private snapshot SHA-256 (uncompressed): 58eb5a68d1ed2486299abfcca8657d2845c8dcf82d4968c1922d3c03404bfd0a
