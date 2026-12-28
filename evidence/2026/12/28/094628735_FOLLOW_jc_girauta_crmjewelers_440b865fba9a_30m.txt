@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094628735_FOLLOW_jc_girauta_crmjewelers_440b865fba9a.txt
+Original SHA-256: eb9a5c1ba31564e36bf3651c2a976a7a996e7feca1a34c4801a96e8578e2495c
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @crmjewelers (ID 1483457984)
+Original observation (UTC): 2026-12-28T09:46:28.735Z
+Verified at (UTC): 2026-12-28T10:16:35.316Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T09:46:33.371Z
+Profile response SHA-256: 059396cf3eee6d29bee1f47b3de5013273eada61e45b596567fc67ac57f704f6
+Latest visible post (UTC): 2026-12-27T22:53:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 928
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T10:16:34.983Z to 2026-12-28T10:16:35.316Z, HTTP 200, SHA-256 daf4375bd30d753b5f9260937ce7fcd84fbd253c9703b36000c56ced82602006
+Private snapshot SHA-256 (uncompressed): 6d434eb1778ca4726a60d8c1b95eafb266034cd21b5d9b640b21730c8f6ff517
