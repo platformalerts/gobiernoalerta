@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 013237810_FOLLOW_instcervantes_antonioluque70_78c5c5db12b4
+Change: FOLLOW (inferred from account IDs)
+Source: @instcervantes (ID 267110606) https://x.com/instcervantes
+Target: @antonioluque70 (ID 360228931) https://x.com/antonioluque70
+X account fields (JSON extract): {"id":"360228931","name":"Antonio Luque","username":"antonioluque70"}
+Observed at (UTC): 2026-12-28T01:32:37.810Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2232
+GET https://api.twitter.com/2/users/267110606/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T22:53:11.989Z to 2026-12-27T22:53:12.365Z, HTTP 200, SHA-256 07570fd82637abe55dff0171563de200fbc7294ea4b3ae0acb7dba7331015d67
+Page 2: 2026-12-27T22:53:12.367Z to 2026-12-27T22:53:12.820Z, HTTP 200, SHA-256 64fccf4ee97ab9cfed73c87d02181e7dea63f13970a13b93bd97d89a5eab8b93
+Page 3: 2026-12-27T22:53:12.822Z to 2026-12-27T22:53:13.088Z, HTTP 200, SHA-256 44bc12d69f2d743bf307ebff5ea9288a3de9f897a45010d3f207ecc2aadf0f10
+Private snapshot SHA-256 (uncompressed): 7fc742ceb96a9184b32d3255d7c275f02d1d18b05ca6339547ef741c3042400b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2234
+GET https://api.twitter.com/2/users/267110606/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T01:32:36.636Z to 2026-12-28T01:32:37.118Z, HTTP 200, SHA-256 07570fd82637abe55dff0171563de200fbc7294ea4b3ae0acb7dba7331015d67
+Page 2: 2026-12-28T01:32:37.121Z to 2026-12-28T01:32:37.524Z, HTTP 200, SHA-256 f7066601f76d66144633b76fa6a6893d5359003ab66e283c97187cb81afa6276
+Page 3: 2026-12-28T01:32:37.527Z to 2026-12-28T01:32:37.810Z, HTTP 200, SHA-256 c3ef0cb6ef3e6aa9b0989b545ec6b3206e38a665d13901da5fb7d4755a25edca
+Private snapshot SHA-256 (uncompressed): 83f3e18f6be392668bda9900fb8a21bb827a9ea46dff291b94a8998fa2f53c4a
