@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071311289_FOLLOW_rebeca_murcia_mjpartera_d5a57da002b3.txt
+Original SHA-256: 73cf4af6e0882ae2cabd588f243c7feebf0cac16df31a23c3f32e91ac4df9bf8
+Change: FOLLOW @rebeca_murcia (ID 3324579407) -> @mjpartera (ID 282168528)
+Original observation (UTC): 2026-12-28T07:13:11.289Z
+Verified at (UTC): 2026-12-28T07:43:21.854Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T07:13:16.334Z
+Profile response SHA-256: ee172590082225390f498e2ef94c59c102e86cca16bb85cbec91ce3297df9815
+Latest visible post (UTC): 2026-12-27T19:48:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1847
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T07:43:20.855Z to 2026-12-28T07:43:21.501Z, HTTP 200, SHA-256 92710cf3ee77723f37ed312cb68383c438760d86806c3397f6b7125666ea11a1
+Page 2: 2026-12-28T07:43:21.508Z to 2026-12-28T07:43:21.854Z, HTTP 200, SHA-256 f8560e784a47e16c7a67b2adff30ea1050d7d9377026afb29f4ae9a0d51abffe
+Private snapshot SHA-256 (uncompressed): 18df2e48b7d4f80fbbad4f6f946815403676400971a3b50b578f378175c749d1
