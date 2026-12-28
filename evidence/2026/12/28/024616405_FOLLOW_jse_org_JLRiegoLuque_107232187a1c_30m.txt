@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024616405_FOLLOW_jse_org_JLRiegoLuque_107232187a1c.txt
+Original SHA-256: 95cb9e2b95764eb67b173d0081865371b39f4ec236a5345eb7d05952b588038c
+Change: FOLLOW @jse_org (ID 93033748) -> @JLRiegoLuque (ID 317035801)
+Original observation (UTC): 2026-12-28T02:46:16.405Z
+Verified at (UTC): 2026-12-28T03:16:22.166Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T02:46:26.677Z
+Profile response SHA-256: b3cc7a36393317d518e6779ba877b788623a6eee0effd2420f14f80fe3b6c91c
+Latest visible post (UTC): 2026-04-29T21:16:05Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2653
+GET https://api.twitter.com/2/users/93033748/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T03:16:21.086Z to 2026-12-28T03:16:21.482Z, HTTP 200, SHA-256 642f3c5a3194249a21d781e96fc55bba4ea2925b268ddd03955ec535d1a2cc63
+Page 2: 2026-12-28T03:16:21.486Z to 2026-12-28T03:16:21.840Z, HTTP 200, SHA-256 0f989b718f32ab321cfa479ce484029914969532fc2d37bb8cf66a3fd74869ef
+Page 3: 2026-12-28T03:16:21.842Z to 2026-12-28T03:16:22.166Z, HTTP 200, SHA-256 49cb4b4d456bc91c6c98620d18678c3a15903e4fcd9911ab521f994b01b9f41e
+Private snapshot SHA-256 (uncompressed): 28e4e2dfdcfa636d8cefdf43d7d29184f2af939964277623d1f512b78287136f
