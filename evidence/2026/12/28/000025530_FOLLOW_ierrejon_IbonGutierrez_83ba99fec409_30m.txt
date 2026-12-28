@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000025530_FOLLOW_ierrejon_IbonGutierrez_83ba99fec409.txt
+Original SHA-256: 4856cacc82cfab1c5c4968fec1659862ae027a1ad4ac59e9d8bdf87af6394d31
+Change: FOLLOW @ierrejon (ID 482389606) -> @IbonGutierrez (ID 2889443158)
+Original observation (UTC): 2026-12-28T00:00:25.530Z
+Verified at (UTC): 2026-12-28T00:30:34.410Z
+Elapsed seconds: 1809
+Result: not confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T00:00:28.340Z
+Profile response SHA-256: 62eeeb2d2d20f9929ae40e05223cda796c2619c0fb280a174b39eb0f3a325179
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5027
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T00:30:31.848Z to 2026-12-28T00:30:32.257Z, HTTP 200, SHA-256 231aa5998c6db6167a17f2baa4fc4d4afd0481defa128a91e43fe202ef468c77
+Page 2: 2026-12-28T00:30:32.260Z to 2026-12-28T00:30:32.619Z, HTTP 200, SHA-256 dc83d377aef64684d016d851efc635b26b5e6110f12ed5d66fc93ccfd5856a20
+Page 3: 2026-12-28T00:30:32.622Z to 2026-12-28T00:30:33.124Z, HTTP 200, SHA-256 9eb45b2f74f3fd78e1fb31733c55cb53ecb93716adcb73e32cdd2762b10c4469
+Page 4: 2026-12-28T00:30:33.129Z to 2026-12-28T00:30:33.665Z, HTTP 200, SHA-256 d96c3d72d2a4c006f4a7f89c0e06a6295e7dfc8e0538edf8a9f25a74636b4cd6
+Page 5: 2026-12-28T00:30:33.670Z to 2026-12-28T00:30:34.115Z, HTTP 200, SHA-256 5752b966ecce3d78c84fae5e80d60b967a98b9fe957ca77fdbd7c6dc70160b97
+Page 6: 2026-12-28T00:30:34.120Z to 2026-12-28T00:30:34.410Z, HTTP 200, SHA-256 9ed82cf4ac3ce71eadc280fc8982a44019b445cf099fb280a9b6153fa21e1d59
+Private snapshot SHA-256 (uncompressed): 13d3a3ce0620ef02528ee4b92f8bb34c75660641fd3fd3c127a3a5684bbd4325
