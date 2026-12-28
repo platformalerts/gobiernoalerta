@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022107468_FOLLOW_obloque_sxivia_2f1fd80cb0ef.txt
+Original SHA-256: ff41b8b57a6fa8ee596309a3841a2430dbf64f9f70fd03a4a32a8e6fd787e7c1
+Change: FOLLOW @obloque (ID 155544328) -> @sxivia (ID 249767557)
+Original observation (UTC): 2026-12-28T02:21:07.468Z
+Verified at (UTC): 2026-12-28T02:51:09.969Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T02:21:13.121Z
+Profile response SHA-256: f2c61422ce7f064ccab095119970222c4582f26469ea67f3492d506acef3f669
+Latest visible post (UTC): 2026-11-18T10:56:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5544
+GET https://api.twitter.com/2/users/155544328/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T02:51:07.787Z to 2026-12-28T02:51:08.159Z, HTTP 200, SHA-256 c15118984fc86ec3f3e358232099b6a4a2fbd39d8a077810c12b57569e3a2ad8
+Page 2: 2026-12-28T02:51:08.162Z to 2026-12-28T02:51:08.532Z, HTTP 200, SHA-256 08ab8fe90cc48e6722153196cdff72156d37ef3e26c6b394a71f9701a3c11705
+Page 3: 2026-12-28T02:51:08.533Z to 2026-12-28T02:51:08.895Z, HTTP 200, SHA-256 b8b3d3edf7ad9aa2676e102c6a84900fb0dcc54d417287b2f35f6238526c7fa6
+Page 4: 2026-12-28T02:51:08.898Z to 2026-12-28T02:51:09.284Z, HTTP 200, SHA-256 aacbf0cac81b92aa68a425c96043c81f44cc05845a676a73b258921b0d3f1ea2
+Page 5: 2026-12-28T02:51:09.287Z to 2026-12-28T02:51:09.624Z, HTTP 200, SHA-256 d7f41836937fbcf9e69c961e39b36239bb240cc4115aa94525539ae5b3761df9
+Page 6: 2026-12-28T02:51:09.629Z to 2026-12-28T02:51:09.969Z, HTTP 200, SHA-256 468c1ac1b1e9283f4278e89ed1097ee77653195c2266134e3d29b79df98400ae
+Private snapshot SHA-256 (uncompressed): fbd10537164118dd844286c36323311af947cbced256b233a7602aa54354ce2f
