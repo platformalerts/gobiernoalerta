@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234013759_FOLLOW_andaluciajunta_JLRiegoLuque_3e067b8d0698.txt
+Original SHA-256: 58c73d0d1aea8e10c47bf8b0e78e5419eae468840b7b26b7dd238a26ec209dd6
+Change: FOLLOW @andaluciajunta (ID 384257137) -> @JLRiegoLuque (ID 317035801)
+Original observation (UTC): 2026-12-27T23:40:13.759Z
+Verified at (UTC): 2026-12-28T00:10:20.458Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T23:40:15.043Z
+Profile response SHA-256: b3cc7a36393317d518e6779ba877b788623a6eee0effd2420f14f80fe3b6c91c
+Latest visible post (UTC): 2026-04-29T21:16:05Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3683
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T00:10:18.777Z to 2026-12-28T00:10:19.256Z, HTTP 200, SHA-256 a672fe038c84092f6e698005f3af8d02e783c88a06cea1d34027b2f4add1c067
+Page 2: 2026-12-28T00:10:19.259Z to 2026-12-28T00:10:19.677Z, HTTP 200, SHA-256 8631e7014aa73f419e4771cf36a1fd9f6127b226a5007bac7c1d878ca71b6695
+Page 3: 2026-12-28T00:10:19.680Z to 2026-12-28T00:10:20.025Z, HTTP 200, SHA-256 7d6b646b2b4168d42e22338317478faabf1cda9e708d57f12b17bd331c39f494
+Page 4: 2026-12-28T00:10:20.028Z to 2026-12-28T00:10:20.458Z, HTTP 200, SHA-256 46607fc7238293a7ecc0b93c6c9922530c02d3de027f95b663ca13188d598edd
+Private snapshot SHA-256 (uncompressed): 4ac0258628914b3ee76841c001c8fee64650c1d8c74ffa9720db7997cdf18e74
