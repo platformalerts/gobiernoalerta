@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145810306_FOLLOW_jorgebuxade_nwlust_c8308d50650b.txt
+Original SHA-256: c3b798c5e244249957ac6e13f0f90e73cab22ec75c67f4f9c1d12e441ebf8277
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @nwlust (ID 464141792)
+Original observation (UTC): 2026-12-28T14:58:10.306Z
+Verified at (UTC): 2026-12-28T15:28:21.847Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T14:58:19.883Z
+Profile response SHA-256: 4c91f998010352c1bd7e42233a334fa4f79e09e88ae217e786b012eb922ed7b4
+Latest visible post (UTC): 2026-12-28T14:44:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6327
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-28T15:28:18.859Z to 2026-12-28T15:28:19.411Z, HTTP 200, SHA-256 48dc03d115bd3d980ac9a026d4f2acce792a27ab58ed96b09ab3df032c536142
+Page 2: 2026-12-28T15:28:19.414Z to 2026-12-28T15:28:19.836Z, HTTP 200, SHA-256 662a86226b973adafee33e1b72b8595319baf83fa8a3a3402af197b3b4a00c9d
+Page 3: 2026-12-28T15:28:19.842Z to 2026-12-28T15:28:20.262Z, HTTP 200, SHA-256 6f25436b0c35416e71fbeb9016a4cc451a505352ed62ed00f47790428734a955
+Page 4: 2026-12-28T15:28:20.264Z to 2026-12-28T15:28:20.696Z, HTTP 200, SHA-256 146faddc6a5a694ff585da2c5b537b159cd8cba6de7b6ed04825f0de430ae3d2
+Page 5: 2026-12-28T15:28:20.710Z to 2026-12-28T15:28:21.123Z, HTTP 200, SHA-256 dea7b2b29f72b8e416123ca1b1236ff358b05720af0ce7d9548d7bb3ffab5def
+Page 6: 2026-12-28T15:28:21.127Z to 2026-12-28T15:28:21.562Z, HTTP 200, SHA-256 3c95d1789c2e504255cb94b8311596b0242aa0b995e6d25f33797773b646ce2f
+Page 7: 2026-12-28T15:28:21.566Z to 2026-12-28T15:28:21.847Z, HTTP 200, SHA-256 79ce2da99f37bf3e2cbb41aecab0ae1d8099115954a466c5814bedea3b62a032
+Private snapshot SHA-256 (uncompressed): a51e447299c40b4da9fb36cab39be5639aa70d0b9f90519aee0fba75d8e58fa3
