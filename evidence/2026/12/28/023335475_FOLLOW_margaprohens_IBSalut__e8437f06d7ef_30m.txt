@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023335475_FOLLOW_margaprohens_IBSalut__e8437f06d7ef.txt
+Original SHA-256: dd78a3a1e48585fa6ea3a9c7471c76d1ca01bc492e5e011bd8c928f3c13eb02a
+Change: FOLLOW @margaprohens (ID 361322719) -> @IBSalut_ (ID 2033849820012802048)
+Original observation (UTC): 2026-12-28T02:33:35.475Z
+Verified at (UTC): 2026-12-28T03:03:39.807Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T02:33:42.071Z
+Profile response SHA-256: ea2d5f544282f247a6f7d99cff0ed6c5851f0596b077c56950225ab240e444a8
+Latest visible post (UTC): 2026-12-27T12:10:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1800
+GET https://api.twitter.com/2/users/361322719/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T03:03:38.856Z to 2026-12-28T03:03:39.295Z, HTTP 200, SHA-256 e4f191080f19fd0400745e72f5edacac6b9ac2ddc1d5f4de6135b444466dd7e1
+Page 2: 2026-12-28T03:03:39.298Z to 2026-12-28T03:03:39.807Z, HTTP 200, SHA-256 8cb6e79250e326e02755de6edbad0094657efe2104bd9e4915702406fcd30e11
+Private snapshot SHA-256 (uncompressed): e2a1d235fcd87cd17726b302f914edf08c51dd021651492c20c74d995d53ae01
