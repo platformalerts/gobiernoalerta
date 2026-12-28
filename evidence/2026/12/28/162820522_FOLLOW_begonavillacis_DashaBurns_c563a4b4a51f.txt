@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 162820522_FOLLOW_begonavillacis_DashaBurns_c563a4b4a51f
+Change: FOLLOW (inferred from account IDs)
+Source: @begonavillacis (ID 2765834914) https://x.com/begonavillacis
+Target: @DashaBurns (ID 559176980) https://x.com/DashaBurns
+X account fields (JSON extract): {"id":"559176980","name":"Dasha Burns","username":"DashaBurns"}
+Observed at (UTC): 2026-12-28T16:28:20.522Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2009
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T14:55:19.651Z to 2026-12-28T14:55:20.105Z, HTTP 200, SHA-256 20f100b0ed81926af563960c093b12fe1b21f1b7bf0fe67a81a10217f2f3e3ff
+Page 2: 2026-12-28T14:55:20.108Z to 2026-12-28T14:55:20.518Z, HTTP 200, SHA-256 0b8bb6520272ae569d8e7319e6b537b7125f948b22509178558b82c95ff102a3
+Page 3: 2026-12-28T14:55:20.520Z to 2026-12-28T14:55:20.787Z, HTTP 200, SHA-256 51d1cd29d99992d7fa6ace1fba960c9e23f7b42a511ce4c79a77b4a9a12b4b76
+Private snapshot SHA-256 (uncompressed): 341823a9b7c98d7d67896dfddf876fee252c34b85032165d0a99a74ba51b00d2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2011
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T16:28:19.414Z to 2026-12-28T16:28:19.881Z, HTTP 200, SHA-256 43ea5ff30f5db786a185180550431584e8a3ac672621d5c694e6e8fa3005ca31
+Page 2: 2026-12-28T16:28:19.883Z to 2026-12-28T16:28:20.278Z, HTTP 200, SHA-256 65b39d1d0d6d84434282bcdf36086c3cc5f4d9067bdad17db93c39beb75b8431
+Page 3: 2026-12-28T16:28:20.281Z to 2026-12-28T16:28:20.522Z, HTTP 200, SHA-256 f2025b16df4f78727405ff2f3ab76e1e97dcca61a8aaa30d325e28ef89185fb3
+Private snapshot SHA-256 (uncompressed): 2063217519872e3c2f30d73b0899c4560964131b616097454aaad2be9cbfe44a
