@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083825431_FOLLOW_hermanntertsch_RepStefanik_95987929190c.txt
+Original SHA-256: 19960ea20dcbae4ee46949a4058cf9d4fe829b3a929fdebdc5347d5e02354cac
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T08:38:25.431Z
+Verified at (UTC): 2026-12-28T09:08:35.209Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T08:38:33.888Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4796
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T09:08:33.108Z to 2026-12-28T09:08:33.663Z, HTTP 200, SHA-256 96cde7d5ba1da471060de9acad270f49cbf2ec79f96f2d96adee8676aa6ec632
+Page 2: 2026-12-28T09:08:33.666Z to 2026-12-28T09:08:34.138Z, HTTP 200, SHA-256 baa2ce555327807d24761f9c2c7b5f2ca213c2ccaf80bb6277c40cf19fa17dfe
+Page 3: 2026-12-28T09:08:34.141Z to 2026-12-28T09:08:34.485Z, HTTP 200, SHA-256 6c144bf5898f5967224397470da345f7a72a04a056ae935120c10d806977ffc0
+Page 4: 2026-12-28T09:08:34.488Z to 2026-12-28T09:08:34.827Z, HTTP 200, SHA-256 dc273cea68b809413d7ccfb56676cfa49de955f9ae9fe843dca9999d531ffbae
+Page 5: 2026-12-28T09:08:34.829Z to 2026-12-28T09:08:35.209Z, HTTP 200, SHA-256 4f0bff30ed18c5826237ca85e1eb3ed04b0b0a623452abdc2151d9f3d422f0b5
+Private snapshot SHA-256 (uncompressed): fcc24c9d52b76af4ebfeae9d5b6b10b886668b4487270b6543f1013eb2ed0178
