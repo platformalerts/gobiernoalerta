@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023710019_UNFOLLOW_bea_fanjul_LabArData_7cc780185562.txt
+Original SHA-256: 0713c761bb7b54c45f6d62ef248aba5f290f4bcf4cfb94132c70db70144042f5
+Change: UNFOLLOW @bea_fanjul (ID 320145391) -> @LabArData (ID 1233019266796072960)
+Original observation (UTC): 2026-12-28T02:37:10.019Z
+Verified at (UTC): 2026-12-28T03:07:13.568Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T02:37:19.003Z
+Profile response SHA-256: a119d997096c0c5f78ec75bfd88aeb1d3ca22b93f8e5f185724df3709412694b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1970
+GET https://api.twitter.com/2/users/320145391/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T03:07:12.852Z to 2026-12-28T03:07:13.233Z, HTTP 200, SHA-256 24c12e250c1975861ea2f9462a42edfa4bdc8a8422a742ab030aae3c5642e343
+Page 2: 2026-12-28T03:07:13.235Z to 2026-12-28T03:07:13.568Z, HTTP 200, SHA-256 afb03bd2139292ab3ad1c13bbbee4d54cbbd61b053484465988d956c29e30390
+Private snapshot SHA-256 (uncompressed): f1924213e45470dcf79ad6345176599d4a9e4c0d71fd0edb483ad95503e8ccf8
