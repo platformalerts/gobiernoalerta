@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141408025_UNFOLLOW_isabelperezmoi1_LabArData_ca1b6fe5d07c.txt
+Original SHA-256: 5c5502eff5d663e902f047442121ca094835c0f8b59a07b4fdb715d9da2a741d
+Change: UNFOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @LabArData (ID 1233019266796072960)
+Original observation (UTC): 2026-12-28T14:14:08.025Z
+Verified at (UTC): 2026-12-28T14:44:16.976Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T14:14:14.598Z
+Profile response SHA-256: a119d997096c0c5f78ec75bfd88aeb1d3ca22b93f8e5f185724df3709412694b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4999
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T14:44:14.714Z to 2026-12-28T14:44:15.136Z, HTTP 200, SHA-256 da7913fcf0fadd5c1a6c068961bb9cc09a8c3e40a0f14385e7abafa7afdd5839
+Page 2: 2026-12-28T14:44:15.143Z to 2026-12-28T14:44:15.583Z, HTTP 200, SHA-256 7b4d4503eb008568ff8817e25b995a51bb907dbfaddc2720e511c1744294ccf4
+Page 3: 2026-12-28T14:44:15.589Z to 2026-12-28T14:44:16.179Z, HTTP 200, SHA-256 2f0e63dd76360efbc7684ff91fe631a48e0c88f232d24c60052f677d6d04cddf
+Page 4: 2026-12-28T14:44:16.182Z to 2026-12-28T14:44:16.574Z, HTTP 200, SHA-256 07b39231e30fe9ebdba202aacd6f2322de149ab07e996181d9958cb841154722
+Page 5: 2026-12-28T14:44:16.579Z to 2026-12-28T14:44:16.976Z, HTTP 200, SHA-256 82ec867d73eeb120f36b9312497218287c2a36c4061482ba702ed95f398981d1
+Private snapshot SHA-256 (uncompressed): be919e8bd6161661601fefacd55d89e8dd2624d96dae92809769ccb2da5f5880
