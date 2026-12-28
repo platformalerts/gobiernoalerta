@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003629320_UNFOLLOW_krls_lovelysandra_x_9167b457e66d.txt
+Original SHA-256: 52a285891942a371388ad4004e77ce193f0f1500e500745fbe21443617eaf3d5
+Change: UNFOLLOW @krls (ID 11611502) -> @lovelysandra_x (ID 14090717)
+Original observation (UTC): 2026-12-28T00:36:29.320Z
+Verified at (UTC): 2026-12-28T01:06:42.388Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-28T00:36:35.250Z
+Profile response SHA-256: 60e9b00ad6b97728c99597f4be1f5231d8bc2cedeeb09bc1347641974cb88068
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5898
+GET https://api.twitter.com/2/users/11611502/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T01:06:34.861Z to 2026-12-28T01:06:35.311Z, HTTP 200, SHA-256 1a69a9f14eb63a2131eaeb0368e14c9dab2460123f5a9a5158def23e2ab0dc66
+Page 2: 2026-12-28T01:06:35.314Z to 2026-12-28T01:06:35.675Z, HTTP 200, SHA-256 6838113ecff7edfa4fd12ec3e5ef424cbfeb1484636e91b396565fc40eec7631
+Page 3: 2026-12-28T01:06:35.684Z to 2026-12-28T01:06:36.125Z, HTTP 200, SHA-256 f1523b10d5ef7b812049e22d9b3b085865addaddbc52b9a5af5c766e14412a1a
+Page 4: 2026-12-28T01:06:36.127Z to 2026-12-28T01:06:41.510Z, HTTP 200, SHA-256 bbba8da4f54fba59fe7727f678a1554002e4b8ad8284cb48a17a6db1832ea217
+Page 5: 2026-12-28T01:06:41.511Z to 2026-12-28T01:06:41.922Z, HTTP 200, SHA-256 7b22fd14fe812693a46b2297aa00577ef6006ec3517c541369f1ad682b0b81e7
+Page 6: 2026-12-28T01:06:41.924Z to 2026-12-28T01:06:42.388Z, HTTP 200, SHA-256 d209b67aca557e6a713088cbfa34c25432d80f7d53b5950b18e4fcedd9c9c01f
+Private snapshot SHA-256 (uncompressed): 7eaf9c2673ff355831591ed25183af0d60443050feee7179ccf01b5f89a2db64
