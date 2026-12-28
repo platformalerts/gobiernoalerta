@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184817704_UNFOLLOW_instrabajoyss_LuisBdez_d95aa3f5c69c.txt
+Original SHA-256: 349458a849e5eacf26e2dec5ccaa01bcd571f9e77080cb54dc431fddd582877f
+Change: UNFOLLOW @instrabajoyss (ID 827258953926995969) -> @LuisBdez (ID 477645341)
+Original observation (UTC): 2026-12-28T18:48:17.704Z
+Verified at (UTC): 2026-12-28T19:18:21.815Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T18:48:22.058Z
+Profile response SHA-256: aa3b5cfa74c591491a01f011d5ad6a391abdd7c5ba789ba3a79e831833b35374
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4319
+GET https://api.twitter.com/2/users/827258953926995969/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T19:18:19.853Z to 2026-12-28T19:18:20.234Z, HTTP 200, SHA-256 4ffb12c4c56afb9c713d248e09a05c022cbb71463f9d4a81c48a716188e35013
+Page 2: 2026-12-28T19:18:20.237Z to 2026-12-28T19:18:20.750Z, HTTP 200, SHA-256 48aad9143fb48b9ad419760133e7298d87c8705be2091ac43a603d1595176693
+Page 3: 2026-12-28T19:18:20.752Z to 2026-12-28T19:18:21.081Z, HTTP 200, SHA-256 67723547df9eb7f327f1c377150040b8a728dabe8d19912e2277d36e46bc7f6d
+Page 4: 2026-12-28T19:18:21.083Z to 2026-12-28T19:18:21.529Z, HTTP 200, SHA-256 2d1b7c6149209eca0d645c31a2a8a1643ad2cdd630d8db9870611076841b6d31
+Page 5: 2026-12-28T19:18:21.534Z to 2026-12-28T19:18:21.815Z, HTTP 200, SHA-256 b8238d1b98853d1a42f6b5902cab94d192670a3ebaeb138c1a5ba5e6409c37fb
+Private snapshot SHA-256 (uncompressed): 91ee024c383ab7c54a62b90500fe6c59ccf923e717914a8b8dde5857fad98dcf
