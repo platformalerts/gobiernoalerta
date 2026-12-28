@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232623326_FOLLOW_hermanntertsch_PadreTomasB_e55608531548.txt
+Original SHA-256: 8648b81309e920e6ce0a0865b41e43236d4bf696017e15bc619458b1620eb1c4
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @PadreTomasB (ID 1775202588327096326)
+Original observation (UTC): 2026-12-28T23:26:23.326Z
+Verified at (UTC): 2026-12-28T23:56:25.714Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T23:26:30.713Z
+Profile response SHA-256: 873ddd101c4ade4b635e9256d4051f0c5aede4ffbcb09092ec92215b08ecd033
+Latest visible post (UTC): 2026-12-28T22:14:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4796
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T23:56:23.863Z to 2026-12-28T23:56:24.223Z, HTTP 200, SHA-256 fe89b97f62c773cf0ca4d93598228677f79370beae17572f320e336944756f52
+Page 2: 2026-12-28T23:56:24.227Z to 2026-12-28T23:56:24.579Z, HTTP 200, SHA-256 8b7c837bbf97e9ce0263f8313c3260551ea5748260469f4b92840d08536c3b8d
+Page 3: 2026-12-28T23:56:24.583Z to 2026-12-28T23:56:25.001Z, HTTP 200, SHA-256 6c144bf5898f5967224397470da345f7a72a04a056ae935120c10d806977ffc0
+Page 4: 2026-12-28T23:56:25.003Z to 2026-12-28T23:56:25.385Z, HTTP 200, SHA-256 dc273cea68b809413d7ccfb56676cfa49de955f9ae9fe843dca9999d531ffbae
+Page 5: 2026-12-28T23:56:25.387Z to 2026-12-28T23:56:25.714Z, HTTP 200, SHA-256 4f0bff30ed18c5826237ca85e1eb3ed04b0b0a623452abdc2151d9f3d422f0b5
+Private snapshot SHA-256 (uncompressed): 4916309213c1e385a2b39ddf407cccc93a8d16875bfbd6c5d57a497abf80a22e
