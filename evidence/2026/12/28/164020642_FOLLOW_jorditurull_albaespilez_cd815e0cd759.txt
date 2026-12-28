@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 164020642_FOLLOW_jorditurull_albaespilez_cd815e0cd759
+Change: FOLLOW (inferred from account IDs)
+Source: @jorditurull (ID 1070697151) https://x.com/jorditurull
+Target: @albaespilez (ID 2316913536) https://x.com/albaespilez
+X account fields (JSON extract): {"id":"2316913536","name":"Alba Espílez i Farré","username":"albaespilez"}
+Observed at (UTC): 2026-12-28T16:40:20.642Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4529
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T12:23:04.996Z to 2026-12-28T12:23:05.391Z, HTTP 200, SHA-256 619add072610ccb1ac14b9a6558fc38d70e68a2e826e3207939947383dddbe28
+Page 2: 2026-12-28T12:23:05.396Z to 2026-12-28T12:23:05.799Z, HTTP 200, SHA-256 e6bc3f1ee1f387ffe74325d3695b0293f3965535f73a3850409048899802da94
+Page 3: 2026-12-28T12:23:05.803Z to 2026-12-28T12:23:06.159Z, HTTP 200, SHA-256 a9fe5d1e869a17896e4d86287e5e1e109bcae4603f64ef3f96fed9bdd65fabea
+Page 4: 2026-12-28T12:23:06.162Z to 2026-12-28T12:23:06.585Z, HTTP 200, SHA-256 a7cdbcf98192f1ccb555c91f721ba7820d811e7d2a687d2d349d89ec27dfd158
+Page 5: 2026-12-28T12:23:06.589Z to 2026-12-28T12:23:07.005Z, HTTP 200, SHA-256 169d00c7571537e066d452af4826d8eafc1193eccdb68e575481af67e7f58756
+Private snapshot SHA-256 (uncompressed): 5c6c489b6d07a4df196db9581562408146610201c835d59452ccafe1fabdf9d4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4530
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T16:40:18.523Z to 2026-12-28T16:40:18.939Z, HTTP 200, SHA-256 619add072610ccb1ac14b9a6558fc38d70e68a2e826e3207939947383dddbe28
+Page 2: 2026-12-28T16:40:18.946Z to 2026-12-28T16:40:19.472Z, HTTP 200, SHA-256 c425b42ff246c3f759ea5622d39b7c88327aa4fd1361ca2a3cd4440bbf766e8d
+Page 3: 2026-12-28T16:40:19.476Z to 2026-12-28T16:40:19.875Z, HTTP 200, SHA-256 c611c69cb6c2d3ec984aa1b4630f10cba421786b2d3a21d36c9e6ce2e9320a1e
+Page 4: 2026-12-28T16:40:19.881Z to 2026-12-28T16:40:20.288Z, HTTP 200, SHA-256 a3def11dea09e90756b2b9f6cfc688d045f84960d24b4a90da1cf9bcafa66c48
+Page 5: 2026-12-28T16:40:20.290Z to 2026-12-28T16:40:20.642Z, HTTP 200, SHA-256 5ae4c1ac36fca1bc2a943afa7df955f2d28208550aa72039611a374c8a08310c
+Private snapshot SHA-256 (uncompressed): 43fbd4bb53e575f6c5f7f542ca76e234d48fe24e29281b0b70240d3a113aa097
