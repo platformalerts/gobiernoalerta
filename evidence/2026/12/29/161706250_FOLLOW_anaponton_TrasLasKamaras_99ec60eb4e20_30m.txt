@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161706250_FOLLOW_anaponton_TrasLasKamaras_99ec60eb4e20.txt
+Original SHA-256: 151e85310204bb76bd0f4bc0636adef674833f5f1bdb35a0f42a837322528761
+Change: FOLLOW @anaponton (ID 83093494) -> @TrasLasKamaras (ID 999357428)
+Original observation (UTC): 2026-12-29T16:17:06.250Z
+Verified at (UTC): 2026-12-29T16:47:15.865Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T16:17:17.088Z
+Profile response SHA-256: 4b66e0b66ca237a5bfaa95d4d026096047b30f9216eab2faf0317bd2a4f70ab4
+Latest visible post (UTC): 2026-12-29T15:30:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2380
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T16:47:14.805Z to 2026-12-29T16:47:15.149Z, HTTP 200, SHA-256 91c815b1148091d1727623ea0b77361e37b93868280aac3ce16fa618a6ad6455
+Page 2: 2026-12-29T16:47:15.151Z to 2026-12-29T16:47:15.579Z, HTTP 200, SHA-256 fcaafa6c2b64d1b4dfa545dd32b0e98488b57725ef34af9045268bcaeb6c8ad5
+Page 3: 2026-12-29T16:47:15.582Z to 2026-12-29T16:47:15.865Z, HTTP 200, SHA-256 fabb674846af2f921ae32c89aa0ec7b1bb66910848214a9dd1485999f5e276cd
+Private snapshot SHA-256 (uncompressed): c0ecef7eb87f78d022187c0b38f581e758c353458c6c6a53fc89e76708c427e0
