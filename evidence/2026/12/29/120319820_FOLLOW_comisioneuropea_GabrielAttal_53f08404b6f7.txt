@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 120319820_FOLLOW_comisioneuropea_GabrielAttal_53f08404b6f7
+Change: FOLLOW (inferred from account IDs)
+Source: @comisioneuropea (ID 39727960) https://x.com/comisioneuropea
+Target: @GabrielAttal (ID 379718466) https://x.com/GabrielAttal
+X account fields (JSON extract): {"id":"379718466","name":"Gabriel Attal","username":"GabrielAttal"}
+Observed at (UTC): 2026-12-29T12:03:19.820Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2522
+GET https://api.twitter.com/2/users/39727960/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T20:18:11.954Z to 2026-12-28T20:18:12.396Z, HTTP 200, SHA-256 44c877e79365b8c7ced301ea195ea17ca9e1bfcd149586882f402f12b3ceb7e7
+Page 2: 2026-12-28T20:18:12.398Z to 2026-12-28T20:18:12.870Z, HTTP 200, SHA-256 8be33b7266588462105bd32291afced38d04cefaf5036d6ba0807c690df293b3
+Page 3: 2026-12-28T20:18:12.871Z to 2026-12-28T20:18:13.220Z, HTTP 200, SHA-256 e850ea3a555e991ba68f53beb2c7584cf4b5131072316dccf6e89096f8b79784
+Private snapshot SHA-256 (uncompressed): 204368fb614d6a258a1cab23ac965742c7c43ad3a18c542885e6033dce704ba7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2523
+GET https://api.twitter.com/2/users/39727960/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T12:03:18.604Z to 2026-12-29T12:03:19.081Z, HTTP 200, SHA-256 f9b9b18eb5d492917f078cb6b09fdf18e596f93a20ca47632861b264331ecab7
+Page 2: 2026-12-29T12:03:19.084Z to 2026-12-29T12:03:19.473Z, HTTP 200, SHA-256 99eac30d8b1deb40c5b304e795537316fced63f8dc4c15b30dfc2b4c28bf7887
+Page 3: 2026-12-29T12:03:19.478Z to 2026-12-29T12:03:19.820Z, HTTP 200, SHA-256 362ce14f1bca5e0ea027074aeb064e4c8f95a270719628856fd6088d3b77936c
+Private snapshot SHA-256 (uncompressed): c19cce32c49ea6b0b1f20499605a2bfca254535e61bec5b43007f80285370bba
