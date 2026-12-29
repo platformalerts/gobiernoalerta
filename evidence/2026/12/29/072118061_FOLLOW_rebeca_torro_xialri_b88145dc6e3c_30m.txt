@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072118061_FOLLOW_rebeca_torro_xialri_b88145dc6e3c.txt
+Original SHA-256: 05fb1a85fbd811c764c702313b60485a343f3dc72f8ee6698816ad3437aef076
+Change: FOLLOW @rebeca_torro (ID 98963212) -> @xialri (ID 329986176)
+Original observation (UTC): 2026-12-29T07:21:18.061Z
+Verified at (UTC): 2026-12-29T07:51:21.767Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T07:21:20.153Z
+Profile response SHA-256: ff534b935241d2f4ef0992da369f775ffaf725cd3555eb26170f1f89365c093b
+Latest visible post (UTC): 2026-11-10T09:33:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4737
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T07:51:19.858Z to 2026-12-29T07:51:20.250Z, HTTP 200, SHA-256 24baa59697d764dc212e1f9149ba61807112fb364b91804a74f301ee10c587d8
+Page 2: 2026-12-29T07:51:20.254Z to 2026-12-29T07:51:20.674Z, HTTP 200, SHA-256 b4554fdf9dc167e564a4aca55473b5e7ff4762cbdad568a7689724014d1c5615
+Page 3: 2026-12-29T07:51:20.683Z to 2026-12-29T07:51:21.030Z, HTTP 200, SHA-256 cadb73e5b38f88185bec8467040c473f1115afb54414c3c067c2da593056998f
+Page 4: 2026-12-29T07:51:21.036Z to 2026-12-29T07:51:21.400Z, HTTP 200, SHA-256 007a024e14c547ad92ef5f5ff09e4019ed67f57a3d606e941338d802edbb6282
+Page 5: 2026-12-29T07:51:21.404Z to 2026-12-29T07:51:21.767Z, HTTP 200, SHA-256 8ca52c8ca78057bc3d4d66d32c0ea7069c765f6e467728e26e10f3276f7fb79e
+Private snapshot SHA-256 (uncompressed): ee4331a90842c2e750b70e8fa6f9598e865a120eddb987c36a2f14ab39395fcf
