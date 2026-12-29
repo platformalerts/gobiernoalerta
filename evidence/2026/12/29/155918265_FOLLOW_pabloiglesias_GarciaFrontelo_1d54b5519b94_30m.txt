@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155918265_FOLLOW_pabloiglesias_GarciaFrontelo_1d54b5519b94.txt
+Original SHA-256: 4e4dfcb1df98e2f5cba71070316f3a3f1407718a511ecec31a544e6aa08b7704
+Change: FOLLOW @pabloiglesias (ID 158342368) -> @GarciaFrontelo (ID 1458360110015782919)
+Original observation (UTC): 2026-12-29T15:59:18.265Z
+Verified at (UTC): 2026-12-29T16:29:23.853Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T15:59:25.050Z
+Profile response SHA-256: 38e7005ea0adc915ffbadeab8d60a7fd80137983d2288a89f2ef0d1be1df9193
+Latest visible post (UTC): 2026-12-29T15:44:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7948
+GET https://api.twitter.com/2/users/158342368/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-29T16:29:20.524Z to 2026-12-29T16:29:21.000Z, HTTP 200, SHA-256 7e9489ad1d3b69204efc7aa3649d730635ad812b48e4454824e5521e1b2d9d97
+Page 2: 2026-12-29T16:29:21.002Z to 2026-12-29T16:29:21.386Z, HTTP 200, SHA-256 7414dfb3bffa5645ba498ce0f6e5f1c1d6bec6d6f8ec99b73abe8360acef5fc8
+Page 3: 2026-12-29T16:29:21.392Z to 2026-12-29T16:29:21.889Z, HTTP 200, SHA-256 dc3023b8f0b9d43b1e4e66b711747f2ac4407951cf5f2c7f63be36c295b3f0d2
+Page 4: 2026-12-29T16:29:21.895Z to 2026-12-29T16:29:22.304Z, HTTP 200, SHA-256 cc26b366699e5c3f3346fc304993d4331df3ffb1127ec577b0600dcd4b194214
+Page 5: 2026-12-29T16:29:22.310Z to 2026-12-29T16:29:22.740Z, HTTP 200, SHA-256 8b8797baeb5d71c437105477241a85841133784a01e0052abd31749779455100
+Page 6: 2026-12-29T16:29:22.746Z to 2026-12-29T16:29:23.128Z, HTTP 200, SHA-256 057e0f85450193a7714c36a4c828da40bc3e5068259d89eb1b16982eb2e79f75
+Page 7: 2026-12-29T16:29:23.134Z to 2026-12-29T16:29:23.489Z, HTTP 200, SHA-256 45bd7be91cf0800adf6ae78d0fbbac0048b69ac6dedc5d812f3f4958cdb800e3
+Page 8: 2026-12-29T16:29:23.494Z to 2026-12-29T16:29:23.853Z, HTTP 200, SHA-256 0fc6bd4bb72a6242f92423c8fa8c9e7d8d88c7f1be0f3b54ff3ce7466d2b6afd
+Private snapshot SHA-256 (uncompressed): b6e859e99bf71598d77b56dea5a65265bcde68a3edc9db0fb6db50645d203cbe
