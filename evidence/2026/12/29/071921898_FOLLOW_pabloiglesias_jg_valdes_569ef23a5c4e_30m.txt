@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071921898_FOLLOW_pabloiglesias_jg_valdes_569ef23a5c4e.txt
+Original SHA-256: a5bcdc52d7fd038fb44a8c79bfb624f2d90683d98395cd7bebc3e1383f68e3c8
+Change: FOLLOW @pabloiglesias (ID 158342368) -> @jg_valdes (ID 340309688)
+Original observation (UTC): 2026-12-29T07:19:21.898Z
+Verified at (UTC): 2026-12-29T07:49:31.431Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T07:19:30.789Z
+Profile response SHA-256: bf6137fe54b1da898f120c88c05828b9fb9270590ce11088b94f14a4852fe746
+Latest visible post (UTC): 2026-12-28T23:49:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7945
+GET https://api.twitter.com/2/users/158342368/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-29T07:49:28.353Z to 2026-12-29T07:49:28.745Z, HTTP 200, SHA-256 29cf978000452c2d54c04e7890b4877f44ba8b99ea26c7b5cf9aa7fdaca40012
+Page 2: 2026-12-29T07:49:28.747Z to 2026-12-29T07:49:29.106Z, HTTP 200, SHA-256 2af5c371c23af60edb5ed16c7cbcefc0c6a598ad366416e6010508eebe254f3e
+Page 3: 2026-12-29T07:49:29.111Z to 2026-12-29T07:49:29.545Z, HTTP 200, SHA-256 3c9fd030a9d907f8410c371192aba098cebe13f255330b6faaf65d758d2e442d
+Page 4: 2026-12-29T07:49:29.549Z to 2026-12-29T07:49:29.868Z, HTTP 200, SHA-256 929d086f86bf25e63297ff2bd5ba7ff5a5230719269e5b1648f6a29c4fbb34b3
+Page 5: 2026-12-29T07:49:29.874Z to 2026-12-29T07:49:30.198Z, HTTP 200, SHA-256 ef8c8669714f32e9f94f136dbcb26c9357626f534b0ab2a89bb070f8252078b1
+Page 6: 2026-12-29T07:49:30.204Z to 2026-12-29T07:49:30.584Z, HTTP 200, SHA-256 438011b8444c0091aa7d33c8b69d2d21d295b7c763c12e070d2b1ecba0c88dde
+Page 7: 2026-12-29T07:49:30.590Z to 2026-12-29T07:49:31.038Z, HTTP 200, SHA-256 6653b5834cc08bb386f12a0da251e05b2ea56f24623be7016a2f9ded6757c92d
+Page 8: 2026-12-29T07:49:31.043Z to 2026-12-29T07:49:31.431Z, HTTP 200, SHA-256 5a3ade09e1367103ec702578f1ff13f40b569efbe8c71037662442e4f5e72377
+Private snapshot SHA-256 (uncompressed): 0c81feb221f591fdf3083151625a8aadb7b51727b631d9347322cc2c3d421ec9
