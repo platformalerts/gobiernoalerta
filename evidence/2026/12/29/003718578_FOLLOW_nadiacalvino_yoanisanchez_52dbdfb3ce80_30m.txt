@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003718578_FOLLOW_nadiacalvino_yoanisanchez_52dbdfb3ce80.txt
+Original SHA-256: 92e720ed2fb11ed878774e419cd9ee5bceeef7c7c23c701b3869451fcd538601
+Change: FOLLOW @nadiacalvino (ID 602263392) -> @yoanisanchez (ID 15973392)
+Original observation (UTC): 2026-12-29T00:37:18.578Z
+Verified at (UTC): 2026-12-29T01:07:19.474Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T00:37:27.313Z
+Profile response SHA-256: b249c2188b91da58ac2ed93a3664a6a1f6124504f49533f0ba7dad932fc8dcea
+Latest visible post (UTC): 2026-12-28T20:37:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1308
+GET https://api.twitter.com/2/users/602263392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T01:07:18.845Z to 2026-12-29T01:07:19.210Z, HTTP 200, SHA-256 a8da7d6d3acfdad85dfa546754e9b504cfaea7581723508c94d552af136b676c
+Page 2: 2026-12-29T01:07:19.215Z to 2026-12-29T01:07:19.474Z, HTTP 200, SHA-256 e96ad1cf0d61ed8adfb27078c0aa1ce7906a0145a8f3849ac8e1a37a52dbd51f
+Private snapshot SHA-256 (uncompressed): 208aaf0d48f576fa1faf3ba55d58a878ac4830ee58f722d0d9be7811a407c7cd
