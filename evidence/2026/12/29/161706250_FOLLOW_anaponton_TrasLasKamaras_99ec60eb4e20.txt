@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 161706250_FOLLOW_anaponton_TrasLasKamaras_99ec60eb4e20
+Change: FOLLOW (inferred from account IDs)
+Source: @anaponton (ID 83093494) https://x.com/anaponton
+Target: @TrasLasKamaras (ID 999357428) https://x.com/TrasLasKamaras
+X account fields (JSON extract): {"id":"999357428","name":"Detrás de la cámara","username":"TrasLasKamaras"}
+Observed at (UTC): 2026-12-29T16:17:06.250Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2379
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T02:47:19.957Z to 2026-12-29T02:47:20.323Z, HTTP 200, SHA-256 7ccbac103f954f4f2c7f814409ca2105230fe022daec0741b9fc4d1a8401f36f
+Page 2: 2026-12-29T02:47:20.328Z to 2026-12-29T02:47:20.743Z, HTTP 200, SHA-256 f51993991b0d92389c2dce64a956df5c4812e2adcc49d40ca04c6c82faf7046d
+Page 3: 2026-12-29T02:47:20.746Z to 2026-12-29T02:47:21.013Z, HTTP 200, SHA-256 8f223013e8ac0370896d66d0e66f614985f89db0a280c3da879a97f1b8e7d6c1
+Private snapshot SHA-256 (uncompressed): f32737c932ff3e376a81302e3961d9ea28fe607d1e6c13954d854214ad1320e2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2380
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T16:17:05.250Z to 2026-12-29T16:17:05.625Z, HTTP 200, SHA-256 91c815b1148091d1727623ea0b77361e37b93868280aac3ce16fa618a6ad6455
+Page 2: 2026-12-29T16:17:05.628Z to 2026-12-29T16:17:05.973Z, HTTP 200, SHA-256 fcaafa6c2b64d1b4dfa545dd32b0e98488b57725ef34af9045268bcaeb6c8ad5
+Page 3: 2026-12-29T16:17:05.975Z to 2026-12-29T16:17:06.250Z, HTTP 200, SHA-256 fabb674846af2f921ae32c89aa0ec7b1bb66910848214a9dd1485999f5e276cd
+Private snapshot SHA-256 (uncompressed): c69ebaad159457696580cc492e386cbbee9bf1ccd71943a1e40c006577a73962
