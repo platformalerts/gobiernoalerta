@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090519788_FOLLOW_pabloiglesias_embaCubaEspana_1c51c96f129b.txt
+Original SHA-256: 32a31f81ec3289d51bbc38dc554e5251bb74efe368d73a43704e0d24b6fb06ac
+Change: FOLLOW @pabloiglesias (ID 158342368) -> @embaCubaEspana (ID 3130741565)
+Original observation (UTC): 2026-12-29T09:05:19.788Z
+Verified at (UTC): 2026-12-29T09:35:31.457Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T09:05:27.028Z
+Profile response SHA-256: 732d270e3af146db25f73208698834461b220dc6f175d6c7bb6837507f3f2046
+Latest visible post (UTC): 2026-12-28T23:45:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7947
+GET https://api.twitter.com/2/users/158342368/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-29T09:35:28.358Z to 2026-12-29T09:35:28.755Z, HTTP 200, SHA-256 7f2cde22c8115b545e6a4045971159140772aea40da2fc050ff94c85c1c6d48e
+Page 2: 2026-12-29T09:35:28.761Z to 2026-12-29T09:35:29.132Z, HTTP 200, SHA-256 3725574472e34f57feb966f154ddd6ae8a424d9cee6c6c7e998ee981d3d54b88
+Page 3: 2026-12-29T09:35:29.136Z to 2026-12-29T09:35:29.536Z, HTTP 200, SHA-256 dabb81a3cef52b7333671a6b703790b0cd12ea823ce649330e8d89bdd19732ad
+Page 4: 2026-12-29T09:35:29.540Z to 2026-12-29T09:35:29.866Z, HTTP 200, SHA-256 1b0bdd1b49b3c82bc17c8617079ba4bb5ab84267167a657288b8fbaf023d369e
+Page 5: 2026-12-29T09:35:29.870Z to 2026-12-29T09:35:30.209Z, HTTP 200, SHA-256 0a0df79a9564fac62640efcd767a45ecc95f68ee7921c547cff1733876f883e0
+Page 6: 2026-12-29T09:35:30.215Z to 2026-12-29T09:35:30.576Z, HTTP 200, SHA-256 f5662e3bb50a5261a513720302de2cbe16db51a11f701a4d482f3fdda3d3e6db
+Page 7: 2026-12-29T09:35:30.581Z to 2026-12-29T09:35:31.066Z, HTTP 200, SHA-256 1042b9ba809902f311a3ed6bdfaa8e077ad423019cc0cb96d5a2e6db6aaf3b36
+Page 8: 2026-12-29T09:35:31.069Z to 2026-12-29T09:35:31.457Z, HTTP 200, SHA-256 b51624e31fd612eb3632139ca8a2ff759838afe4936acda2a99fa1c2529facc4
+Private snapshot SHA-256 (uncompressed): 6a180dd0b71a10aced61f68019c33e637ffc83f3a72b98f1c21d4ad5c998a73a
