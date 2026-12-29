@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033410269_FOLLOW_psoemadridayto_Edu_publica_503e74271dec.txt
+Original SHA-256: 4532380fa032b73243546705473b173f471f60e0b83c883e74f7035f16c10cfe
+Change: FOLLOW @psoemadridayto (ID 2270608334) -> @Edu_publica (ID 1838862075109445632)
+Original observation (UTC): 2026-12-29T03:34:10.269Z
+Verified at (UTC): 2026-12-29T04:04:19.646Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T03:34:12.206Z
+Profile response SHA-256: a542a963b38116786fc54d329a38770c6b763ed8c0bb4ff3ee77e85cdec081ef
+Latest visible post (UTC): 2026-12-28T23:00:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1695
+GET https://api.twitter.com/2/users/2270608334/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T04:04:18.847Z to 2026-12-29T04:04:19.262Z, HTTP 200, SHA-256 19ed2af5ab3d9ab5c92e02edda73333040f5bb3aa84fcf21a2febb291bc8d2c1
+Page 2: 2026-12-29T04:04:19.265Z to 2026-12-29T04:04:19.646Z, HTTP 200, SHA-256 70b35764d8e9d940f19911759602e35aca64e9b5da2c9c0e2a8752b326617bf3
+Private snapshot SHA-256 (uncompressed): 93fb62e1095bdaa8538a3c4c00544061f56c6b3f2f27c1fe8395b12ff3ecf253
