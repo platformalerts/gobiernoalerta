@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124523331_UNFOLLOW_mmcantalapiedra_aniiita_lopez_cbe0a1e2fc3d.txt
+Original SHA-256: accf5b1e9fd1efa5ee79eb60413ba19b6884a975684d0839d6f0dd603e3a2381
+Change: UNFOLLOW @mmcantalapiedra (ID 1202914915763269632) -> @aniiita_lopez (ID 414149980)
+Original observation (UTC): 2026-12-29T12:45:23.331Z
+Verified at (UTC): 2026-12-29T13:15:35.030Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T12:45:30.288Z
+Profile response SHA-256: 226de2989f9750904dc473ef2dbf26c214b035e2eb36bf709fcc4eafd233df11
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2716
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T13:15:33.869Z to 2026-12-29T13:15:34.243Z, HTTP 200, SHA-256 9bdae625654184359dc5e4aa3b82e2efc2e6b9597d9e2c7039e05ed0bafb4cac
+Page 2: 2026-12-29T13:15:34.247Z to 2026-12-29T13:15:34.684Z, HTTP 200, SHA-256 84cc4510def4bea85cc92596bef6a8a08c8137680be06822f708c4419ae403e4
+Page 3: 2026-12-29T13:15:34.691Z to 2026-12-29T13:15:35.030Z, HTTP 200, SHA-256 85d254a581c4c0eccba86310ff0848ff4a5d07bd5e32bd7323ee63904e67c310
+Private snapshot SHA-256 (uncompressed): 70c1e1c6504eec3413c08c9a75782c0c6070e12921f055b6b26e64fb62ff2c34
