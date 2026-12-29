@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231013505_UNFOLLOW_teshsidi_lggfgdscw8_f34017473995.txt
+Original SHA-256: 73bad92f160e4cd64d5bc843f6ea0539f4c114f65d2f9204304fc1833d1f80b4
+Change: UNFOLLOW @teshsidi (ID 1266577880) -> @lggfgdscw8 (ID 463731621)
+Original observation (UTC): 2026-12-29T23:10:13.505Z
+Verified at (UTC): 2026-12-29T23:40:17.373Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T23:10:19.267Z
+Profile response SHA-256: 7173012be62a5472f3a0f4f847b7e2d05769e54946fe80cf4426beb0333649db
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2938
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T23:40:15.973Z to 2026-12-29T23:40:16.484Z, HTTP 200, SHA-256 ac3f76ffe127c903455d91e1149030180658c389f9ac9deb3d12c3f5303a7a92
+Page 2: 2026-12-29T23:40:16.487Z to 2026-12-29T23:40:16.900Z, HTTP 200, SHA-256 9a9cf2084dfd859046fa862702ef482ee0117d8238e46400cf574dee440ba8fb
+Page 3: 2026-12-29T23:40:16.907Z to 2026-12-29T23:40:17.373Z, HTTP 200, SHA-256 59161ece60ea76fc1fe8d09b023b8229b33c44970e06f0ed953f7b7d8a630aa6
+Private snapshot SHA-256 (uncompressed): c205a67a4b8178fc2f7692278c61fa6087a85843c0c8f04c412543fe4485e213
