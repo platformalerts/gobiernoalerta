@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111118433_FOLLOW_borsanro_Villepin_3e87e2b27e5c.txt
+Original SHA-256: e9675388d25ff0faf1754041c8b081eb3d102a896b253f7f9a770f1978eb0b55
+Change: FOLLOW @borsanro (ID 353645938) -> @Villepin (ID 29499020)
+Original observation (UTC): 2026-12-29T11:11:18.433Z
+Verified at (UTC): 2026-12-29T11:41:23.238Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T11:11:28.134Z
+Profile response SHA-256: 9646fb941c786b798afe44f322cf8574ce0e1f1233aae9b0ee46cb7f91a1403d
+Latest visible post (UTC): 2026-12-28T20:31:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2817
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T11:41:22.100Z to 2026-12-29T11:41:22.517Z, HTTP 200, SHA-256 cefff3317955440f61f49b68bcfbb1a70a3a1fdb208d9b7fcb7db04b3b75947e
+Page 2: 2026-12-29T11:41:22.520Z to 2026-12-29T11:41:22.895Z, HTTP 200, SHA-256 3427db402ef3a25f32a90937d864b0587649a4aa3c1423f79f36acabae758252
+Page 3: 2026-12-29T11:41:22.898Z to 2026-12-29T11:41:23.238Z, HTTP 200, SHA-256 cc2ea721b92f200b06fd27190c82dc16b2c1e5f9d4ff1daf58b48eff186ccffe
+Private snapshot SHA-256 (uncompressed): 06bbec57ef964868fbf4108ea9f1fa7cdf7159fdbfde75eab5a5bcac562f400c
