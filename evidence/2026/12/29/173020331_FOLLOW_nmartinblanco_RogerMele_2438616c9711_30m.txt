@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173020331_FOLLOW_nmartinblanco_RogerMele_2438616c9711.txt
+Original SHA-256: 6165d1e1ea67c76c1472d9e1cef676365117d626e9a6e7f4332e790a4ecb12e1
+Change: FOLLOW @nmartinblanco (ID 852681528) -> @RogerMele (ID 505820439)
+Original observation (UTC): 2026-12-29T17:30:20.331Z
+Verified at (UTC): 2026-12-29T18:00:30.087Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T17:30:30.054Z
+Profile response SHA-256: 29f51b7c0d40fcb7b5e48afae83b172cd84a0ba966b0a9e43a685459ad371056
+Latest visible post (UTC): 2026-12-29T16:28:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2171
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T18:00:28.878Z to 2026-12-29T18:00:29.370Z, HTTP 200, SHA-256 4389edda4817f090abfaac825d82715e3b9ec3145ff9c09a7acf0ff146cce301
+Page 2: 2026-12-29T18:00:29.372Z to 2026-12-29T18:00:29.834Z, HTTP 200, SHA-256 e39be6033364e1fb034d0b6798e635c5fdba066e641fb90c99544a814b957568
+Page 3: 2026-12-29T18:00:29.837Z to 2026-12-29T18:00:30.087Z, HTTP 200, SHA-256 6ff126c91c5476a6257517a4dc84ce2dd71a720b4546e409ca304a42baca7b9a
+Private snapshot SHA-256 (uncompressed): d7aaf53dbb1b2c5a1217e99d5369fe07944b30bf4be8c83c339315fa66378d36
