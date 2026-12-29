@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 164614633_UNFOLLOW_meerrocio_SerLibreHoy_437c2a3be910
+Change: UNFOLLOW (inferred from account IDs)
+Source: @meerrocio (ID 4525423215) https://x.com/meerrocio
+Target: @SerLibreHoy (ID 291083106) https://x.com/SerLibreHoy
+X account fields (JSON extract): {"id":"291083106","name":"Jorge-P","username":"SerLibreHoy"}
+Observed at (UTC): 2026-12-29T16:46:14.633Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1948
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T02:16:04.688Z to 2026-12-29T02:16:05.101Z, HTTP 200, SHA-256 0271dd22ca9c3589e3ae4e61c2d235ec7cb9da00e2439c2f4741d35f24b301fc
+Page 2: 2026-12-29T02:16:05.108Z to 2026-12-29T02:16:05.460Z, HTTP 200, SHA-256 f012968a58cf93e952f8d86d1917158116237198b32e5fc82791d865cf5e2a4d
+Private snapshot SHA-256 (uncompressed): cb7fd02fff9c0c645bd60df56dcf26cba7e8d03973db83b88a69f14e5d76a976
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1947
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T16:46:13.696Z to 2026-12-29T16:46:14.105Z, HTTP 200, SHA-256 227a661e24d549c565d89e8c635aaef0330c3ff98863bc80eeaa24b31fa32a8c
+Page 2: 2026-12-29T16:46:14.111Z to 2026-12-29T16:46:14.633Z, HTTP 200, SHA-256 f316c9e7f448529405fa56963008a6c2ab86e12d2af91af5094c1aad65598035
+Private snapshot SHA-256 (uncompressed): 65476adffdf80023f4bb987f4b58451722f4893d0e71ce18ce15f525e06471c8
