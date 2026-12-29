@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222821827_UNFOLLOW_jg_opihe_aldogonzal_91c7d9abdd6c.txt
+Original SHA-256: 6beccc332f0e8b59a3faef66b6e8d2e41b7b85d16f3c0cc0dc4c80a1dddd77c0
+Change: UNFOLLOW @jg_opihe (ID 985537280) -> @aldogonzal (ID 106912150)
+Original observation (UTC): 2026-12-29T22:28:21.827Z
+Verified at (UTC): 2026-12-29T22:58:24.068Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T22:28:26.052Z
+Profile response SHA-256: f0970a3d8a3ce438dfdf27362178bee2dc004470803ae3e2df9bc69c85c1c3e7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1525
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T22:58:23.333Z to 2026-12-29T22:58:23.766Z, HTTP 200, SHA-256 a47d35f0b0b48dd0afcc9f6489125a5c6d1d1ddac2a971c8ae527f94ee13d543
+Page 2: 2026-12-29T22:58:23.769Z to 2026-12-29T22:58:24.068Z, HTTP 200, SHA-256 23f2ca12044a01138f8e22d16296b2a28bfdbe4f72854de0f446fb69df8fdac3
+Private snapshot SHA-256 (uncompressed): 88941abf5bfe2ba5cb3f3ec393b27245014e8aa898339ff8ffcd7ca6462b2f65
