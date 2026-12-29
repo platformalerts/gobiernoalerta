@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 223018030_UNFOLLOW_cepedaue_lenajur59_30a2d01f8bb8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cepedaue (ID 912313223155736576) https://x.com/cepedaue
+Target: @lenajur59 (ID 773815739023233024) https://x.com/lenajur59
+X account fields (JSON extract): {"id":"773815739023233024","name":"Magdalena Jurado","username":"lenajur59"}
+Observed at (UTC): 2026-12-29T22:30:18.030Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1193
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T06:24:10.290Z to 2026-12-29T06:24:10.657Z, HTTP 200, SHA-256 9e5f176f9b3bc7f3d253488a71220863ff83d02e0581af891fc50838e615c17c
+Page 2: 2026-12-29T06:24:10.661Z to 2026-12-29T06:24:10.914Z, HTTP 200, SHA-256 c2f3201e0b6d808d8e54728f576afd590b2181790d7441d522a92c95e5242ad8
+Private snapshot SHA-256 (uncompressed): e4f15d8be8348e61b8b85512603f13933ede881f39e1521a7288342036c9d66a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1191
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T22:30:17.392Z to 2026-12-29T22:30:17.764Z, HTTP 200, SHA-256 e17bc204ff526f2ba5b9d226ec7d2b388d87e23acbc4f3a49c935de5bebbbe1a
+Page 2: 2026-12-29T22:30:17.767Z to 2026-12-29T22:30:18.030Z, HTTP 200, SHA-256 547633d3b5fb83507932138040938b031e49d9ce8589da867904493e31733784
+Private snapshot SHA-256 (uncompressed): 78b8170543acbebbe5e0b627eddb8ce63ae5fc53601c37999a0a6e78536b7c74
