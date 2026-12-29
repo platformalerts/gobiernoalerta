@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122814187_UNFOLLOW_enisa_funappseu_327b07c43338.txt
+Original SHA-256: 08ba76f8f25d2507bf1ab1b1ca7c67bc382b585f9dc45dd003ed28188e9fa9b1
+Change: UNFOLLOW @enisa (ID 1264361426) -> @funappseu (ID 1209532609)
+Original observation (UTC): 2026-12-29T12:28:14.187Z
+Verified at (UTC): 2026-12-29T12:58:18.439Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T12:28:19.021Z
+Profile response SHA-256: c9bce6072847c77c8b81c49938cdb7d825809edca2ca91a6c7e0c030fa3e5959
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4959
+GET https://api.twitter.com/2/users/1264361426/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T12:58:16.405Z to 2026-12-29T12:58:16.756Z, HTTP 200, SHA-256 07e8fd656eb535c508c0976d2a57ed73a1f223ebbe19efc29db6fa5b1c344467
+Page 2: 2026-12-29T12:58:16.759Z to 2026-12-29T12:58:17.084Z, HTTP 200, SHA-256 874279d12c90604dfbd32f903ef9c274f33cf773878ff571ee7d9ad462e9e196
+Page 3: 2026-12-29T12:58:17.087Z to 2026-12-29T12:58:17.497Z, HTTP 200, SHA-256 29396e00a09e72a69cb7ee69a5b399000dfaf63a37a27a3fa9e1df8ea1fcf258
+Page 4: 2026-12-29T12:58:17.509Z to 2026-12-29T12:58:17.926Z, HTTP 200, SHA-256 59daae79bbfbdd8a93f8df9a0cb5f6fc8251a8856d18490bd78258960d2e7b52
+Page 5: 2026-12-29T12:58:17.931Z to 2026-12-29T12:58:18.439Z, HTTP 200, SHA-256 efee1ed9d186cd25eca344dd2f5fe1761f6eb0a4dd70980b8b90441a5b692228
+Private snapshot SHA-256 (uncompressed): afaae1e99668cebd5e5023791c63f32b21d12da6c9178fbd55fecd8e6f70e825
