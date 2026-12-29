@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233812905_FOLLOW_adrianbarbon_alfgel_d2eb88e1b564.txt
+Original SHA-256: ed3f8b780ca7f017be45ee0d8c2350afbd92a05db01f9494e819a38d0a1c3d45
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @alfgel (ID 40096095)
+Original observation (UTC): 2026-12-28T23:38:12.905Z
+Verified at (UTC): 2026-12-29T00:08:21.532Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T23:38:15.011Z
+Profile response SHA-256: 0870b2c8b1407cdb98dd653fbd289e23ff3fed304ca7da9b399c9714b4683624
+Latest visible post (UTC): 2026-12-28T20:19:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5173
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-29T00:08:19.287Z to 2026-12-29T00:08:19.640Z, HTTP 200, SHA-256 f52b21bccb1563be7e68ad132bde21fd2be6765c04e83bf3ba2b265d5250fb42
+Page 2: 2026-12-29T00:08:19.645Z to 2026-12-29T00:08:20.023Z, HTTP 200, SHA-256 444db45ac9b6bb864d77aa6811d2388c3b573438d36547e9c93376cdbc21977a
+Page 3: 2026-12-29T00:08:20.030Z to 2026-12-29T00:08:20.386Z, HTTP 200, SHA-256 28ef97e7fa8a625cfea4b060a971f3a3ad67edcdadf108888a59c4d03bdc3cc9
+Page 4: 2026-12-29T00:08:20.392Z to 2026-12-29T00:08:20.868Z, HTTP 200, SHA-256 eb1242d18ae9da1ec9eee2af24f88135f5b8b0476735a68fde151cace87129fd
+Page 5: 2026-12-29T00:08:20.874Z to 2026-12-29T00:08:21.286Z, HTTP 200, SHA-256 9a5a856d2f5947295a67c4d4422f3fa4584f4f8c9c30f32c3e9461f98641b0b3
+Page 6: 2026-12-29T00:08:21.288Z to 2026-12-29T00:08:21.532Z, HTTP 200, SHA-256 682595a7263744ad2f2329702974deb6163944623600424c58ce0e669445191c
+Private snapshot SHA-256 (uncompressed): 76a865a411957d51246294a3c5f0e63e146e1a5fca3984831f3d472ac8796f22
