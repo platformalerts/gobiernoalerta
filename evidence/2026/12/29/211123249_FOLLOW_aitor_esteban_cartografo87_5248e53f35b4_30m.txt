@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211123249_FOLLOW_aitor_esteban_cartografo87_5248e53f35b4.txt
+Original SHA-256: 85f48f9b9752cfa51b53d1225e629b7a3bc2cc640ce81e809967a8f7e760b155
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @cartografo87 (ID 3382817769)
+Original observation (UTC): 2026-12-29T21:11:23.249Z
+Verified at (UTC): 2026-12-29T21:41:27.563Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T21:11:33.152Z
+Profile response SHA-256: 5786f069ab3e04a6759f3f87140e2716b347c8656922180888bb05a0964946cf
+Latest visible post (UTC): 2026-12-29T18:39:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1981
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T21:41:26.851Z to 2026-12-29T21:41:27.203Z, HTTP 200, SHA-256 9a0878b2732f64198233e0e431e066a9dc17fdfe003d8adb597b79694bd9075a
+Page 2: 2026-12-29T21:41:27.206Z to 2026-12-29T21:41:27.563Z, HTTP 200, SHA-256 40743e231013a9d90750b0288517e582e0298dac04edd928b0da4d11bed66d59
+Private snapshot SHA-256 (uncompressed): b49ebadfa9b5ccc1cd11217c2f70f0e1418e60e6af391ba96b98c70143fe7b75
