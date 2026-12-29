@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 122416948_UNFOLLOW_begonavillacis_AntonioMaestre_fcb91b219172
+Change: UNFOLLOW (inferred from account IDs)
+Source: @begonavillacis (ID 2765834914) https://x.com/begonavillacis
+Target: @AntonioMaestre (ID 94208950) https://x.com/AntonioMaestre
+X account fields (JSON extract): {"id":"94208950","name":"AntonioMaestre","username":"AntonioMaestre"}
+Observed at (UTC): 2026-12-29T12:24:16.948Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2011
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T16:56:09.091Z to 2026-12-28T16:56:09.475Z, HTTP 200, SHA-256 43ea5ff30f5db786a185180550431584e8a3ac672621d5c694e6e8fa3005ca31
+Page 2: 2026-12-28T16:56:09.481Z to 2026-12-28T16:56:09.874Z, HTTP 200, SHA-256 65b39d1d0d6d84434282bcdf36086c3cc5f4d9067bdad17db93c39beb75b8431
+Page 3: 2026-12-28T16:56:09.878Z to 2026-12-28T16:56:10.076Z, HTTP 200, SHA-256 f2025b16df4f78727405ff2f3ab76e1e97dcca61a8aaa30d325e28ef89185fb3
+Private snapshot SHA-256 (uncompressed): b096ab23a66a2138c4f64e40ed29bf47b6374977275f0d37141fbc0cf28fd4f1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2010
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T12:24:15.905Z to 2026-12-29T12:24:16.282Z, HTTP 200, SHA-256 8a059735c0df401f8cd427f6e000ea27cefe17a4adde57fd1662fa518d39b969
+Page 2: 2026-12-29T12:24:16.287Z to 2026-12-29T12:24:16.726Z, HTTP 200, SHA-256 5c51fb5ca4be5260368c93c14b9c8a6bf15220ecab46eb386b9f479a189caf62
+Page 3: 2026-12-29T12:24:16.731Z to 2026-12-29T12:24:16.948Z, HTTP 200, SHA-256 f0400426af650b416b55875b6d5fcaefdb05f9fdc24c046333c894d128bdc15d
+Private snapshot SHA-256 (uncompressed): 970c587dfca95522763c0abb47cb8c7ec807c44ba2f87bc7a8c86a3e368945d5
