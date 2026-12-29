@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 095719267_FOLLOW_irenemontero_irezugasti_03a35e216ab3
+Change: FOLLOW (inferred from account IDs)
+Source: @irenemontero (ID 372812630) https://x.com/irenemontero
+Target: @irezugasti (ID 1191065291050102785) https://x.com/irezugasti
+X account fields (JSON extract): {"id":"1191065291050102785","name":"Zugasti","username":"irezugasti"}
+Observed at (UTC): 2026-12-29T09:57:19.267Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2297
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T00:12:08.361Z to 2026-12-28T00:12:08.733Z, HTTP 200, SHA-256 22503cdb4e0cbd3b141d11d9fa53c7afd352847caa65ce8e6c5c8af1ffa8f4cf
+Page 2: 2026-12-28T00:12:08.737Z to 2026-12-28T00:12:09.193Z, HTTP 200, SHA-256 48f377307d0ee55bc6f15b310b1f9a16be260cb755644512a6dc3f7b8d5f2d1b
+Page 3: 2026-12-28T00:12:09.195Z to 2026-12-28T00:12:09.454Z, HTTP 200, SHA-256 79810511f8d6143f83c76af30d53e9ebfe47bcd8111a02a8e9c925bdb8cf4672
+Private snapshot SHA-256 (uncompressed): 3420fba597a52a8e915326bb953bf1cfa40a847e93bb707fe4d65cea3865fa4c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2298
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T09:57:18.234Z to 2026-12-29T09:57:18.605Z, HTTP 200, SHA-256 acab1300cd6e839c067ba4c907a9b54fa924252b48b176b4aead2f9e84621bfa
+Page 2: 2026-12-29T09:57:18.609Z to 2026-12-29T09:57:19.013Z, HTTP 200, SHA-256 0f7cc04b97a92ef55e13b0fc54e2cfd9a608b0202dba23f34a637b03c599b857
+Page 3: 2026-12-29T09:57:19.015Z to 2026-12-29T09:57:19.267Z, HTTP 200, SHA-256 3b6aa682311e52bfd1781695e513e83d5ae13fd3381440da8f048641875eb52f
+Private snapshot SHA-256 (uncompressed): 4e01a3be42a370d7cf21ec1f069f642544776c70699174971dfc14476b495f93
