@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143810361_UNFOLLOW_ionebelarra_israhirsi_2b5c355cb447.txt
+Original SHA-256: 3592221dd185e9c83e2ec5b9be996a042b6c4260401f74bdff036ff7e5e0be7e
+Change: UNFOLLOW @ionebelarra (ID 344739325) -> @israhirsi (ID 836408868355846145)
+Original observation (UTC): 2026-12-29T14:38:10.361Z
+Verified at (UTC): 2026-12-29T15:08:18.109Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T14:38:20.492Z
+Profile response SHA-256: 5b3efd61297fa7f9d5652eeff02fd7a806de4fbd6f96ca3f0ce47a47bce46e96
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2893
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T15:08:16.854Z to 2026-12-29T15:08:17.261Z, HTTP 200, SHA-256 b7dfb1c9592b1c623e9855bed1a1ccf80b9330a1673d02e8234a144a0a7df1b4
+Page 2: 2026-12-29T15:08:17.263Z to 2026-12-29T15:08:17.650Z, HTTP 200, SHA-256 02eda03673b91244ef6544f7c9b2ceb6e65adf790bf8aed0bc3d389d333b6787
+Page 3: 2026-12-29T15:08:17.652Z to 2026-12-29T15:08:18.109Z, HTTP 200, SHA-256 b65342b5c3a4f21e20ecf1076a32b61256f6cd7786dba39852e95db528b6360d
+Private snapshot SHA-256 (uncompressed): bd24283488242d7ffe3a44ae073c78e3f658202dc243133d2c6be1e64d523662
