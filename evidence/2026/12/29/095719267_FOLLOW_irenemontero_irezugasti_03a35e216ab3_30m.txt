@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095719267_FOLLOW_irenemontero_irezugasti_03a35e216ab3.txt
+Original SHA-256: 153d824747afd12c19c260ce691cc81d6c7c394ce33943e03a796374b57a7ded
+Change: FOLLOW @irenemontero (ID 372812630) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-29T09:57:19.267Z
+Verified at (UTC): 2026-12-29T10:27:25.071Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T09:57:28.050Z
+Profile response SHA-256: 89e64eb9cccce172f8f9b4d9462da6274d5a61dbe8a67628b3961a83b2f64fa0
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2298
+GET https://api.twitter.com/2/users/372812630/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T10:27:23.840Z to 2026-12-29T10:27:24.299Z, HTTP 200, SHA-256 acab1300cd6e839c067ba4c907a9b54fa924252b48b176b4aead2f9e84621bfa
+Page 2: 2026-12-29T10:27:24.302Z to 2026-12-29T10:27:24.779Z, HTTP 200, SHA-256 0f7cc04b97a92ef55e13b0fc54e2cfd9a608b0202dba23f34a637b03c599b857
+Page 3: 2026-12-29T10:27:24.781Z to 2026-12-29T10:27:25.071Z, HTTP 200, SHA-256 3b6aa682311e52bfd1781695e513e83d5ae13fd3381440da8f048641875eb52f
+Private snapshot SHA-256 (uncompressed): 113e3e9410d67112f65b0a8f96eb760683685175df8e2002404852107c5e4d1c
