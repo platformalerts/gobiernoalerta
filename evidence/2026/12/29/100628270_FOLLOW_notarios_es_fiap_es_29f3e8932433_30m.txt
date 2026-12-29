@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100628270_FOLLOW_notarios_es_fiap_es_29f3e8932433.txt
+Original SHA-256: faf1c9a73417ee8f431f529ca4d99c197a8304bdf298f09c42b7abf06b97dc0b
+Change: FOLLOW @notarios_es (ID 929576971) -> @fiap_es (ID 97046115)
+Original observation (UTC): 2026-12-29T10:06:28.270Z
+Verified at (UTC): 2026-12-29T10:36:34.552Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T10:06:30.109Z
+Profile response SHA-256: 0c116568dd77cb88471de7590fec115a19e3742fd563e0aaa1841bbb9ec0f77e
+Latest visible post (UTC): 2026-12-29T09:31:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1576
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T10:36:33.851Z to 2026-12-29T10:36:34.213Z, HTTP 200, SHA-256 d62cce8597ba1c419ad976ef9e2e858f0b117d9c4f0f764a172b3df86dc42ef7
+Page 2: 2026-12-29T10:36:34.216Z to 2026-12-29T10:36:34.552Z, HTTP 200, SHA-256 81cb42fe929c398642220ceeaa28e2e233266d552a4e0cdc4fcbee0d5cc37a40
+Private snapshot SHA-256 (uncompressed): 886519d2789f5d74ddc5356d8e60f0c441efcc138ca7ed2952c3145d2d93c57e
