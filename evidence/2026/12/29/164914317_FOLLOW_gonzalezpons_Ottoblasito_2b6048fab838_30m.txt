@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164914317_FOLLOW_gonzalezpons_Ottoblasito_2b6048fab838.txt
+Original SHA-256: 23aafbc0e7683704b5dd6460f30f5be876524a410fc779e7e8f1f8d59d4f0bbd
+Change: FOLLOW @gonzalezpons (ID 106231214) -> @Ottoblasito (ID 328648992)
+Original observation (UTC): 2026-12-29T16:49:14.317Z
+Verified at (UTC): 2026-12-29T17:19:20.443Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T16:49:15.165Z
+Profile response SHA-256: d2adc34879825d25f9d42b7f5f24dfb217cd934c83059e20221c62adf599ad0f
+Latest visible post (UTC): 2026-11-26T11:33:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5525
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-29T17:19:17.850Z to 2026-12-29T17:19:18.284Z, HTTP 200, SHA-256 c3eb743d95b064befb4d3f92ff39a8a8ce3e3cdffb4926f255707c8fa2c27b10
+Page 2: 2026-12-29T17:19:18.287Z to 2026-12-29T17:19:18.738Z, HTTP 200, SHA-256 0fff7f8005c40c69e7951da86236685a26c045fb518f72eefbe8d96400b9a53f
+Page 3: 2026-12-29T17:19:18.742Z to 2026-12-29T17:19:19.142Z, HTTP 200, SHA-256 fc1e4df2d7ecbefc9e094ced36826ad5ed191ac6056767a0e1a9b08f6315175d
+Page 4: 2026-12-29T17:19:19.147Z to 2026-12-29T17:19:19.504Z, HTTP 200, SHA-256 189c99f29327dd903c1ff11e06acf40785107baf2901345eb5e64f6444451652
+Page 5: 2026-12-29T17:19:19.508Z to 2026-12-29T17:19:19.917Z, HTTP 200, SHA-256 2a12e3e94840ac6abdcf4421fe7517f252528db5d3af83d9645b3bfa025d9eb1
+Page 6: 2026-12-29T17:19:19.922Z to 2026-12-29T17:19:20.443Z, HTTP 200, SHA-256 848cac17371fe6f647364c2a31b62ea956daecab048d7a573c2e32e35f629775
+Private snapshot SHA-256 (uncompressed): 8458111acd801d8f3da5e6e19ea7d5981229b6c98f649954de5a52d67c325e5c
