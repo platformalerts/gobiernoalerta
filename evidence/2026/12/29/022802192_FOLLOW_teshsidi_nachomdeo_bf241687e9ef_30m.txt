@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022802192_FOLLOW_teshsidi_nachomdeo_bf241687e9ef.txt
+Original SHA-256: 1b1e72433f81407358c2ee2f5d5125dd131acc33997a01f0322e3fae81db3dd3
+Change: FOLLOW @teshsidi (ID 1266577880) -> @nachomdeo (ID 1090030958)
+Original observation (UTC): 2026-12-29T02:28:02.192Z
+Verified at (UTC): 2026-12-29T02:58:11.041Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T02:28:08.579Z
+Profile response SHA-256: 1ca2ebf4d4170098bb9c4b631492fcb8bb702d1b2f66b21114e39409bdb48d07
+Latest visible post (UTC): 2026-12-29T01:13:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2938
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T02:58:09.859Z to 2026-12-29T02:58:10.229Z, HTTP 200, SHA-256 895993539285212d767738136fa5f8e77739cbc8a9c9060a125a186de1783ac0
+Page 2: 2026-12-29T02:58:10.232Z to 2026-12-29T02:58:10.661Z, HTTP 200, SHA-256 893d34fdfcbdf519067f5a811c1f27c63f5308504ba8576189e1663258390830
+Page 3: 2026-12-29T02:58:10.666Z to 2026-12-29T02:58:11.041Z, HTTP 200, SHA-256 7f2c71cdadd22c546365226214fc342697a94d86b68553a1d6ad36f8063f3153
+Private snapshot SHA-256 (uncompressed): b08675ec203d4934d66cdc24a429a74749187ff667c9efd8c7156b58cdaf62b4
