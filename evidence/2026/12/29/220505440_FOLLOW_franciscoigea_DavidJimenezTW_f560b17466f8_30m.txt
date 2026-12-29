@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220505440_FOLLOW_franciscoigea_DavidJimenezTW_f560b17466f8.txt
+Original SHA-256: 682faf219d9f6ac81a128581396a213e4856f600f916c949d00ba69aae120644
+Change: FOLLOW @franciscoigea (ID 493242970) -> @DavidJimenezTW (ID 367081714)
+Original observation (UTC): 2026-12-29T22:05:05.440Z
+Verified at (UTC): 2026-12-29T22:35:10.908Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T22:05:13.574Z
+Profile response SHA-256: 648216915bbbaddc186e4300b17edc856ed7f195bb082f7867dd439730f8fc0e
+Latest visible post (UTC): 2026-12-29T15:08:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2248
+GET https://api.twitter.com/2/users/493242970/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T22:35:09.856Z to 2026-12-29T22:35:10.283Z, HTTP 200, SHA-256 47c0396388cbe819ce7d5698e3fab5f2650703b74acbf42eb8bb81e855e0bbff
+Page 2: 2026-12-29T22:35:10.286Z to 2026-12-29T22:35:10.644Z, HTTP 200, SHA-256 f1ad1241a1afb4882ccfd7257b23c9414fd2ffc970c2e62ba47911fd051895f5
+Page 3: 2026-12-29T22:35:10.649Z to 2026-12-29T22:35:10.908Z, HTTP 200, SHA-256 1e161b7a613ef26b42de79ee2d586f8fc50d8450a76411d37f41defe2e182e71
+Private snapshot SHA-256 (uncompressed): 551e2bcc968b2c48e1ac4e1d990e2e570db0e1dc7e7e8b2d36f721a43e520a87
