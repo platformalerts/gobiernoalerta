@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205123070_UNFOLLOW_isabelperezmoi1_NONE2_ON_0022e067e90b.txt
+Original SHA-256: 71e5007ea00da3ef6c2ee5e87a27fee10d807754f86a07e7ea578ec56bf1b017
+Change: UNFOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @NONE2_ON (ID 459202451)
+Original observation (UTC): 2026-12-29T20:51:23.070Z
+Verified at (UTC): 2026-12-29T21:21:30.938Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T20:51:41.806Z
+Profile response SHA-256: 3cfd55b6d7f46e1297ad2b8f20233000e25ab3cffa0f3ba240c1752d2b313fc1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4998
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T21:21:28.853Z to 2026-12-29T21:21:29.280Z, HTTP 200, SHA-256 3de8f8d9db06dafb648ae0fde5a86b5e3a3c304eb594377cffd77fd662612052
+Page 2: 2026-12-29T21:21:29.284Z to 2026-12-29T21:21:29.780Z, HTTP 200, SHA-256 722af0f9d04aabdcc0b79d3818a2f68935fb8c61d589a001e44a9a111e8d5037
+Page 3: 2026-12-29T21:21:29.790Z to 2026-12-29T21:21:30.156Z, HTTP 200, SHA-256 2f0e63dd76360efbc7684ff91fe631a48e0c88f232d24c60052f677d6d04cddf
+Page 4: 2026-12-29T21:21:30.160Z to 2026-12-29T21:21:30.573Z, HTTP 200, SHA-256 810da94961930025b49feacc473b6057575acf97ebe22048ce4faed73e1fc682
+Page 5: 2026-12-29T21:21:30.581Z to 2026-12-29T21:21:30.938Z, HTTP 200, SHA-256 41aecfe403ed3018206ac1c9abcc19aecc2cbf7a50ad0a55ecd4250aecc90e38
+Private snapshot SHA-256 (uncompressed): e04af18fd560022d00bde76f521dc5cc430c0076de277e6b17c4fe56dd28ed37
