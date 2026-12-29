@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203933042_UNFOLLOW_rebeca_murcia_Pxxdwskiii_ea5d2406fa10.txt
+Original SHA-256: 9bb5822783902cc19ccc445ac358f20169006617dd657f1f5dbac4adf5fc07ca
+Change: UNFOLLOW @rebeca_murcia (ID 3324579407) -> @Pxxdwskiii (ID 1840813263941955584)
+Original observation (UTC): 2026-12-29T20:39:33.042Z
+Verified at (UTC): 2026-12-29T21:09:44.262Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T20:39:42.926Z
+Profile response SHA-256: 9a92df4d66cee0b71d1b0d58deef10ce4ecf85e7a486cd4bc26be739bf016859
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1846
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T21:09:43.359Z to 2026-12-29T21:09:43.715Z, HTTP 200, SHA-256 ed7f514f2a9a7123e804350c3903562f3a7df31d953303145e541622772d4108
+Page 2: 2026-12-29T21:09:43.717Z to 2026-12-29T21:09:44.262Z, HTTP 200, SHA-256 5941fd2d521462a4667fcc2384bd816cfbd64f8e7963f321cffc189ec9b9d887
+Private snapshot SHA-256 (uncompressed): 0366d90cc409917bddcaf3834add56519232de15c7aee093c0c7003ff9538e4e
