@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 200910540_UNFOLLOW_enriquesantiago_willynotas23_994d0f734240
+Change: UNFOLLOW (inferred from account IDs)
+Source: @enriquesantiago (ID 293012562) https://x.com/enriquesantiago
+Target: @willynotas23 (ID 729724461642092544) https://x.com/willynotas23
+X account fields (JSON extract): {"id":"729724461642092544","name":"Guillermo Toledo 🔴💛💜","username":"willynotas23"}
+Observed at (UTC): 2026-12-29T20:09:10.540Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2359
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T00:25:57.154Z to 2026-12-29T00:25:57.646Z, HTTP 200, SHA-256 8eba534150f2065a423b6d09e6940e79166b8a84e74e277c9ca21e3e07fa275a
+Page 2: 2026-12-29T00:25:57.649Z to 2026-12-29T00:25:58.002Z, HTTP 200, SHA-256 090a3b0d3302794680287ace216e8678e8ff1e964f485060c2d957111ba4b451
+Page 3: 2026-12-29T00:25:58.005Z to 2026-12-29T00:25:58.306Z, HTTP 200, SHA-256 74b11e30817f4a5ec95e5dfeec6437395bd940c322b5f6fbbb527c1dbcda0fa6
+Private snapshot SHA-256 (uncompressed): f9a9b8a2fb93e79a61bd943bd66e6a8934cee14efb92ef13f1a7ac0420cb4042
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2358
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T20:09:09.296Z to 2026-12-29T20:09:09.717Z, HTTP 200, SHA-256 bdda0bcfcbf56870782627f1b620571b3a2f6637d42866523379d865556826ad
+Page 2: 2026-12-29T20:09:09.721Z to 2026-12-29T20:09:10.259Z, HTTP 200, SHA-256 25ab1aec06510d2873b3fd38c564735f4de7ae3eb597bce721a651831f96f98d
+Page 3: 2026-12-29T20:09:10.265Z to 2026-12-29T20:09:10.540Z, HTTP 200, SHA-256 f441a0936a89a256a4a567a06bf343a7c343d64dc66c6804befcbba76cfd128d
+Private snapshot SHA-256 (uncompressed): 54415bdbcae0f8fa7c8a17d6198ee1d54d9b3bddb663981f350463866b6118fc
