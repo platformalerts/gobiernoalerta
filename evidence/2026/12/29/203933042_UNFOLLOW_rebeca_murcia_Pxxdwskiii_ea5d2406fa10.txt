@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 203933042_UNFOLLOW_rebeca_murcia_Pxxdwskiii_ea5d2406fa10
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rebeca_murcia (ID 3324579407) https://x.com/rebeca_murcia
+Target: @Pxxdwskiii (ID 1840813263941955584) https://x.com/Pxxdwskiii
+X account fields (JSON extract): {"id":"1840813263941955584","name":"9️⃣","username":"Pxxdwskiii"}
+Observed at (UTC): 2026-12-29T20:39:33.042Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1847
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T11:31:14.735Z to 2026-12-29T11:31:15.129Z, HTTP 200, SHA-256 3b172aecb9f04994dbfe53ccc895c63af55ae7b25a39335d754bb4cff0e37acf
+Page 2: 2026-12-29T11:31:15.132Z to 2026-12-29T11:31:15.463Z, HTTP 200, SHA-256 1e8c77b147876bab375190c501ba6bca7694eda9ea3700822a181ae3d6dac0bb
+Private snapshot SHA-256 (uncompressed): 976dbe26047f00854909403583b33de12314fbedf135c06fa4783797612a4c84
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1846
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T20:39:32.320Z to 2026-12-29T20:39:32.699Z, HTTP 200, SHA-256 ed7f514f2a9a7123e804350c3903562f3a7df31d953303145e541622772d4108
+Page 2: 2026-12-29T20:39:32.701Z to 2026-12-29T20:39:33.042Z, HTTP 200, SHA-256 5941fd2d521462a4667fcc2384bd816cfbd64f8e7963f321cffc189ec9b9d887
+Private snapshot SHA-256 (uncompressed): 31e335e9f15372ffa79aeb9553c1274aac15201305ee983bd6ac3f9ec71427d3
