@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201126437_FOLLOW_eva_granados_RafaZafra011_4c16be519b8e.txt
+Original SHA-256: feba9644116de3f1176e9d634bb3f77c00562c2a64145daa9f7366b009fb3769
+Change: FOLLOW @eva_granados (ID 210607838) -> @RafaZafra011 (ID 240659565)
+Original observation (UTC): 2026-12-29T20:11:26.437Z
+Verified at (UTC): 2026-12-29T20:41:35.474Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T20:11:36.597Z
+Profile response SHA-256: bb3c83cddee12d07a8c2b5018867d15f2473392915c2471ceb9a56d3aeb314f1
+Latest visible post (UTC): 2026-12-23T06:44:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5814
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-29T20:41:32.809Z to 2026-12-29T20:41:33.215Z, HTTP 200, SHA-256 bf9a97ce9b57a164ad4afd58e3c08d503c0da08035c4139a4ba2558ad342787d
+Page 2: 2026-12-29T20:41:33.218Z to 2026-12-29T20:41:33.604Z, HTTP 200, SHA-256 ef36547e38169316b41a9f6b238a2365fe55cd643c1bfdb1cfad7745c46f1d81
+Page 3: 2026-12-29T20:41:33.611Z to 2026-12-29T20:41:34.186Z, HTTP 200, SHA-256 7354589e9f4a445413c554247e31e10d39e715f9c93f0cb19b01f89c295656fe
+Page 4: 2026-12-29T20:41:34.190Z to 2026-12-29T20:41:34.629Z, HTTP 200, SHA-256 71fd6914637a2cf27c81fc15cba63cfa96c2b022b3a6366926af573112b35bb3
+Page 5: 2026-12-29T20:41:34.634Z to 2026-12-29T20:41:35.132Z, HTTP 200, SHA-256 478661747af8578cea3a676c17999c671c8439266cfbec579b92440044c0a2a6
+Page 6: 2026-12-29T20:41:35.137Z to 2026-12-29T20:41:35.474Z, HTTP 200, SHA-256 3f28dcdc910d71e06da39828236e1ef82a03e68fcec20676f2c0d49dac9b897a
+Private snapshot SHA-256 (uncompressed): c1aa76345044aaf6978cbdb8ab8ecc701fe30680a0fc8e79d7db7dfc2724ccd1
