@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 220810561_UNFOLLOW_revillamiguela_pepectes_98d8da062c40
+Change: UNFOLLOW (inferred from account IDs)
+Source: @revillamiguela (ID 516405086) https://x.com/revillamiguela
+Target: @pepectes (ID 208124453) https://x.com/pepectes
+X account fields (JSON extract): {"id":"208124453","name":"José Antonio Guillén","username":"pepectes"}
+Observed at (UTC): 2026-12-29T22:08:10.561Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 587
+GET https://api.twitter.com/2/users/516405086/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T13:46:20.516Z to 2026-12-29T13:46:20.821Z, HTTP 200, SHA-256 ce7b1aafb54f67f52a6d1c7aa82870a48662f5225ed6f01a227bb613f6fd9439
+Private snapshot SHA-256 (uncompressed): 03ba11cb2397c78b0c84dd77961b14154eeeb6f5cac683aa1346f10fc786bbbf
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 586
+GET https://api.twitter.com/2/users/516405086/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T22:08:10.221Z to 2026-12-29T22:08:10.561Z, HTTP 200, SHA-256 e5d08083c07544303e075b85e23601d6f31b002f8a7abecbf38d6a148a312af6
+Private snapshot SHA-256 (uncompressed): 48e49433fdbaf28b863c085ab6cc9437121a69c02a26f7188267eff710a19273
