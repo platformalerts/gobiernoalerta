@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213117616_UNFOLLOW_fsierracb_rafaeldiazarias_b241f85e6626.txt
+Original SHA-256: 6d7a6f76fa6eb2f388bd2d12510e33d006aff1eacd0a1a58dee07eee30010174
+Change: UNFOLLOW @fsierracb (ID 1061334733) -> @rafaeldiazarias (ID 16206972)
+Original observation (UTC): 2026-12-29T21:31:17.616Z
+Verified at (UTC): 2026-12-29T22:01:28.282Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T21:31:23.038Z
+Profile response SHA-256: 8487128c2dfb8bd99ee2de300d996a57625d9750a7ff0261a47d3c15fe73e581
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 982
+GET https://api.twitter.com/2/users/1061334733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T22:01:27.846Z to 2026-12-29T22:01:28.282Z, HTTP 200, SHA-256 6e736c2066241a269d5b5e381ccfa659feb6384cff81779a5a9b62ee5d7e9ac1
+Private snapshot SHA-256 (uncompressed): 236d81435bf9ab0aa89384f7da4852dc15602601b3a3e6db04aad040bd8ca2a8
