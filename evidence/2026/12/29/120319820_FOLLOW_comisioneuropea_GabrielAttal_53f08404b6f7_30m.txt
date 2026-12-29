@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120319820_FOLLOW_comisioneuropea_GabrielAttal_53f08404b6f7.txt
+Original SHA-256: e735164e659ab6016c25b196fb2b3bc0349a73f62ad2f76f25abb09d22777f05
+Change: FOLLOW @comisioneuropea (ID 39727960) -> @GabrielAttal (ID 379718466)
+Original observation (UTC): 2026-12-29T12:03:19.820Z
+Verified at (UTC): 2026-12-29T12:33:22.454Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T12:03:29.110Z
+Profile response SHA-256: 35aa41ff8b920d5b1f8a9384f8413b8ea577157ab00f508fee450d05304dd395
+Latest visible post (UTC): 2026-12-28T12:54:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2523
+GET https://api.twitter.com/2/users/39727960/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T12:33:21.359Z to 2026-12-29T12:33:21.728Z, HTTP 200, SHA-256 f9b9b18eb5d492917f078cb6b09fdf18e596f93a20ca47632861b264331ecab7
+Page 2: 2026-12-29T12:33:21.732Z to 2026-12-29T12:33:22.114Z, HTTP 200, SHA-256 99eac30d8b1deb40c5b304e795537316fced63f8dc4c15b30dfc2b4c28bf7887
+Page 3: 2026-12-29T12:33:22.119Z to 2026-12-29T12:33:22.454Z, HTTP 200, SHA-256 362ce14f1bca5e0ea027074aeb064e4c8f95a270719628856fd6088d3b77936c
+Private snapshot SHA-256 (uncompressed): 4189399068c50e2e526f0d2c3200c4b558c585935854de0e51673959fef859cb
