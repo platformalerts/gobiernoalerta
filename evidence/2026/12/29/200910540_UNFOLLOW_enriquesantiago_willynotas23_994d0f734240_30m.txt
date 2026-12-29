@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200910540_UNFOLLOW_enriquesantiago_willynotas23_994d0f734240.txt
+Original SHA-256: 9c713abe0b912c38e2d2870d546718acccada4f18b02db04418f23dc91478245
+Change: UNFOLLOW @enriquesantiago (ID 293012562) -> @willynotas23 (ID 729724461642092544)
+Original observation (UTC): 2026-12-29T20:09:10.540Z
+Verified at (UTC): 2026-12-29T20:39:22.000Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T20:09:17.053Z
+Profile response SHA-256: 14a4226cf104899edb63986c970ebdc1336ee032c3f09fae97641b6aacccf65e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2358
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T20:39:20.856Z to 2026-12-29T20:39:21.340Z, HTTP 200, SHA-256 bdda0bcfcbf56870782627f1b620571b3a2f6637d42866523379d865556826ad
+Page 2: 2026-12-29T20:39:21.342Z to 2026-12-29T20:39:21.697Z, HTTP 200, SHA-256 25ab1aec06510d2873b3fd38c564735f4de7ae3eb597bce721a651831f96f98d
+Page 3: 2026-12-29T20:39:21.700Z to 2026-12-29T20:39:22.000Z, HTTP 200, SHA-256 f441a0936a89a256a4a567a06bf343a7c343d64dc66c6804befcbba76cfd128d
+Private snapshot SHA-256 (uncompressed): 7cfc9716fee9ac2a9f18c78ea3ba3603608fffc0e4d34e7eda914ac10f15fc2b
