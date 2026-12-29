@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 213117616_UNFOLLOW_fsierracb_rafaeldiazarias_b241f85e6626
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fsierracb (ID 1061334733) https://x.com/fsierracb
+Target: @rafaeldiazarias (ID 16206972) https://x.com/rafaeldiazarias
+X account fields (JSON extract): {"id":"16206972","name":"Roman Kingswood","username":"rafaeldiazarias"}
+Observed at (UTC): 2026-12-29T21:31:17.616Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 983
+GET https://api.twitter.com/2/users/1061334733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T18:57:26.329Z to 2026-12-28T18:57:26.790Z, HTTP 200, SHA-256 dbd08cdca7932c23937a303cd5bf09cfe3dec4f13c7f146180395766116eb166
+Private snapshot SHA-256 (uncompressed): 749349f65948135a1c295a968437277863a2053b91f1ecb4ab9f40b49fccea37
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 982
+GET https://api.twitter.com/2/users/1061334733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T21:31:17.220Z to 2026-12-29T21:31:17.616Z, HTTP 200, SHA-256 6e736c2066241a269d5b5e381ccfa659feb6384cff81779a5a9b62ee5d7e9ac1
+Private snapshot SHA-256 (uncompressed): d4825083e52afe8f3542f699a24ce4af3c2213ef3f54985255d98eb9d92b9eb2
