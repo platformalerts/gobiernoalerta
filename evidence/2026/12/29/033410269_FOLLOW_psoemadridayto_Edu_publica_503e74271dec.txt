@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 033410269_FOLLOW_psoemadridayto_Edu_publica_503e74271dec
+Change: FOLLOW (inferred from account IDs)
+Source: @psoemadridayto (ID 2270608334) https://x.com/psoemadridayto
+Target: @Edu_publica (ID 1838862075109445632) https://x.com/Edu_publica
+X account fields (JSON extract): {"id":"1838862075109445632","name":"Educación Pública","username":"Edu_publica"}
+Observed at (UTC): 2026-12-29T03:34:10.269Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1694
+GET https://api.twitter.com/2/users/2270608334/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T11:16:10.172Z to 2026-12-28T11:16:10.564Z, HTTP 200, SHA-256 8c8e7c183b9f194560df5677edfaca7a16782fe4bdadd214a895f450ae978d1f
+Page 2: 2026-12-28T11:16:10.568Z to 2026-12-28T11:16:10.911Z, HTTP 200, SHA-256 a4abf22059940b670f733f42da7990bbc9410573f156b2559041895adfe5456f
+Private snapshot SHA-256 (uncompressed): 89729e28c83e9d2f9cb3537d0c68eddc3248e4568bf4ac56c52b0ca174bb26e8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1695
+GET https://api.twitter.com/2/users/2270608334/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T03:34:09.583Z to 2026-12-29T03:34:09.928Z, HTTP 200, SHA-256 19ed2af5ab3d9ab5c92e02edda73333040f5bb3aa84fcf21a2febb291bc8d2c1
+Page 2: 2026-12-29T03:34:09.931Z to 2026-12-29T03:34:10.269Z, HTTP 200, SHA-256 70b35764d8e9d940f19911759602e35aca64e9b5da2c9c0e2a8752b326617bf3
+Private snapshot SHA-256 (uncompressed): cfae5ff375b2a5ac6d176339ed292fac756e103598e582951bd4765e3825a04e
