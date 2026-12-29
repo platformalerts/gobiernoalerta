@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010526658_FOLLOW_spainun_moiraforbes_05138b8e8f30.txt
+Original SHA-256: d992f891f6c4eb124b83cf1718318c520b787a4854b4bfcf924f5b19e501012b
+Change: FOLLOW @spainun (ID 209226513) -> @moiraforbes (ID 42212356)
+Original observation (UTC): 2026-12-29T01:05:26.658Z
+Verified at (UTC): 2026-12-29T01:35:31.517Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-29T01:05:42.077Z
+Profile response SHA-256: 87290fc5b45a6e0100122452469d112a7a6d34eb81e53291671d81ede5d88b85
+Latest visible post (UTC): 2025-10-03T22:31:23Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1474
+GET https://api.twitter.com/2/users/209226513/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T01:35:30.831Z to 2026-12-29T01:35:31.221Z, HTTP 200, SHA-256 4506d44ee39e027687a9fcc8ac64c02b2e0f970b6c6df2d3a37cc7f09f239e71
+Page 2: 2026-12-29T01:35:31.224Z to 2026-12-29T01:35:31.517Z, HTTP 200, SHA-256 eb4f7e65ab9856ede930542689e2668aa1592a2a4c712523b788976493a001d8
+Private snapshot SHA-256 (uncompressed): b39ed9c7bf00f9771e14cfd17ca14c1ea7356f009eceadb5577c06a71d314900
