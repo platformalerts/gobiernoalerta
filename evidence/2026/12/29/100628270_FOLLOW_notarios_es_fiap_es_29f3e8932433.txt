@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 100628270_FOLLOW_notarios_es_fiap_es_29f3e8932433
+Change: FOLLOW (inferred from account IDs)
+Source: @notarios_es (ID 929576971) https://x.com/notarios_es
+Target: @fiap_es (ID 97046115) https://x.com/fiap_es
+X account fields (JSON extract): {"id":"97046115","name":"FIAP","username":"fiap_es"}
+Observed at (UTC): 2026-12-29T10:06:28.270Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1575
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T05:34:46.433Z to 2026-12-28T05:34:46.919Z, HTTP 200, SHA-256 c085b3fbaae4d6ecdf58789f6aa4b1c2c3d17222f099344499c2e1a8599238fb
+Page 2: 2026-12-28T05:34:46.923Z to 2026-12-28T05:34:47.266Z, HTTP 200, SHA-256 02d9e7c8263bf4ce0ccee5f41676dc7f21fcab1977c728371963242ea9fe33bc
+Private snapshot SHA-256 (uncompressed): 943a3c633fc6f6fc8d19115fe4a08b81f8a08055ae30520c6024762e2b921ab5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1576
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T10:06:27.547Z to 2026-12-29T10:06:27.959Z, HTTP 200, SHA-256 d62cce8597ba1c419ad976ef9e2e858f0b117d9c4f0f764a172b3df86dc42ef7
+Page 2: 2026-12-29T10:06:27.961Z to 2026-12-29T10:06:28.270Z, HTTP 200, SHA-256 81cb42fe929c398642220ceeaa28e2e233266d552a4e0cdc4fcbee0d5cc37a40
+Private snapshot SHA-256 (uncompressed): e08aaf6e11ce819f1a6e2fd53d8454787c81c1cbfdeea310977808344db3aa57
