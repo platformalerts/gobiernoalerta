@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 220505440_FOLLOW_franciscoigea_DavidJimenezTW_f560b17466f8
+Change: FOLLOW (inferred from account IDs)
+Source: @franciscoigea (ID 493242970) https://x.com/franciscoigea
+Target: @DavidJimenezTW (ID 367081714) https://x.com/DavidJimenezTW
+X account fields (JSON extract): {"id":"367081714","name":"David Jiménez","username":"DavidJimenezTW"}
+Observed at (UTC): 2026-12-29T22:05:05.440Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2247
+GET https://api.twitter.com/2/users/493242970/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T17:54:19.587Z to 2026-12-29T17:54:20.306Z, HTTP 200, SHA-256 7d0b5b01304ad016f04bda5e160f374e97ac027b0f20f78a4a94d0dc3baacb4b
+Page 2: 2026-12-29T17:54:20.309Z to 2026-12-29T17:54:20.666Z, HTTP 200, SHA-256 e1cd678a6b86a62d285c488676d536aea7448836b6628002e3d9f88b5ed143a8
+Page 3: 2026-12-29T17:54:20.669Z to 2026-12-29T17:54:21.022Z, HTTP 200, SHA-256 cba78225b05cf99c89bc63577542bda57c5eef89aadd9b4cd292ae24f8c99632
+Private snapshot SHA-256 (uncompressed): 884e60157afcebbdf96c1c01597bb61cf137fe0b34341282e1109f9d9a509bf5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2248
+GET https://api.twitter.com/2/users/493242970/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T22:05:04.329Z to 2026-12-29T22:05:04.686Z, HTTP 200, SHA-256 47c0396388cbe819ce7d5698e3fab5f2650703b74acbf42eb8bb81e855e0bbff
+Page 2: 2026-12-29T22:05:04.689Z to 2026-12-29T22:05:05.084Z, HTTP 200, SHA-256 f1ad1241a1afb4882ccfd7257b23c9414fd2ffc970c2e62ba47911fd051895f5
+Page 3: 2026-12-29T22:05:05.086Z to 2026-12-29T22:05:05.440Z, HTTP 200, SHA-256 1e161b7a613ef26b42de79ee2d586f8fc50d8450a76411d37f41defe2e182e71
+Private snapshot SHA-256 (uncompressed): f64f0918977762f934e00160d2a87fa9d886a3cc8a1a948f804eaa6ff6f786f7
