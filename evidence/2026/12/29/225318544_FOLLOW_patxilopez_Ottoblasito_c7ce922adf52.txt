@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 225318544_FOLLOW_patxilopez_Ottoblasito_c7ce922adf52
+Change: FOLLOW (inferred from account IDs)
+Source: @patxilopez (ID 16084460) https://x.com/patxilopez
+Target: @Ottoblasito (ID 328648992) https://x.com/Ottoblasito
+X account fields (JSON extract): {"id":"328648992","name":"Manu 🇪🇸🇪🇺🏳️‍🌈","username":"Ottoblasito"}
+Observed at (UTC): 2026-12-29T22:53:18.544Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2631
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T00:44:00.932Z to 2026-12-29T00:44:01.346Z, HTTP 200, SHA-256 12c9b36119126c2051b135f6340033df07b05f11bd9beef077c2b8e3dd501d8a
+Page 2: 2026-12-29T00:44:01.350Z to 2026-12-29T00:44:01.778Z, HTTP 200, SHA-256 26532cf42d618ac98264fb53fe91dc4798d535a139f30e82f890f48908899ad9
+Page 3: 2026-12-29T00:44:01.782Z to 2026-12-29T00:44:02.118Z, HTTP 200, SHA-256 9d267d06cb86b31b2b59335b42b7502799f5ccff96690b9642891965efac26c5
+Private snapshot SHA-256 (uncompressed): 42a9dcf1697b71ba52455846954195f50a4620cabee7bf1d5584a92b6c5885e1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2632
+GET https://api.twitter.com/2/users/16084460/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T22:53:17.332Z to 2026-12-29T22:53:17.741Z, HTTP 200, SHA-256 12c9b36119126c2051b135f6340033df07b05f11bd9beef077c2b8e3dd501d8a
+Page 2: 2026-12-29T22:53:17.743Z to 2026-12-29T22:53:18.220Z, HTTP 200, SHA-256 26532cf42d618ac98264fb53fe91dc4798d535a139f30e82f890f48908899ad9
+Page 3: 2026-12-29T22:53:18.222Z to 2026-12-29T22:53:18.544Z, HTTP 200, SHA-256 f8b83a5c732ce71b8a0158a85d96d22f84915a45923f3821a0fc9418b013111c
+Private snapshot SHA-256 (uncompressed): 0be802d62caedb4221948ed09f145453259c0a4649472d63b50ce1a461d26609
