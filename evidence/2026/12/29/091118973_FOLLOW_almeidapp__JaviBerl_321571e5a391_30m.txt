@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091118973_FOLLOW_almeidapp__JaviBerl_321571e5a391.txt
+Original SHA-256: 957b396e47146d8ce1f4f2a36d72ca82fc65e93aa7956972b5e8cdab247f277b
+Change: FOLLOW @almeidapp_ (ID 800536976) -> @JaviBerl (ID 720825935)
+Original observation (UTC): 2026-12-29T09:11:18.973Z
+Verified at (UTC): 2026-12-29T09:41:26.569Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-29T09:11:21.339Z
+Profile response SHA-256: 1c57d0786d5de944ff309decddc1febc2b99790247f775fbda7dfe7461f13fdf
+Latest visible post (UTC): 2025-11-25T15:09:12Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1778
+GET https://api.twitter.com/2/users/800536976/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T09:41:25.859Z to 2026-12-29T09:41:26.232Z, HTTP 200, SHA-256 902349827acbef14c30f67c3d3f1ca7693b2cefd0cdf16a69124c4ed54b3fe7c
+Page 2: 2026-12-29T09:41:26.235Z to 2026-12-29T09:41:26.569Z, HTTP 200, SHA-256 a7abb4db8167fbf5184bc9c6eaed5a96174f72ea4649582a839b1866dfcd4248
+Private snapshot SHA-256 (uncompressed): 7c701e6a4ac6a083628e8ffe7ca3056a0b713f96e1f7de504e9a48c74c1dd829
