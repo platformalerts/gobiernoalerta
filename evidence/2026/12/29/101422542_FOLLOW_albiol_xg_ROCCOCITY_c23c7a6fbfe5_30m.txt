@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101422542_FOLLOW_albiol_xg_ROCCOCITY_c23c7a6fbfe5.txt
+Original SHA-256: e7d70a5d7cd1982ef94c0b6bd2ec8d2313712cc1dfcf06d61c08de42eb1fea64
+Change: FOLLOW @albiol_xg (ID 243153735) -> @ROCCOCITY (ID 169975843)
+Original observation (UTC): 2026-12-29T10:14:22.542Z
+Verified at (UTC): 2026-12-29T10:44:26.579Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T10:14:25.331Z
+Profile response SHA-256: b78feda64c2b72cbbe8c7449d8ebb2d363eb86ae81b22d88be3a01b4beed01aa
+Latest visible post (UTC): 2026-12-29T08:12:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1520
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T10:44:25.839Z to 2026-12-29T10:44:26.272Z, HTTP 200, SHA-256 dee86604bc49b0d8f89978ebc764ddae94b8a10aae508477c03d1569bf8a184d
+Page 2: 2026-12-29T10:44:26.276Z to 2026-12-29T10:44:26.579Z, HTTP 200, SHA-256 b642d6054116fcd26a0231347534bf22c32de5c52a655e951d0c995e5974c629
+Private snapshot SHA-256 (uncompressed): 0dbd3fbbd1b30af0e063e1c36cea9fb20bfa8392862c0df0bdd4e62df4597f3f
