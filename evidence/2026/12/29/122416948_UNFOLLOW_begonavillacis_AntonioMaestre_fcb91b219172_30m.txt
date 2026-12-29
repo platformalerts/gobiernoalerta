@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122416948_UNFOLLOW_begonavillacis_AntonioMaestre_fcb91b219172.txt
+Original SHA-256: 935d42bcdeb776c1cbaf3bbf9ee26ea136c57118430dffaa331e28eba0bde355
+Change: UNFOLLOW @begonavillacis (ID 2765834914) -> @AntonioMaestre (ID 94208950)
+Original observation (UTC): 2026-12-29T12:24:16.948Z
+Verified at (UTC): 2026-12-29T12:54:18.868Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T12:24:19.046Z
+Profile response SHA-256: 63b3d1f3b6c4337153fce2e93bb99e06f52038f31173a25f1a5b087cdcc62a40
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2010
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T12:54:17.843Z to 2026-12-29T12:54:18.217Z, HTTP 200, SHA-256 8a059735c0df401f8cd427f6e000ea27cefe17a4adde57fd1662fa518d39b969
+Page 2: 2026-12-29T12:54:18.220Z to 2026-12-29T12:54:18.656Z, HTTP 200, SHA-256 5c51fb5ca4be5260368c93c14b9c8a6bf15220ecab46eb386b9f479a189caf62
+Page 3: 2026-12-29T12:54:18.661Z to 2026-12-29T12:54:18.868Z, HTTP 200, SHA-256 f0400426af650b416b55875b6d5fcaefdb05f9fdc24c046333c894d128bdc15d
+Private snapshot SHA-256 (uncompressed): 6dcbc6fd3264a4a4aa7e4e4c75d8c9a7316c644a5d50075c524116c6b219f671
