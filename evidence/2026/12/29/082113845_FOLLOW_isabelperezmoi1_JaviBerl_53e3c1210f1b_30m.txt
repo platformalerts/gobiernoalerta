@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082113845_FOLLOW_isabelperezmoi1_JaviBerl_53e3c1210f1b.txt
+Original SHA-256: 1b1dc5556dffc450bfa4a78dc65ecdcb5ac243511af53be0bcaf32f6e3b7d3ae
+Change: FOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @JaviBerl (ID 720825935)
+Original observation (UTC): 2026-12-29T08:21:13.845Z
+Verified at (UTC): 2026-12-29T08:51:27.207Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-29T08:21:23.103Z
+Profile response SHA-256: 1c57d0786d5de944ff309decddc1febc2b99790247f775fbda7dfe7461f13fdf
+Latest visible post (UTC): 2025-11-25T15:09:12Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5000
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T08:51:24.783Z to 2026-12-29T08:51:25.120Z, HTTP 200, SHA-256 da7913fcf0fadd5c1a6c068961bb9cc09a8c3e40a0f14385e7abafa7afdd5839
+Page 2: 2026-12-29T08:51:25.124Z to 2026-12-29T08:51:25.581Z, HTTP 200, SHA-256 7e6dfb335fb1cae5f4c98f1be4a262f02b31357527a29e5d0aeb95d1c5ed2dc7
+Page 3: 2026-12-29T08:51:25.588Z to 2026-12-29T08:51:25.973Z, HTTP 200, SHA-256 7f63e4ed76f42c31e68ef940fdedb5c5408803aa1793f975bd37d0a1adc219f3
+Page 4: 2026-12-29T08:51:25.987Z to 2026-12-29T08:51:26.485Z, HTTP 200, SHA-256 0e5a7987fdcac0dfed4807c0cd834f62f680408e94050e2b51db87602f787a4c
+Page 5: 2026-12-29T08:51:26.492Z to 2026-12-29T08:51:27.207Z, HTTP 200, SHA-256 e120e821d617a80aef4399881e968e65bd004618c61fb4c65bc97a50de979a1a
+Private snapshot SHA-256 (uncompressed): d418074d5db2c336c07e5a32b275c227b9f9a3bf29ed78ba899ee8b1669f43c9
