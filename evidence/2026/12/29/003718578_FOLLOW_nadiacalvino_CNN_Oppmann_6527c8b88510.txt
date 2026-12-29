@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 003718578_FOLLOW_nadiacalvino_CNN_Oppmann_6527c8b88510
+Change: FOLLOW (inferred from account IDs)
+Source: @nadiacalvino (ID 602263392) https://x.com/nadiacalvino
+Target: @CNN_Oppmann (ID 17911562) https://x.com/CNN_Oppmann
+X account fields (JSON extract): {"id":"17911562","name":"Patrick Oppmann CNN","username":"CNN_Oppmann"}
+Observed at (UTC): 2026-12-29T00:37:18.578Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1305
+GET https://api.twitter.com/2/users/602263392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T10:18:04.327Z to 2026-12-28T10:18:04.736Z, HTTP 200, SHA-256 6969c71a39c37840872733bda4200a999b6d4658298383ec1cc4ff9e728bd1bd
+Page 2: 2026-12-28T10:18:04.739Z to 2026-12-28T10:18:05.000Z, HTTP 200, SHA-256 7e296887a4fbc1341874c94d29d71ec3e05a28376b8457fe749594610e2e8cb9
+Private snapshot SHA-256 (uncompressed): 80438a84fe863aeae9cb6040fbeba184879a1ae0e7a42e0bb72160a381b5e3db
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1308
+GET https://api.twitter.com/2/users/602263392/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T00:37:17.882Z to 2026-12-29T00:37:18.274Z, HTTP 200, SHA-256 a8da7d6d3acfdad85dfa546754e9b504cfaea7581723508c94d552af136b676c
+Page 2: 2026-12-29T00:37:18.279Z to 2026-12-29T00:37:18.578Z, HTTP 200, SHA-256 e96ad1cf0d61ed8adfb27078c0aa1ce7906a0145a8f3849ac8e1a37a52dbd51f
+Private snapshot SHA-256 (uncompressed): 4b316f3eb052abb55c108af54fca15f467af691f8c9369d4a13151ad081021b9
