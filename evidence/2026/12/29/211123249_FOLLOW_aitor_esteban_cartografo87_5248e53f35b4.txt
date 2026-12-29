@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 211123249_FOLLOW_aitor_esteban_cartografo87_5248e53f35b4
+Change: FOLLOW (inferred from account IDs)
+Source: @aitor_esteban (ID 158442670) https://x.com/aitor_esteban
+Target: @cartografo87 (ID 3382817769) https://x.com/cartografo87
+X account fields (JSON extract): {"id":"3382817769","name":"Cartografo87","username":"cartografo87"}
+Observed at (UTC): 2026-12-29T21:11:23.249Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1980
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T08:48:09.773Z to 2026-12-29T08:48:10.189Z, HTTP 200, SHA-256 2b3c77b267be782ef304338cc8a2ea65f3370d335e11dfb2640721e3041f966b
+Page 2: 2026-12-29T08:48:10.195Z to 2026-12-29T08:48:10.564Z, HTTP 200, SHA-256 d865b7ca05ddf90132480aa313ae8420ddfa92feb293c05bb80c98d73b10e716
+Private snapshot SHA-256 (uncompressed): efc9d468c1cdc25973ce919e7b1fae71f4e05214e77f6567d0a7751e5302a7eb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1981
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T21:11:22.361Z to 2026-12-29T21:11:22.751Z, HTTP 200, SHA-256 9a0878b2732f64198233e0e431e066a9dc17fdfe003d8adb597b79694bd9075a
+Page 2: 2026-12-29T21:11:22.753Z to 2026-12-29T21:11:23.249Z, HTTP 200, SHA-256 40743e231013a9d90750b0288517e582e0298dac04edd928b0da4d11bed66d59
+Private snapshot SHA-256 (uncompressed): fb511f8dd219d9312545c2053483955a7994fbaddb60757c38ac600bd6c3a098
