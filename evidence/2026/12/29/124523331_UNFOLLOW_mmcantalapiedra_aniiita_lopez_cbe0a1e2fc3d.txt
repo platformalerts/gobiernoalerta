@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 124523331_UNFOLLOW_mmcantalapiedra_aniiita_lopez_cbe0a1e2fc3d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mmcantalapiedra (ID 1202914915763269632) https://x.com/mmcantalapiedra
+Target: @aniiita_lopez (ID 414149980) https://x.com/aniiita_lopez
+X account fields (JSON extract): {"id":"414149980","name":"Ana López","username":"aniiita_lopez"}
+Observed at (UTC): 2026-12-29T12:45:23.331Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2717
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T00:17:46.874Z to 2026-12-29T00:17:47.326Z, HTTP 200, SHA-256 4c7b8f7271a386e16fc51490dab5f8d131d14234d3b4a6a59a5354cc618959fc
+Page 2: 2026-12-29T00:17:47.332Z to 2026-12-29T00:17:47.710Z, HTTP 200, SHA-256 24a422ece67636e7c3286f8658eaa9c9d0a7a42b77e00acebe713cc536edd13a
+Page 3: 2026-12-29T00:17:47.713Z to 2026-12-29T00:17:48.078Z, HTTP 200, SHA-256 ea0de3a429d032fa4859153443b793ac74ab8e49b713675ebed74b3ce6dc9793
+Private snapshot SHA-256 (uncompressed): 9d285f34a958624497c7db4a3b5ace26732be50f2cf1d69df82bb45cd2ed747f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2716
+GET https://api.twitter.com/2/users/1202914915763269632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T12:45:22.277Z to 2026-12-29T12:45:22.623Z, HTTP 200, SHA-256 9bdae625654184359dc5e4aa3b82e2efc2e6b9597d9e2c7039e05ed0bafb4cac
+Page 2: 2026-12-29T12:45:22.629Z to 2026-12-29T12:45:22.964Z, HTTP 200, SHA-256 84cc4510def4bea85cc92596bef6a8a08c8137680be06822f708c4419ae403e4
+Page 3: 2026-12-29T12:45:22.972Z to 2026-12-29T12:45:23.331Z, HTTP 200, SHA-256 85d254a581c4c0eccba86310ff0848ff4a5d07bd5e32bd7323ee63904e67c310
+Private snapshot SHA-256 (uncompressed): 3cc3e25743c8d5644496bc22ec0031fd4a501b91db2445c749c44652ccb5fee7
