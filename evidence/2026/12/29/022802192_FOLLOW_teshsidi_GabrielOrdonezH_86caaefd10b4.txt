@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 022802192_FOLLOW_teshsidi_GabrielOrdonezH_86caaefd10b4
+Change: FOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @GabrielOrdonezH (ID 119305882) https://x.com/GabrielOrdonezH
+X account fields (JSON extract): {"id":"119305882","name":"Gabriel Ordonez Hernandez","username":"GabrielOrdonezH"}
+Observed at (UTC): 2026-12-29T02:28:02.192Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2936
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T15:26:27.667Z to 2026-12-28T15:26:28.019Z, HTTP 200, SHA-256 4b1945a481b38fcb1d6618eec40a7647450d9e8b1a015db0f6bcace79aa768e5
+Page 2: 2026-12-28T15:26:28.021Z to 2026-12-28T15:26:28.561Z, HTTP 200, SHA-256 77ccb76fe34ab781a27dcdd05e7b9169ce0edbbe2cbb93e5d42f08132d405426
+Page 3: 2026-12-28T15:26:28.563Z to 2026-12-28T15:26:28.947Z, HTTP 200, SHA-256 64aa80d2f3e30999533de10df374cd86f0d401383d32dc42b2c458d15ee6f6e5
+Private snapshot SHA-256 (uncompressed): 7d3acd3d44419ee218ecc92ceb0bc61c5de0b8bae39e06836f108e8cad28a76f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2938
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T02:28:00.898Z to 2026-12-29T02:28:01.299Z, HTTP 200, SHA-256 895993539285212d767738136fa5f8e77739cbc8a9c9060a125a186de1783ac0
+Page 2: 2026-12-29T02:28:01.303Z to 2026-12-29T02:28:01.786Z, HTTP 200, SHA-256 893d34fdfcbdf519067f5a811c1f27c63f5308504ba8576189e1663258390830
+Page 3: 2026-12-29T02:28:01.790Z to 2026-12-29T02:28:02.192Z, HTTP 200, SHA-256 7f2c71cdadd22c546365226214fc342697a94d86b68553a1d6ad36f8063f3153
+Private snapshot SHA-256 (uncompressed): ec18a647b2ea9c069d8fcb8fc3b0ffe680d9260361012f2dd94bd38c537fdc64
