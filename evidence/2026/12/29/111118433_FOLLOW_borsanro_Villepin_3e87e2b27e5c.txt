@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 111118433_FOLLOW_borsanro_Villepin_3e87e2b27e5c
+Change: FOLLOW (inferred from account IDs)
+Source: @borsanro (ID 353645938) https://x.com/borsanro
+Target: @Villepin (ID 29499020) https://x.com/Villepin
+X account fields (JSON extract): {"id":"29499020","name":"Dominique de Villepin","username":"Villepin"}
+Observed at (UTC): 2026-12-29T11:11:18.433Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2816
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T09:01:09.171Z to 2026-12-28T09:01:09.573Z, HTTP 200, SHA-256 d06b86ef21a93b8150f5d08a05111150d7bbe5c3e26a61b5a0e700878f36d3da
+Page 2: 2026-12-28T09:01:09.577Z to 2026-12-28T09:01:09.925Z, HTTP 200, SHA-256 fb70873df19030adb344594656062f59ab1c289ec9eb44760b008bed2853b001
+Page 3: 2026-12-28T09:01:09.928Z to 2026-12-28T09:01:10.264Z, HTTP 200, SHA-256 33dae4e7112c00d0637a0776fec2c1770870d05f540ffc3bceb6a4280e9aa1d1
+Private snapshot SHA-256 (uncompressed): d90ebc57eb4f518aa2c23b70c661c44bb95af9135c21924fc23649339e5c3cae
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2817
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T11:11:17.113Z to 2026-12-29T11:11:17.536Z, HTTP 200, SHA-256 cefff3317955440f61f49b68bcfbb1a70a3a1fdb208d9b7fcb7db04b3b75947e
+Page 2: 2026-12-29T11:11:17.539Z to 2026-12-29T11:11:18.084Z, HTTP 200, SHA-256 3427db402ef3a25f32a90937d864b0587649a4aa3c1423f79f36acabae758252
+Page 3: 2026-12-29T11:11:18.087Z to 2026-12-29T11:11:18.433Z, HTTP 200, SHA-256 cc2ea721b92f200b06fd27190c82dc16b2c1e5f9d4ff1daf58b48eff186ccffe
+Private snapshot SHA-256 (uncompressed): d9e40ccf6379592faad84b7090b2af0607d07b51ceeb95864a688dc2c7decf29
