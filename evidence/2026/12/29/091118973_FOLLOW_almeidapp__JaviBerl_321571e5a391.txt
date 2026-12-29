@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 091118973_FOLLOW_almeidapp__JaviBerl_321571e5a391
+Change: FOLLOW (inferred from account IDs)
+Source: @almeidapp_ (ID 800536976) https://x.com/almeidapp_
+Target: @JaviBerl (ID 720825935) https://x.com/JaviBerl
+X account fields (JSON extract): {"id":"720825935","name":"Javi","username":"JaviBerl"}
+Observed at (UTC): 2026-12-29T09:11:18.973Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1777
+GET https://api.twitter.com/2/users/800536976/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T06:41:27.728Z to 2026-12-29T06:41:28.059Z, HTTP 200, SHA-256 902349827acbef14c30f67c3d3f1ca7693b2cefd0cdf16a69124c4ed54b3fe7c
+Page 2: 2026-12-29T06:41:28.061Z to 2026-12-29T06:41:28.341Z, HTTP 200, SHA-256 02229394ae0210eb97b9c169ae8f3c65c310961b5ea60b2f0b4c05938dd76669
+Private snapshot SHA-256 (uncompressed): 763270c25ef6c3bdb19700e01fc60df0e6b3133e49ebc5691c045669a552f249
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1778
+GET https://api.twitter.com/2/users/800536976/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T09:11:18.191Z to 2026-12-29T09:11:18.566Z, HTTP 200, SHA-256 902349827acbef14c30f67c3d3f1ca7693b2cefd0cdf16a69124c4ed54b3fe7c
+Page 2: 2026-12-29T09:11:18.571Z to 2026-12-29T09:11:18.973Z, HTTP 200, SHA-256 a7abb4db8167fbf5184bc9c6eaed5a96174f72ea4649582a839b1866dfcd4248
+Private snapshot SHA-256 (uncompressed): fcb1e965737d43c52d18bd02c446d8d918ab52d9cd1f3cff7565b0cfafe8221b
