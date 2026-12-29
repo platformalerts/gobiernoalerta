@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220810561_UNFOLLOW_revillamiguela_pepectes_98d8da062c40.txt
+Original SHA-256: 7ed828611005d7f42071a9fe13f29b1209a6b8da7266aee30b9bece335b46318
+Change: UNFOLLOW @revillamiguela (ID 516405086) -> @pepectes (ID 208124453)
+Original observation (UTC): 2026-12-29T22:08:10.561Z
+Verified at (UTC): 2026-12-29T22:38:18.148Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T22:08:18.037Z
+Profile response SHA-256: d1c6643354724918226c2f8a3bdbcf8f808824c886412ec74e6217554fa8db3b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 586
+GET https://api.twitter.com/2/users/516405086/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T22:38:17.864Z to 2026-12-29T22:38:18.148Z, HTTP 200, SHA-256 e5d08083c07544303e075b85e23601d6f31b002f8a7abecbf38d6a148a312af6
+Private snapshot SHA-256 (uncompressed): b0546b1629f7638def58f42d8eb3ee8dc8fa7563796c97d05cc5d475b55afd96
