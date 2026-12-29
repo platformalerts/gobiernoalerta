@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 143810361_FOLLOW_ionebelarra_irezugasti_073ef6107c6c
+Change: FOLLOW (inferred from account IDs)
+Source: @ionebelarra (ID 344739325) https://x.com/ionebelarra
+Target: @irezugasti (ID 1191065291050102785) https://x.com/irezugasti
+X account fields (JSON extract): {"id":"1191065291050102785","name":"Zugasti","username":"irezugasti"}
+Observed at (UTC): 2026-12-29T14:38:10.361Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2893
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T22:30:19.558Z to 2026-12-27T22:30:19.898Z, HTTP 200, SHA-256 6886f684a1a77943ad4c16eee1afe11daed421149814a6af8698c2594e42fb61
+Page 2: 2026-12-27T22:30:19.901Z to 2026-12-27T22:30:20.285Z, HTTP 200, SHA-256 02eda03673b91244ef6544f7c9b2ceb6e65adf790bf8aed0bc3d389d333b6787
+Page 3: 2026-12-27T22:30:20.288Z to 2026-12-27T22:30:20.678Z, HTTP 200, SHA-256 b65342b5c3a4f21e20ecf1076a32b61256f6cd7786dba39852e95db528b6360d
+Private snapshot SHA-256 (uncompressed): 58047cd097546896562fe1502a803839a9fc15be4537c30ddaba15c623942102
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2893
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T14:38:09.157Z to 2026-12-29T14:38:09.534Z, HTTP 200, SHA-256 b7dfb1c9592b1c623e9855bed1a1ccf80b9330a1673d02e8234a144a0a7df1b4
+Page 2: 2026-12-29T14:38:09.539Z to 2026-12-29T14:38:09.999Z, HTTP 200, SHA-256 02eda03673b91244ef6544f7c9b2ceb6e65adf790bf8aed0bc3d389d333b6787
+Page 3: 2026-12-29T14:38:10.001Z to 2026-12-29T14:38:10.361Z, HTTP 200, SHA-256 b65342b5c3a4f21e20ecf1076a32b61256f6cd7786dba39852e95db528b6360d
+Private snapshot SHA-256 (uncompressed): ced2a768337ae535deaaa9973a30848a3021087d679d50a20236c266cfd655f4
