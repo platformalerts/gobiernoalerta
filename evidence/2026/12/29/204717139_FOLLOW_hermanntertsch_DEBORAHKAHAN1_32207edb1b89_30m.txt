@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204717139_FOLLOW_hermanntertsch_DEBORAHKAHAN1_32207edb1b89.txt
+Original SHA-256: e9bb85ab3c2b3f5c594581fb826cd09026fec58da62bef4c3613b0213255c4cd
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @DEBORAHKAHAN1 (ID 1300201440774848512)
+Original observation (UTC): 2026-12-29T20:47:17.139Z
+Verified at (UTC): 2026-12-29T21:17:22.821Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T20:47:27.648Z
+Profile response SHA-256: e7fb9dc5deae1f27969f26bdf3dc7bc7b73caa08abd79ae6ec437e0974e28efd
+Latest visible post (UTC): 2026-12-27T03:52:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4796
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T21:17:20.867Z to 2026-12-29T21:17:21.327Z, HTTP 200, SHA-256 7daa5c7406192e8672b78cbe6114499dbf0d3b0df34d16191aae2450b5ac4c24
+Page 2: 2026-12-29T21:17:21.329Z to 2026-12-29T21:17:21.692Z, HTTP 200, SHA-256 b1c11e2744adabcd5c4135afa15fa4c6a2d97dde0e790d5a1ccd19dbe56f098d
+Page 3: 2026-12-29T21:17:21.699Z to 2026-12-29T21:17:22.077Z, HTTP 200, SHA-256 85a92e1f166dcdf01f9b0fd97bb4d34ab3fc6e37fc0f35b9efce01943a757abd
+Page 4: 2026-12-29T21:17:22.081Z to 2026-12-29T21:17:22.480Z, HTTP 200, SHA-256 bcce8ff9d1afa05d054fac344b3d5e48337a6aa1c93b0f7ca772115128438092
+Page 5: 2026-12-29T21:17:22.483Z to 2026-12-29T21:17:22.821Z, HTTP 200, SHA-256 4f0bff30ed18c5826237ca85e1eb3ed04b0b0a623452abdc2151d9f3d422f0b5
+Private snapshot SHA-256 (uncompressed): dd5928540b3585a30cb2468c7b374a81f90ddda99d37c260b704e2d9d9f9cf9c
