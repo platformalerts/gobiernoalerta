@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 231013505_UNFOLLOW_teshsidi_lggfgdscw8_f34017473995
+Change: UNFOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @lggfgdscw8 (ID 463731621) https://x.com/lggfgdscw8
+X account fields (JSON extract): {"id":"463731621","name":"王萱婷","username":"lggfgdscw8"}
+Observed at (UTC): 2026-12-29T23:10:13.505Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2938
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T12:43:27.935Z to 2026-12-29T12:43:28.370Z, HTTP 200, SHA-256 895993539285212d767738136fa5f8e77739cbc8a9c9060a125a186de1783ac0
+Page 2: 2026-12-29T12:43:28.375Z to 2026-12-29T12:43:28.763Z, HTTP 200, SHA-256 893d34fdfcbdf519067f5a811c1f27c63f5308504ba8576189e1663258390830
+Page 3: 2026-12-29T12:43:28.765Z to 2026-12-29T12:43:29.134Z, HTTP 200, SHA-256 7f2c71cdadd22c546365226214fc342697a94d86b68553a1d6ad36f8063f3153
+Private snapshot SHA-256 (uncompressed): e5fd402df0a6eef678c18470690d0ff243b958c016c10220c160bb44e3622a36
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2938
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T23:10:12.154Z to 2026-12-29T23:10:12.641Z, HTTP 200, SHA-256 ac3f76ffe127c903455d91e1149030180658c389f9ac9deb3d12c3f5303a7a92
+Page 2: 2026-12-29T23:10:12.647Z to 2026-12-29T23:10:12.998Z, HTTP 200, SHA-256 9a9cf2084dfd859046fa862702ef482ee0117d8238e46400cf574dee440ba8fb
+Page 3: 2026-12-29T23:10:13.002Z to 2026-12-29T23:10:13.505Z, HTTP 200, SHA-256 59161ece60ea76fc1fe8d09b023b8229b33c44970e06f0ed953f7b7d8a630aa6
+Private snapshot SHA-256 (uncompressed): a84d94e6bcb9f78da100dd7590b860e36f46630a11e0162089d673d8a548b5d0
