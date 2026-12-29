@@ -1,0 +1,35 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100129171_FOLLOW_idiazayuso_JaviBerl_0a9054ddb048.txt
+Original SHA-256: ae4287f93a8ebbfd1883babb0b10a9f4f37877fca5a4f8b5489c5dfd905d2977
+Change: FOLLOW @idiazayuso (ID 140034129) -> @JaviBerl (ID 720825935)
+Original observation (UTC): 2026-12-29T10:01:29.171Z
+Verified at (UTC): 2026-12-29T10:31:40.463Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-29T10:01:40.041Z
+Profile response SHA-256: 1c57d0786d5de944ff309decddc1febc2b99790247f775fbda7dfe7461f13fdf
+Latest visible post (UTC): 2025-11-25T15:09:12Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 10518
+GET https://api.twitter.com/2/users/140034129/following?max_results=1000
+Pages: 11 (no further token)
+Page 1: 2026-12-29T10:31:35.861Z to 2026-12-29T10:31:36.212Z, HTTP 200, SHA-256 2c5bc36c92001025109a894047f5640dcbed4579eca539442cca79dff1b7451b
+Page 2: 2026-12-29T10:31:36.215Z to 2026-12-29T10:31:36.621Z, HTTP 200, SHA-256 ee97a6f7b5d801d97d064d547f9f2a299b9c4426d3ba7506930628b296a29614
+Page 3: 2026-12-29T10:31:36.627Z to 2026-12-29T10:31:37.023Z, HTTP 200, SHA-256 b2ecfaf75851abe9c1bd33c6409ffeec799321a5af81d2bcc3b8aa2ebcfb371b
+Page 4: 2026-12-29T10:31:37.030Z to 2026-12-29T10:31:37.589Z, HTTP 200, SHA-256 c4f2b1466af5bbbc06cfe9571aa5e142efaefdb1af6a08e4f0088de279752bd2
+Page 5: 2026-12-29T10:31:37.594Z to 2026-12-29T10:31:38.056Z, HTTP 200, SHA-256 b5b2b9d145ccad70773b0f3ec24f094e7e02102617680a340d8d51628d1331a7
+Page 6: 2026-12-29T10:31:38.063Z to 2026-12-29T10:31:38.514Z, HTTP 200, SHA-256 635ea73d6c635214755969b1caf4c494700694842ca37224beb9251b3b896668
+Page 7: 2026-12-29T10:31:38.518Z to 2026-12-29T10:31:38.925Z, HTTP 200, SHA-256 d32601de6e839a5ca3675c1cc20dcf2fae844fbea7e69135e253d008e5a12335
+Page 8: 2026-12-29T10:31:38.929Z to 2026-12-29T10:31:39.339Z, HTTP 200, SHA-256 14ca91860c91803e8bcc00b2b2bbf36037ff0e8e3f14a6f5e9daa9a11bf78fec
+Page 9: 2026-12-29T10:31:39.342Z to 2026-12-29T10:31:39.743Z, HTTP 200, SHA-256 0af1e4a6d3be6a90b1d2fee1bce9e4250c076eec492fd49e9e6f5aa72ff7eb66
+Page 10: 2026-12-29T10:31:39.746Z to 2026-12-29T10:31:40.140Z, HTTP 200, SHA-256 f71ec5729c153e77ee4cc072c18ce2ed3ddb29c62f669131f7c6c34d82f92f9f
+Page 11: 2026-12-29T10:31:40.144Z to 2026-12-29T10:31:40.463Z, HTTP 200, SHA-256 a95841badb5996d1c757f1f9ab417e581853cf9524f1b004f65d6f67fc3379da
+Private snapshot SHA-256 (uncompressed): 580fa5e32ba17ef652952c9193da4878a5a630bed3b3ad05f14b32c016b65e61
