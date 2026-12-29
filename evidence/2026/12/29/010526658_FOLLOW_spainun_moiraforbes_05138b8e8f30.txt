@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 010526658_FOLLOW_spainun_moiraforbes_05138b8e8f30
+Change: FOLLOW (inferred from account IDs)
+Source: @spainun (ID 209226513) https://x.com/spainun
+Target: @moiraforbes (ID 42212356) https://x.com/moiraforbes
+X account fields (JSON extract): {"id":"42212356","name":"Moira Forbes","username":"moiraforbes"}
+Observed at (UTC): 2026-12-29T01:05:26.658Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1473
+GET https://api.twitter.com/2/users/209226513/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T14:26:06.799Z to 2026-12-28T14:26:07.226Z, HTTP 200, SHA-256 db92114fafb95cb766f4db4f416868ecca1f2a57d50039ac58dc1ce119f1715e
+Page 2: 2026-12-28T14:26:07.230Z to 2026-12-28T14:26:07.637Z, HTTP 200, SHA-256 1a1dbdfb502ababeaaed2e92ef39cdde24c5b4e8f7a2674044cdc8bf38de36b6
+Private snapshot SHA-256 (uncompressed): adf547e6d4ed985d499b3112261ac77ab5bb3f2b52d55ee2180578b5ce691b10
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1474
+GET https://api.twitter.com/2/users/209226513/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T01:05:25.959Z to 2026-12-29T01:05:26.335Z, HTTP 200, SHA-256 4506d44ee39e027687a9fcc8ac64c02b2e0f970b6c6df2d3a37cc7f09f239e71
+Page 2: 2026-12-29T01:05:26.337Z to 2026-12-29T01:05:26.658Z, HTTP 200, SHA-256 eb4f7e65ab9856ede930542689e2668aa1592a2a4c712523b788976493a001d8
+Private snapshot SHA-256 (uncompressed): cf4206f0b09e79163371b3a844d3a6f607e078a1782824d82a60cb11ae01cbe7
