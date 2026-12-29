@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 172422417_UNFOLLOW_juan_ggallardo_berna_leon_625bef11387b.txt
+Original SHA-256: 180f703035572439dceb4c5687429fb4400f4dfca63dbadaab1fd1d0ebfb47b7
+Change: UNFOLLOW @juan_ggallardo (ID 207116400) -> @berna_leon (ID 99951839)
+Original observation (UTC): 2026-12-29T17:24:22.417Z
+Verified at (UTC): 2026-12-29T17:54:33.405Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T17:24:32.954Z
+Profile response SHA-256: 2e68a3a3f91352abb828ef1d407a3c866ac0f1e5aa97ffa6a3b11c6a634ed76a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3436
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T17:54:31.878Z to 2026-12-29T17:54:32.354Z, HTTP 200, SHA-256 af373d741897d2a6d6a6390a852c1d31bb2d7919d00f3305454c5f9ad2455fe8
+Page 2: 2026-12-29T17:54:32.358Z to 2026-12-29T17:54:32.784Z, HTTP 200, SHA-256 46b144f3285d97cde010567f44ea7d9b247fb8300bc4c6e1f6720f932907e7dc
+Page 3: 2026-12-29T17:54:32.788Z to 2026-12-29T17:54:33.151Z, HTTP 200, SHA-256 ae6535fae55d183563008a3f16a6a28ba2be2f93997bc9aa306a72921765baca
+Page 4: 2026-12-29T17:54:33.153Z to 2026-12-29T17:54:33.405Z, HTTP 200, SHA-256 27fdc3d37196565031d2d7dca2c59f6d1a7300b168a73ecc796b26cd3078f344
+Private snapshot SHA-256 (uncompressed): adbe5cf03a715206b48a2cc28caaf20518a5ea1c003c4e46501790c3e7f0dcfd
