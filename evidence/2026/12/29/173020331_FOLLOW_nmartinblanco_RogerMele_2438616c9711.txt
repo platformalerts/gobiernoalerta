@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 173020331_FOLLOW_nmartinblanco_RogerMele_2438616c9711
+Change: FOLLOW (inferred from account IDs)
+Source: @nmartinblanco (ID 852681528) https://x.com/nmartinblanco
+Target: @RogerMele (ID 505820439) https://x.com/RogerMele
+X account fields (JSON extract): {"id":"505820439","name":"Roger Melero Serra","username":"RogerMele"}
+Observed at (UTC): 2026-12-29T17:30:20.331Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2170
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T08:43:32.034Z to 2026-12-29T08:43:32.429Z, HTTP 200, SHA-256 0a398ca2db79c6a3df643bdf759c2a61b6917171347329c002aa5f77aab1a5ea
+Page 2: 2026-12-29T08:43:32.431Z to 2026-12-29T08:43:32.894Z, HTTP 200, SHA-256 13e1dbdc7f2e5b07be6640e75cd37893dae19ccdfe74ebebdf090524823b66a9
+Page 3: 2026-12-29T08:43:32.899Z to 2026-12-29T08:43:33.140Z, HTTP 200, SHA-256 02243dbd7bafccbdb694dfa9683b02d5277544cb4c5fbadafc44585552c0c5ea
+Private snapshot SHA-256 (uncompressed): 18aedaf332ecc0a8fad585c3f0a4e806f534091e4492e03f2df57cef172132b1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2171
+GET https://api.twitter.com/2/users/852681528/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T17:30:19.100Z to 2026-12-29T17:30:19.465Z, HTTP 200, SHA-256 4389edda4817f090abfaac825d82715e3b9ec3145ff9c09a7acf0ff146cce301
+Page 2: 2026-12-29T17:30:19.471Z to 2026-12-29T17:30:20.035Z, HTTP 200, SHA-256 e39be6033364e1fb034d0b6798e635c5fdba066e641fb90c99544a814b957568
+Page 3: 2026-12-29T17:30:20.039Z to 2026-12-29T17:30:20.331Z, HTTP 200, SHA-256 6ff126c91c5476a6257517a4dc84ce2dd71a720b4546e409ca304a42baca7b9a
+Private snapshot SHA-256 (uncompressed): 60eb43a3964243963e44fcbb77d9c02e84f0178a9b3b4dd71a6af549fa87c9ab
