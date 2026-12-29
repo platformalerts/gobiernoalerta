@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 082505431_FOLLOW_cucagamarra_LembitUibo_533f76d0b240
+Change: FOLLOW (inferred from account IDs)
+Source: @cucagamarra (ID 83573034) https://x.com/cucagamarra
+Target: @LembitUibo (ID 834720210833784832) https://x.com/LembitUibo
+X account fields (JSON extract): {"id":"834720210833784832","name":"Lembit Uibo","username":"LembitUibo"}
+Observed at (UTC): 2026-12-29T08:25:05.431Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 799
+GET https://api.twitter.com/2/users/83573034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:50:55.597Z to 2026-12-28T08:50:56.035Z, HTTP 200, SHA-256 c5153cd84bef80e4ee72ca4faf5ac20d643e0b4524a650becc55a046970f4d5a
+Private snapshot SHA-256 (uncompressed): c937c29d9bd03428ad4c808cd67e4cb3673ca8cd8c1aa5a9f1501e3da7aa3aa8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 800
+GET https://api.twitter.com/2/users/83573034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T08:25:05.085Z to 2026-12-29T08:25:05.431Z, HTTP 200, SHA-256 d46afd855cb0e73b92382d10329a706d7fda41df7dbe3dd6ee18b6d921b36a82
+Private snapshot SHA-256 (uncompressed): a9d69629fa35bc8b8a65930bec72e419faef4d0373991af62ad8f454e184934c
