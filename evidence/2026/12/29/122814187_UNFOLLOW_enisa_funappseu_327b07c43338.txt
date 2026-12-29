@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 122814187_UNFOLLOW_enisa_funappseu_327b07c43338
+Change: UNFOLLOW (inferred from account IDs)
+Source: @enisa (ID 1264361426) https://x.com/enisa
+Target: @funappseu (ID 1209532609) https://x.com/funappseu
+X account fields (JSON extract): {"id":"1209532609","name":"Fun Apps Ent.","username":"funappseu"}
+Observed at (UTC): 2026-12-29T12:28:14.187Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4960
+GET https://api.twitter.com/2/users/1264361426/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T06:27:26.409Z to 2026-12-29T06:27:26.815Z, HTTP 200, SHA-256 07e8fd656eb535c508c0976d2a57ed73a1f223ebbe19efc29db6fa5b1c344467
+Page 2: 2026-12-29T06:27:26.825Z to 2026-12-29T06:27:27.218Z, HTTP 200, SHA-256 874279d12c90604dfbd32f903ef9c274f33cf773878ff571ee7d9ad462e9e196
+Page 3: 2026-12-29T06:27:27.229Z to 2026-12-29T06:27:27.653Z, HTTP 200, SHA-256 261dc408f057cfb9701a8bc9168f389b948a297303fd5cb1d6c77dd7b02be761
+Page 4: 2026-12-29T06:27:27.661Z to 2026-12-29T06:27:28.115Z, HTTP 200, SHA-256 ac4fefddab00ab57beec78b0adac7a6e0a62a5fca816bb2651ee05dbc9961f91
+Page 5: 2026-12-29T06:27:28.119Z to 2026-12-29T06:27:28.493Z, HTTP 200, SHA-256 a22e0cc5c443378d1470fdd3bd0ff455c05b7a26416681b0d1619e1f2cc0fbca
+Private snapshot SHA-256 (uncompressed): b4b3b9839c05bb30c9e522e4cef73286bd868c1f81a0f668d5e65c31e926bafa
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4959
+GET https://api.twitter.com/2/users/1264361426/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T12:28:12.319Z to 2026-12-29T12:28:12.687Z, HTTP 200, SHA-256 07e8fd656eb535c508c0976d2a57ed73a1f223ebbe19efc29db6fa5b1c344467
+Page 2: 2026-12-29T12:28:12.694Z to 2026-12-29T12:28:13.135Z, HTTP 200, SHA-256 874279d12c90604dfbd32f903ef9c274f33cf773878ff571ee7d9ad462e9e196
+Page 3: 2026-12-29T12:28:13.139Z to 2026-12-29T12:28:13.469Z, HTTP 200, SHA-256 29396e00a09e72a69cb7ee69a5b399000dfaf63a37a27a3fa9e1df8ea1fcf258
+Page 4: 2026-12-29T12:28:13.473Z to 2026-12-29T12:28:13.827Z, HTTP 200, SHA-256 59daae79bbfbdd8a93f8df9a0cb5f6fc8251a8856d18490bd78258960d2e7b52
+Page 5: 2026-12-29T12:28:13.830Z to 2026-12-29T12:28:14.187Z, HTTP 200, SHA-256 efee1ed9d186cd25eca344dd2f5fe1761f6eb0a4dd70980b8b90441a5b692228
+Private snapshot SHA-256 (uncompressed): 43b08154128404a05b268c1268d6ec7da1bd82455fd0b5222f7899f7db974d08
