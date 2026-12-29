@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 101422542_FOLLOW_albiol_xg_ROCCOCITY_c23c7a6fbfe5
+Change: FOLLOW (inferred from account IDs)
+Source: @albiol_xg (ID 243153735) https://x.com/albiol_xg
+Target: @ROCCOCITY (ID 169975843) https://x.com/ROCCOCITY
+X account fields (JSON extract): {"id":"169975843","name":"Rocco Steinhäuser","username":"ROCCOCITY"}
+Observed at (UTC): 2026-12-29T10:14:22.542Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1519
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T04:35:08.301Z to 2026-12-29T04:35:08.694Z, HTTP 200, SHA-256 946aa504e71045fe4ae6845b61a9f1dfd3f8788fa1590d2463744a29196122af
+Page 2: 2026-12-29T04:35:08.698Z to 2026-12-29T04:35:09.028Z, HTTP 200, SHA-256 8784ee0de1868a5999ec05aa5c64a37eae8054a0de403bda8afb1817f6cf1e8e
+Private snapshot SHA-256 (uncompressed): a83ad5994c24fb29449fa06db7e133f8b7d3e8222bd915b24c855d1589d6a39c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1520
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T10:14:21.818Z to 2026-12-29T10:14:22.225Z, HTTP 200, SHA-256 dee86604bc49b0d8f89978ebc764ddae94b8a10aae508477c03d1569bf8a184d
+Page 2: 2026-12-29T10:14:22.229Z to 2026-12-29T10:14:22.542Z, HTTP 200, SHA-256 b642d6054116fcd26a0231347534bf22c32de5c52a655e951d0c995e5974c629
+Private snapshot SHA-256 (uncompressed): 8e7d76bad4d7886e5a8bca438ccc31a9042aba77b67b074fdf2db97d0180c5da
