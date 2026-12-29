@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082505431_FOLLOW_cucagamarra_LembitUibo_533f76d0b240.txt
+Original SHA-256: ef329ea5dbcfd208a425d6763c16ea2e9c4b62d3a95882b15dcdd837d5a6430e
+Change: FOLLOW @cucagamarra (ID 83573034) -> @LembitUibo (ID 834720210833784832)
+Original observation (UTC): 2026-12-29T08:25:05.431Z
+Verified at (UTC): 2026-12-29T08:55:06.219Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T08:25:08.072Z
+Profile response SHA-256: 2e67438ee4165a36525d9c9d9d2dff8e94ca1561883357c8c14faeb6c26ec285
+Latest visible post (UTC): 2026-12-18T21:11:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 800
+GET https://api.twitter.com/2/users/83573034/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T08:55:05.866Z to 2026-12-29T08:55:06.219Z, HTTP 200, SHA-256 d46afd855cb0e73b92382d10329a706d7fda41df7dbe3dd6ee18b6d921b36a82
+Private snapshot SHA-256 (uncompressed): 4f9b91d0f6548045254f7472d351ef503c1c58847361356f94b51790e43221a0
