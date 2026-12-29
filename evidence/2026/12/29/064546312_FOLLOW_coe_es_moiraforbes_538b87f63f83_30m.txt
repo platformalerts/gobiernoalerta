@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064546312_FOLLOW_coe_es_moiraforbes_538b87f63f83.txt
+Original SHA-256: 1ce8ccd9c72d74ce0f58014138d3d93ee69ef167fc4921e1f8888463f5cf7a9b
+Change: FOLLOW @coe_es (ID 538339179) -> @moiraforbes (ID 42212356)
+Original observation (UTC): 2026-12-29T06:45:46.312Z
+Verified at (UTC): 2026-12-29T07:15:56.023Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-29T06:45:47.625Z
+Profile response SHA-256: 87290fc5b45a6e0100122452469d112a7a6d34eb81e53291671d81ede5d88b85
+Latest visible post (UTC): 2025-10-03T22:31:23Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2184
+GET https://api.twitter.com/2/users/538339179/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T07:15:54.897Z to 2026-12-29T07:15:55.364Z, HTTP 200, SHA-256 696a32dab722896627902ebc49ff39304191f9b6b58cd3ac489b28ab68b3ea14
+Page 2: 2026-12-29T07:15:55.368Z to 2026-12-29T07:15:55.788Z, HTTP 200, SHA-256 90e38950f5acc2773cbe1657418d3234f56803f89a4819ad8b9aebe4369259ad
+Page 3: 2026-12-29T07:15:55.793Z to 2026-12-29T07:15:56.023Z, HTTP 200, SHA-256 fcc7a50d24b7966a18a795aaa9a57c0248ef2399449136535e07642b8b712f95
+Private snapshot SHA-256 (uncompressed): 82da2936f403461de65045fde3c3d7533055686da4c8567ba2b616e1ccb5572c
