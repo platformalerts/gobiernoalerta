@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101925149_FOLLOW_gabrielrufian_irezugasti_61e8e0cc950c.txt
+Original SHA-256: 9d6f47100db9ba8846752fd0cb967db087f9899c6cddcefbb010f97e3c87dbc5
+Change: FOLLOW @gabrielrufian (ID 2904896141) -> @irezugasti (ID 1191065291050102785)
+Original observation (UTC): 2026-12-29T10:19:25.149Z
+Verified at (UTC): 2026-12-29T10:49:31.199Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T10:19:26.829Z
+Profile response SHA-256: 89e64eb9cccce172f8f9b4d9462da6274d5a61dbe8a67628b3961a83b2f64fa0
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4886
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T10:49:28.889Z to 2026-12-29T10:49:29.288Z, HTTP 200, SHA-256 1efabe099ba32ae1e7c89768fc74fc9be9294f04d2cb72fb911fc4472529f510
+Page 2: 2026-12-29T10:49:29.290Z to 2026-12-29T10:49:29.706Z, HTTP 200, SHA-256 1953e0bc950f5677f9075c554f115cc5b2b51c13ec4675d0bc9970d7486f8744
+Page 3: 2026-12-29T10:49:29.711Z to 2026-12-29T10:49:30.307Z, HTTP 200, SHA-256 2e7cdcda683f99b570ed5b6c552dd7f22edc4648a35804e9fab663c520fa1c89
+Page 4: 2026-12-29T10:49:30.309Z to 2026-12-29T10:49:30.812Z, HTTP 200, SHA-256 105df8893e42781ec0301ded3eb1764522005eb8a612ca8af0252b2d1d54da0f
+Page 5: 2026-12-29T10:49:30.813Z to 2026-12-29T10:49:31.199Z, HTTP 200, SHA-256 9db514c5b125631e749d6cf31790008d942fdc9f78c9625fce4a98b09570bd7c
+Private snapshot SHA-256 (uncompressed): 922a0705248441952e2a4d46940d97be3b908c37926522ff1b575209e264a34d
