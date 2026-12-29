@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223018030_UNFOLLOW_cepedaue_Antonio60017562_8eed9482ef10.txt
+Original SHA-256: 4a14c8aa465818070d8e1bd1bb02f6e360f8b5d77566749b75d54a9f1f200dc0
+Change: UNFOLLOW @cepedaue (ID 912313223155736576) -> @Antonio60017562 (ID 705145820912467968)
+Original observation (UTC): 2026-12-29T22:30:18.030Z
+Verified at (UTC): 2026-12-29T23:00:25.300Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T22:30:25.795Z
+Profile response SHA-256: d8ed5d58051488523cae94857d10ae7ef02d018adb49c9c2564b5bc078090de2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1191
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T23:00:24.665Z to 2026-12-29T23:00:25.055Z, HTTP 200, SHA-256 e17bc204ff526f2ba5b9d226ec7d2b388d87e23acbc4f3a49c935de5bebbbe1a
+Page 2: 2026-12-29T23:00:25.060Z to 2026-12-29T23:00:25.300Z, HTTP 200, SHA-256 547633d3b5fb83507932138040938b031e49d9ce8589da867904493e31733784
+Private snapshot SHA-256 (uncompressed): c3a2be8f49652269bee768dad3cf30da3d1cdee47256d978a048e3567eb9eff2
