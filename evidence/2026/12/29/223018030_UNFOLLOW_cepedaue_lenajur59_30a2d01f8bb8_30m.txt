@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223018030_UNFOLLOW_cepedaue_lenajur59_30a2d01f8bb8.txt
+Original SHA-256: 435d2b9472551413f3a50b6970652448863c148a3815052d8eb6881f68e2ab3e
+Change: UNFOLLOW @cepedaue (ID 912313223155736576) -> @lenajur59 (ID 773815739023233024)
+Original observation (UTC): 2026-12-29T22:30:18.030Z
+Verified at (UTC): 2026-12-29T23:00:25.300Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-29T22:30:25.983Z
+Profile response SHA-256: b70ff397e7c72ac38550fb90db642b1022f7427698fcf65cbe8087ed76e5e4e2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1191
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T23:00:24.665Z to 2026-12-29T23:00:25.055Z, HTTP 200, SHA-256 e17bc204ff526f2ba5b9d226ec7d2b388d87e23acbc4f3a49c935de5bebbbe1a
+Page 2: 2026-12-29T23:00:25.060Z to 2026-12-29T23:00:25.300Z, HTTP 200, SHA-256 547633d3b5fb83507932138040938b031e49d9ce8589da867904493e31733784
+Private snapshot SHA-256 (uncompressed): c3a2be8f49652269bee768dad3cf30da3d1cdee47256d978a048e3567eb9eff2
