@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004417946_FOLLOW_juecesapm_SitoOpo_bcc7d344763c.txt
+Original SHA-256: b1922275a20a9b2e251de670545a6cb669ac91f0d97f7bcff79f534338771deb
+Change: FOLLOW @juecesapm (ID 2392695583) -> @SitoOpo (ID 1166695522696126464)
+Original observation (UTC): 2026-12-29T00:44:17.946Z
+Verified at (UTC): 2026-12-29T01:14:20.152Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T00:44:29.122Z
+Profile response SHA-256: 075a29f310188d6dd2e667753528409cc6e06485c6eb53ec4dd56f5f64c65a4e
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4835
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T01:14:18.157Z to 2026-12-29T01:14:18.537Z, HTTP 200, SHA-256 bf0ac6bc25e3406bf829cf969536089a4ae48f4473c0fd37a4c9b77ea4b4d96f
+Page 2: 2026-12-29T01:14:18.540Z to 2026-12-29T01:14:18.907Z, HTTP 200, SHA-256 6186693524b8debb0f9433e55cb5cdf4b569c71773d367d014d13ce672e69f32
+Page 3: 2026-12-29T01:14:18.914Z to 2026-12-29T01:14:19.351Z, HTTP 200, SHA-256 3ea51f1ae0c03700db0bac1f2936c382cd55dc46b73a72c2469641b16b143a5a
+Page 4: 2026-12-29T01:14:19.355Z to 2026-12-29T01:14:19.764Z, HTTP 200, SHA-256 edf013e1cb87c5d75fbd1226279cf64aa3c1b96c8a81af53ad5445698f4e33a9
+Page 5: 2026-12-29T01:14:19.772Z to 2026-12-29T01:14:20.152Z, HTTP 200, SHA-256 a672d507ab3d7d0a2569efb9444b87358214d2b7c0f9a5a872d8d9673168c060
+Private snapshot SHA-256 (uncompressed): 6bd76869bdde89dc0586b5d0d4417688822de86559b2c90ff16e9952c5e04b5c
