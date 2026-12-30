@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182812323_FOLLOW_jc_girauta_vicmies1_c9222abda595.txt
+Original SHA-256: fb23c7e7a4183294f3aaa07030e63a3214432adcde1254a9cc9f928f8fba6739
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @vicmies1 (ID 1039624541616726016)
+Original observation (UTC): 2026-12-30T18:28:12.323Z
+Verified at (UTC): 2026-12-30T18:58:18.305Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T18:28:16.798Z
+Profile response SHA-256: 27015ebd2378091cf1e1063b0b259e9afcf1b5f6d7cb9cf5635bfaf12d4d974b
+Latest visible post (UTC): 2026-12-30T14:35:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 927
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:58:17.845Z to 2026-12-30T18:58:18.305Z, HTTP 200, SHA-256 45a0ec740800d898b344bbedc54dbe6d392ffe177f8b4f8c60aae7c6507adb51
+Private snapshot SHA-256 (uncompressed): 7e0f3afe4984bc097cead08bd6c115de93c55f7adea5aacb73954b21e7ac5160
