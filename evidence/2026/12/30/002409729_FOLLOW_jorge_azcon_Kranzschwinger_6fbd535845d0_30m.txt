@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002409729_FOLLOW_jorge_azcon_Kranzschwinger_6fbd535845d0.txt
+Original SHA-256: 3b011f5ed3625e36cb7dce94895584e1c8e6c1df3cbb5a669058188e06fbe73e
+Change: FOLLOW @jorge_azcon (ID 270827206) -> @Kranzschwinger (ID 2835128525)
+Original observation (UTC): 2026-12-30T00:24:09.729Z
+Verified at (UTC): 2026-12-30T00:54:18.486Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T00:24:17.067Z
+Profile response SHA-256: 284f2f2a7942cb63decd1a0aefd7bd6321e6ab9a8952962f7cc82d2a5e2b1ecf
+Latest visible post (UTC): 2026-12-29T23:13:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1153
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T00:54:17.847Z to 2026-12-30T00:54:18.237Z, HTTP 200, SHA-256 c22ab5bfcfbdd70b71c46d0055c0c91f29c9e292e5c3a6486349126d27f7e990
+Page 2: 2026-12-30T00:54:18.240Z to 2026-12-30T00:54:18.486Z, HTTP 200, SHA-256 021671138e4d20c2489e4a4e859fd82e34f2cf6cbe17eb6a7324a8edce363ce2
+Private snapshot SHA-256 (uncompressed): 5fc4f9b798f067f212c1888bde5a4dc8f187a00592f7322b582127e000edce91
