@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013610764_UNFOLLOW_ppopular_lordyin_f7de2769c99f.txt
+Original SHA-256: 61427801fdb033b7e5ab946c8a527f14b052ee868fb459df30314af695507c7b
+Change: UNFOLLOW @ppopular (ID 20509689) -> @lordyin (ID 19260118)
+Original observation (UTC): 2026-12-30T01:36:10.764Z
+Verified at (UTC): 2026-12-30T02:06:21.188Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T01:36:19.489Z
+Profile response SHA-256: f30d40668058bad67ac757f51340aa76edebfc4a1b9dde284eb0dc6e4f886975
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5239
+GET https://api.twitter.com/2/users/20509689/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T02:06:18.865Z to 2026-12-30T02:06:19.307Z, HTTP 200, SHA-256 0b5f4aa63ab7dfd191eb659e440dd06b4b85db600406ba281a690a4fd6a8cb07
+Page 2: 2026-12-30T02:06:19.311Z to 2026-12-30T02:06:19.652Z, HTTP 200, SHA-256 31290fea44aeb92e57266cb723cad7ae00ee6ca5fb9770c85f75e7c407e85db2
+Page 3: 2026-12-30T02:06:19.655Z to 2026-12-30T02:06:20.123Z, HTTP 200, SHA-256 c3000acbb466707e6d9f10baf7b2b2f230c7d050e9c3ba1d080212eab8c1614e
+Page 4: 2026-12-30T02:06:20.127Z to 2026-12-30T02:06:20.514Z, HTTP 200, SHA-256 c96bb788ae589d9ed07f20147d63d0d38a9da4955502609be31adc8a826b4568
+Page 5: 2026-12-30T02:06:20.518Z to 2026-12-30T02:06:20.910Z, HTTP 200, SHA-256 49cd0931657639392b628175911e90765d91f47cf8630f301d38de78a8999229
+Page 6: 2026-12-30T02:06:20.913Z to 2026-12-30T02:06:21.188Z, HTTP 200, SHA-256 734543f8e5cb949f6ed9d5927c4435eb03f298847631c07334af9f972872a715
+Private snapshot SHA-256 (uncompressed): 336609b47349822c410b43bdcc65a96d2dca61150d384854f2e892a71d1600c0
