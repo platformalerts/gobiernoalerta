@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151117044_UNFOLLOW_instrabajoyss_albertlloret10_b53c94e3bc70.txt
+Original SHA-256: 2f3ae7f611feaa56e64683f6d70e08c5ac17749283119737161e9f13c8537760
+Change: UNFOLLOW @instrabajoyss (ID 827258953926995969) -> @albertlloret10 (ID 2182280352)
+Original observation (UTC): 2026-12-30T15:11:17.044Z
+Verified at (UTC): 2026-12-30T15:41:28.796Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T15:11:23.031Z
+Profile response SHA-256: f9c01dccdc3feb306e5088cf4f8fe06673d0f46c4d193da5a1586fa2c3538ac7
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4318
+GET https://api.twitter.com/2/users/827258953926995969/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T15:41:26.842Z to 2026-12-30T15:41:27.292Z, HTTP 200, SHA-256 4ffb12c4c56afb9c713d248e09a05c022cbb71463f9d4a81c48a716188e35013
+Page 2: 2026-12-30T15:41:27.294Z to 2026-12-30T15:41:27.673Z, HTTP 200, SHA-256 4fb19b47ad64564692e32612e55a47cf09cd67017c3387e4b810b4a91a49c294
+Page 3: 2026-12-30T15:41:27.676Z to 2026-12-30T15:41:28.116Z, HTTP 200, SHA-256 68e952f7502dd5fa9250071ac8202f758d3635277d8d0161704833b01ef1fe60
+Page 4: 2026-12-30T15:41:28.120Z to 2026-12-30T15:41:28.507Z, HTTP 200, SHA-256 4b3be047b9b04b2f94386c3a133cea00d6fe7a5876cdf51fe4a0d0ab5be6e266
+Page 5: 2026-12-30T15:41:28.512Z to 2026-12-30T15:41:28.796Z, HTTP 200, SHA-256 1fe39f3ea0c7c300b7c6b8d343ad2e46282cfc6941fb5ebb9932ab9fc5fa5428
+Private snapshot SHA-256 (uncompressed): c208b513bd670cea995066c29198495ebe8d6ec653150cd62fc24a38fe1bf318
