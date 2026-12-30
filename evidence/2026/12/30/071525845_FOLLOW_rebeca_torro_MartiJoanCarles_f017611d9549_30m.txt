@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071525845_FOLLOW_rebeca_torro_MartiJoanCarles_f017611d9549.txt
+Original SHA-256: a9df0f7f2eae3566df1bfab4b40a858195fbc048f3563cae151dd7c3fc121e34
+Change: FOLLOW @rebeca_torro (ID 98963212) -> @MartiJoanCarles (ID 1427612797)
+Original observation (UTC): 2026-12-30T07:15:25.845Z
+Verified at (UTC): 2026-12-30T07:45:29.897Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T07:15:28.063Z
+Profile response SHA-256: 22d8ec09db17ea61c8b235c075f435622941d685f5752534a2f5021fe237726a
+Latest visible post (UTC): 2026-12-29T18:13:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4738
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T07:45:27.854Z to 2026-12-30T07:45:28.193Z, HTTP 200, SHA-256 a544ac9431cba94248b3257a2419e7e6d8fb152ac0199ea8cd5886a63e7fe9f3
+Page 2: 2026-12-30T07:45:28.195Z to 2026-12-30T07:45:28.590Z, HTTP 200, SHA-256 71b490e85b19e5f5f1d6e4a44d6d53309c719f3d299cfdadaf508ee69ef1eefe
+Page 3: 2026-12-30T07:45:28.600Z to 2026-12-30T07:45:29.068Z, HTTP 200, SHA-256 672065afca2303c22cfc91b134b342eec6cc4df8116538a85a5cc36a996976e4
+Page 4: 2026-12-30T07:45:29.072Z to 2026-12-30T07:45:29.527Z, HTTP 200, SHA-256 46abe065fd608eff3fdea0704c39ef5815ca4f91b08847b2c50fd45227043dd6
+Page 5: 2026-12-30T07:45:29.532Z to 2026-12-30T07:45:29.897Z, HTTP 200, SHA-256 92f7ceea37da26eae2b43248582e4f62f3fae0b96904de9f9761961a576feb57
+Private snapshot SHA-256 (uncompressed): 90f1a8c41b9e7a2d052d41ed282f9905de76e1a7e67f3a530b99dba7b5b54eb2
