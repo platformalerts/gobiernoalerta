@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 022331989_FOLLOW_abogacia_es_gonzalezviz_35a2628bd0e9
+Change: FOLLOW (inferred from account IDs)
+Source: @abogacia_es (ID 231746781) https://x.com/abogacia_es
+Target: @gonzalezviz (ID 239502840) https://x.com/gonzalezviz
+X account fields (JSON extract): {"id":"239502840","name":"Eduardo","username":"gonzalezviz"}
+Observed at (UTC): 2026-12-30T02:23:31.989Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1786
+GET https://api.twitter.com/2/users/231746781/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T14:35:12.023Z to 2026-12-29T14:35:12.406Z, HTTP 200, SHA-256 09ac5bee70bda2e2535f70d3fba58b925c746808e9cbb24b5cdefc27286bea83
+Page 2: 2026-12-29T14:35:12.408Z to 2026-12-29T14:35:12.735Z, HTTP 200, SHA-256 41af0f3237fc6539510a26a93b812bda264cdeef846e3c333db3fd40a7d24bfc
+Private snapshot SHA-256 (uncompressed): d1aedb98efe3380dab63944d5b9a6af8d59804b9de154fde679a3a0f779835d0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1787
+GET https://api.twitter.com/2/users/231746781/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T02:23:31.088Z to 2026-12-30T02:23:31.666Z, HTTP 200, SHA-256 94c8664b7818d08eeb21f1f88b7e4448786810657c8879a77c46409d979a81a1
+Page 2: 2026-12-30T02:23:31.669Z to 2026-12-30T02:23:31.989Z, HTTP 200, SHA-256 4dfa7bbaf95625601c6fa3f2d34317018480874a03c1d5fd0f75a44dc47214b2
+Private snapshot SHA-256 (uncompressed): bb300516baa2b255d6e3826fbfba7d78967d000dea6d670336af70a59509c492
