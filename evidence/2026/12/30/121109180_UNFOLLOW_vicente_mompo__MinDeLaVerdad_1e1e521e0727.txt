@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 121109180_UNFOLLOW_vicente_mompo__MinDeLaVerdad_1e1e521e0727
+Change: UNFOLLOW (inferred from account IDs)
+Source: @vicente_mompo_ (ID 1977848810) https://x.com/vicente_mompo_
+Target: @MinDeLaVerdad (ID 1326208747216244739) https://x.com/MinDeLaVerdad
+X account fields (JSON extract): {"id":"1326208747216244739","name":"Ministerio de la Verdad","username":"MinDeLaVerdad"}
+Observed at (UTC): 2026-12-30T12:11:09.180Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1746
+GET https://api.twitter.com/2/users/1977848810/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T03:45:17.467Z to 2026-12-30T03:45:17.920Z, HTTP 200, SHA-256 f2e3a01f66ada14a1e7351564a425bbda3afc9d482c04648aeaa37aefda1e81f
+Page 2: 2026-12-30T03:45:17.926Z to 2026-12-30T03:45:18.243Z, HTTP 200, SHA-256 3873fc546f88bd689bfe8e1715eedd00725ccff33d198774d5ff78ec5166380a
+Private snapshot SHA-256 (uncompressed): 03ba51be3a4fe427507e71a93eb5c37488ed3bbd1bd24146cda4861ff7e65365
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1745
+GET https://api.twitter.com/2/users/1977848810/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T12:11:08.494Z to 2026-12-30T12:11:08.854Z, HTTP 200, SHA-256 0b43ee99e37eb03d321a5bfdd00f2ea567c9a382b424633da5c11a833bcec59e
+Page 2: 2026-12-30T12:11:08.856Z to 2026-12-30T12:11:09.180Z, HTTP 200, SHA-256 27e0a7694e6afa2f7c76aaa644a1e0fe7cd268f489636f4b7360cdc64eccac1b
+Private snapshot SHA-256 (uncompressed): 27e9692aab5b203a205a88151435bc2cb3b209a2adc408f9e3670b8d7d1ddc7a
