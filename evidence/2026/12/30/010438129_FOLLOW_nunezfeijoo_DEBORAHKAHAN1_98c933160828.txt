@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 010438129_FOLLOW_nunezfeijoo_DEBORAHKAHAN1_98c933160828
+Change: FOLLOW (inferred from account IDs)
+Source: @nunezfeijoo (ID 579741408) https://x.com/nunezfeijoo
+Target: @DEBORAHKAHAN1 (ID 1300201440774848512) https://x.com/DEBORAHKAHAN1
+X account fields (JSON extract): {"id":"1300201440774848512","name":"♥︎DEBORAH KAHAN♥︎","username":"DEBORAHKAHAN1"}
+Observed at (UTC): 2026-12-30T01:04:38.129Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2310
+GET https://api.twitter.com/2/users/579741408/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T15:19:04.865Z to 2026-12-29T15:19:05.476Z, HTTP 200, SHA-256 694febc7d97953ea7cdef4ee0b404c75fb33ec32694bfad15a024ec6d0f5c30f
+Page 2: 2026-12-29T15:19:05.479Z to 2026-12-29T15:19:05.910Z, HTTP 200, SHA-256 d9868d23f8821b577a6923ab32520750b3c628d95c7454ddc42dc9a5685f5b8a
+Page 3: 2026-12-29T15:19:05.916Z to 2026-12-29T15:19:06.315Z, HTTP 200, SHA-256 a1a1f0a4b08d6da0d24806f9ee4eac426b5a42d5cbf40cc4aea3d96aaf4512be
+Private snapshot SHA-256 (uncompressed): def92cd829fbbaef19a05f08514a432b55a17b0fe34aebecb31cbe989403a812
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2311
+GET https://api.twitter.com/2/users/579741408/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T01:04:37.139Z to 2026-12-30T01:04:37.476Z, HTTP 200, SHA-256 d5cb48defe39ef6c7031d7fc936c912c7beae7af5fac147a3ace6cf42de255ce
+Page 2: 2026-12-30T01:04:37.478Z to 2026-12-30T01:04:37.837Z, HTTP 200, SHA-256 13e22dc2e5258c89ad928ee2406721aec90a1f2cb4df7a520c7c5f6b1ae6fdc5
+Page 3: 2026-12-30T01:04:37.842Z to 2026-12-30T01:04:38.129Z, HTTP 200, SHA-256 617bf7503509da437c550d9637097f2236b7f2d436aa5989522db29e2e0e787f
+Private snapshot SHA-256 (uncompressed): bc79ae1e3bfda64b95ecf2c069e17e9bd57a5e21cf6c33af0417a099209efe11
