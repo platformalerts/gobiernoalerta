@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080217737_UNFOLLOW_alviseperez_Rittenreloaded_3c378d0c822e.txt
+Original SHA-256: 52a1aae9055d9559c506053956c24a628236b19c267710b2b94732bc6b1c3248
+Change: UNFOLLOW @alviseperez (ID 1807776840083447808) -> @Rittenreloaded (ID 1656157118049792005)
+Original observation (UTC): 2026-12-30T08:02:17.737Z
+Verified at (UTC): 2026-12-30T08:32:24.136Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T08:02:20.714Z
+Profile response SHA-256: 4660fa10f3efb3c538c49ad1bb878cb8739a6e73dfda83ad17a721f215c18036
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 249
+GET https://api.twitter.com/2/users/1807776840083447808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T08:32:23.866Z to 2026-12-30T08:32:24.136Z, HTTP 200, SHA-256 8fd0bfe4641d0707ef72ef4a2a733422c852c9f0d4112e0d72c627d08f092f04
+Private snapshot SHA-256 (uncompressed): 54aaf564704a4a3b0384f1556c54c16251026129e79ae91f7669e3fdba5fbbf0
