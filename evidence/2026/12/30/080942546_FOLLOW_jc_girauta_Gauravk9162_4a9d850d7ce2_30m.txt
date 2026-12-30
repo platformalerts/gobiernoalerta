@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080942546_FOLLOW_jc_girauta_Gauravk9162_4a9d850d7ce2.txt
+Original SHA-256: 58af2b2b921daab89f949327dc97f469bbeb4b0b4c30e7173aad728cd2106847
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @Gauravk9162 (ID 1141153378128449536)
+Original observation (UTC): 2026-12-30T08:09:42.546Z
+Verified at (UTC): 2026-12-30T08:39:46.234Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T08:09:51.437Z
+Profile response SHA-256: a6c3e45fc73474ec6dd6bb8e0cf6e340ba601a763398ac66ff1b126bc16af6ce
+Latest visible post (UTC): 2026-12-30T08:04:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T08:39:45.854Z to 2026-12-30T08:39:46.234Z, HTTP 200, SHA-256 e593037adddd51e10a650f42a35f48ffe3e7f9207cf4faf0b5f97760914247ac
+Private snapshot SHA-256 (uncompressed): ccdc105310bffb4df63e34099464cb8d436e1909d79b083aa2f999807b19ce1c
