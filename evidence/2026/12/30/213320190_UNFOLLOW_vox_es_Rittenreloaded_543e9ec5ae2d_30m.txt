@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213320190_UNFOLLOW_vox_es_Rittenreloaded_543e9ec5ae2d.txt
+Original SHA-256: aee13c0f07fcb1798a5660804b763dcea9e128a018efa2e9e7ac448893479c5a
+Change: UNFOLLOW @vox_es (ID 2201623465) -> @Rittenreloaded (ID 1656157118049792005)
+Original observation (UTC): 2026-12-30T21:33:20.190Z
+Verified at (UTC): 2026-12-30T22:03:29.212Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T21:33:28.430Z
+Profile response SHA-256: 4660fa10f3efb3c538c49ad1bb878cb8739a6e73dfda83ad17a721f215c18036
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1915
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T22:03:28.466Z to 2026-12-30T22:03:28.869Z, HTTP 200, SHA-256 005dfce98750c96107c877e037a780a0204c5af40015673a7c04ed7e26ce6602
+Page 2: 2026-12-30T22:03:28.873Z to 2026-12-30T22:03:29.212Z, HTTP 200, SHA-256 ccb304962ff9b8bfe865475e9424ab66089d3189fddb1caaf3a2357ee0b2557a
+Private snapshot SHA-256 (uncompressed): 72f34358cf384544c8ebf51b0c414cac234dce5487b82c97cbf1d65f03d49c9c
