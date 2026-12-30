@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010438129_FOLLOW_nunezfeijoo_DEBORAHKAHAN1_98c933160828.txt
+Original SHA-256: 10c79ac3feb014b5e118146279591425aa09e2734a863ff3be93ac2d9952b5e2
+Change: FOLLOW @nunezfeijoo (ID 579741408) -> @DEBORAHKAHAN1 (ID 1300201440774848512)
+Original observation (UTC): 2026-12-30T01:04:38.129Z
+Verified at (UTC): 2026-12-30T01:34:42.055Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:04:51.479Z
+Profile response SHA-256: 36b16a8ae95e15464555fcea206b1f6e27e619b3e7d84747dcb869b5aa592609
+Latest visible post (UTC): 2026-12-29T21:41:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2311
+GET https://api.twitter.com/2/users/579741408/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T01:34:40.844Z to 2026-12-30T01:34:41.319Z, HTTP 200, SHA-256 d5cb48defe39ef6c7031d7fc936c912c7beae7af5fac147a3ace6cf42de255ce
+Page 2: 2026-12-30T01:34:41.321Z to 2026-12-30T01:34:41.767Z, HTTP 200, SHA-256 13e22dc2e5258c89ad928ee2406721aec90a1f2cb4df7a520c7c5f6b1ae6fdc5
+Page 3: 2026-12-30T01:34:41.772Z to 2026-12-30T01:34:42.055Z, HTTP 200, SHA-256 617bf7503509da437c550d9637097f2236b7f2d436aa5989522db29e2e0e787f
+Private snapshot SHA-256 (uncompressed): 6f3df5ad23fa05a19219ffef3862eb0b1037cc3e845c9f1f2277ccc24db1aa84
