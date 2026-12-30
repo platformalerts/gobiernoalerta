@@ -1,5 +1,9 @@
 # Captura archivada de X — @oscar_puente_
 
+> **Probable borrado de la publicación original**  
+> Primera de dos respuestas «No encontrado» de X · 2026-12-28 21:54:01 UTC  
+> [Registro de la comprobación](./removal.json)
+
 ![Pantallazo del tuit de @oscar_puente_](./screenshot.png)
 
 [Ver imagen original](./screenshot.png) · [Metadatos completos](./metadata.json)

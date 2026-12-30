@@ -1,0 +1,11 @@
+{
+    "schema_version": 1,
+    "tweet_id": "2127070516670582884",
+    "status": "original_deleted",
+    "source": "resource-not-found",
+    "observed_at_utc": "2026-12-28T21:54:01Z",
+    "time_basis": "first_missing_lookup",
+    "removal_confirmed_by_event": false,
+    "retweeted_post_id": "2127064382441947219",
+    "in_reply_to_tweet_id": null
+}
