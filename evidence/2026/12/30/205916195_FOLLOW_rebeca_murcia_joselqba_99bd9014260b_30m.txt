@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205916195_FOLLOW_rebeca_murcia_joselqba_99bd9014260b.txt
+Original SHA-256: 4df3780547aae693026fa1a296a1e9ea521bd8f8c1a94364ce1dbef1e543f2f2
+Change: FOLLOW @rebeca_murcia (ID 3324579407) -> @joselqba (ID 2087131941690593280)
+Original observation (UTC): 2026-12-30T20:59:16.195Z
+Verified at (UTC): 2026-12-30T21:29:25.733Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T20:59:27.015Z
+Profile response SHA-256: d2463f84d224934c4a182ff7cff9a93cf0db86d25cf9663549fc3c26d3e81f6b
+Latest visible post (UTC): 2026-12-30T19:42:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1847
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T21:29:24.949Z to 2026-12-30T21:29:25.371Z, HTTP 200, SHA-256 e99b8157fc9b63af5f9c8dd46e10ba5aaa8b66da8add5a450951af47f8f45ebb
+Page 2: 2026-12-30T21:29:25.374Z to 2026-12-30T21:29:25.733Z, HTTP 200, SHA-256 1e8c77b147876bab375190c501ba6bca7694eda9ea3700822a181ae3d6dac0bb
+Private snapshot SHA-256 (uncompressed): 54d5956708eb130dd4be48a46543da50768f2e54620366cfe4447ec0f685402d
