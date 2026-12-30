@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141011011_FOLLOW_saludisciii_BiobancoLaFe_e71b29d05c00
+Change: FOLLOW (inferred from account IDs)
+Source: @saludisciii (ID 1117202048313896960) https://x.com/saludisciii
+Target: @BiobancoLaFe (ID 954006833185918976) https://x.com/BiobancoLaFe
+X account fields (JSON extract): {"id":"954006833185918976","name":"BIOBANCO LA FE","username":"BiobancoLaFe"}
+Observed at (UTC): 2026-12-30T14:10:11.011Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 722
+GET https://api.twitter.com/2/users/1117202048313896960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T22:40:07.484Z to 2026-12-29T22:40:07.845Z, HTTP 200, SHA-256 df4021de4a9328762979e20506a2ce4ed4f6fff18ebe57a55bc547e913a52283
+Private snapshot SHA-256 (uncompressed): 9f4557a4523d00de9be8ec8e969560f431d7f4eb3c2bfba2f239efc0afe48151
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 725
+GET https://api.twitter.com/2/users/1117202048313896960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:10:10.595Z to 2026-12-30T14:10:11.011Z, HTTP 200, SHA-256 9fa1068a9dbb01e0848f338d7ac60250775f38592938c32f25c149656ed981e8
+Private snapshot SHA-256 (uncompressed): 438bf60ffcb9009b7b1c5b930cdda3e9898fc88beadaacb8e34f9641750ce6af
