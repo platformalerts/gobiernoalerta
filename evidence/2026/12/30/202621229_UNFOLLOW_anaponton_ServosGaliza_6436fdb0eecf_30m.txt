@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202621229_UNFOLLOW_anaponton_ServosGaliza_6436fdb0eecf.txt
+Original SHA-256: 692476de2c62930b28cd5fe32819e19d0f6c350d50f16b40c0af709a4749dba9
+Change: UNFOLLOW @anaponton (ID 83093494) -> @ServosGaliza (ID 930919676766539776)
+Original observation (UTC): 2026-12-30T20:26:21.229Z
+Verified at (UTC): 2026-12-30T20:56:33.840Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T20:26:33.782Z
+Profile response SHA-256: 2811aa6d3e2e1726e6c7a3ee897daceeb52e417f223f73751d54e8f314d10c43
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2379
+GET https://api.twitter.com/2/users/83093494/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T20:56:32.855Z to 2026-12-30T20:56:33.208Z, HTTP 200, SHA-256 9053817e08a1c670a5ef1cbde430303ba594d6473d39a2681aebc541d239278f
+Page 2: 2026-12-30T20:56:33.212Z to 2026-12-30T20:56:33.572Z, HTTP 200, SHA-256 f51993991b0d92389c2dce64a956df5c4812e2adcc49d40ca04c6c82faf7046d
+Page 3: 2026-12-30T20:56:33.576Z to 2026-12-30T20:56:33.840Z, HTTP 200, SHA-256 8f223013e8ac0370896d66d0e66f614985f89db0a280c3da879a97f1b8e7d6c1
+Private snapshot SHA-256 (uncompressed): 7234a919c67b173f781f5fd1a2cd18bd8f01aa67a0ac12c160d2929a6b921c81
