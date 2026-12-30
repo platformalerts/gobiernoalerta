@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144010663_UNFOLLOW_jmcruset_Rittenreloaded_734a5724e66f.txt
+Original SHA-256: 3d5c1ff2faddf7940f7367c67039942237b64617e2867f93c91c1224b5ea794e
+Change: UNFOLLOW @jmcruset (ID 894032443) -> @Rittenreloaded (ID 1656157118049792005)
+Original observation (UTC): 2026-12-30T14:40:10.663Z
+Verified at (UTC): 2026-12-30T15:10:18.309Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T14:40:15.569Z
+Profile response SHA-256: 4660fa10f3efb3c538c49ad1bb878cb8739a6e73dfda83ad17a721f215c18036
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3569
+GET https://api.twitter.com/2/users/894032443/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T15:10:16.846Z to 2026-12-30T15:10:17.217Z, HTTP 200, SHA-256 d4c7fd28011f6f58ca88e6f6942934fd79b5588d6efadaa7559f6d9445efaa82
+Page 2: 2026-12-30T15:10:17.219Z to 2026-12-30T15:10:17.611Z, HTTP 200, SHA-256 439e874df3b331e89f5857d110565f43585b5fdc05422ad02c7ce93e7dbbedd3
+Page 3: 2026-12-30T15:10:17.619Z to 2026-12-30T15:10:17.964Z, HTTP 200, SHA-256 3121a5190d105eba1f2f262c42ade64ba35b740878ab8e2e495bd91237275366
+Page 4: 2026-12-30T15:10:17.965Z to 2026-12-30T15:10:18.309Z, HTTP 200, SHA-256 b71a20893d7a47829c64f80331e5a80e9e3e110817799dcc90aad517855f77d0
+Private snapshot SHA-256 (uncompressed): 2f5c46086c17b30d4c6d186fe6d0695ed45f5396225a50e5e1fb7201e2a65801
