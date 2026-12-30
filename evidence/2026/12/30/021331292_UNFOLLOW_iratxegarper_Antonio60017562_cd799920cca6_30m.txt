@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021331292_UNFOLLOW_iratxegarper_Antonio60017562_cd799920cca6.txt
+Original SHA-256: f5db20a8691f38552c0504a131927c8d75770dda522c1ed1bdd892e3f0a6103a
+Change: UNFOLLOW @iratxegarper (ID 900231078) -> @Antonio60017562 (ID 705145820912467968)
+Original observation (UTC): 2026-12-30T02:13:31.292Z
+Verified at (UTC): 2026-12-30T02:43:33.491Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T02:13:39.275Z
+Profile response SHA-256: d8ed5d58051488523cae94857d10ae7ef02d018adb49c9c2564b5bc078090de2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3451
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T02:43:31.778Z to 2026-12-30T02:43:32.214Z, HTTP 200, SHA-256 115cc419a33bcd76c7dcb917f948aa555e8906b3be9bff551e4971d554e44b33
+Page 2: 2026-12-30T02:43:32.220Z to 2026-12-30T02:43:32.643Z, HTTP 200, SHA-256 e24e099b16e010ca8d1b31ecf6109c2eaf4f5fa0de32e6b82364ecce67015acd
+Page 3: 2026-12-30T02:43:32.648Z to 2026-12-30T02:43:33.197Z, HTTP 200, SHA-256 4c92cabf014c846c90711268a83aa7dc359b47f17b32b96716c97fa285a40f3d
+Page 4: 2026-12-30T02:43:33.202Z to 2026-12-30T02:43:33.491Z, HTTP 200, SHA-256 624d3537c8822cb517867154afe1e4ee32c3ecfb136d63b3f37891faf455f2b5
+Private snapshot SHA-256 (uncompressed): 62ac7e1422244a5491beb2bec18d8a9eb9933e3d1c7c5f6ac03089c55a4171a7
