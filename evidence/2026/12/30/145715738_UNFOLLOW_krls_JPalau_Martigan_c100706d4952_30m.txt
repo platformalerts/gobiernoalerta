@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145715738_UNFOLLOW_krls_JPalau_Martigan_c100706d4952.txt
+Original SHA-256: 975c98595cff324bd24f445f1b5bc723b20b8f533b589f1996575a5383acba33
+Change: UNFOLLOW @krls (ID 11611502) -> @JPalau_Martigan (ID 117355544)
+Original observation (UTC): 2026-12-30T14:57:15.738Z
+Verified at (UTC): 2026-12-30T15:27:27.504Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T14:57:23.853Z
+Profile response SHA-256: e2f335a730aea12fb64f38ba4152bd597073a2b26889f4d9b237999dbc97d343
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5896
+GET https://api.twitter.com/2/users/11611502/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T15:27:24.865Z to 2026-12-30T15:27:25.462Z, HTTP 200, SHA-256 d14eafb8193e45a9e0f3203c73d05ef13e3aafcb5cab3c75f440b2e1a667fad7
+Page 2: 2026-12-30T15:27:25.464Z to 2026-12-30T15:27:25.869Z, HTTP 200, SHA-256 6838113ecff7edfa4fd12ec3e5ef424cbfeb1484636e91b396565fc40eec7631
+Page 3: 2026-12-30T15:27:25.878Z to 2026-12-30T15:27:26.278Z, HTTP 200, SHA-256 3e3fef0a5fdc05d0df3775cb0c0c0c0c679922fb33350f72b35f0727be49d8b2
+Page 4: 2026-12-30T15:27:26.282Z to 2026-12-30T15:27:26.662Z, HTTP 200, SHA-256 0da83712c6440dde577d770fe9096655d7baba72fd01e158ba4a38c95dae6b94
+Page 5: 2026-12-30T15:27:26.666Z to 2026-12-30T15:27:27.131Z, HTTP 200, SHA-256 af25bd2b39241494a92343b6b6037c73c8b4b55d56cf45a2c5a9871fc61185ac
+Page 6: 2026-12-30T15:27:27.136Z to 2026-12-30T15:27:27.504Z, HTTP 200, SHA-256 716a936d311266307fcfbd7a65a299286f92d2cc67e2de1ce2ba5b83e611e8e4
+Private snapshot SHA-256 (uncompressed): e42dca1e95ea907f10c86d171f85f2b37d1ae57389a8a2b4c50be7108030f007
