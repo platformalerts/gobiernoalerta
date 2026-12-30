@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003444580_UNFOLLOW_estermunoz85_Militarix36_a80cd1519609.txt
+Original SHA-256: 1936e6db789bd62bd478467d6c4db7b8dda6024809c6cdc4b20a25da94ae5b5c
+Change: UNFOLLOW @estermunoz85 (ID 96952331) -> @Militarix36 (ID 1229095132751900674)
+Original observation (UTC): 2026-12-30T00:34:44.580Z
+Verified at (UTC): 2026-12-30T01:04:50.101Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T00:34:51.064Z
+Profile response SHA-256: 32a5554ccdda420f075f4d32203f038743d64c30921882d83cb402dfb1d6813a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2898
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T01:04:48.853Z to 2026-12-30T01:04:49.197Z, HTTP 200, SHA-256 9f786cb8692f6f085d71dff9b691d1cab1726a92b11a67297b03e0a0614f29cf
+Page 2: 2026-12-30T01:04:49.202Z to 2026-12-30T01:04:49.656Z, HTTP 200, SHA-256 a3c970b95546193cbae5ef29f214bee8c831a058e655032727577c562a11f7b0
+Page 3: 2026-12-30T01:04:49.662Z to 2026-12-30T01:04:50.101Z, HTTP 200, SHA-256 93a7e15365ebd17548062c5a658988de2c122502324d3ea5a6731d5a09debaa3
+Private snapshot SHA-256 (uncompressed): 71250c1f3f0e80f6dfd609dcd34641ef57646f3d3865658ace24421c0212bd85
