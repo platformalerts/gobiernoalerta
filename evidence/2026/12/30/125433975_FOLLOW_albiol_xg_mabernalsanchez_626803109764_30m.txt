@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125433975_FOLLOW_albiol_xg_mabernalsanchez_626803109764.txt
+Original SHA-256: 27e34120282e6e829465d143e620306f25a1bcc3c7223ca2441ceae0525d8c72
+Change: FOLLOW @albiol_xg (ID 243153735) -> @mabernalsanchez (ID 585533564)
+Original observation (UTC): 2026-12-30T12:54:33.975Z
+Verified at (UTC): 2026-12-30T13:24:45.593Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T12:54:36.108Z
+Profile response SHA-256: 97f314d393d360b7d184380b81ba3e9c765d3c850c70695b085e2a4f0004f13c
+Latest visible post (UTC): 2026-12-30T12:43:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1521
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T13:24:44.857Z to 2026-12-30T13:24:45.311Z, HTTP 200, SHA-256 06b22e4a724827297cb2ca5072f46c5a903a6b637eb8c1a93849e2bc5cc15780
+Page 2: 2026-12-30T13:24:45.316Z to 2026-12-30T13:24:45.593Z, HTTP 200, SHA-256 96531d2f014f22427ebd04b1ca711edce25030fa493c9305758338668db1921b
+Private snapshot SHA-256 (uncompressed): 62b911640c3c757bd7f09ba8fc9291aeeb9a6900abc4c7c4fae28cf0b1132751
