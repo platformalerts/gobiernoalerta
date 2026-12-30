@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 151108721_UNFOLLOW_josepmcervera_JuntsxHostalric_3354823ef53d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @josepmcervera (ID 25165268) https://x.com/josepmcervera
+Target: @JuntsxHostalric (ID 1608884290367938560) https://x.com/JuntsxHostalric
+X account fields (JSON extract): {"id":"1608884290367938560","name":"Junts per Hostalric","username":"JuntsxHostalric"}
+Observed at (UTC): 2026-12-30T15:11:08.721Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3218
+GET https://api.twitter.com/2/users/25165268/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T05:40:27.922Z to 2026-12-30T05:40:28.401Z, HTTP 200, SHA-256 8f36720e522a24e355d875c48cbf48994af3ad7fb809ad2b9c830f5d7d6cb473
+Page 2: 2026-12-30T05:40:28.406Z to 2026-12-30T05:40:28.812Z, HTTP 200, SHA-256 30d9171508847670df981feeebac85cd577ad5de719baa5f0a7e5b48f5c51d22
+Page 3: 2026-12-30T05:40:28.819Z to 2026-12-30T05:40:29.183Z, HTTP 200, SHA-256 8453885187f2d6475e9133a479bfe940859f57e246d782f4f1513452e5bda5cd
+Page 4: 2026-12-30T05:40:29.188Z to 2026-12-30T05:40:29.447Z, HTTP 200, SHA-256 d3a60807d5f13a4f49bb29fc48fec19ff70c99d1eb4d1dc847720887d286f93d
+Private snapshot SHA-256 (uncompressed): 36a1f5cbfea6e3ec8b05be0e5fd73df8fa854de6af0762bdd2f7228d0fca30bc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3217
+GET https://api.twitter.com/2/users/25165268/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T15:11:06.913Z to 2026-12-30T15:11:07.379Z, HTTP 200, SHA-256 e34a8c53bcc20f772f61d68ddfb111717586043b78c125b0b18c98572d84dc54
+Page 2: 2026-12-30T15:11:07.382Z to 2026-12-30T15:11:07.999Z, HTTP 200, SHA-256 009658f2a48055d38f2771e2d613776846bf737cc370d46aac71dda0d43455c8
+Page 3: 2026-12-30T15:11:08.006Z to 2026-12-30T15:11:08.467Z, HTTP 200, SHA-256 800d7c4ad6edc1a0b931f74bdf3a6b84e31acd8242c09db7fdf80fcee20a764d
+Page 4: 2026-12-30T15:11:08.470Z to 2026-12-30T15:11:08.721Z, HTTP 200, SHA-256 b88d191fabf06fe3db17162dec59174d0a94945519b5669ef9ecdc8dacf4e27e
+Private snapshot SHA-256 (uncompressed): 55a06514d377fdedac38a8ea9429ebc071d5c04fc98e64add4711dfaf68f5a1e
