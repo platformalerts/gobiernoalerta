@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043222807_FOLLOW_adrianbarbon_aambros_5c5fc523c804.txt
+Original SHA-256: 02811d751b5c49d8a63f26182877ee7615c37e37ab2e11d39fb3c8d0bbeaca78
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @aambros (ID 117095906)
+Original observation (UTC): 2026-12-30T04:32:22.807Z
+Verified at (UTC): 2026-12-30T05:02:25.356Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T04:32:32.809Z
+Profile response SHA-256: 04b475a28af505695d1bc5d7684e71aed39a1e974c69a2b1bdd039b83ffd6159
+Latest visible post (UTC): 2026-12-24T16:04:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5175
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T05:02:22.861Z to 2026-12-30T05:02:23.271Z, HTTP 200, SHA-256 8f77873c7c7e5c98c1830d6f6656ad757c834987cf2bf8911feb452456582df9
+Page 2: 2026-12-30T05:02:23.274Z to 2026-12-30T05:02:23.772Z, HTTP 200, SHA-256 ac8fd07f5615b3d0c452a384633804ebf6973594908f57923c1976f2173a514a
+Page 3: 2026-12-30T05:02:23.776Z to 2026-12-30T05:02:24.324Z, HTTP 200, SHA-256 eca8bf23f2fa1d10208caff712325fc46238fe98e3032e2c3db6b94ab80710c4
+Page 4: 2026-12-30T05:02:24.328Z to 2026-12-30T05:02:24.715Z, HTTP 200, SHA-256 e3f8554bd59fb4c49c5ca067a977b189a56575b597e1800b06883763dfa142a6
+Page 5: 2026-12-30T05:02:24.720Z to 2026-12-30T05:02:25.110Z, HTTP 200, SHA-256 e20ff2fd86634c70de04ffa77c8df8ca2942e781caef96a1034d8b2639099285
+Page 6: 2026-12-30T05:02:25.112Z to 2026-12-30T05:02:25.356Z, HTTP 200, SHA-256 43b8dae9f6a57c2fb4c311a7b3a000ffb36ab6d5f634610c1351cdab0840d0f9
+Private snapshot SHA-256 (uncompressed): 8bca90acf46b92c33de45859bc4eb5a838849f7b307b7a1272b99802c7e2cc25
