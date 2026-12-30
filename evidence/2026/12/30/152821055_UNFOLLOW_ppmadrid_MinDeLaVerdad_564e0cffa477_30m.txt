@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152821055_UNFOLLOW_ppmadrid_MinDeLaVerdad_564e0cffa477.txt
+Original SHA-256: 4b6d1eac20594fc0bd1704d648a6ca1725fdf0fd08b237a5f50cb3cc6416aefc
+Change: UNFOLLOW @ppmadrid (ID 18979745) -> @MinDeLaVerdad (ID 1326208747216244739)
+Original observation (UTC): 2026-12-30T15:28:21.055Z
+Verified at (UTC): 2026-12-30T15:58:28.753Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T15:28:30.521Z
+Profile response SHA-256: 1577cfc0b326cc8aca2ab81bccbb8f43d9f4e5c6819f4b1fdbe5f234cb4877f2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6132
+GET https://api.twitter.com/2/users/18979745/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T15:58:25.848Z to 2026-12-30T15:58:26.391Z, HTTP 200, SHA-256 053867a6f66e5ee3c8840ee94a782e78c7ae836cc9a4d2b81b9a7038c856a8a1
+Page 2: 2026-12-30T15:58:26.394Z to 2026-12-30T15:58:26.785Z, HTTP 200, SHA-256 3c4a33e7cfd52153da1b2d727f2dd6d79448693a81ba5ccceffaf625246be758
+Page 3: 2026-12-30T15:58:26.789Z to 2026-12-30T15:58:27.210Z, HTTP 200, SHA-256 dd7dbd49fa761bb2e0925ddadfa8cdb05f5c763e00fffbe252f0c9e71ea339b7
+Page 4: 2026-12-30T15:58:27.213Z to 2026-12-30T15:58:27.588Z, HTTP 200, SHA-256 0d5eca99c845cdeeb4e7754c28c867c40d63e8624d7f78e1d0ffedb5d705d0b5
+Page 5: 2026-12-30T15:58:27.591Z to 2026-12-30T15:58:28.064Z, HTTP 200, SHA-256 33737b7a0c1a8f156d204a1f580574ce81a75088dd52440f140c93c9ef9c68d2
+Page 6: 2026-12-30T15:58:28.068Z to 2026-12-30T15:58:28.491Z, HTTP 200, SHA-256 45f8c3263a614d84071e0ade109acaa8680331cea0d84b2b88dbc89fdfc493e6
+Page 7: 2026-12-30T15:58:28.494Z to 2026-12-30T15:58:28.753Z, HTTP 200, SHA-256 63070bbce9818af7b09cf9e257fa33e8c2f2c7600743b7fb44cadc3654b8c325
+Private snapshot SHA-256 (uncompressed): 98607077f24f22688e85a10006affc6599877043c8841e48f8f8103beea8fc1b
