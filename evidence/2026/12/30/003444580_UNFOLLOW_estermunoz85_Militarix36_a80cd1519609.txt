@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 003444580_UNFOLLOW_estermunoz85_Militarix36_a80cd1519609
+Change: UNFOLLOW (inferred from account IDs)
+Source: @estermunoz85 (ID 96952331) https://x.com/estermunoz85
+Target: @Militarix36 (ID 1229095132751900674) https://x.com/Militarix36
+X account fields (JSON extract): {"id":"1229095132751900674","name":"Artigordo","username":"Militarix36"}
+Observed at (UTC): 2026-12-30T00:34:44.580Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2899
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T17:15:10.652Z to 2026-12-29T17:15:11.244Z, HTTP 200, SHA-256 e5c716069b08ff72158e9e779a5135c09b6d60f430acc1fd558ce93147a24195
+Page 2: 2026-12-29T17:15:11.249Z to 2026-12-29T17:15:11.625Z, HTTP 200, SHA-256 5ec64fb196fd3c2e2a1f7e3c7e556e326f5f96df483bfa97f8e9e4b9bf8d6c8c
+Page 3: 2026-12-29T17:15:11.631Z to 2026-12-29T17:15:12.000Z, HTTP 200, SHA-256 d15f43982af476e9069ae2a4a0b227be7ec1b23e6dda68c7c2496084fbedc595
+Private snapshot SHA-256 (uncompressed): 5d5971a1cf1e314a1a7efc5a254c855c92dfcede84d1112e9ffb5a2ff66dea50
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2898
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T00:34:43.363Z to 2026-12-30T00:34:43.745Z, HTTP 200, SHA-256 9f786cb8692f6f085d71dff9b691d1cab1726a92b11a67297b03e0a0614f29cf
+Page 2: 2026-12-30T00:34:43.750Z to 2026-12-30T00:34:44.243Z, HTTP 200, SHA-256 a3c970b95546193cbae5ef29f214bee8c831a058e655032727577c562a11f7b0
+Page 3: 2026-12-30T00:34:44.248Z to 2026-12-30T00:34:44.580Z, HTTP 200, SHA-256 93a7e15365ebd17548062c5a658988de2c122502324d3ea5a6731d5a09debaa3
+Private snapshot SHA-256 (uncompressed): 5052ab969f5822fc993c052ca94b80e141f48b29e1db8abfb31480cd5d974286
