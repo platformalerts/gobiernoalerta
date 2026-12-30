@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044313351_UNFOLLOW_rita_maestre_labenteri_794fb65c3d1b.txt
+Original SHA-256: c199daa5859e5243399d6d20f66ff31605e5f27d124c026f0d0fb74b45e2757b
+Change: UNFOLLOW @rita_maestre (ID 2495032879) -> @labenteri (ID 127557204)
+Original observation (UTC): 2026-12-30T04:43:13.351Z
+Verified at (UTC): 2026-12-30T05:13:18.252Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T04:43:19.047Z
+Profile response SHA-256: 9b72509edac521cdf84e327c43d538b28c7c50c5515085d6e134caddc9c8eeb7
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2546
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T05:13:17.203Z to 2026-12-30T05:13:17.548Z, HTTP 200, SHA-256 bcfc4134b99cc67275c0643baa373220d8b1cb1cb57bb84eb47922cd41f05dae
+Page 2: 2026-12-30T05:13:17.551Z to 2026-12-30T05:13:17.918Z, HTTP 200, SHA-256 61941d0557a2626b262e1ad27c224aec776b720c0f5f66c73314027a97722afc
+Page 3: 2026-12-30T05:13:17.922Z to 2026-12-30T05:13:18.252Z, HTTP 200, SHA-256 de518a45bc33989e6f2f57a8af49b02c69ac9299bcc6912e0209821481ee57d3
+Private snapshot SHA-256 (uncompressed): e9d2e5fdca7625dbee14d135251434c983d6b0009ee977aeb9544f8a468f9a74
