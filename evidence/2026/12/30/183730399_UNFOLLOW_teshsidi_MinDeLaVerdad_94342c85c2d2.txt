@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 183730399_UNFOLLOW_teshsidi_MinDeLaVerdad_94342c85c2d2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @MinDeLaVerdad (ID 1326208747216244739) https://x.com/MinDeLaVerdad
+X account fields (JSON extract): {"id":"1326208747216244739","name":"Ministerio de la Verdad","username":"MinDeLaVerdad"}
+Observed at (UTC): 2026-12-30T18:37:30.399Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2938
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T04:34:18.953Z to 2026-12-30T04:34:19.358Z, HTTP 200, SHA-256 ac3f76ffe127c903455d91e1149030180658c389f9ac9deb3d12c3f5303a7a92
+Page 2: 2026-12-30T04:34:19.364Z to 2026-12-30T04:34:19.794Z, HTTP 200, SHA-256 9a9cf2084dfd859046fa862702ef482ee0117d8238e46400cf574dee440ba8fb
+Page 3: 2026-12-30T04:34:19.800Z to 2026-12-30T04:34:20.172Z, HTTP 200, SHA-256 59161ece60ea76fc1fe8d09b023b8229b33c44970e06f0ed953f7b7d8a630aa6
+Private snapshot SHA-256 (uncompressed): d25c59d964df80cf3f922d3df709578fbc4e912b271a2b26167a4d307ac2b3fd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2939
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T18:37:29.034Z to 2026-12-30T18:37:29.513Z, HTTP 200, SHA-256 722a2455abaeface751d5bf2310363318314083823f234ec2abc99aa03c07f5c
+Page 2: 2026-12-30T18:37:29.516Z to 2026-12-30T18:37:29.892Z, HTTP 200, SHA-256 545490faa7e46bf716cb2cb34426b6440a0ef00bcc11282d7c616695e81e8eb8
+Page 3: 2026-12-30T18:37:29.895Z to 2026-12-30T18:37:30.399Z, HTTP 200, SHA-256 1d47895bbaaa6f863a5b11ce5866dd25cf000c50fec7c320baffb2031dc227ee
+Private snapshot SHA-256 (uncompressed): a16efbee14880fa6f1015cd274a7c87b3c98cbe9e989dde5cf313c334a523bf0
