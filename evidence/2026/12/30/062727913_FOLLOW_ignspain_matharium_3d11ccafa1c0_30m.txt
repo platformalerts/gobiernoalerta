@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062727913_FOLLOW_ignspain_matharium_3d11ccafa1c0.txt
+Original SHA-256: 1ab8543448128d648f97fe698fe1c22f90d783f0443bdc9c0b69eeb487fc61b9
+Change: FOLLOW @ignspain (ID 193908521) -> @matharium (ID 1475728988949516288)
+Original observation (UTC): 2026-12-30T06:27:27.913Z
+Verified at (UTC): 2026-12-30T06:57:35.497Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T06:27:33.632Z
+Profile response SHA-256: 4c4e98bd3d48f46dc13ba109883a576a205ce48ec104e2bdd45dbf3052fbf47d
+Latest visible post (UTC): 2026-12-29T20:46:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1263
+GET https://api.twitter.com/2/users/193908521/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T06:57:34.851Z to 2026-12-30T06:57:35.247Z, HTTP 200, SHA-256 65725e3ed18c48b700c5377a6999f75ca5ab7e1eb35e20c313ceaecf57edcb1c
+Page 2: 2026-12-30T06:57:35.250Z to 2026-12-30T06:57:35.497Z, HTTP 200, SHA-256 0a9e13f9e3d0b12fcbde3c0bc2a5163d6927e62e7b844129c1103fe61e395124
+Private snapshot SHA-256 (uncompressed): 517c4a298124e3e8261918664b3fb58f2cbde21df98c8320004a2bd7b8910b9b
