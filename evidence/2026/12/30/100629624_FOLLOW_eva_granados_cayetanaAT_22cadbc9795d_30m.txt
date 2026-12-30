@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100629624_FOLLOW_eva_granados_cayetanaAT_22cadbc9795d.txt
+Original SHA-256: e59a7135c86e197fba5830b6744796b0f2a1afacd928eff9a560ca0a702dc665
+Change: FOLLOW @eva_granados (ID 210607838) -> @cayetanaAT (ID 303168830)
+Original observation (UTC): 2026-12-30T10:06:29.624Z
+Verified at (UTC): 2026-12-30T10:36:40.299Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T10:06:33.067Z
+Profile response SHA-256: 95e1c04ff54915842748449db291c56b3001f472c2f0173259f0690777623992
+Latest visible post (UTC): 2026-12-29T18:54:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5817
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T10:36:37.858Z to 2026-12-30T10:36:38.332Z, HTTP 200, SHA-256 37ecf42297df4a7261243038447c19fc7a05787b9ed808fa7c375c7286f04347
+Page 2: 2026-12-30T10:36:38.335Z to 2026-12-30T10:36:38.674Z, HTTP 200, SHA-256 457a6d85a7c45d56ae7f33b5a7a636f84d6c8481454900052f21402ef837a103
+Page 3: 2026-12-30T10:36:38.680Z to 2026-12-30T10:36:39.081Z, HTTP 200, SHA-256 f1c374f83ac86f1d95d6083e4e885f1c7f29f375a0299a4c1ecff5b377765908
+Page 4: 2026-12-30T10:36:39.086Z to 2026-12-30T10:36:39.548Z, HTTP 200, SHA-256 03fd703de2a13afe4f22a2c60638c07984ee69f952221b554ec3db0c3de583d9
+Page 5: 2026-12-30T10:36:39.552Z to 2026-12-30T10:36:39.997Z, HTTP 200, SHA-256 a6954b9cd98f79c2967f01fea3d5035d700ca8ddb85f417ac09a34acfac63b65
+Page 6: 2026-12-30T10:36:40.002Z to 2026-12-30T10:36:40.299Z, HTTP 200, SHA-256 e3cf4249ba715be5c74bc342a5454a902d75065de027a8df807da3492017864f
+Private snapshot SHA-256 (uncompressed): e2426938861f4358968ffed682f644d72899be26adacd3e9caf90df01fb81956
