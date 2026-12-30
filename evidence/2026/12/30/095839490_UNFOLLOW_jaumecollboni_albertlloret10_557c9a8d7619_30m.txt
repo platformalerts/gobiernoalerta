@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095839490_UNFOLLOW_jaumecollboni_albertlloret10_557c9a8d7619.txt
+Original SHA-256: 210dce22f7632a8653888b239639efc9d0e72c19cb7d3abc6d738abf3594189b
+Change: UNFOLLOW @jaumecollboni (ID 16200585) -> @albertlloret10 (ID 2182280352)
+Original observation (UTC): 2026-12-30T09:58:39.490Z
+Verified at (UTC): 2026-12-30T10:28:51.305Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T09:58:41.734Z
+Profile response SHA-256: f9c01dccdc3feb306e5088cf4f8fe06673d0f46c4d193da5a1586fa2c3538ac7
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4996
+GET https://api.twitter.com/2/users/16200585/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T10:28:48.849Z to 2026-12-30T10:28:49.390Z, HTTP 200, SHA-256 bb3f1b01e1dc032a279d61f4e97864bac281624e03ddcf6d6e98128361f780c1
+Page 2: 2026-12-30T10:28:49.393Z to 2026-12-30T10:28:49.804Z, HTTP 200, SHA-256 89b21054a31b34a8ed8cfa0714110a4f3147bed2f30b5501e7247ac9a3481256
+Page 3: 2026-12-30T10:28:49.808Z to 2026-12-30T10:28:50.266Z, HTTP 200, SHA-256 b9f649a2141765f917ac06e2cc3c43ac2dda1791c64d7e270aeaf1250b5bc091
+Page 4: 2026-12-30T10:28:50.270Z to 2026-12-30T10:28:50.842Z, HTTP 200, SHA-256 9e7cf5970556e5e00402b6dfd608d40ff6e26101562f54543701e786eb0d2e60
+Page 5: 2026-12-30T10:28:50.847Z to 2026-12-30T10:28:51.305Z, HTTP 200, SHA-256 6129e5129f921e1f994a924e2d0ff5b4c608552c2b15f2b994816898b2befb77
+Private snapshot SHA-256 (uncompressed): 81b6c0eb19f83ea779aeb1408a1c53fc0f3e3ccb4585efda328bba80dfe5c62e
