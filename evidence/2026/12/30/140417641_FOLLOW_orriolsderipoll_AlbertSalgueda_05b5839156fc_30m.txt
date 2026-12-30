@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140417641_FOLLOW_orriolsderipoll_AlbertSalgueda_05b5839156fc.txt
+Original SHA-256: ee4c9a0214037b750dec57400746e84799d1fd238324121a7be04fda45130c4d
+Change: FOLLOW @orriolsderipoll (ID 1727894954) -> @AlbertSalgueda (ID 559833076)
+Original observation (UTC): 2026-12-30T14:04:17.641Z
+Verified at (UTC): 2026-12-30T14:34:20.875Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:04:20.078Z
+Profile response SHA-256: 864ede3d7df00077200ab28c374bb8d090a9464b4e242ae4f1036f1f1867ffcf
+Latest visible post (UTC): 2026-12-30T13:58:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 424
+GET https://api.twitter.com/2/users/1727894954/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:34:20.615Z to 2026-12-30T14:34:20.875Z, HTTP 200, SHA-256 473ffd4a403b5743132102d361175d53bb34b5cb54130c88a5d63e583c6c534f
+Private snapshot SHA-256 (uncompressed): e6ee2c3380ba7fbf5f5fbe130782ffe4c30919b2d06237dcc3cd7cedf8754608
