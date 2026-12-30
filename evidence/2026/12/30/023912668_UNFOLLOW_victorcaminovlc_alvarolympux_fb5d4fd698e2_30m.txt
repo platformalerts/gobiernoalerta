@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023912668_UNFOLLOW_victorcaminovlc_alvarolympux_fb5d4fd698e2.txt
+Original SHA-256: b08c78623ca95e1e2096ddccf54872fc0bf6c2abcb7525a61d545478d179e9cf
+Change: UNFOLLOW @victorcaminovlc (ID 295284777) -> @alvarolympux (ID 1668219074533310467)
+Original observation (UTC): 2026-12-30T02:39:12.668Z
+Verified at (UTC): 2026-12-30T03:09:22.944Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:39:20.979Z
+Profile response SHA-256: 2e98d8b8b9cfdf5d5cc759137d7f7265dc5cbb6c8804eb4e9693a7df8743fa8c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3619
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T03:09:21.472Z to 2026-12-30T03:09:21.887Z, HTTP 200, SHA-256 98fcb9431afeb2a6ece24fab1854ef3115138730f9e3e35b3e729d0d5ca77cdc
+Page 2: 2026-12-30T03:09:21.891Z to 2026-12-30T03:09:22.216Z, HTTP 200, SHA-256 eab78e4ca1d10d23485982c38f09106ddf204685cc0d67cd48a9b8b9bfedc62e
+Page 3: 2026-12-30T03:09:22.220Z to 2026-12-30T03:09:22.616Z, HTTP 200, SHA-256 364017eee9ccfa7cf2b27dbfbe7f97dfa0f270f79695bb73c04b0734c9bb958a
+Page 4: 2026-12-30T03:09:22.618Z to 2026-12-30T03:09:22.944Z, HTTP 200, SHA-256 27244780aaab5ebb72be9904c4ae1b0b2720d61d7cf4ad569d05721ccd889028
+Private snapshot SHA-256 (uncompressed): 8645f986cfca2ca372e36dc0e94607193abdc9ceb10b1c88af4c78a764ed1171
