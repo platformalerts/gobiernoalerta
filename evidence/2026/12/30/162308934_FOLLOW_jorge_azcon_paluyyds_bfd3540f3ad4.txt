@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 162308934_FOLLOW_jorge_azcon_paluyyds_bfd3540f3ad4
+Change: FOLLOW (inferred from account IDs)
+Source: @jorge_azcon (ID 270827206) https://x.com/jorge_azcon
+Target: @paluyyds (ID 1806664018612146176) https://x.com/paluyyds
+X account fields (JSON extract): {"id":"1806664018612146176","name":"王帕鲁","username":"paluyyds"}
+Observed at (UTC): 2026-12-30T16:23:08.934Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1153
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T07:13:20.616Z to 2026-12-30T07:13:21.047Z, HTTP 200, SHA-256 c22ab5bfcfbdd70b71c46d0055c0c91f29c9e292e5c3a6486349126d27f7e990
+Page 2: 2026-12-30T07:13:21.049Z to 2026-12-30T07:13:21.281Z, HTTP 200, SHA-256 021671138e4d20c2489e4a4e859fd82e34f2cf6cbe17eb6a7324a8edce363ce2
+Private snapshot SHA-256 (uncompressed): 28c777d2323cdaaee5b20456bcffc38924ceccc3573b2742d5e09e73175ebd51
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1154
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:23:08.164Z to 2026-12-30T16:23:08.662Z, HTTP 200, SHA-256 95b681f06797a6d042e7eae71b5f004ad4165f1a47ec94bc93cf0fd57dd17d69
+Page 2: 2026-12-30T16:23:08.666Z to 2026-12-30T16:23:08.934Z, HTTP 200, SHA-256 24eaf8844deeab4bea69c431199ffe925bd3d04f13dfda2aac289f7c1236feb8
+Private snapshot SHA-256 (uncompressed): 3f7c91ee633f727833405abae20be304ae0c52444f7eddfe4268e3c0727a555f
