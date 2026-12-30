@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 044313351_UNFOLLOW_rita_maestre_labenteri_794fb65c3d1b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rita_maestre (ID 2495032879) https://x.com/rita_maestre
+Target: @labenteri (ID 127557204) https://x.com/labenteri
+X account fields (JSON extract): {"id":"127557204","name":"Omar Piña 🍏","username":"labenteri"}
+Observed at (UTC): 2026-12-30T04:43:13.351Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2547
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T13:56:13.593Z to 2026-12-29T13:56:14.041Z, HTTP 200, SHA-256 bcfc4134b99cc67275c0643baa373220d8b1cb1cb57bb84eb47922cd41f05dae
+Page 2: 2026-12-29T13:56:14.048Z to 2026-12-29T13:56:14.433Z, HTTP 200, SHA-256 61941d0557a2626b262e1ad27c224aec776b720c0f5f66c73314027a97722afc
+Page 3: 2026-12-29T13:56:14.439Z to 2026-12-29T13:56:14.812Z, HTTP 200, SHA-256 4333f274d2855c74372059f9586727f36bc2ee671689347bf673dbe2dec3350c
+Private snapshot SHA-256 (uncompressed): 4ef3cf06dd9c420e15b23d7357a0efe5d1d302f45ef70bbd0c3a1f2dace67f1c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2546
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T04:43:12.106Z to 2026-12-30T04:43:12.579Z, HTTP 200, SHA-256 bcfc4134b99cc67275c0643baa373220d8b1cb1cb57bb84eb47922cd41f05dae
+Page 2: 2026-12-30T04:43:12.584Z to 2026-12-30T04:43:13.042Z, HTTP 200, SHA-256 61941d0557a2626b262e1ad27c224aec776b720c0f5f66c73314027a97722afc
+Page 3: 2026-12-30T04:43:13.045Z to 2026-12-30T04:43:13.351Z, HTTP 200, SHA-256 de518a45bc33989e6f2f57a8af49b02c69ac9299bcc6912e0209821481ee57d3
+Private snapshot SHA-256 (uncompressed): e6a83d5f96efdf69f4f82a69e1a6d2c49a65e670b9382837706e8b361be7d3c2
