@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193919642_FOLLOW_ortega_smith_RImperialista_eabb0741c03f.txt
+Original SHA-256: 61fb35a09ff967bcc37ea86e7f393a8d3ec99539a2e334c70912ba801de7575c
+Change: FOLLOW @ortega_smith (ID 1118941682) -> @RImperialista (ID 1865712566736961536)
+Original observation (UTC): 2026-12-30T19:39:19.642Z
+Verified at (UTC): 2026-12-30T20:09:25.358Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T19:39:26.795Z
+Profile response SHA-256: a009ac21c736173a2bdd84d4b93f98a5654daacf9bb7c09b6d1ae8b020220d06
+Latest visible post (UTC): 2026-12-04T13:16:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T20:09:24.853Z to 2026-12-30T20:09:25.358Z, HTTP 200, SHA-256 b9b1e39da5e0b1ec7632ea79dc2b1cbc8bcf383888d941e0ec93bb070878eba8
+Private snapshot SHA-256 (uncompressed): ab66d2dcc4b64834c9c0a88edb9cf15f210c92afbf0a975ac47bdee02bc7e83c
