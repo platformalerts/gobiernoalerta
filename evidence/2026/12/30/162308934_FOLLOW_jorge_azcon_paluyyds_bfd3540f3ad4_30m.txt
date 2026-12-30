@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162308934_FOLLOW_jorge_azcon_paluyyds_bfd3540f3ad4.txt
+Original SHA-256: 24a23141a1957f288a33701a65cadae0fdc1ad11041ab8c8c2bb840f3155bf30
+Change: FOLLOW @jorge_azcon (ID 270827206) -> @paluyyds (ID 1806664018612146176)
+Original observation (UTC): 2026-12-30T16:23:08.934Z
+Verified at (UTC): 2026-12-30T16:53:18.613Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T16:23:15.090Z
+Profile response SHA-256: ee70009e6fbe0976a42044c9ef8661ca2d1967471a18641a4c95262718c74cee
+Latest visible post (UTC): 2026-12-30T13:33:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1154
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:53:17.917Z to 2026-12-30T16:53:18.321Z, HTTP 200, SHA-256 95b681f06797a6d042e7eae71b5f004ad4165f1a47ec94bc93cf0fd57dd17d69
+Page 2: 2026-12-30T16:53:18.324Z to 2026-12-30T16:53:18.613Z, HTTP 200, SHA-256 24eaf8844deeab4bea69c431199ffe925bd3d04f13dfda2aac289f7c1236feb8
+Private snapshot SHA-256 (uncompressed): c888e4d9b5f94df4239a156dfd509c55bd44c896c6b73714a8b42d1c057c218a
