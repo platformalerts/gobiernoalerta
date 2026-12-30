@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100521686_FOLLOW_santi_abascal_JJansaSDS_7353506472d8.txt
+Original SHA-256: 768b3ccf8fc033c96a5914f7fb210449f6a8d66eed7424162bbc5a53e680da6a
+Change: FOLLOW @santi_abascal (ID 260788584) -> @JJansaSDS (ID 258856900)
+Original observation (UTC): 2026-12-30T10:05:21.686Z
+Verified at (UTC): 2026-12-30T10:35:34.036Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T10:05:26.293Z
+Profile response SHA-256: 788d9b37f05974786070e784339e5356fc4d4f91fef7ded41344b82aca53cd11
+Latest visible post (UTC): 2026-12-30T09:19:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4448
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T10:35:31.863Z to 2026-12-30T10:35:32.322Z, HTTP 200, SHA-256 97f0696f3c57b36e9d4cb0f100561177833edf96e62f452f6c91d23a2ec1fae8
+Page 2: 2026-12-30T10:35:32.324Z to 2026-12-30T10:35:32.668Z, HTTP 200, SHA-256 e9a6405d66980d4d2403255945b388c83fa8d1d9618f4330077e166825c803d1
+Page 3: 2026-12-30T10:35:32.672Z to 2026-12-30T10:35:33.172Z, HTTP 200, SHA-256 b42dee89264b4fd0544d025acffc9d2a6e2d4e1aedcb06211f327315395d4f53
+Page 4: 2026-12-30T10:35:33.179Z to 2026-12-30T10:35:33.714Z, HTTP 200, SHA-256 2085902d1013afbcd3c1733bdfce1b8a5efe2aaf3c4ab4acb16185b01e294ea1
+Page 5: 2026-12-30T10:35:33.718Z to 2026-12-30T10:35:34.036Z, HTTP 200, SHA-256 fa0a91a0a36a2b3da11b00c7b0deee6917f751fe457024c358e0fbe89311efb8
+Private snapshot SHA-256 (uncompressed): c7904e79afe6a15d90bb16bf4447f73071478a1ad1df06bbb0abd173ea5c4799
