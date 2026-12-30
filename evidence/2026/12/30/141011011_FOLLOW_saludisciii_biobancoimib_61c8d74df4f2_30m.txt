@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141011011_FOLLOW_saludisciii_biobancoimib_61c8d74df4f2.txt
+Original SHA-256: d11a388ddb4ee7d50e162fe1768dc33e02face024664450f06631ec47ef8e87d
+Change: FOLLOW @saludisciii (ID 1117202048313896960) -> @biobancoimib (ID 902793524156002304)
+Original observation (UTC): 2026-12-30T14:10:11.011Z
+Verified at (UTC): 2026-12-30T14:40:15.168Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:10:17.532Z
+Profile response SHA-256: 9875752c3f56f2502f2611c88312b988ebbe11f71f6a85ada8ea0e6db952ff06
+Latest visible post (UTC): 2026-12-15T09:08:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 725
+GET https://api.twitter.com/2/users/1117202048313896960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:40:14.844Z to 2026-12-30T14:40:15.168Z, HTTP 200, SHA-256 9fa1068a9dbb01e0848f338d7ac60250775f38592938c32f25c149656ed981e8
+Private snapshot SHA-256 (uncompressed): 98407ca1ca8df5e52371ab6062ed51d0d13dbe727cf05728cdb8807c45763913
