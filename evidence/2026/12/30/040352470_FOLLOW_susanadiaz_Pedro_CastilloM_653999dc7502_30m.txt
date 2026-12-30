@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040352470_FOLLOW_susanadiaz_Pedro_CastilloM_653999dc7502.txt
+Original SHA-256: a75be999ee8839b6899ecb88f4264da5b5626c931b02a6a5605a548d0d17cbf5
+Change: FOLLOW @susanadiaz (ID 911000017) -> @Pedro_CastilloM (ID 904385876)
+Original observation (UTC): 2026-12-30T04:03:52.470Z
+Verified at (UTC): 2026-12-30T04:34:01.044Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T04:03:59.315Z
+Profile response SHA-256: 12b380af2f5c818da55943a2e5d1b1339da36baefede883723c5bea669b4e2e0
+Latest visible post (UTC): 2026-12-24T02:23:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2192
+GET https://api.twitter.com/2/users/911000017/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T04:33:59.851Z to 2026-12-30T04:34:00.280Z, HTTP 200, SHA-256 a1e3213a655f7f6f177e12a0e31bbb15ec08b6d37acdfe5cfd8e0eaeeb05f856
+Page 2: 2026-12-30T04:34:00.283Z to 2026-12-30T04:34:00.797Z, HTTP 200, SHA-256 1f162863bbb9a0cd794b5d11b33f023055a97cb647bbe1064e3a8eeac1fc17fe
+Page 3: 2026-12-30T04:34:00.800Z to 2026-12-30T04:34:01.044Z, HTTP 200, SHA-256 0d9bf9b8eb83fc11f7c01b60347d634d4d83186be5b161f909233ac49d70ae49
+Private snapshot SHA-256 (uncompressed): f9c3eb29f3462fdcc157e62b41895874465c6d8247aa09bfe2393ff4eea7a07c
