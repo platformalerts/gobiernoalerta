@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040505881_FOLLOW_frente_amplio__HoyPorHoy_254ecb823739.txt
+Original SHA-256: 6ed446676d59001f56dcefb3c5c5043e62ad926f77ac27e136e8e7f7e18af3f1
+Change: FOLLOW @frente_amplio_ (ID 2074823412938096640) -> @HoyPorHoy (ID 225887277)
+Original observation (UTC): 2026-12-30T04:05:05.881Z
+Verified at (UTC): 2026-12-30T04:35:17.089Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T04:05:15.128Z
+Profile response SHA-256: 32cb3e375cdb515d52ebe88b4635c97e6764970361a52dc08ba8502fe53f1e87
+Latest visible post (UTC): 2026-12-29T15:04:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 32
+GET https://api.twitter.com/2/users/2074823412938096640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T04:35:16.855Z to 2026-12-30T04:35:17.089Z, HTTP 200, SHA-256 b849d3e6e07e9595e4ab8dbbd68d680614f13c439ebb9ad8c6201ed84604b8a4
+Private snapshot SHA-256 (uncompressed): b84d692a1097d3d47d89f8966f952b1b39fe2d2735357a85b4f641c0d9799c2f
