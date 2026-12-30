@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102912986_FOLLOW_pabloechenique_anjulitostes_eb4a26f13dae.txt
+Original SHA-256: 52c2ca58e98aaabc32dca4e459c33c0614e1cad2ff927de5e284a6f3d65a50c4
+Change: FOLLOW @pabloechenique (ID 25555639) -> @anjulitostes (ID 730082430145703940)
+Original observation (UTC): 2026-12-30T10:29:12.986Z
+Verified at (UTC): 2026-12-30T10:59:16.866Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T10:29:23.050Z
+Profile response SHA-256: 335d1506933257b101a6c503f0228ecb2fe450701b5d69c28a2285b168c96b25
+Latest visible post (UTC): 2026-12-30T00:35:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2600
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T10:59:15.770Z to 2026-12-30T10:59:16.147Z, HTTP 200, SHA-256 18e0da14e33ab1f116e9d8c83e4efb4f4ef0826955283a5d8942a0a4a22202ce
+Page 2: 2026-12-30T10:59:16.150Z to 2026-12-30T10:59:16.514Z, HTTP 200, SHA-256 2263f1c018a4276c519d1f0ac25e58415c118dc64a1e3bf0e29d99e1ed60a319
+Page 3: 2026-12-30T10:59:16.520Z to 2026-12-30T10:59:16.866Z, HTTP 200, SHA-256 ed5c8e2d5089eef22e287e24203f0da2fb530f29c8a3fd77d0cec150a9002318
+Private snapshot SHA-256 (uncompressed): 66b798c5ca67d78f23d0fb238de69e3a9809ebc6f1ec460d6bf4b7cf0f359682
