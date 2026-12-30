@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 042115817_UNFOLLOW_juan_ggallardo_Cotinast_b7d46b9e1a12
+Change: UNFOLLOW (inferred from account IDs)
+Source: @juan_ggallardo (ID 207116400) https://x.com/juan_ggallardo
+Target: @Cotinast (ID 1841146539760033797) https://x.com/Cotinast
+X account fields (JSON extract): {"id":"1841146539760033797","name":"Coto Asturias","username":"Cotinast"}
+Observed at (UTC): 2026-12-30T04:21:15.817Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3436
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T17:24:20.776Z to 2026-12-29T17:24:21.234Z, HTTP 200, SHA-256 af373d741897d2a6d6a6390a852c1d31bb2d7919d00f3305454c5f9ad2455fe8
+Page 2: 2026-12-29T17:24:21.239Z to 2026-12-29T17:24:21.640Z, HTTP 200, SHA-256 46b144f3285d97cde010567f44ea7d9b247fb8300bc4c6e1f6720f932907e7dc
+Page 3: 2026-12-29T17:24:21.647Z to 2026-12-29T17:24:22.033Z, HTTP 200, SHA-256 ae6535fae55d183563008a3f16a6a28ba2be2f93997bc9aa306a72921765baca
+Page 4: 2026-12-29T17:24:22.040Z to 2026-12-29T17:24:22.417Z, HTTP 200, SHA-256 27fdc3d37196565031d2d7dca2c59f6d1a7300b168a73ecc796b26cd3078f344
+Private snapshot SHA-256 (uncompressed): e477c4c5a40a8a2c5858973b1180a39c27e58dc83d4f3eb13d8ddb41af70cfe1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T04:21:14.189Z to 2026-12-30T04:21:14.711Z, HTTP 200, SHA-256 283e6471809791effdbf67868966115e82f2404e1d7de1e600143f683478d24e
+Page 2: 2026-12-30T04:21:14.713Z to 2026-12-30T04:21:15.076Z, HTTP 200, SHA-256 c0af2839c2e8d670ccb67e8d61936fcb8f1f01f2379fbe4e94f68dd15efffb0f
+Page 3: 2026-12-30T04:21:15.082Z to 2026-12-30T04:21:15.551Z, HTTP 200, SHA-256 56cd7fba0092df3574146d47e37b859832900d76d4c8f0c5c02f35b2ede825db
+Page 4: 2026-12-30T04:21:15.556Z to 2026-12-30T04:21:15.817Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): ebf0187f51e56c3ed217d37a45e8ab727ae2b8a7de3f5896055a450a6900e19e
