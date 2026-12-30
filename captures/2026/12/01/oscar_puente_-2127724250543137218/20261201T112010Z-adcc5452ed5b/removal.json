@@ -1,0 +1,11 @@
+{
+    "schema_version": 1,
+    "tweet_id": "2127724250543137218",
+    "status": "post_deleted",
+    "source": "post.delete",
+    "observed_at_utc": "2026-12-01T11:29:08Z",
+    "time_basis": "event_time",
+    "removal_confirmed_by_event": true,
+    "retweeted_post_id": null,
+    "in_reply_to_tweet_id": null
+}

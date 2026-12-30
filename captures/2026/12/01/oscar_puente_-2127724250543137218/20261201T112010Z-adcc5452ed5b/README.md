@@ -1,5 +1,9 @@
 # Captura archivada de X — @oscar_puente_
 
+> **Publicación borrada**  
+> Evento `post.delete` de X · 2026-12-01 11:29:08 UTC  
+> [Registro de la comprobación](./removal.json)
+
 ![Pantallazo del tuit de @oscar_puente_](./screenshot.png)
 
 [Ver imagen original](./screenshot.png) · [Metadatos completos](./metadata.json)
