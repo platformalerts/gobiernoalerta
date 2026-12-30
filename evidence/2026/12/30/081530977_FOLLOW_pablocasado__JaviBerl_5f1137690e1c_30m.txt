@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081530977_FOLLOW_pablocasado__JaviBerl_5f1137690e1c.txt
+Original SHA-256: 01f3fdf41676c2d7944693713af034228390dadd1236032e05800cac8f1d803c
+Change: FOLLOW @pablocasado_ (ID 523386042) -> @JaviBerl (ID 720825935)
+Original observation (UTC): 2026-12-30T08:15:30.977Z
+Verified at (UTC): 2026-12-30T08:45:42.939Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-30T08:15:33.052Z
+Profile response SHA-256: 1c57d0786d5de944ff309decddc1febc2b99790247f775fbda7dfe7461f13fdf
+Latest visible post (UTC): 2025-11-25T15:09:12Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6382
+GET https://api.twitter.com/2/users/523386042/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T08:45:40.169Z to 2026-12-30T08:45:40.584Z, HTTP 200, SHA-256 730aac6c3dd5c7bc422a48597ab978bf7b98929b2eec7c33e569075d6ad38636
+Page 2: 2026-12-30T08:45:40.587Z to 2026-12-30T08:45:40.965Z, HTTP 200, SHA-256 c15026a61c3b0954f7f0f0822c640c55c5394caac3a1339b5923d3396f169b72
+Page 3: 2026-12-30T08:45:40.970Z to 2026-12-30T08:45:41.499Z, HTTP 200, SHA-256 385c484d5a5c29c2481b941b3ce5a40500328d52d859d985d6ab142f468aaf41
+Page 4: 2026-12-30T08:45:41.503Z to 2026-12-30T08:45:41.861Z, HTTP 200, SHA-256 f9249eaf68833d38d1f5a9fefdd6b8e6fb862e1bc6b68cb7c4e3040d366c278f
+Page 5: 2026-12-30T08:45:41.866Z to 2026-12-30T08:45:42.316Z, HTTP 200, SHA-256 9cdc92c7970e9b242ee316c2ada924adabbe9a8f3062e97d4f028209881b1634
+Page 6: 2026-12-30T08:45:42.320Z to 2026-12-30T08:45:42.653Z, HTTP 200, SHA-256 dcee14625374b34272705e2eadd8f6dd5cb09c28e019fb8cf1e4e866ff98828b
+Page 7: 2026-12-30T08:45:42.658Z to 2026-12-30T08:45:42.939Z, HTTP 200, SHA-256 6d3b4cde5527641524116cdabed210d629cf19fdba22115514ceaf953786d638
+Private snapshot SHA-256 (uncompressed): f1eb427affa81aa8e6acbdc2ca41f339e719265dded540a6eb3a77ddd7e850f9
