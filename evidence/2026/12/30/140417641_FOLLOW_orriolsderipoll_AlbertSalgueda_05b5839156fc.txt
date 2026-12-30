@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 140417641_FOLLOW_orriolsderipoll_AlbertSalgueda_05b5839156fc
+Change: FOLLOW (inferred from account IDs)
+Source: @orriolsderipoll (ID 1727894954) https://x.com/orriolsderipoll
+Target: @AlbertSalgueda (ID 559833076) https://x.com/AlbertSalgueda
+X account fields (JSON extract): {"id":"559833076","name":"Albert","username":"AlbertSalgueda"}
+Observed at (UTC): 2026-12-30T14:04:17.641Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 423
+GET https://api.twitter.com/2/users/1727894954/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T08:42:17.174Z to 2026-12-30T08:42:17.471Z, HTTP 200, SHA-256 01fa62e438608128b21e3ba0c904f28718099a93ef16b37b8d63d9b5f4ecfe5f
+Private snapshot SHA-256 (uncompressed): d62c2a05c1ec2511963fe582760ae956623bd6b38ca5bf259a6b81ffad86bb0f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 424
+GET https://api.twitter.com/2/users/1727894954/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:04:17.269Z to 2026-12-30T14:04:17.641Z, HTTP 200, SHA-256 473ffd4a403b5743132102d361175d53bb34b5cb54130c88a5d63e583c6c534f
+Private snapshot SHA-256 (uncompressed): c03787d31eedc614d0318a88d5fb53f1f2c0687e35fda9f2ee045ca6b52d40d5
