@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042115817_UNFOLLOW_juan_ggallardo_Cotinast_b7d46b9e1a12.txt
+Original SHA-256: f706bdec263ca4271cfd9159a3ee165d041399403411d688a4ed7a854430c625
+Change: UNFOLLOW @juan_ggallardo (ID 207116400) -> @Cotinast (ID 1841146539760033797)
+Original observation (UTC): 2026-12-30T04:21:15.817Z
+Verified at (UTC): 2026-12-30T04:51:25.846Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T04:21:21.418Z
+Profile response SHA-256: 873730184ea75e14f39ade1caeca5e83ed987dc59e1f81a3d8b4211c639fa1b2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T04:51:24.245Z to 2026-12-30T04:51:24.625Z, HTTP 200, SHA-256 283e6471809791effdbf67868966115e82f2404e1d7de1e600143f683478d24e
+Page 2: 2026-12-30T04:51:24.628Z to 2026-12-30T04:51:25.170Z, HTTP 200, SHA-256 c0af2839c2e8d670ccb67e8d61936fcb8f1f01f2379fbe4e94f68dd15efffb0f
+Page 3: 2026-12-30T04:51:25.180Z to 2026-12-30T04:51:25.572Z, HTTP 200, SHA-256 56cd7fba0092df3574146d47e37b859832900d76d4c8f0c5c02f35b2ede825db
+Page 4: 2026-12-30T04:51:25.576Z to 2026-12-30T04:51:25.846Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): 9a7bff0fef65b0969f7bce5085631cf12661c3e13c23709cfc6b151acd3888e3
