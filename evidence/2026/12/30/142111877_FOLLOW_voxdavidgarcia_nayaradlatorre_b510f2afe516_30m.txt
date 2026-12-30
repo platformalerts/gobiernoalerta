@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142111877_FOLLOW_voxdavidgarcia_nayaradlatorre_b510f2afe516.txt
+Original SHA-256: 5e7f0e37812f734cc416e51603a7d2aabd92dfaa0d10797639b852216ed02fe1
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @nayaradlatorre (ID 1683445392149475331)
+Original observation (UTC): 2026-12-30T14:21:11.877Z
+Verified at (UTC): 2026-12-30T14:51:18.725Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:21:20.093Z
+Profile response SHA-256: 2cac3766294f55ad1ebe36b721c0c457048f67e9878bdff02bd58bdf987d2cbf
+Latest visible post (UTC): 2026-12-23T12:41:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2870
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T14:51:16.870Z to 2026-12-30T14:51:17.321Z, HTTP 200, SHA-256 c32a365889ff273f7f34209b1407390b6bd5cb50da767030b3e39814e5dbe5d7
+Page 2: 2026-12-30T14:51:17.323Z to 2026-12-30T14:51:18.352Z, HTTP 200, SHA-256 1e3c7f83bab58ef2d4118eacb89fbf1c8962e2cfa2e706a44e9bca1b6131286b
+Page 3: 2026-12-30T14:51:18.356Z to 2026-12-30T14:51:18.725Z, HTTP 200, SHA-256 c20622088d5daced2d8008a11f0ef47ccfe3d94c3e89756c244d59d9faebe0ff
+Private snapshot SHA-256 (uncompressed): 356eaf2cb323fbf87ee0861b235c5dc0b3ef7ca03fa71d33fe4f0a6afca1013d
