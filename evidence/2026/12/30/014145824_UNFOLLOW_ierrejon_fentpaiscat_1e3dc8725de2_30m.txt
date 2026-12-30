@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014145824_UNFOLLOW_ierrejon_fentpaiscat_1e3dc8725de2.txt
+Original SHA-256: b73826fb9edc62ea8bc1252f09035d39d8edac354072e176d340bb0838028bcb
+Change: UNFOLLOW @ierrejon (ID 482389606) -> @fentpaiscat (ID 560982659)
+Original observation (UTC): 2026-12-30T01:41:45.824Z
+Verified at (UTC): 2026-12-30T02:11:52.268Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:41:55.606Z
+Profile response SHA-256: 10bd10687b6186a8bb0f833f8a1c53a9d884cc5a328e40387b6256810a2f3a99
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5025
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T02:11:50.055Z to 2026-12-30T02:11:50.422Z, HTTP 200, SHA-256 212b3e0fa9f9fe693070d003c3381c112febab624455874784d36708bbf3dc50
+Page 2: 2026-12-30T02:11:50.424Z to 2026-12-30T02:11:50.779Z, HTTP 200, SHA-256 0f942a895f3ab4892525c37a7030153a321fc701dd0e6729407e65c4e767ad80
+Page 3: 2026-12-30T02:11:50.782Z to 2026-12-30T02:11:51.170Z, HTTP 200, SHA-256 4575950bb1f6e71046ec8d4b21d81e071f72b9f625b37ba219cf6539fd74dafd
+Page 4: 2026-12-30T02:11:51.175Z to 2026-12-30T02:11:51.568Z, HTTP 200, SHA-256 9ac94c5b91deaa92caec67c58be6b730494d94a07b2929e9488d09fbfa8ab2b9
+Page 5: 2026-12-30T02:11:51.573Z to 2026-12-30T02:11:52.059Z, HTTP 200, SHA-256 530717f355aaf2a7b120600a148540cad159f8fc33d5088714dea2838b15b2c1
+Page 6: 2026-12-30T02:11:52.065Z to 2026-12-30T02:11:52.268Z, HTTP 200, SHA-256 e77dfdf559f23be2d39d5c6d65a81b1132cb7b18e276c14b22260aa6f841bb79
+Private snapshot SHA-256 (uncompressed): 46ec55368bf7f9334c45869cb20543cff02f5049244bf00cf61094445d3cd29e
