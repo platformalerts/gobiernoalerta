@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040801827_UNFOLLOW_injuvespain_letirodriadri_c7e26a57107f.txt
+Original SHA-256: 0fb415a047ddc3f21526911577970daf0bb0ae9ad08e33f1243fc8f30ca3b91a
+Change: UNFOLLOW @injuvespain (ID 70967375) -> @letirodriadri (ID 754060365508571137)
+Original observation (UTC): 2026-12-30T04:08:01.827Z
+Verified at (UTC): 2026-12-30T04:38:03.487Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T04:08:07.463Z
+Profile response SHA-256: 40d3b938e652c1d7293f241b0fc60f7ca52a7f3047687ec0b5c5ac033ee90671
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1291
+GET https://api.twitter.com/2/users/70967375/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T04:38:02.849Z to 2026-12-30T04:38:03.207Z, HTTP 200, SHA-256 eb411859e8687af6465829ba0128a08fe957e592bdc74766db63da351c07ca73
+Page 2: 2026-12-30T04:38:03.209Z to 2026-12-30T04:38:03.487Z, HTTP 200, SHA-256 3578dda70ead4edee5fdaf43b00ff39b38d67aaa78ac7980c0aacbce553f85f6
+Private snapshot SHA-256 (uncompressed): e2291ce670dfe456bc544e08e196f0f339f08017c6a98815578f93479e4f1133
