@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 042914514_UNFOLLOW_isabelperezmoi1_Rittenreloaded_d5c2946c7c5d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @isabelperezmoi1 (ID 1138024185148641280) https://x.com/isabelperezmoi1
+Target: @Rittenreloaded (ID 1656157118049792005) https://x.com/Rittenreloaded
+X account fields (JSON extract): {"id":"1656157118049792005","name":"Rittenhouse renacido","username":"Rittenreloaded"}
+Observed at (UTC): 2026-12-30T04:29:14.514Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4999
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T20:51:21.035Z to 2026-12-29T20:51:21.473Z, HTTP 200, SHA-256 dfdb9b171653d553ab8c14de1ced0d672cfd8ffc836eb36858a350b5e29ba5f2
+Page 2: 2026-12-29T20:51:21.478Z to 2026-12-29T20:51:21.856Z, HTTP 200, SHA-256 7e6dfb335fb1cae5f4c98f1be4a262f02b31357527a29e5d0aeb95d1c5ed2dc7
+Page 3: 2026-12-29T20:51:21.861Z to 2026-12-29T20:51:22.296Z, HTTP 200, SHA-256 7f63e4ed76f42c31e68ef940fdedb5c5408803aa1793f975bd37d0a1adc219f3
+Page 4: 2026-12-29T20:51:22.300Z to 2026-12-29T20:51:22.712Z, HTTP 200, SHA-256 cbe492ffc2cf0f341beb013e96f0d1411ad790710cff29a8f59bd5c0228dd124
+Page 5: 2026-12-29T20:51:22.717Z to 2026-12-29T20:51:23.070Z, HTTP 200, SHA-256 82ec867d73eeb120f36b9312497218287c2a36c4061482ba702ed95f398981d1
+Private snapshot SHA-256 (uncompressed): 87013fed7f9b6b0a265179578874d5f7d77ede72324938e3b3efc8f8d3a7ac8e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4998
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T04:29:12.577Z to 2026-12-30T04:29:12.949Z, HTTP 200, SHA-256 3de8f8d9db06dafb648ae0fde5a86b5e3a3c304eb594377cffd77fd662612052
+Page 2: 2026-12-30T04:29:12.953Z to 2026-12-30T04:29:13.379Z, HTTP 200, SHA-256 722af0f9d04aabdcc0b79d3818a2f68935fb8c61d589a001e44a9a111e8d5037
+Page 3: 2026-12-30T04:29:13.389Z to 2026-12-30T04:29:13.721Z, HTTP 200, SHA-256 2f0e63dd76360efbc7684ff91fe631a48e0c88f232d24c60052f677d6d04cddf
+Page 4: 2026-12-30T04:29:13.729Z to 2026-12-30T04:29:14.121Z, HTTP 200, SHA-256 810da94961930025b49feacc473b6057575acf97ebe22048ce4faed73e1fc682
+Page 5: 2026-12-30T04:29:14.132Z to 2026-12-30T04:29:14.514Z, HTTP 200, SHA-256 41aecfe403ed3018206ac1c9abcc19aecc2cbf7a50ad0a55ecd4250aecc90e38
+Private snapshot SHA-256 (uncompressed): b9242f3162ed926d11368b554493ca736284e558393229e6c8d1600743276e71
