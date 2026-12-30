@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 193919642_FOLLOW_ortega_smith_RImperialista_eabb0741c03f
+Change: FOLLOW (inferred from account IDs)
+Source: @ortega_smith (ID 1118941682) https://x.com/ortega_smith
+Target: @RImperialista (ID 1865712566736961536) https://x.com/RImperialista
+X account fields (JSON extract): {"id":"1865712566736961536","name":"Ranita Imperialista 🇪🇸🇻🇦🎄","username":"RImperialista"}
+Observed at (UTC): 2026-12-30T19:39:19.642Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 719
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T09:29:09.243Z to 2026-12-30T09:29:09.573Z, HTTP 200, SHA-256 e45060b494b690a1823fb4f349fb210562e5288323a48025dc6d6cd352aa90a3
+Private snapshot SHA-256 (uncompressed): 51c29fb9c486c616291c1bf9b6889fa47d6799e2d58e345b57093b21ecd31cd6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 720
+GET https://api.twitter.com/2/users/1118941682/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:39:19.322Z to 2026-12-30T19:39:19.642Z, HTTP 200, SHA-256 b9b1e39da5e0b1ec7632ea79dc2b1cbc8bcf383888d941e0ec93bb070878eba8
+Private snapshot SHA-256 (uncompressed): 8b5b218e79e5558a69b9578e93c2d6a2190c7746451863eac6b82f0cff8403f3
