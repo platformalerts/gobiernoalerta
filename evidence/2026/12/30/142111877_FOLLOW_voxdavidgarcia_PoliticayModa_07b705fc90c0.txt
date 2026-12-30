@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 142111877_FOLLOW_voxdavidgarcia_PoliticayModa_07b705fc90c0
+Change: FOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @PoliticayModa (ID 128332174) https://x.com/PoliticayModa
+X account fields (JSON extract): {"id":"128332174","name":"Patrycia Centeno","username":"PoliticayModa"}
+Observed at (UTC): 2026-12-30T14:21:11.877Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2869
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T19:48:36.188Z to 2026-12-27T19:48:36.712Z, HTTP 200, SHA-256 1dade82b901561b844c443a5851fab0a997c73159d647c405bd9159adbb6f06b
+Page 2: 2026-12-27T19:48:36.716Z to 2026-12-27T19:48:37.068Z, HTTP 200, SHA-256 c26c820cd0dc714885d76d613609738b036de88baa7fa1d687895bc1752782b9
+Page 3: 2026-12-27T19:48:37.072Z to 2026-12-27T19:48:37.438Z, HTTP 200, SHA-256 e0aaf36f3d55e02dd7fbafc3f42945f1020b6ebf6b48e7d6c507b844d5457baf
+Private snapshot SHA-256 (uncompressed): bf18759f9f07b080da4d5da6a09083c22ffb0731aa27d97a8d15e0283896bd4d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2870
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T14:21:10.735Z to 2026-12-30T14:21:11.054Z, HTTP 200, SHA-256 b87d1a8dc44ab477bf8d31f432011bb62129672deaee79f587f6381c74248ab0
+Page 2: 2026-12-30T14:21:11.057Z to 2026-12-30T14:21:11.464Z, HTTP 200, SHA-256 1e3c7f83bab58ef2d4118eacb89fbf1c8962e2cfa2e706a44e9bca1b6131286b
+Page 3: 2026-12-30T14:21:11.473Z to 2026-12-30T14:21:11.877Z, HTTP 200, SHA-256 c20622088d5daced2d8008a11f0ef47ccfe3d94c3e89756c244d59d9faebe0ff
+Private snapshot SHA-256 (uncompressed): cce7e2588e82ca2aea45caee202afdbf7e09b5b899c472a0dec8e393b61b90c1
