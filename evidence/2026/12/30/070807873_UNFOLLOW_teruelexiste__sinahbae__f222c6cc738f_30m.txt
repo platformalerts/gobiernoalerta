@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070807873_UNFOLLOW_teruelexiste__sinahbae__f222c6cc738f.txt
+Original SHA-256: 0ad10d38254f7fa8fb2d9c0a276d26a5899b33b51a3b7303b59a2b3f1ef28ecb
+Change: UNFOLLOW @teruelexiste_ (ID 988813578588258304) -> @sinahbae_ (ID 2078912707793690624)
+Original observation (UTC): 2026-12-30T07:08:07.873Z
+Verified at (UTC): 2026-12-30T07:38:09.463Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T07:08:11.061Z
+Profile response SHA-256: 96548919b86cec68af10f6135a3d764e63d4fd7808af2216ef70edc349cbcbcb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1403
+GET https://api.twitter.com/2/users/988813578588258304/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T07:38:08.854Z to 2026-12-30T07:38:09.205Z, HTTP 200, SHA-256 3268822d98cbfd692882aa5996505f35a8ef154e38de271aee1268d918475e2b
+Page 2: 2026-12-30T07:38:09.207Z to 2026-12-30T07:38:09.463Z, HTTP 200, SHA-256 f3d043361a2f368c03bdce3790cac6e316e9075af80087de25afaabda4e40a24
+Private snapshot SHA-256 (uncompressed): e8209b23cff0f75c7be4c0d304fcbf6a81768b03814c3df22d243431d16cac53
