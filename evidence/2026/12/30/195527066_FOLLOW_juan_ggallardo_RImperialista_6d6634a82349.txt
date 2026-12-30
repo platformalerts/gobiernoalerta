@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 195527066_FOLLOW_juan_ggallardo_RImperialista_6d6634a82349
+Change: FOLLOW (inferred from account IDs)
+Source: @juan_ggallardo (ID 207116400) https://x.com/juan_ggallardo
+Target: @RImperialista (ID 1865712566736961536) https://x.com/RImperialista
+X account fields (JSON extract): {"id":"1865712566736961536","name":"Ranita Imperialista 🇪🇸🇻🇦🎄","username":"RImperialista"}
+Observed at (UTC): 2026-12-30T19:55:27.066Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T15:08:06.737Z to 2026-12-30T15:08:07.155Z, HTTP 200, SHA-256 283e6471809791effdbf67868966115e82f2404e1d7de1e600143f683478d24e
+Page 2: 2026-12-30T15:08:07.160Z to 2026-12-30T15:08:07.512Z, HTTP 200, SHA-256 a8ad90ac1f5afc5437210da2e85a57f766d017a5539f4f4bf801e19efb377bee
+Page 3: 2026-12-30T15:08:07.516Z to 2026-12-30T15:08:07.929Z, HTTP 200, SHA-256 56cd7fba0092df3574146d47e37b859832900d76d4c8f0c5c02f35b2ede825db
+Page 4: 2026-12-30T15:08:07.934Z to 2026-12-30T15:08:08.256Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): 990f6b63faa3059199eece29a67f3e06be3572c23607b545f9b7e1979e4681d4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3436
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T19:55:25.607Z to 2026-12-30T19:55:25.966Z, HTTP 200, SHA-256 6ddcc2273ec1b004814cfd6160e251d957ca9c64816ef3c89d20ce6822c2bcf0
+Page 2: 2026-12-30T19:55:25.968Z to 2026-12-30T19:55:26.392Z, HTTP 200, SHA-256 ae7d332afd75f2f77d88234761b04aec6c2da4c752eeca72e8d683abc9596032
+Page 3: 2026-12-30T19:55:26.395Z to 2026-12-30T19:55:26.785Z, HTTP 200, SHA-256 ae6535fae55d183563008a3f16a6a28ba2be2f93997bc9aa306a72921765baca
+Page 4: 2026-12-30T19:55:26.791Z to 2026-12-30T19:55:27.066Z, HTTP 200, SHA-256 27fdc3d37196565031d2d7dca2c59f6d1a7300b168a73ecc796b26cd3078f344
+Private snapshot SHA-256 (uncompressed): 7ee73d38bf41114210e8c55da3a08a7c26f1cfcfdac709d2a89071efe8b8f4ec
