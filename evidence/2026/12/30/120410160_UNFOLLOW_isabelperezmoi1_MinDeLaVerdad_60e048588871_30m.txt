@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120410160_UNFOLLOW_isabelperezmoi1_MinDeLaVerdad_60e048588871.txt
+Original SHA-256: 6567060a4e6b3e5a316bf69ce89762121f29fdf1b69cbb137142578419a9d679
+Change: UNFOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @MinDeLaVerdad (ID 1326208747216244739)
+Original observation (UTC): 2026-12-30T12:04:10.160Z
+Verified at (UTC): 2026-12-30T12:34:14.868Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T12:04:20.979Z
+Profile response SHA-256: 1577cfc0b326cc8aca2ab81bccbb8f43d9f4e5c6819f4b1fdbe5f234cb4877f2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4997
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T12:34:12.804Z to 2026-12-30T12:34:13.208Z, HTTP 200, SHA-256 3de8f8d9db06dafb648ae0fde5a86b5e3a3c304eb594377cffd77fd662612052
+Page 2: 2026-12-30T12:34:13.211Z to 2026-12-30T12:34:13.593Z, HTTP 200, SHA-256 788cf8e3b58bda025b0558fafe20b68909df5433c9e670c04a4475fcb91ee772
+Page 3: 2026-12-30T12:34:13.599Z to 2026-12-30T12:34:14.016Z, HTTP 200, SHA-256 1e9787b46fe22e36497fd444117e150da2e844196a26aabdb336c02c3dfe62c4
+Page 4: 2026-12-30T12:34:14.025Z to 2026-12-30T12:34:14.386Z, HTTP 200, SHA-256 91263dd0a37e776e223be67b9fd14c2fee98bc70da9eed53f4205cf99a624741
+Page 5: 2026-12-30T12:34:14.401Z to 2026-12-30T12:34:14.868Z, HTTP 200, SHA-256 9a3d011a49143b471e26f77c1b3c93c533f6e97f532d1bb23621e67e299568e5
+Private snapshot SHA-256 (uncompressed): 55ef3ef06e29aae28795200a5028cf637d985a0f943c39967c0a7d99e202b17b
