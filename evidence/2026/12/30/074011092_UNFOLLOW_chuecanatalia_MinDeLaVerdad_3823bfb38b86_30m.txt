@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074011092_UNFOLLOW_chuecanatalia_MinDeLaVerdad_3823bfb38b86.txt
+Original SHA-256: bf0a60b1a7123edc058b997d1196e939ec521335c7ad8c97d21ea6b519d6d9a3
+Change: UNFOLLOW @chuecanatalia (ID 1090647522425622529) -> @MinDeLaVerdad (ID 1326208747216244739)
+Original observation (UTC): 2026-12-30T07:40:11.092Z
+Verified at (UTC): 2026-12-30T08:10:15.135Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T07:40:18.328Z
+Profile response SHA-256: 1577cfc0b326cc8aca2ab81bccbb8f43d9f4e5c6819f4b1fdbe5f234cb4877f2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 388
+GET https://api.twitter.com/2/users/1090647522425622529/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T08:10:14.865Z to 2026-12-30T08:10:15.135Z, HTTP 200, SHA-256 08a0fc045377ce9421f492f262d36075462dc1c2dabe0ae6aeebb6a0bac69e9c
+Private snapshot SHA-256 (uncompressed): 2d2e8d5fe8fa48da690a0ad3121c2357e75907187783ba1bd6cccd91d3fdd424
