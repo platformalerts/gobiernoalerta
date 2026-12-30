@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090110759_FOLLOW_bsemper_jon_mcenroe_aff0f1c2e4ed.txt
+Original SHA-256: c55c1e838dbb1993678f6d35c8d56b71644ccbeabe4198b4749c36e673051698
+Change: FOLLOW @bsemper (ID 1151557338) -> @jon_mcenroe (ID 9683822)
+Original observation (UTC): 2026-12-30T09:01:10.759Z
+Verified at (UTC): 2026-12-30T09:31:18.222Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T09:01:20.457Z
+Profile response SHA-256: 6dac8ddf3a8cc7712653bbb7b91cce3106070b2c0ddd2368242b9171edb6ce59
+Latest visible post (UTC): 2026-12-20T22:32:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2830
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T09:31:16.854Z to 2026-12-30T09:31:17.335Z, HTTP 200, SHA-256 a52bd1352427b09e87aaa25c64e87cfebbe86334607449a3ceba0d3d2459fe91
+Page 2: 2026-12-30T09:31:17.338Z to 2026-12-30T09:31:17.759Z, HTTP 200, SHA-256 648291d56f84dbed3f08011c9ce067c7f9e0567fe940c3b9b77ec807579e6164
+Page 3: 2026-12-30T09:31:17.763Z to 2026-12-30T09:31:18.222Z, HTTP 200, SHA-256 8fe678e720db1f7adac8c4bc1eda83bee25d8175abfb18f711926b30a3f8e6af
+Private snapshot SHA-256 (uncompressed): f4f6501d837140a7fbb1234eb224f97f577353d27a4ba441dbb71aa7e20b5cca
