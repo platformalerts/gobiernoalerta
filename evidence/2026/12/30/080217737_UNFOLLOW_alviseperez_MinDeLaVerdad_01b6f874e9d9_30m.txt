@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080217737_UNFOLLOW_alviseperez_MinDeLaVerdad_01b6f874e9d9.txt
+Original SHA-256: c16befed83a090dce76c6f9a72127a940c40d296158c3f04e63ec8df939adfd1
+Change: UNFOLLOW @alviseperez (ID 1807776840083447808) -> @MinDeLaVerdad (ID 1326208747216244739)
+Original observation (UTC): 2026-12-30T08:02:17.737Z
+Verified at (UTC): 2026-12-30T08:32:24.136Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T08:02:20.488Z
+Profile response SHA-256: 1577cfc0b326cc8aca2ab81bccbb8f43d9f4e5c6819f4b1fdbe5f234cb4877f2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 249
+GET https://api.twitter.com/2/users/1807776840083447808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T08:32:23.866Z to 2026-12-30T08:32:24.136Z, HTTP 200, SHA-256 8fd0bfe4641d0707ef72ef4a2a733422c852c9f0d4112e0d72c627d08f092f04
+Private snapshot SHA-256 (uncompressed): 54aaf564704a4a3b0384f1556c54c16251026129e79ae91f7669e3fdba5fbbf0
