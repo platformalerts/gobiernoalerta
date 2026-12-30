@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 015944569_FOLLOW_joaquimboschgra_MartiJoanCarles_12d9bca7b196
+Change: FOLLOW (inferred from account IDs)
+Source: @joaquimboschgra (ID 337016752) https://x.com/joaquimboschgra
+Target: @MartiJoanCarles (ID 1427612797) https://x.com/MartiJoanCarles
+X account fields (JSON extract): {"id":"1427612797","name":"Joan-Carles M@rtí","username":"MartiJoanCarles"}
+Observed at (UTC): 2026-12-30T01:59:44.569Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2568
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T10:05:23.301Z to 2026-12-29T10:05:23.683Z, HTTP 200, SHA-256 41a81001c7270cd99788b6e6cf2a5b3225802aff6e1acd75d8e52210f2e42447
+Page 2: 2026-12-29T10:05:23.687Z to 2026-12-29T10:05:24.044Z, HTTP 200, SHA-256 997a0236aff24120019c1db8d8eb299c3fefd1df9b542c96aad7179b0d2b56a2
+Page 3: 2026-12-29T10:05:24.050Z to 2026-12-29T10:05:24.426Z, HTTP 200, SHA-256 993fa10ba8cde110d2b7c43c9bb1b72817723a3a80b3e401acfbfbaf12eb14f0
+Private snapshot SHA-256 (uncompressed): bfd481b8cd7f183a7897e8374e82c2e093c7ed453b852b7fbf30e534fb5f639e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2569
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T01:59:43.557Z to 2026-12-30T01:59:43.898Z, HTTP 200, SHA-256 9736386aa4d4af56753a22abc4ab81bec2f1646fd0a128ce684f4a09be11e72c
+Page 2: 2026-12-30T01:59:43.902Z to 2026-12-30T01:59:44.291Z, HTTP 200, SHA-256 8fd0c0bee7333a8f3fa524e45fcca37756353e8a2f89acccf07c8fe0c79752eb
+Page 3: 2026-12-30T01:59:44.293Z to 2026-12-30T01:59:44.569Z, HTTP 200, SHA-256 27a0cd4b8b08e00c32c02b6e42c9e62350aabb85c8d1f98a4315ef3350854e2f
+Private snapshot SHA-256 (uncompressed): f308b3c7d09cb40c1dbbd1f23d6b16db02e47507cbc2d2edc5ddc45d9bc620c8
