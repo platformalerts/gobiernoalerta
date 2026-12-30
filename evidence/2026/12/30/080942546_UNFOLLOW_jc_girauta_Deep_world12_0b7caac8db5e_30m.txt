@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080942546_UNFOLLOW_jc_girauta_Deep_world12_0b7caac8db5e.txt
+Original SHA-256: 4da89ef6106f5a45abfef69c17cb15ce42710166b4ffa55734dcb73ffc0950f8
+Change: UNFOLLOW @jc_girauta (ID 1833826504737738752) -> @Deep_world12 (ID 2052705270409601026)
+Original observation (UTC): 2026-12-30T08:09:42.546Z
+Verified at (UTC): 2026-12-30T08:39:46.234Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T08:09:52.664Z
+Profile response SHA-256: 688c2ad5404eab0fa0ec87bef0bab763c63014c68dfac236b481b5f793dc1135
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T08:39:45.854Z to 2026-12-30T08:39:46.234Z, HTTP 200, SHA-256 e593037adddd51e10a650f42a35f48ffe3e7f9207cf4faf0b5f97760914247ac
+Private snapshot SHA-256 (uncompressed): ccdc105310bffb4df63e34099464cb8d436e1909d79b083aa2f999807b19ce1c
