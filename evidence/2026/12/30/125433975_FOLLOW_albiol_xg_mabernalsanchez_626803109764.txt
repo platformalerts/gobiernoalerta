@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 125433975_FOLLOW_albiol_xg_mabernalsanchez_626803109764
+Change: FOLLOW (inferred from account IDs)
+Source: @albiol_xg (ID 243153735) https://x.com/albiol_xg
+Target: @mabernalsanchez (ID 585533564) https://x.com/mabernalsanchez
+X account fields (JSON extract): {"id":"585533564","name":"Miguel Ángel Bernal Sánchez-Roxado","username":"mabernalsanchez"}
+Observed at (UTC): 2026-12-30T12:54:33.975Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1520
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T15:52:23.141Z to 2026-12-29T15:52:23.474Z, HTTP 200, SHA-256 dee86604bc49b0d8f89978ebc764ddae94b8a10aae508477c03d1569bf8a184d
+Page 2: 2026-12-29T15:52:23.478Z to 2026-12-29T15:52:23.886Z, HTTP 200, SHA-256 b642d6054116fcd26a0231347534bf22c32de5c52a655e951d0c995e5974c629
+Private snapshot SHA-256 (uncompressed): 3d9f37076c7ae55919532c5220ed2e6fbd96bf85ec321ab6885189a04d7eb974
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1521
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T12:54:33.272Z to 2026-12-30T12:54:33.637Z, HTTP 200, SHA-256 06b22e4a724827297cb2ca5072f46c5a903a6b637eb8c1a93849e2bc5cc15780
+Page 2: 2026-12-30T12:54:33.641Z to 2026-12-30T12:54:33.975Z, HTTP 200, SHA-256 96531d2f014f22427ebd04b1ca711edce25030fa493c9305758338668db1921b
+Private snapshot SHA-256 (uncompressed): 4712441e8ddb0a3023676eb73923d657e68be021de74bf4fedba1577f30e131a
