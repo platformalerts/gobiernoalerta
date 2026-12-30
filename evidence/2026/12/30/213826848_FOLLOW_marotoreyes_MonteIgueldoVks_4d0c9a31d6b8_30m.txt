@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213826848_FOLLOW_marotoreyes_MonteIgueldoVks_4d0c9a31d6b8.txt
+Original SHA-256: 6e944321498e1ae6253ff84522a6c79a186e75dcdf3636cbb71a442457df7184
+Change: FOLLOW @marotoreyes (ID 1013051904396595200) -> @MonteIgueldoVks (ID 2130072807249723392)
+Original observation (UTC): 2026-12-30T21:38:26.848Z
+Verified at (UTC): 2026-12-30T22:08:29.482Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T21:38:32.550Z
+Profile response SHA-256: 348677188fc588a7a9a09146f70530195af77e79529cceb4ca7483f97a1727c5
+Latest visible post (UTC): 2026-12-30T16:37:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1257
+GET https://api.twitter.com/2/users/1013051904396595200/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T22:08:28.797Z to 2026-12-30T22:08:29.232Z, HTTP 200, SHA-256 c45498fe61406d110cf7233bb85f944d3a2156f893ca7d9d0b6d5e58bbe650a7
+Page 2: 2026-12-30T22:08:29.234Z to 2026-12-30T22:08:29.482Z, HTTP 200, SHA-256 163a58072bec27280331777dae450bb1639f5f9bdb0514dd0c628399f9362f2d
+Private snapshot SHA-256 (uncompressed): 23048c4eec065052f14dcb1ec6348da2001fb9975875ed15b556f3f7aaa90dc3
