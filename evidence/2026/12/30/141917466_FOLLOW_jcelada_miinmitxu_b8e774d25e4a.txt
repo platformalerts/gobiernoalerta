@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 141917466_FOLLOW_jcelada_miinmitxu_b8e774d25e4a
+Change: FOLLOW (inferred from account IDs)
+Source: @jcelada (ID 49954027) https://x.com/jcelada
+Target: @miinmitxu (ID 124811639) https://x.com/miinmitxu
+X account fields (JSON extract): {"id":"124811639","name":".","username":"miinmitxu"}
+Observed at (UTC): 2026-12-30T14:19:17.466Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2782
+GET https://api.twitter.com/2/users/49954027/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T22:32:12.103Z to 2026-12-29T22:32:12.541Z, HTTP 200, SHA-256 8425066a605f319d47f66b236c19ebfb0be62050443d1a63dcad3870271b803a
+Page 2: 2026-12-29T22:32:12.543Z to 2026-12-29T22:32:12.944Z, HTTP 200, SHA-256 6a9d789eda68cd0f2e330c5a6cccdcf9f0b8caa98a44004bbe054c0e93467984
+Page 3: 2026-12-29T22:32:12.950Z to 2026-12-29T22:32:13.285Z, HTTP 200, SHA-256 1b8c98ef9695be7006366e4cd39e12e3e276d2cd6225c5a0b455b8056b91b807
+Private snapshot SHA-256 (uncompressed): d5776ca62e241aabae309fc2fe4983844a0aed95f8087b2d689ac1f13e3e34e7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2783
+GET https://api.twitter.com/2/users/49954027/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T14:19:16.184Z to 2026-12-30T14:19:16.723Z, HTTP 200, SHA-256 8425066a605f319d47f66b236c19ebfb0be62050443d1a63dcad3870271b803a
+Page 2: 2026-12-30T14:19:16.726Z to 2026-12-30T14:19:17.111Z, HTTP 200, SHA-256 91152d5fdfef45f2b7c3ee9bdba19c8b3f984aec4dab16121f77a346ce79af8a
+Page 3: 2026-12-30T14:19:17.114Z to 2026-12-30T14:19:17.466Z, HTTP 200, SHA-256 3a1e87f4dbadcc326034c8a3755926365c81bbf54cc91b34283b535e3cc9762c
+Private snapshot SHA-256 (uncompressed): 58f8b89326a77707968700733fd17d1b37f655ef99e107e971a61f155a6b74a6
