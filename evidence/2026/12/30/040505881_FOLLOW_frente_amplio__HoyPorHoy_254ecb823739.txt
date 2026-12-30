@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 040505881_FOLLOW_frente_amplio__HoyPorHoy_254ecb823739
+Change: FOLLOW (inferred from account IDs)
+Source: @frente_amplio_ (ID 2074823412938096640) https://x.com/frente_amplio_
+Target: @HoyPorHoy (ID 225887277) https://x.com/HoyPorHoy
+X account fields (JSON extract): {"id":"225887277","name":"Hoy por Hoy","username":"HoyPorHoy"}
+Observed at (UTC): 2026-12-30T04:05:05.881Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 31
+GET https://api.twitter.com/2/users/2074823412938096640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T03:47:08.745Z to 2026-12-29T03:47:08.966Z, HTTP 200, SHA-256 167066e150f8e568d59c0d957c9383e545499b73e74212a9dda0e950d0be3b82
+Private snapshot SHA-256 (uncompressed): f7761461f207d20126e439df826cddbfafa1ca9723a1634afaea7fb5935000f3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 32
+GET https://api.twitter.com/2/users/2074823412938096640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T04:05:05.573Z to 2026-12-30T04:05:05.881Z, HTTP 200, SHA-256 b849d3e6e07e9595e4ab8dbbd68d680614f13c439ebb9ad8c6201ed84604b8a4
+Private snapshot SHA-256 (uncompressed): 6e6453a76bc5c3913f269a33cca8b974d010cb222a37b1d710ea138ed6ca9abb
