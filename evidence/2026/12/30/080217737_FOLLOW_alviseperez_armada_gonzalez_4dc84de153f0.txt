@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 080217737_FOLLOW_alviseperez_armada_gonzalez_4dc84de153f0
+Change: FOLLOW (inferred from account IDs)
+Source: @alviseperez (ID 1807776840083447808) https://x.com/alviseperez
+Target: @armada_gonzalez (ID 1325468191930404864) https://x.com/armada_gonzalez
+X account fields (JSON extract): {"id":"1325468191930404864","name":"Carlos Armada 🐿️","username":"armada_gonzalez"}
+Observed at (UTC): 2026-12-30T08:02:17.737Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 250
+GET https://api.twitter.com/2/users/1807776840083447808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T12:51:05.709Z to 2026-12-29T12:51:05.980Z, HTTP 200, SHA-256 c913cdf06ff242ea6451434a07e5d4b1a5b032a022579edeadd3cc957317aaba
+Private snapshot SHA-256 (uncompressed): 03d680fe222b22583aba9b591e3d55d3b48ff54a8446dc8f3d3010d41fe64858
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 249
+GET https://api.twitter.com/2/users/1807776840083447808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T08:02:17.423Z to 2026-12-30T08:02:17.737Z, HTTP 200, SHA-256 8fd0bfe4641d0707ef72ef4a2a733422c852c9f0d4112e0d72c627d08f092f04
+Private snapshot SHA-256 (uncompressed): 6463c62ea700d6d9522c782abb51e2edc7178ecd2ed53145f881120671eef0c8
