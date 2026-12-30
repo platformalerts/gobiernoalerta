@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183730399_UNFOLLOW_teshsidi_MinDeLaVerdad_94342c85c2d2.txt
+Original SHA-256: 5c50d5d14989ab19b21f50edf9060ef1b564133236fbbe7ce838783a4368f734
+Change: UNFOLLOW @teshsidi (ID 1266577880) -> @MinDeLaVerdad (ID 1326208747216244739)
+Original observation (UTC): 2026-12-30T18:37:30.399Z
+Verified at (UTC): 2026-12-30T19:07:40.287Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T18:37:31.918Z
+Profile response SHA-256: 1577cfc0b326cc8aca2ab81bccbb8f43d9f4e5c6819f4b1fdbe5f234cb4877f2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2939
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:07:39.106Z to 2026-12-30T19:07:39.488Z, HTTP 200, SHA-256 722a2455abaeface751d5bf2310363318314083823f234ec2abc99aa03c07f5c
+Page 2: 2026-12-30T19:07:39.491Z to 2026-12-30T19:07:39.887Z, HTTP 200, SHA-256 545490faa7e46bf716cb2cb34426b6440a0ef00bcc11282d7c616695e81e8eb8
+Page 3: 2026-12-30T19:07:39.890Z to 2026-12-30T19:07:40.287Z, HTTP 200, SHA-256 1d47895bbaaa6f863a5b11ce5866dd25cf000c50fec7c320baffb2031dc227ee
+Private snapshot SHA-256 (uncompressed): 52de759827df2292c2fd612df21e8f443b13569ad4a4921454791779ba7f28f7
