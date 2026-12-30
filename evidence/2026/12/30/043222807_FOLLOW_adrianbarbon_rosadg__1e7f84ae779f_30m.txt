@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043222807_FOLLOW_adrianbarbon_rosadg__1e7f84ae779f.txt
+Original SHA-256: f2a149f352d3ae2c48f085ff95272d5972fca5860d95b1b6d988b88d7f1e6bdf
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @rosadg_ (ID 222947105)
+Original observation (UTC): 2026-12-30T04:32:22.807Z
+Verified at (UTC): 2026-12-30T05:02:25.356Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T04:32:33.397Z
+Profile response SHA-256: 3f44506488ba7dd831af64a9b06109c4ace0b0a41226dcee2d9f8224ac13df7d
+Latest visible post (UTC): 2026-12-29T14:33:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5175
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T05:02:22.861Z to 2026-12-30T05:02:23.271Z, HTTP 200, SHA-256 8f77873c7c7e5c98c1830d6f6656ad757c834987cf2bf8911feb452456582df9
+Page 2: 2026-12-30T05:02:23.274Z to 2026-12-30T05:02:23.772Z, HTTP 200, SHA-256 ac8fd07f5615b3d0c452a384633804ebf6973594908f57923c1976f2173a514a
+Page 3: 2026-12-30T05:02:23.776Z to 2026-12-30T05:02:24.324Z, HTTP 200, SHA-256 eca8bf23f2fa1d10208caff712325fc46238fe98e3032e2c3db6b94ab80710c4
+Page 4: 2026-12-30T05:02:24.328Z to 2026-12-30T05:02:24.715Z, HTTP 200, SHA-256 e3f8554bd59fb4c49c5ca067a977b189a56575b597e1800b06883763dfa142a6
+Page 5: 2026-12-30T05:02:24.720Z to 2026-12-30T05:02:25.110Z, HTTP 200, SHA-256 e20ff2fd86634c70de04ffa77c8df8ca2942e781caef96a1034d8b2639099285
+Page 6: 2026-12-30T05:02:25.112Z to 2026-12-30T05:02:25.356Z, HTTP 200, SHA-256 43b8dae9f6a57c2fb4c311a7b3a000ffb36ab6d5f634610c1351cdab0840d0f9
+Private snapshot SHA-256 (uncompressed): 8bca90acf46b92c33de45859bc4eb5a838849f7b307b7a1272b99802c7e2cc25
