@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 062727913_FOLLOW_ignspain_matharium_3d11ccafa1c0
+Change: FOLLOW (inferred from account IDs)
+Source: @ignspain (ID 193908521) https://x.com/ignspain
+Target: @matharium (ID 1475728988949516288) https://x.com/matharium
+X account fields (JSON extract): {"id":"1475728988949516288","name":"matharium","username":"matharium"}
+Observed at (UTC): 2026-12-30T06:27:27.913Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1262
+GET https://api.twitter.com/2/users/193908521/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T07:31:19.428Z to 2026-12-29T07:31:19.780Z, HTTP 200, SHA-256 2df49bf81b0e05d33d1ad7bf9ed1f06135174cd106b6c2df3739c2a3d28138ae
+Page 2: 2026-12-29T07:31:19.784Z to 2026-12-29T07:31:20.035Z, HTTP 200, SHA-256 5583add47296ea3dd6ba8d9cb31493d40b6819f1aeba395b19a527fc59f34307
+Private snapshot SHA-256 (uncompressed): b438f5f26a03d95c7a9425b5d7e79c029080255928cc18ef95023839eae2b3b1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1263
+GET https://api.twitter.com/2/users/193908521/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T06:27:27.226Z to 2026-12-30T06:27:27.665Z, HTTP 200, SHA-256 65725e3ed18c48b700c5377a6999f75ca5ab7e1eb35e20c313ceaecf57edcb1c
+Page 2: 2026-12-30T06:27:27.668Z to 2026-12-30T06:27:27.913Z, HTTP 200, SHA-256 0a9e13f9e3d0b12fcbde3c0bc2a5163d6927e62e7b844129c1103fe61e395124
+Private snapshot SHA-256 (uncompressed): de12dd18ff466fb8c81d71b47c4602f8d86b1ab24cde43fdeb9630ef7c4ea094
