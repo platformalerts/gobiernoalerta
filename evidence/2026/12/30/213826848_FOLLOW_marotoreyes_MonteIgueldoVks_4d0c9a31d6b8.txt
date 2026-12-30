@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 213826848_FOLLOW_marotoreyes_MonteIgueldoVks_4d0c9a31d6b8
+Change: FOLLOW (inferred from account IDs)
+Source: @marotoreyes (ID 1013051904396595200) https://x.com/marotoreyes
+Target: @MonteIgueldoVks (ID 2130072807249723392) https://x.com/MonteIgueldoVks
+X account fields (JSON extract): {"id":"2130072807249723392","name":"Salvemos Monte Igueldo Vallecas","username":"MonteIgueldoVks"}
+Observed at (UTC): 2026-12-30T21:38:26.848Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1256
+GET https://api.twitter.com/2/users/1013051904396595200/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T15:25:04.358Z to 2026-12-30T15:25:04.893Z, HTTP 200, SHA-256 1b741afe2d094e358bfb20c95d707fa9d7d0d7a0fe7ad29b126495949fa0cfbd
+Page 2: 2026-12-30T15:25:04.897Z to 2026-12-30T15:25:05.150Z, HTTP 200, SHA-256 7541a789cf0520e4946120d79d491aeccaeed9eba31fd6fe01a84bc9c14e29b3
+Private snapshot SHA-256 (uncompressed): 07cf8291477605370af94f8a03a8ed398e9a14120f5561b50ea1bba954e55442
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1257
+GET https://api.twitter.com/2/users/1013051904396595200/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T21:38:26.188Z to 2026-12-30T21:38:26.591Z, HTTP 200, SHA-256 c45498fe61406d110cf7233bb85f944d3a2156f893ca7d9d0b6d5e58bbe650a7
+Page 2: 2026-12-30T21:38:26.594Z to 2026-12-30T21:38:26.848Z, HTTP 200, SHA-256 163a58072bec27280331777dae450bb1639f5f9bdb0514dd0c628399f9362f2d
+Private snapshot SHA-256 (uncompressed): 5245cf5d61927fb38c247790dccf8e3087ff87000f776d6c4c10e35a4c7b971c
