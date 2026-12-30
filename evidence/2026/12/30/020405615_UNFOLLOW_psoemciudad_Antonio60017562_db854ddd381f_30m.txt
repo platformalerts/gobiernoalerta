@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020405615_UNFOLLOW_psoemciudad_Antonio60017562_db854ddd381f.txt
+Original SHA-256: 6faa56cf2ce67ca705689ec95b87698da8baa2ee0f31a399ecce6f20a23ff743
+Change: UNFOLLOW @psoemciudad (ID 1471119488158425091) -> @Antonio60017562 (ID 705145820912467968)
+Original observation (UTC): 2026-12-30T02:04:05.615Z
+Verified at (UTC): 2026-12-30T02:34:08.609Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T02:04:08.916Z
+Profile response SHA-256: d8ed5d58051488523cae94857d10ae7ef02d018adb49c9c2564b5bc078090de2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1481
+GET https://api.twitter.com/2/users/1471119488158425091/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T02:34:07.858Z to 2026-12-30T02:34:08.287Z, HTTP 200, SHA-256 a816afb280b45af052237cfa6a2ef32998af2ee1f389552569dfccf358d14687
+Page 2: 2026-12-30T02:34:08.292Z to 2026-12-30T02:34:08.609Z, HTTP 200, SHA-256 8398918b02e164c14beb019f48edfe8471195c484acc081047223819dec51a00
+Private snapshot SHA-256 (uncompressed): a975f739fadd93e8b1ca18f697995776f60d3bfb2897f7820301f14eb9b68b78
