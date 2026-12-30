@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140213319_FOLLOW_ivanedlm_mlosap_0f199833b6d4.txt
+Original SHA-256: 3592e65a6b7b2fd925712c3107e9a192391331a0d783baa44c117f3c99e1eddb
+Change: FOLLOW @ivanedlm (ID 48976307) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-30T14:02:13.319Z
+Verified at (UTC): 2026-12-30T14:32:19.087Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:02:21.101Z
+Profile response SHA-256: 1653f98fb0cde4f19a63be07c004b59a2827ef2be558f13a8f6f1263f9701fe1
+Latest visible post (UTC): 2026-12-30T05:59:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4344
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T14:32:17.082Z to 2026-12-30T14:32:17.530Z, HTTP 200, SHA-256 e9179f7b80caffc1839b75c17f3b645493a6a70749f59e1557deddf14e6e0a16
+Page 2: 2026-12-30T14:32:17.535Z to 2026-12-30T14:32:17.949Z, HTTP 200, SHA-256 eb53dc9d0976fb96fe83192ffe34255bc153edad5f19c909069711efa9b2317a
+Page 3: 2026-12-30T14:32:17.952Z to 2026-12-30T14:32:18.314Z, HTTP 200, SHA-256 33527012ede34fc33d21882f1f0883d30e23b859f9ffa28db84913d68425d3ad
+Page 4: 2026-12-30T14:32:18.318Z to 2026-12-30T14:32:18.801Z, HTTP 200, SHA-256 04e59c729f75770535a764677222c3a79f23ef79245f6627e45853575b5decb5
+Page 5: 2026-12-30T14:32:18.806Z to 2026-12-30T14:32:19.087Z, HTTP 200, SHA-256 28cf49a83ba7caec8c191f7b9986742316f42d7b4bd9755328ae2ecf699b2269
+Private snapshot SHA-256 (uncompressed): f5a852cec9ac56b1c65a1a4445f7509dd25640372ba79b46c992da533383eada
