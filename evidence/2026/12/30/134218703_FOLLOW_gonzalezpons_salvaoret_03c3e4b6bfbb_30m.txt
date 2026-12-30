@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134218703_FOLLOW_gonzalezpons_salvaoret_03c3e4b6bfbb.txt
+Original SHA-256: 68dd88361df8a4aed506a9cd9b3db588556d3a9b621a0cf1082367f245b13f8b
+Change: FOLLOW @gonzalezpons (ID 106231214) -> @salvaoret (ID 182870062)
+Original observation (UTC): 2026-12-30T13:42:18.703Z
+Verified at (UTC): 2026-12-30T14:12:29.482Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T13:42:24.190Z
+Profile response SHA-256: ef3703d8a3a1a5d99d8dded387ae0dab34ab3080aff12a8354c8d5dc57437d42
+Latest visible post (UTC): 2026-10-20T20:18:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5526
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T14:12:26.853Z to 2026-12-30T14:12:27.291Z, HTTP 200, SHA-256 c3eb743d95b064befb4d3f92ff39a8a8ce3e3cdffb4926f255707c8fa2c27b10
+Page 2: 2026-12-30T14:12:27.293Z to 2026-12-30T14:12:27.649Z, HTTP 200, SHA-256 87e6aff28b755fac8b5fe7aea24ecf47ce0fdd3f61370386ca92bf2d8851a54f
+Page 3: 2026-12-30T14:12:27.654Z to 2026-12-30T14:12:28.059Z, HTTP 200, SHA-256 9f1df751d5bc7cb76796f6a42e2d518647f94a0db594de34a6ec15c72fe795ce
+Page 4: 2026-12-30T14:12:28.064Z to 2026-12-30T14:12:28.510Z, HTTP 200, SHA-256 59b28d0ee76451140814c098388364ced0a69fe92fa36e7e01a6fbf93d7b00c1
+Page 5: 2026-12-30T14:12:28.515Z to 2026-12-30T14:12:29.041Z, HTTP 200, SHA-256 d2adb0f08617821ce339c49dceaeffd55494f16c44f0177655c75a6e999fc4e4
+Page 6: 2026-12-30T14:12:29.046Z to 2026-12-30T14:12:29.482Z, HTTP 200, SHA-256 82f33b89e583b5391ef6719bdd2a1d07f9a50765e5b5e695b9364db4839f2077
+Private snapshot SHA-256 (uncompressed): d04341095ea8363a5eb0169c89202901c8e329cfbd530f21883d7a575804f867
