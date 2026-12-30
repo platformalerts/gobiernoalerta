@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151108721_UNFOLLOW_josepmcervera_JuntsxHostalric_3354823ef53d.txt
+Original SHA-256: 2f99bfd695bab4be437c9246e3a7e28e9baa64988450395875e68be84b522dc6
+Change: UNFOLLOW @josepmcervera (ID 25165268) -> @JuntsxHostalric (ID 1608884290367938560)
+Original observation (UTC): 2026-12-30T15:11:08.721Z
+Verified at (UTC): 2026-12-30T15:41:16.334Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T15:11:12.015Z
+Profile response SHA-256: 16d38d96224321e4933b8f98aa7185f3f571883f9b50b9b719ab30da00a1d50f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3217
+GET https://api.twitter.com/2/users/25165268/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T15:41:14.670Z to 2026-12-30T15:41:15.300Z, HTTP 200, SHA-256 e34a8c53bcc20f772f61d68ddfb111717586043b78c125b0b18c98572d84dc54
+Page 2: 2026-12-30T15:41:15.303Z to 2026-12-30T15:41:15.669Z, HTTP 200, SHA-256 009658f2a48055d38f2771e2d613776846bf737cc370d46aac71dda0d43455c8
+Page 3: 2026-12-30T15:41:15.676Z to 2026-12-30T15:41:16.064Z, HTTP 200, SHA-256 800d7c4ad6edc1a0b931f74bdf3a6b84e31acd8242c09db7fdf80fcee20a764d
+Page 4: 2026-12-30T15:41:16.067Z to 2026-12-30T15:41:16.334Z, HTTP 200, SHA-256 b88d191fabf06fe3db17162dec59174d0a94945519b5669ef9ecdc8dacf4e27e
+Private snapshot SHA-256 (uncompressed): 6c6ac934142d05f1ddf7f6492e97cc385d6b0400cd0fd7478d5c39865f24ad8f
