@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022331989_FOLLOW_abogacia_es_gonzalezviz_35a2628bd0e9.txt
+Original SHA-256: e169954adaa53116d65ef90393961ae2dce69d6e25f82336d8863d4a36adc282
+Change: FOLLOW @abogacia_es (ID 231746781) -> @gonzalezviz (ID 239502840)
+Original observation (UTC): 2026-12-30T02:23:31.989Z
+Verified at (UTC): 2026-12-30T02:53:38.702Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:23:43.084Z
+Profile response SHA-256: 5cd2cdd1d4ca336f39c88b3b9d78bee2ad8e5e09b530a012d19bb324eccd0c06
+Latest visible post (UTC): 2026-10-10T14:01:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1787
+GET https://api.twitter.com/2/users/231746781/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T02:53:37.848Z to 2026-12-30T02:53:38.367Z, HTTP 200, SHA-256 94c8664b7818d08eeb21f1f88b7e4448786810657c8879a77c46409d979a81a1
+Page 2: 2026-12-30T02:53:38.370Z to 2026-12-30T02:53:38.702Z, HTTP 200, SHA-256 4dfa7bbaf95625601c6fa3f2d34317018480874a03c1d5fd0f75a44dc47214b2
+Private snapshot SHA-256 (uncompressed): 8d4f053025466e841460253b8579b5c9c2c1a10260e0cf7f737124787568bc43
