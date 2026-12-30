@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153806640_FOLLOW_abogacia_es_xose_mfdez_6abe1fb18127.txt
+Original SHA-256: b1280d9f6a648a7376002014f840f921659ac789e323df90f324c2a544486d34
+Change: FOLLOW @abogacia_es (ID 231746781) -> @xose_mfdez (ID 748205111646781440)
+Original observation (UTC): 2026-12-30T15:38:06.640Z
+Verified at (UTC): 2026-12-30T16:08:14.344Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T15:38:09.060Z
+Profile response SHA-256: 9ad39e5aeb3b369e24571729d2e33f30e0d45bcbbac0bc747713214938e5dc3f
+Latest visible post (UTC): 2026-12-29T11:21:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1788
+GET https://api.twitter.com/2/users/231746781/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:08:13.561Z to 2026-12-30T16:08:13.986Z, HTTP 200, SHA-256 cbae163257083b9c9b3cd478934718cc98e2cc74f2cb9b6f86bdb5d1daf7b9c6
+Page 2: 2026-12-30T16:08:13.992Z to 2026-12-30T16:08:14.344Z, HTTP 200, SHA-256 009a8525db5a5c2099392fb061276d667377aff5a77cddbb1dbe807da36da32f
+Private snapshot SHA-256 (uncompressed): 98b0f5b7a05c046aeeabe4a9aa10395766a86f3af65d6135ec2d19e4711883de
