@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204620483_FOLLOW_jorgebuxade_Julio3531217805_17dfc93c3c12.txt
+Original SHA-256: 85cc76e8fb61594def6149d17edff051ea68f243c9ff95ae781d4b5c24a8073a
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @Julio3531217805 (ID 1794057576893530112)
+Original observation (UTC): 2026-12-30T20:46:20.483Z
+Verified at (UTC): 2026-12-30T21:16:33.660Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T20:46:26.547Z
+Profile response SHA-256: 24a3594fed45b0605b79fa563df67488f40091a4430b328b0716ecee58cb8e49
+Latest visible post (UTC): 2026-12-30T19:41:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6330
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-30T21:16:30.888Z to 2026-12-30T21:16:31.311Z, HTTP 200, SHA-256 af02137cfa406923961a279db93e35b25a5a65e458209fc7e7ce19e5f1a7e6c1
+Page 2: 2026-12-30T21:16:31.314Z to 2026-12-30T21:16:31.738Z, HTTP 200, SHA-256 7d791ee1ea390140d5aab732542a1eff86ceddc996f36de53e2610811ffa1417
+Page 3: 2026-12-30T21:16:31.744Z to 2026-12-30T21:16:32.100Z, HTTP 200, SHA-256 020f89fae808a91f29dad11fa2b536a06ac22dbf4caa980877873c69ff24150f
+Page 4: 2026-12-30T21:16:32.107Z to 2026-12-30T21:16:32.531Z, HTTP 200, SHA-256 8511974e71178b13e3bb46db00c94a70a9cfba95f0a2c69ba91c6f3292f169da
+Page 5: 2026-12-30T21:16:32.535Z to 2026-12-30T21:16:32.907Z, HTTP 200, SHA-256 14bc7ac078cd9bbb9d3206e12bfa961d9034f327b53b3ed6d51b6f71f3606e22
+Page 6: 2026-12-30T21:16:32.911Z to 2026-12-30T21:16:33.396Z, HTTP 200, SHA-256 fb8b2982fe3cb59da1b4e744fa4bd55ca987573cecb99dde3f070f21ff7cfad3
+Page 7: 2026-12-30T21:16:33.401Z to 2026-12-30T21:16:33.660Z, HTTP 200, SHA-256 1651b53867f5cbd04145a4660cf0a4b140e16bee4a5a4eb571a30d954d94530b
+Private snapshot SHA-256 (uncompressed): 870f818dfa1cfb965649c2b76a42ca343221e22b1795912bf300c73f2e27c7c1
