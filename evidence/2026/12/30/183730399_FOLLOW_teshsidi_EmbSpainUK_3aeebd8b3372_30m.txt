@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183730399_FOLLOW_teshsidi_EmbSpainUK_3aeebd8b3372.txt
+Original SHA-256: c7d9130c264015c13a31caacb9ac1f8ec18fa54287dd2ef2beec8abc9d6dbbb4
+Change: FOLLOW @teshsidi (ID 1266577880) -> @EmbSpainUK (ID 3062955261)
+Original observation (UTC): 2026-12-30T18:37:30.399Z
+Verified at (UTC): 2026-12-30T19:07:40.287Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T18:37:31.381Z
+Profile response SHA-256: c2fd6594e53794e44932715b752dd0a233f200609f1d28206c9ab60fcf9e8b09
+Latest visible post (UTC): 2026-12-30T11:44:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2939
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:07:39.106Z to 2026-12-30T19:07:39.488Z, HTTP 200, SHA-256 722a2455abaeface751d5bf2310363318314083823f234ec2abc99aa03c07f5c
+Page 2: 2026-12-30T19:07:39.491Z to 2026-12-30T19:07:39.887Z, HTTP 200, SHA-256 545490faa7e46bf716cb2cb34426b6440a0ef00bcc11282d7c616695e81e8eb8
+Page 3: 2026-12-30T19:07:39.890Z to 2026-12-30T19:07:40.287Z, HTTP 200, SHA-256 1d47895bbaaa6f863a5b11ce5866dd25cf000c50fec7c320baffb2031dc227ee
+Private snapshot SHA-256 (uncompressed): 52de759827df2292c2fd612df21e8f443b13569ad4a4921454791779ba7f28f7
