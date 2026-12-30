@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 122323866_FOLLOW_igarrigavaz_SEMG_ES_748d25fec7a3
+Change: FOLLOW (inferred from account IDs)
+Source: @igarrigavaz (ID 2876878144) https://x.com/igarrigavaz
+Target: @SEMG_ES (ID 403345343) https://x.com/SEMG_ES
+X account fields (JSON extract): {"id":"403345343","name":"SEMG 🩺 #OrgullososDeEstarALaCabecera👩‍⚕️👨‍⚕️","username":"SEMG_ES"}
+Observed at (UTC): 2026-12-30T12:23:23.866Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2995
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T09:08:14.184Z to 2026-12-30T09:08:14.542Z, HTTP 200, SHA-256 911d61f9fc49e9433ff78d851e2be17ac163b5df9f37b19481771711f82160b3
+Page 2: 2026-12-30T09:08:14.544Z to 2026-12-30T09:08:14.905Z, HTTP 200, SHA-256 13f498efda518c4e08c9e294f9d97d6384483483ab03ba3731fd09fae31950c1
+Page 3: 2026-12-30T09:08:14.912Z to 2026-12-30T09:08:15.271Z, HTTP 200, SHA-256 236f39279d5866cd35eaf57a0f6d34b4878e0d351e247c81d23672f170e1dbf2
+Private snapshot SHA-256 (uncompressed): b5234b70b445b29e0b930df5c0ae7365be232ecd08b4e27d4a792eddad0bf49b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2996
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T12:23:22.480Z to 2026-12-30T12:23:22.850Z, HTTP 200, SHA-256 367555264335a5c26d8ba9013a0e04b87b40c1fdc87bf4dd0bcff9bb850f08e8
+Page 2: 2026-12-30T12:23:22.852Z to 2026-12-30T12:23:23.368Z, HTTP 200, SHA-256 2549de46e3a513e025e6bdc25f45d264ea8e6f3c03517b29d02d072a448e3884
+Page 3: 2026-12-30T12:23:23.371Z to 2026-12-30T12:23:23.866Z, HTTP 200, SHA-256 3bb3c7be15bd1d87d3716d84c7c6e7a43769888b860562202b661f037f6ebb21
+Private snapshot SHA-256 (uncompressed): 977bf9ca85da69d3cd853482fcecf293c81d62fcbcb7caa9531cd551664c4123
