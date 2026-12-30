@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015944569_FOLLOW_joaquimboschgra_MartiJoanCarles_12d9bca7b196.txt
+Original SHA-256: 02ed566998428f9a98d7cdede55860dc6fe0b44d12e55c3a7562b04c7dbf69f9
+Change: FOLLOW @joaquimboschgra (ID 337016752) -> @MartiJoanCarles (ID 1427612797)
+Original observation (UTC): 2026-12-30T01:59:44.569Z
+Verified at (UTC): 2026-12-30T02:29:48.120Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:59:47.312Z
+Profile response SHA-256: 22d8ec09db17ea61c8b235c075f435622941d685f5752534a2f5021fe237726a
+Latest visible post (UTC): 2026-12-29T18:13:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2569
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T02:29:46.866Z to 2026-12-30T02:29:47.381Z, HTTP 200, SHA-256 9736386aa4d4af56753a22abc4ab81bec2f1646fd0a128ce684f4a09be11e72c
+Page 2: 2026-12-30T02:29:47.383Z to 2026-12-30T02:29:47.792Z, HTTP 200, SHA-256 8fd0c0bee7333a8f3fa524e45fcca37756353e8a2f89acccf07c8fe0c79752eb
+Page 3: 2026-12-30T02:29:47.798Z to 2026-12-30T02:29:48.120Z, HTTP 200, SHA-256 27a0cd4b8b08e00c32c02b6e42c9e62350aabb85c8d1f98a4315ef3350854e2f
+Private snapshot SHA-256 (uncompressed): 3608fc38d95d081581b528944e3d0f5bef1f683125f61099167c5a4e866d70f4
