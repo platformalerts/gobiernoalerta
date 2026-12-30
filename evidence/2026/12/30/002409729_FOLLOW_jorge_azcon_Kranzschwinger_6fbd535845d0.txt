@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 002409729_FOLLOW_jorge_azcon_Kranzschwinger_6fbd535845d0
+Change: FOLLOW (inferred from account IDs)
+Source: @jorge_azcon (ID 270827206) https://x.com/jorge_azcon
+Target: @Kranzschwinger (ID 2835128525) https://x.com/Kranzschwinger
+X account fields (JSON extract): {"id":"2835128525","name":"Siegvarg","username":"Kranzschwinger"}
+Observed at (UTC): 2026-12-30T00:24:09.729Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1152
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T12:33:09.570Z to 2026-12-29T12:33:09.997Z, HTTP 200, SHA-256 d64e5aa7302e50c5acebc24f44f1e2ae9be37a1673074341ad8b628a6a3e1741
+Page 2: 2026-12-29T12:33:10.005Z to 2026-12-29T12:33:10.271Z, HTTP 200, SHA-256 58c469449f8713ddcc6f1824593cc587c21b32a6d8f7619b4d6bc66b2cca0511
+Private snapshot SHA-256 (uncompressed): 97e20f7214578749bd2eb4d335a444ab1848aa40d0e3983cefe1ca8a9593cae9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1153
+GET https://api.twitter.com/2/users/270827206/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T00:24:09.087Z to 2026-12-30T00:24:09.475Z, HTTP 200, SHA-256 c22ab5bfcfbdd70b71c46d0055c0c91f29c9e292e5c3a6486349126d27f7e990
+Page 2: 2026-12-30T00:24:09.478Z to 2026-12-30T00:24:09.729Z, HTTP 200, SHA-256 021671138e4d20c2489e4a4e859fd82e34f2cf6cbe17eb6a7324a8edce363ce2
+Private snapshot SHA-256 (uncompressed): 02313dbb44dcd5bfaccb06d9cbcc59368fc06c714d74295342862027577e1acc
