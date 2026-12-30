@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 234013055_UNFOLLOW_estermunoz85_PPMatallanadet3_5fb450d18aae
+Change: UNFOLLOW (inferred from account IDs)
+Source: @estermunoz85 (ID 96952331) https://x.com/estermunoz85
+Target: @PPMatallanadet3 (ID 4245228831) https://x.com/PPMatallanadet3
+X account fields (JSON extract): {"id":"4245228831","name":"文文","username":"PPMatallanadet3"}
+Observed at (UTC): 2026-12-30T23:40:13.055Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2898
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T08:09:10.277Z to 2026-12-30T08:09:10.622Z, HTTP 200, SHA-256 9f786cb8692f6f085d71dff9b691d1cab1726a92b11a67297b03e0a0614f29cf
+Page 2: 2026-12-30T08:09:10.623Z to 2026-12-30T08:09:11.029Z, HTTP 200, SHA-256 a3c970b95546193cbae5ef29f214bee8c831a058e655032727577c562a11f7b0
+Page 3: 2026-12-30T08:09:11.035Z to 2026-12-30T08:09:11.480Z, HTTP 200, SHA-256 3f32bd9ed778d1cbdd0e3725c2610071cbbef0543afe055b1517f67c6154f7c0
+Private snapshot SHA-256 (uncompressed): 492d655838aff7598413dde53eca5cc917f7d1fe7bad1d0e1dece23faa7fffc2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2897
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T23:40:11.864Z to 2026-12-30T23:40:12.330Z, HTTP 200, SHA-256 9f786cb8692f6f085d71dff9b691d1cab1726a92b11a67297b03e0a0614f29cf
+Page 2: 2026-12-30T23:40:12.332Z to 2026-12-30T23:40:12.661Z, HTTP 200, SHA-256 a3c970b95546193cbae5ef29f214bee8c831a058e655032727577c562a11f7b0
+Page 3: 2026-12-30T23:40:12.667Z to 2026-12-30T23:40:13.055Z, HTTP 200, SHA-256 0f0b5d1f6c64c7b7a844252b7fb0dd07e12baa1c2caabc5344d3bf8baba64647
+Private snapshot SHA-256 (uncompressed): 64987ac2f9390748546e7de29e94dba9ce0ae50b8f0818fc947dcc268af19263
