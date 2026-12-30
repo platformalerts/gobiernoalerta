@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155323508_FOLLOW_gabrielrufian_Congreso_Es_fdf3eeca7389.txt
+Original SHA-256: 88723d7aa4ab4cecd4e04a4b3c367d23c26cdc5d1f1ab3ffe8f91ff770d830ed
+Change: FOLLOW @gabrielrufian (ID 2904896141) -> @Congreso_Es (ID 44091448)
+Original observation (UTC): 2026-12-30T15:53:23.508Z
+Verified at (UTC): 2026-12-30T16:23:28.080Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T15:53:34.058Z
+Profile response SHA-256: 7d40cc54e3f9c1700c913fad8229add6f1c4a41883519269f811e19c7495c90d
+Latest visible post (UTC): 2026-12-29T15:58:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4887
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T16:23:25.854Z to 2026-12-30T16:23:26.223Z, HTTP 200, SHA-256 4853ac949dbcca9dd7fea478f840021ba627ddceea39149b53f2468ddd5cb0ec
+Page 2: 2026-12-30T16:23:26.227Z to 2026-12-30T16:23:26.637Z, HTTP 200, SHA-256 6e1a6f917608222b985d21cec323c2236dd12759b9671d428f2c947b451713df
+Page 3: 2026-12-30T16:23:26.641Z to 2026-12-30T16:23:27.055Z, HTTP 200, SHA-256 ec1abb1b0e540ea547e2ee0ecb0a0c67a3987cdbba5d9ee563e646c4b6ff3874
+Page 4: 2026-12-30T16:23:27.058Z to 2026-12-30T16:23:27.715Z, HTTP 200, SHA-256 4accfc3ac9066411b11409b2ce961e253a0b3341e0898b669c01ce96c07d3104
+Page 5: 2026-12-30T16:23:27.719Z to 2026-12-30T16:23:28.080Z, HTTP 200, SHA-256 af592060c6d83f8ecf042e85a6df96e198ed5db459cbdaac004387e0b266f548
+Private snapshot SHA-256 (uncompressed): 01a190d473b9ec48fd8adced8ae5c9d0e5f7d8568139cf70f9c5be9ab7545742
