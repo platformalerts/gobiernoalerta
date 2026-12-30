@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195527066_FOLLOW_juan_ggallardo_RImperialista_6d6634a82349.txt
+Original SHA-256: f07d9e2abb95ba011c4c49f415ebe03b476f81155ec14c74a3d82da73b6e5e11
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @RImperialista (ID 1865712566736961536)
+Original observation (UTC): 2026-12-30T19:55:27.066Z
+Verified at (UTC): 2026-12-30T20:25:38.454Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T19:55:34.297Z
+Profile response SHA-256: a009ac21c736173a2bdd84d4b93f98a5654daacf9bb7c09b6d1ae8b020220d06
+Latest visible post (UTC): 2026-12-04T13:16:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3436
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T20:25:36.849Z to 2026-12-30T20:25:37.262Z, HTTP 200, SHA-256 6ddcc2273ec1b004814cfd6160e251d957ca9c64816ef3c89d20ce6822c2bcf0
+Page 2: 2026-12-30T20:25:37.266Z to 2026-12-30T20:25:37.772Z, HTTP 200, SHA-256 ae7d332afd75f2f77d88234761b04aec6c2da4c752eeca72e8d683abc9596032
+Page 3: 2026-12-30T20:25:37.775Z to 2026-12-30T20:25:38.172Z, HTTP 200, SHA-256 ae6535fae55d183563008a3f16a6a28ba2be2f93997bc9aa306a72921765baca
+Page 4: 2026-12-30T20:25:38.175Z to 2026-12-30T20:25:38.454Z, HTTP 200, SHA-256 27fdc3d37196565031d2d7dca2c59f6d1a7300b168a73ecc796b26cd3078f344
+Private snapshot SHA-256 (uncompressed): 6cc91ccf5af30f3241384cf89a3c358fd5dbd323bf9377bb6ddde3bf0409d284
