@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121109180_UNFOLLOW_vicente_mompo__MinDeLaVerdad_1e1e521e0727.txt
+Original SHA-256: 27f3e8a9c91d3cdbc4460c1d2e048aa10b5a972faa64e9854618b2f8e82b2461
+Change: UNFOLLOW @vicente_mompo_ (ID 1977848810) -> @MinDeLaVerdad (ID 1326208747216244739)
+Original observation (UTC): 2026-12-30T12:11:09.180Z
+Verified at (UTC): 2026-12-30T12:41:11.663Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T12:11:16.054Z
+Profile response SHA-256: 1577cfc0b326cc8aca2ab81bccbb8f43d9f4e5c6819f4b1fdbe5f234cb4877f2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1745
+GET https://api.twitter.com/2/users/1977848810/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T12:41:10.834Z to 2026-12-30T12:41:11.236Z, HTTP 200, SHA-256 0b43ee99e37eb03d321a5bfdd00f2ea567c9a382b424633da5c11a833bcec59e
+Page 2: 2026-12-30T12:41:11.239Z to 2026-12-30T12:41:11.663Z, HTTP 200, SHA-256 27e0a7694e6afa2f7c76aaa644a1e0fe7cd268f489636f4b7360cdc64eccac1b
+Private snapshot SHA-256 (uncompressed): b82fc7222adabca3458b2987301947ccdde6db0925e5249117c6fc01c37318d4
