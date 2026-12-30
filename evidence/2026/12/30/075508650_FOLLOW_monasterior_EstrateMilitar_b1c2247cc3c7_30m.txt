@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075508650_FOLLOW_monasterior_EstrateMilitar_b1c2247cc3c7.txt
+Original SHA-256: a57cc74b511ec28934f6d53f2caf650b5246815ee48be31eed8f17186bbec55a
+Change: FOLLOW @monasterior (ID 2216589010) -> @EstrateMilitar (ID 1621296139533258754)
+Original observation (UTC): 2026-12-30T07:55:08.650Z
+Verified at (UTC): 2026-12-30T08:25:09.900Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T07:55:11.070Z
+Profile response SHA-256: 7a01a5c6ba63bbec6696dc6ab649d81444511abebec751ec8feb4844e30965a2
+Latest visible post (UTC): 2026-12-30T04:17:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2131
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T08:25:08.856Z to 2026-12-30T08:25:09.265Z, HTTP 200, SHA-256 1cc5e1909501d03e00d5983d17acd7c8d703eea0b7cb1c3dc5745460dd12ea9d
+Page 2: 2026-12-30T08:25:09.267Z to 2026-12-30T08:25:09.642Z, HTTP 200, SHA-256 dc6ad3cc3b575196c6019c1a312b74d4bc7bdc11aea7c111cc9935e884a271b5
+Page 3: 2026-12-30T08:25:09.644Z to 2026-12-30T08:25:09.900Z, HTTP 200, SHA-256 cf37eb5614fce0951f9217d6fb2eabbda6f39e4302755ba92a728f00591c2fab
+Private snapshot SHA-256 (uncompressed): ca1291a7bb6b0cfbd87705e23820590352c69561c46582b853e513933eded9ae
