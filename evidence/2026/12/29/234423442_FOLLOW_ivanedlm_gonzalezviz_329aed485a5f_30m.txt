@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234423442_FOLLOW_ivanedlm_gonzalezviz_329aed485a5f.txt
+Original SHA-256: 8445ca1a91dff635c135a44027c87dea34243a5f935c20d9a07b1ac375890782
+Change: FOLLOW @ivanedlm (ID 48976307) -> @gonzalezviz (ID 239502840)
+Original observation (UTC): 2026-12-29T23:44:23.442Z
+Verified at (UTC): 2026-12-30T00:14:32.826Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T23:44:27.081Z
+Profile response SHA-256: 5cd2cdd1d4ca336f39c88b3b9d78bee2ad8e5e09b530a012d19bb324eccd0c06
+Latest visible post (UTC): 2026-10-10T14:01:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4342
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T00:14:30.853Z to 2026-12-30T00:14:31.289Z, HTTP 200, SHA-256 b988edc04816714e2903ef1fcff283904888899c0b1adad2c2eba046dff6f23c
+Page 2: 2026-12-30T00:14:31.292Z to 2026-12-30T00:14:31.687Z, HTTP 200, SHA-256 811c866892a836b32de12257d980d42bfe457f4c61e3cbe5d8be20880a982e07
+Page 3: 2026-12-30T00:14:31.691Z to 2026-12-30T00:14:32.051Z, HTTP 200, SHA-256 83963e40da3a61458728a1cf42ec9e5ec678bf64cad71b01d4f825093de19959
+Page 4: 2026-12-30T00:14:32.056Z to 2026-12-30T00:14:32.515Z, HTTP 200, SHA-256 a2d7d17b3263d65006e372ad7941fee6e6996d3744b5b127d2e79414b5e0f4c3
+Page 5: 2026-12-30T00:14:32.519Z to 2026-12-30T00:14:32.826Z, HTTP 200, SHA-256 820db923d3d020798c2ac78b7dafb5caf3d310f8dfc584e29fb527a865a8d8b3
+Private snapshot SHA-256 (uncompressed): 9f9e5df81de2e984d54234d9749b27ab402ceec572221ac3bb77f88473d2239f
