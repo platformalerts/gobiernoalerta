@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 213320190_UNFOLLOW_vox_es_Rittenreloaded_543e9ec5ae2d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @vox_es (ID 2201623465) https://x.com/vox_es
+Target: @Rittenreloaded (ID 1656157118049792005) https://x.com/Rittenreloaded
+X account fields (JSON extract): {"id":"1656157118049792005","name":"Rittenhouse renacido","username":"Rittenreloaded"}
+Observed at (UTC): 2026-12-30T21:33:20.190Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1917
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T17:58:20.729Z to 2026-12-29T17:58:21.161Z, HTTP 200, SHA-256 c566e5c05549a2badd862214698840f4ed4592060fe81d90402c98e0a4f57c7b
+Page 2: 2026-12-29T17:58:21.163Z to 2026-12-29T17:58:21.623Z, HTTP 200, SHA-256 79a635dc932df2c6e2abf12364042af399a1f4d83e66d0ab4c89d400ff91237c
+Private snapshot SHA-256 (uncompressed): 272238c4cc73e5e34ddcff3a48506efa95b3ab32942e37249bd81c46f8ff997c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1915
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T21:33:19.452Z to 2026-12-30T21:33:19.823Z, HTTP 200, SHA-256 005dfce98750c96107c877e037a780a0204c5af40015673a7c04ed7e26ce6602
+Page 2: 2026-12-30T21:33:19.830Z to 2026-12-30T21:33:20.190Z, HTTP 200, SHA-256 ccb304962ff9b8bfe865475e9424ab66089d3189fddb1caaf3a2357ee0b2557a
+Private snapshot SHA-256 (uncompressed): 7fffe4cf44495c885ad89cde492ff99ffb42a276130914582f76634891a53086
