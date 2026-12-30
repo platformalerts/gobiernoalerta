@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160008072_UNFOLLOW_meerrocio_MinDeLaVerdad_231f9ff684fd.txt
+Original SHA-256: 0134117599b144ce91defbaa4f2a0d4be2c0894389d7d9e8ae96b5cbdf989e28
+Change: UNFOLLOW @meerrocio (ID 4525423215) -> @MinDeLaVerdad (ID 1326208747216244739)
+Original observation (UTC): 2026-12-30T16:00:08.072Z
+Verified at (UTC): 2026-12-30T16:30:18.758Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T16:00:15.261Z
+Profile response SHA-256: 1577cfc0b326cc8aca2ab81bccbb8f43d9f4e5c6819f4b1fdbe5f234cb4877f2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1946
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:30:17.879Z to 2026-12-30T16:30:18.405Z, HTTP 200, SHA-256 490c276eb1624ac6ef14c4de57b2183c88ce030703304c9902927cae9852e30b
+Page 2: 2026-12-30T16:30:18.408Z to 2026-12-30T16:30:18.758Z, HTTP 200, SHA-256 060b742c04217854692cc92cf1680574b502ead8444640760c46eb7dc8cd5895
+Private snapshot SHA-256 (uncompressed): a27335b65742939fbbeef51e475b7e7e8452e6a1e79315e1cdbff7628697ceaf
