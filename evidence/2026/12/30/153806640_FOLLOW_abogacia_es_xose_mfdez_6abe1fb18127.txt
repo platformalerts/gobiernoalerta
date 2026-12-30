@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 153806640_FOLLOW_abogacia_es_xose_mfdez_6abe1fb18127
+Change: FOLLOW (inferred from account IDs)
+Source: @abogacia_es (ID 231746781) https://x.com/abogacia_es
+Target: @xose_mfdez (ID 748205111646781440) https://x.com/xose_mfdez
+X account fields (JSON extract): {"id":"748205111646781440","name":"Xosé Manuel Fernández","username":"xose_mfdez"}
+Observed at (UTC): 2026-12-30T15:38:06.640Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1787
+GET https://api.twitter.com/2/users/231746781/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T02:23:31.088Z to 2026-12-30T02:23:31.666Z, HTTP 200, SHA-256 94c8664b7818d08eeb21f1f88b7e4448786810657c8879a77c46409d979a81a1
+Page 2: 2026-12-30T02:23:31.669Z to 2026-12-30T02:23:31.989Z, HTTP 200, SHA-256 4dfa7bbaf95625601c6fa3f2d34317018480874a03c1d5fd0f75a44dc47214b2
+Private snapshot SHA-256 (uncompressed): bb300516baa2b255d6e3826fbfba7d78967d000dea6d670336af70a59509c492
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1788
+GET https://api.twitter.com/2/users/231746781/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T15:38:05.455Z to 2026-12-30T15:38:05.843Z, HTTP 200, SHA-256 cbae163257083b9c9b3cd478934718cc98e2cc74f2cb9b6f86bdb5d1daf7b9c6
+Page 2: 2026-12-30T15:38:05.846Z to 2026-12-30T15:38:06.640Z, HTTP 200, SHA-256 009a8525db5a5c2099392fb061276d667377aff5a77cddbb1dbe807da36da32f
+Private snapshot SHA-256 (uncompressed): 37716122727e6228f72a023575fdad98ca7ec7aac79afc75028de8f0b0ae8da1
