@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142111877_UNFOLLOW_voxdavidgarcia_Sila_Oscar20_107b458bd074.txt
+Original SHA-256: 1f1eebd1ee196f866cb4de9e8d8150676891f611e51f8ca9e747a1d240225626
+Change: UNFOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @Sila_Oscar20 (ID 1578188095878561792)
+Original observation (UTC): 2026-12-30T14:21:11.877Z
+Verified at (UTC): 2026-12-30T14:51:18.725Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T14:21:20.779Z
+Profile response SHA-256: 3f5cb792f84f06447554f0685859bfa94d0ad0d90c39df0102acdf3bce1c4e12
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2870
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T14:51:16.870Z to 2026-12-30T14:51:17.321Z, HTTP 200, SHA-256 c32a365889ff273f7f34209b1407390b6bd5cb50da767030b3e39814e5dbe5d7
+Page 2: 2026-12-30T14:51:17.323Z to 2026-12-30T14:51:18.352Z, HTTP 200, SHA-256 1e3c7f83bab58ef2d4118eacb89fbf1c8962e2cfa2e706a44e9bca1b6131286b
+Page 3: 2026-12-30T14:51:18.356Z to 2026-12-30T14:51:18.725Z, HTTP 200, SHA-256 c20622088d5daced2d8008a11f0ef47ccfe3d94c3e89756c244d59d9faebe0ff
+Private snapshot SHA-256 (uncompressed): 356eaf2cb323fbf87ee0861b235c5dc0b3ef7ca03fa71d33fe4f0a6afca1013d
