@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155406363_UNFOLLOW_parlamentib_GemmaMarchena_eec0e5781dce.txt
+Original SHA-256: 7db20241667860d6ea5dd224e38fedb2682a564338efa3cd81552ed5ba96e6de
+Change: UNFOLLOW @parlamentib (ID 434873644) -> @GemmaMarchena (ID 242240839)
+Original observation (UTC): 2026-12-30T15:54:06.363Z
+Verified at (UTC): 2026-12-30T16:24:12.150Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T15:54:17.166Z
+Profile response SHA-256: f7c8bfca8571c175ae4f5ba923968bbbae298b39ff57ec65fa4e48ae868467fb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 418
+GET https://api.twitter.com/2/users/434873644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T16:24:11.849Z to 2026-12-30T16:24:12.150Z, HTTP 200, SHA-256 b9309dd103706643d566d20753580b82ea2076b6464eb7c5af6489f7f434e2da
+Private snapshot SHA-256 (uncompressed): 5ca28e50a024c0200baa667f27be82e1763c4cbab0a0083c748d53071445216b
