@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141011011_FOLLOW_saludisciii_CSICAndalExtrem_1db85052de0c.txt
+Original SHA-256: 1fac470a903b8d7663fed8acfd8493cb04a870c7d65653cc2299d2cb6391cc8b
+Change: FOLLOW @saludisciii (ID 1117202048313896960) -> @CSICAndalExtrem (ID 1562716124)
+Original observation (UTC): 2026-12-30T14:10:11.011Z
+Verified at (UTC): 2026-12-30T14:40:15.168Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:10:17.298Z
+Profile response SHA-256: 90c2f5be587239efef8d9d713fb9431caebb7c1abe062dcb954f2a6d63ee3653
+Latest visible post (UTC): 2026-12-14T12:54:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 725
+GET https://api.twitter.com/2/users/1117202048313896960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:40:14.844Z to 2026-12-30T14:40:15.168Z, HTTP 200, SHA-256 9fa1068a9dbb01e0848f338d7ac60250775f38592938c32f25c149656ed981e8
+Private snapshot SHA-256 (uncompressed): 98407ca1ca8df5e52371ab6062ed51d0d13dbe727cf05728cdb8807c45763913
