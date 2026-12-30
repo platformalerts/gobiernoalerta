@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 040801827_UNFOLLOW_injuvespain_letirodriadri_c7e26a57107f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @injuvespain (ID 70967375) https://x.com/injuvespain
+Target: @letirodriadri (ID 754060365508571137) https://x.com/letirodriadri
+X account fields (JSON extract): {"id":"754060365508571137","name":"Leticia Sánchez Pala","username":"letirodriadri"}
+Observed at (UTC): 2026-12-30T04:08:01.827Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1292
+GET https://api.twitter.com/2/users/70967375/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T02:15:07.633Z to 2026-12-29T02:15:08.068Z, HTTP 200, SHA-256 b1b1b36175a198e914ef95b8652a697bb56e6b7d4e28df6881fa2283946d7edf
+Page 2: 2026-12-29T02:15:08.071Z to 2026-12-29T02:15:08.390Z, HTTP 200, SHA-256 6bb2fa1397d666ee61baf213ccfcf95889c4d692d9398cb6f496abe7d1c5652d
+Private snapshot SHA-256 (uncompressed): 6c7446f5b1d3c57f1e9b63e11c20bc4000e7fa8d4156ec8b37113236b0e04a72
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1291
+GET https://api.twitter.com/2/users/70967375/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T04:08:01.031Z to 2026-12-30T04:08:01.494Z, HTTP 200, SHA-256 eb411859e8687af6465829ba0128a08fe957e592bdc74766db63da351c07ca73
+Page 2: 2026-12-30T04:08:01.498Z to 2026-12-30T04:08:01.827Z, HTTP 200, SHA-256 3578dda70ead4edee5fdaf43b00ff39b38d67aaa78ac7980c0aacbce553f85f6
+Private snapshot SHA-256 (uncompressed): 91659093210099f067a3149dfef82153da2d2e0ff55d2f1471a543dc801dec98
