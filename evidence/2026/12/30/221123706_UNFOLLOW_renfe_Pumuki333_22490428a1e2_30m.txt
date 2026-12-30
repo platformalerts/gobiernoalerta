@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221123706_UNFOLLOW_renfe_Pumuki333_22490428a1e2.txt
+Original SHA-256: eeef010baf73e38df7e7ad49307a14314aa93a0cb59c7cdc2e1ecb7b50f30ea0
+Change: UNFOLLOW @renfe (ID 104434158) -> @Pumuki333 (ID 1881807805663027200)
+Original observation (UTC): 2026-12-30T22:11:23.706Z
+Verified at (UTC): 2026-12-30T22:41:27.438Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T22:11:24.027Z
+Profile response SHA-256: 76e4f1ef5eda8c1325ed2659d54a79015baa08f320c772324d87b31688737117
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 159
+GET https://api.twitter.com/2/users/104434158/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T22:41:27.183Z to 2026-12-30T22:41:27.438Z, HTTP 200, SHA-256 0d9409aa663aa0f93e9e990c8ad61074c9db7721fa1a754d1c79c16c4b498c1c
+Private snapshot SHA-256 (uncompressed): e25e281fe9656e1ef07f0f5b046ec4001b52e733af72f501be1659a70434d650
