@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 102912986_FOLLOW_pabloechenique_anjulitostes_eb4a26f13dae
+Change: FOLLOW (inferred from account IDs)
+Source: @pabloechenique (ID 25555639) https://x.com/pabloechenique
+Target: @anjulitostes (ID 730082430145703940) https://x.com/anjulitostes
+X account fields (JSON extract): {"id":"730082430145703940","name":"Anjuli Tostes","username":"anjulitostes"}
+Observed at (UTC): 2026-12-30T10:29:12.986Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2599
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T19:01:22.373Z to 2026-12-29T19:01:22.795Z, HTTP 200, SHA-256 d8f631ef2fe14262a3d6379c1a04703c54e6d4be4ec42821a8e0db8f07dc8ecb
+Page 2: 2026-12-29T19:01:22.797Z to 2026-12-29T19:01:23.233Z, HTTP 200, SHA-256 fdd4ac976f457eb808f61b605fe1d1f381f5261192c48edd432a8d39e1e51377
+Page 3: 2026-12-29T19:01:23.236Z to 2026-12-29T19:01:23.564Z, HTTP 200, SHA-256 aa674137a4d0441e434adac2106ea61b9e02a6d72365b61c130e4147d5e6726d
+Private snapshot SHA-256 (uncompressed): 06f5c897c555f258c67a972767ebd453c1a66efb9ae6c3a09a28bc1f687565e7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2600
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T10:29:11.807Z to 2026-12-30T10:29:12.280Z, HTTP 200, SHA-256 18e0da14e33ab1f116e9d8c83e4efb4f4ef0826955283a5d8942a0a4a22202ce
+Page 2: 2026-12-30T10:29:12.285Z to 2026-12-30T10:29:12.673Z, HTTP 200, SHA-256 2263f1c018a4276c519d1f0ac25e58415c118dc64a1e3bf0e29d99e1ed60a319
+Page 3: 2026-12-30T10:29:12.678Z to 2026-12-30T10:29:12.986Z, HTTP 200, SHA-256 ed5c8e2d5089eef22e287e24203f0da2fb530f29c8a3fd77d0cec150a9002318
+Private snapshot SHA-256 (uncompressed): dee7a584d318c7717fecf58c584673dd22c0602711adc5b01a7ef170396fbdc2
