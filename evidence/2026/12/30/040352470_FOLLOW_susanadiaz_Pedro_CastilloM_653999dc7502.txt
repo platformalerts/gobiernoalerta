@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 040352470_FOLLOW_susanadiaz_Pedro_CastilloM_653999dc7502
+Change: FOLLOW (inferred from account IDs)
+Source: @susanadiaz (ID 911000017) https://x.com/susanadiaz
+Target: @Pedro_CastilloM (ID 904385876) https://x.com/Pedro_CastilloM
+X account fields (JSON extract): {"id":"904385876","name":"Pedro Castillo 🎄✝️🌹","username":"Pedro_CastilloM"}
+Observed at (UTC): 2026-12-30T04:03:52.470Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2191
+GET https://api.twitter.com/2/users/911000017/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T00:46:56.906Z to 2026-12-30T00:46:57.328Z, HTTP 200, SHA-256 a1e3213a655f7f6f177e12a0e31bbb15ec08b6d37acdfe5cfd8e0eaeeb05f856
+Page 2: 2026-12-30T00:46:57.331Z to 2026-12-30T00:46:57.700Z, HTTP 200, SHA-256 f8115c8da0cddab3d076fce12a9f47c8932499ea7a2a18fa8a087baf4a7187d9
+Page 3: 2026-12-30T00:46:57.705Z to 2026-12-30T00:46:57.972Z, HTTP 200, SHA-256 bc540a3581111416d95f452b06098131a4a931274219a2d8df88ca7800ca34de
+Private snapshot SHA-256 (uncompressed): 2bf31ca8c04ec54c340d6178625f000f9042afe59ae7c93f9ae23075d5311e81
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2192
+GET https://api.twitter.com/2/users/911000017/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T04:03:51.377Z to 2026-12-30T04:03:51.742Z, HTTP 200, SHA-256 a1e3213a655f7f6f177e12a0e31bbb15ec08b6d37acdfe5cfd8e0eaeeb05f856
+Page 2: 2026-12-30T04:03:51.746Z to 2026-12-30T04:03:52.204Z, HTTP 200, SHA-256 1f162863bbb9a0cd794b5d11b33f023055a97cb647bbe1064e3a8eeac1fc17fe
+Page 3: 2026-12-30T04:03:52.206Z to 2026-12-30T04:03:52.470Z, HTTP 200, SHA-256 0d9bf9b8eb83fc11f7c01b60347d634d4d83186be5b161f909233ac49d70ae49
+Private snapshot SHA-256 (uncompressed): 1e7d546614c50c8038516a3b7f4b2a29f3942a9003a7762e0c6bf660fcd9890e
