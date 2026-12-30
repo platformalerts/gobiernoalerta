@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 075508650_FOLLOW_monasterior_EstrateMilitar_b1c2247cc3c7
+Change: FOLLOW (inferred from account IDs)
+Source: @monasterior (ID 2216589010) https://x.com/monasterior
+Target: @EstrateMilitar (ID 1621296139533258754) https://x.com/EstrateMilitar
+X account fields (JSON extract): {"id":"1621296139533258754","name":"Estrategias Militares","username":"EstrateMilitar"}
+Observed at (UTC): 2026-12-30T07:55:08.650Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2130
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T04:20:24.002Z to 2026-12-30T04:20:24.505Z, HTTP 200, SHA-256 60fbba5383960c610d61ef366ff927beaa13f9ef9268cfa2b319dab7991d7906
+Page 2: 2026-12-30T04:20:24.508Z to 2026-12-30T04:20:24.872Z, HTTP 200, SHA-256 53514225d0664dcc0d7c4a76d14e1f29f1ea60eef66ab73b06e1990cebdde583
+Page 3: 2026-12-30T04:20:24.876Z to 2026-12-30T04:20:25.148Z, HTTP 200, SHA-256 f7f006e0a4c0dce431f9921b54eb608b645ba24ef4e0a82a8103e1baae2c5bd7
+Private snapshot SHA-256 (uncompressed): 6932e8e6638c9b3d7132bab96941001ff0a1849a78678058f0c8a907c37dc158
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2131
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T07:55:07.499Z to 2026-12-30T07:55:07.920Z, HTTP 200, SHA-256 1cc5e1909501d03e00d5983d17acd7c8d703eea0b7cb1c3dc5745460dd12ea9d
+Page 2: 2026-12-30T07:55:07.925Z to 2026-12-30T07:55:08.348Z, HTTP 200, SHA-256 dc6ad3cc3b575196c6019c1a312b74d4bc7bdc11aea7c111cc9935e884a271b5
+Page 3: 2026-12-30T07:55:08.353Z to 2026-12-30T07:55:08.650Z, HTTP 200, SHA-256 cf37eb5614fce0951f9217d6fb2eabbda6f39e4302755ba92a728f00591c2fab
+Private snapshot SHA-256 (uncompressed): 068aa3c62ea6a99a712939af9bb9c08061be73c8538fa4ec72769d08ad24bd2d
