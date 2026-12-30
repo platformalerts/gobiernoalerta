@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 070807873_UNFOLLOW_teruelexiste__sinahbae__f222c6cc738f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @teruelexiste_ (ID 988813578588258304) https://x.com/teruelexiste_
+Target: @sinahbae_ (ID 2078912707793690624) https://x.com/sinahbae_
+X account fields (JSON extract): {"id":"2078912707793690624","name":"Sina 🦋","username":"sinahbae_"}
+Observed at (UTC): 2026-12-30T07:08:07.873Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1404
+GET https://api.twitter.com/2/users/988813578588258304/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T22:46:19.223Z to 2026-12-29T22:46:19.575Z, HTTP 200, SHA-256 381bd58ee9b102636e017d104c1ed533fd1de1b5947e7caae0c2ac3b4ae1f4b7
+Page 2: 2026-12-29T22:46:19.579Z to 2026-12-29T22:46:19.880Z, HTTP 200, SHA-256 a590d67df28bd9d043a3d8df1843bb2d0f4bb63aa8c0cc15b6acdfb81596f41e
+Private snapshot SHA-256 (uncompressed): 59de47fdd6360923cf4c0c4fad73007dc26bafda19985e7151ea6afbeb351b12
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1403
+GET https://api.twitter.com/2/users/988813578588258304/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T07:08:07.002Z to 2026-12-30T07:08:07.462Z, HTTP 200, SHA-256 3268822d98cbfd692882aa5996505f35a8ef154e38de271aee1268d918475e2b
+Page 2: 2026-12-30T07:08:07.467Z to 2026-12-30T07:08:07.873Z, HTTP 200, SHA-256 f3d043361a2f368c03bdce3790cac6e316e9075af80087de25afaabda4e40a24
+Private snapshot SHA-256 (uncompressed): 026f93ad5ebaa5fe67c6c5beff656344c94230a2b52bee7e89583446534f5f73
