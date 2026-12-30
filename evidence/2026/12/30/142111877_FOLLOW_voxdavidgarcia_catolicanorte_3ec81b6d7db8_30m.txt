@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142111877_FOLLOW_voxdavidgarcia_catolicanorte_3ec81b6d7db8.txt
+Original SHA-256: e269dcc2510e06c6125939cb8aa1856b30d2b0873a5685cf5a081a6837962a9c
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @catolicanorte (ID 2081045329428787200)
+Original observation (UTC): 2026-12-30T14:21:11.877Z
+Verified at (UTC): 2026-12-30T14:51:18.725Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:21:19.611Z
+Profile response SHA-256: 61a7898ec9c1fb42acc8354ed2e58f1cca0cfe4ce1c4607d4a75e5c1356ca2a3
+Latest visible post (UTC): 2026-12-30T13:25:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2870
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T14:51:16.870Z to 2026-12-30T14:51:17.321Z, HTTP 200, SHA-256 c32a365889ff273f7f34209b1407390b6bd5cb50da767030b3e39814e5dbe5d7
+Page 2: 2026-12-30T14:51:17.323Z to 2026-12-30T14:51:18.352Z, HTTP 200, SHA-256 1e3c7f83bab58ef2d4118eacb89fbf1c8962e2cfa2e706a44e9bca1b6131286b
+Page 3: 2026-12-30T14:51:18.356Z to 2026-12-30T14:51:18.725Z, HTTP 200, SHA-256 c20622088d5daced2d8008a11f0ef47ccfe3d94c3e89756c244d59d9faebe0ff
+Private snapshot SHA-256 (uncompressed): 356eaf2cb323fbf87ee0861b235c5dc0b3ef7ca03fa71d33fe4f0a6afca1013d
