@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193722100_UNFOLLOW_gonzalezpons_salvaoret_a65e968884ca.txt
+Original SHA-256: 814546e9c17251b533e45c69a76dbcfe40b2200ed472cfd40a6d1068fb184572
+Change: UNFOLLOW @gonzalezpons (ID 106231214) -> @salvaoret (ID 182870062)
+Original observation (UTC): 2026-12-30T19:37:22.100Z
+Verified at (UTC): 2026-12-30T20:07:27.649Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T19:37:27.329Z
+Profile response SHA-256: d6aba1d54891ba7a578c34d4d37e9437e6e201a1842bc88138aff134fd3ec03c
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5525
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T20:07:25.207Z to 2026-12-30T20:07:25.549Z, HTTP 200, SHA-256 cf90a5e6332ffcc388a24c712008c858f1be17f942d3348795697214a478baf5
+Page 2: 2026-12-30T20:07:25.551Z to 2026-12-30T20:07:25.940Z, HTTP 200, SHA-256 0fff7f8005c40c69e7951da86236685a26c045fb518f72eefbe8d96400b9a53f
+Page 3: 2026-12-30T20:07:25.945Z to 2026-12-30T20:07:26.387Z, HTTP 200, SHA-256 fc1e4df2d7ecbefc9e094ced36826ad5ed191ac6056767a0e1a9b08f6315175d
+Page 4: 2026-12-30T20:07:26.390Z to 2026-12-30T20:07:26.757Z, HTTP 200, SHA-256 189c99f29327dd903c1ff11e06acf40785107baf2901345eb5e64f6444451652
+Page 5: 2026-12-30T20:07:26.759Z to 2026-12-30T20:07:27.308Z, HTTP 200, SHA-256 2a12e3e94840ac6abdcf4421fe7517f252528db5d3af83d9645b3bfa025d9eb1
+Page 6: 2026-12-30T20:07:27.313Z to 2026-12-30T20:07:27.649Z, HTTP 200, SHA-256 848cac17371fe6f647364c2a31b62ea956daecab048d7a573c2e32e35f629775
+Private snapshot SHA-256 (uncompressed): bcfca167707e3b9137afba5437a73d6102101e15b7f3d35b71d6000fb355ba81
