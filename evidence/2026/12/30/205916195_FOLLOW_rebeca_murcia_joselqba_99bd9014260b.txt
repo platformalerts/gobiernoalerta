@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 205916195_FOLLOW_rebeca_murcia_joselqba_99bd9014260b
+Change: FOLLOW (inferred from account IDs)
+Source: @rebeca_murcia (ID 3324579407) https://x.com/rebeca_murcia
+Target: @joselqba (ID 2087131941690593280) https://x.com/joselqba
+X account fields (JSON extract): {"id":"2087131941690593280","name":"jose","username":"joselqba"}
+Observed at (UTC): 2026-12-30T20:59:16.195Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1846
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T20:39:32.320Z to 2026-12-29T20:39:32.699Z, HTTP 200, SHA-256 ed7f514f2a9a7123e804350c3903562f3a7df31d953303145e541622772d4108
+Page 2: 2026-12-29T20:39:32.701Z to 2026-12-29T20:39:33.042Z, HTTP 200, SHA-256 5941fd2d521462a4667fcc2384bd816cfbd64f8e7963f321cffc189ec9b9d887
+Private snapshot SHA-256 (uncompressed): 31e335e9f15372ffa79aeb9553c1274aac15201305ee983bd6ac3f9ec71427d3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1847
+GET https://api.twitter.com/2/users/3324579407/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T20:59:15.416Z to 2026-12-30T20:59:15.849Z, HTTP 200, SHA-256 e99b8157fc9b63af5f9c8dd46e10ba5aaa8b66da8add5a450951af47f8f45ebb
+Page 2: 2026-12-30T20:59:15.852Z to 2026-12-30T20:59:16.195Z, HTTP 200, SHA-256 1e8c77b147876bab375190c501ba6bca7694eda9ea3700822a181ae3d6dac0bb
+Private snapshot SHA-256 (uncompressed): 861dea7840f75b777d768351aa81a6e052d1bf39bdf6f895b99fc1b1806a58bd
