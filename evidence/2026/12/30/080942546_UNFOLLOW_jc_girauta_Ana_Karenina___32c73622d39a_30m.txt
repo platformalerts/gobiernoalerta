@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080942546_UNFOLLOW_jc_girauta_Ana_Karenina___32c73622d39a.txt
+Original SHA-256: b0219f980bc6df4dc707902b481e91030eb810173bfc8e9206eb6a4fe90611c5
+Change: UNFOLLOW @jc_girauta (ID 1833826504737738752) -> @Ana_Karenina__ (ID 1294711097971347462)
+Original observation (UTC): 2026-12-30T08:09:42.546Z
+Verified at (UTC): 2026-12-30T08:39:46.234Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T08:09:52.088Z
+Profile response SHA-256: 47b5b73b6dffc1eb247ceb913d0cd7032ce66c96acfd0a7415f9af2676182edf
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 925
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T08:39:45.854Z to 2026-12-30T08:39:46.234Z, HTTP 200, SHA-256 e593037adddd51e10a650f42a35f48ffe3e7f9207cf4faf0b5f97760914247ac
+Private snapshot SHA-256 (uncompressed): ccdc105310bffb4df63e34099464cb8d436e1909d79b083aa2f999807b19ce1c
