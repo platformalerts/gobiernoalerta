@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021331292_FOLLOW_iratxegarper_72mj777y7vmtrj_f3e017581660.txt
+Original SHA-256: 6a99eb962d31ab592608210e4b18673356d7455c0f00e1d68c7c30477a9f81ef
+Change: FOLLOW @iratxegarper (ID 900231078) -> @72mj777y7vmtrj (ID 2729563558)
+Original observation (UTC): 2026-12-30T02:13:31.292Z
+Verified at (UTC): 2026-12-30T02:43:33.491Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:13:39.073Z
+Profile response SHA-256: d82db4454e00b44d3d9ba4b8d6c877529f904e199dd10db0c4f7d20a420df109
+Latest visible post (UTC): 2026-12-30T01:58:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3451
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T02:43:31.778Z to 2026-12-30T02:43:32.214Z, HTTP 200, SHA-256 115cc419a33bcd76c7dcb917f948aa555e8906b3be9bff551e4971d554e44b33
+Page 2: 2026-12-30T02:43:32.220Z to 2026-12-30T02:43:32.643Z, HTTP 200, SHA-256 e24e099b16e010ca8d1b31ecf6109c2eaf4f5fa0de32e6b82364ecce67015acd
+Page 3: 2026-12-30T02:43:32.648Z to 2026-12-30T02:43:33.197Z, HTTP 200, SHA-256 4c92cabf014c846c90711268a83aa7dc359b47f17b32b96716c97fa285a40f3d
+Page 4: 2026-12-30T02:43:33.202Z to 2026-12-30T02:43:33.491Z, HTTP 200, SHA-256 624d3537c8822cb517867154afe1e4ee32c3ecfb136d63b3f37891faf455f2b5
+Private snapshot SHA-256 (uncompressed): 62ac7e1422244a5491beb2bec18d8a9eb9933e3d1c7c5f6ac03089c55a4171a7
