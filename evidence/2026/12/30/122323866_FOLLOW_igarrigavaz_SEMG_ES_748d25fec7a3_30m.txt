@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122323866_FOLLOW_igarrigavaz_SEMG_ES_748d25fec7a3.txt
+Original SHA-256: a371dea1ff2ce69af5ee3a5fd566fc243a39d14aed2d879f8845431e600c1b07
+Change: FOLLOW @igarrigavaz (ID 2876878144) -> @SEMG_ES (ID 403345343)
+Original observation (UTC): 2026-12-30T12:23:23.866Z
+Verified at (UTC): 2026-12-30T12:53:30.195Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T12:23:34.113Z
+Profile response SHA-256: 707adf1467c9a57a8fe3b999f24e599cb37fd17a9ed6248af6c8101768cd1d10
+Latest visible post (UTC): 2026-12-30T12:06:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2996
+GET https://api.twitter.com/2/users/2876878144/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T12:53:28.860Z to 2026-12-30T12:53:29.345Z, HTTP 200, SHA-256 367555264335a5c26d8ba9013a0e04b87b40c1fdc87bf4dd0bcff9bb850f08e8
+Page 2: 2026-12-30T12:53:29.347Z to 2026-12-30T12:53:29.797Z, HTTP 200, SHA-256 2549de46e3a513e025e6bdc25f45d264ea8e6f3c03517b29d02d072a448e3884
+Page 3: 2026-12-30T12:53:29.801Z to 2026-12-30T12:53:30.195Z, HTTP 200, SHA-256 3bb3c7be15bd1d87d3716d84c7c6e7a43769888b860562202b661f037f6ebb21
+Private snapshot SHA-256 (uncompressed): 6d14e120f9d845ff831b491f1d5e605679811231175b8e5b1f1ea27e058ec1e0
