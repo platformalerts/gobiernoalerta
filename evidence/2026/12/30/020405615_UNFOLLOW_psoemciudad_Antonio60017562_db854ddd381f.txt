@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 020405615_UNFOLLOW_psoemciudad_Antonio60017562_db854ddd381f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @psoemciudad (ID 1471119488158425091) https://x.com/psoemciudad
+Target: @Antonio60017562 (ID 705145820912467968) https://x.com/Antonio60017562
+X account fields (JSON extract): {"id":"705145820912467968","name":"Antonio Acuña\/♥️","username":"Antonio60017562"}
+Observed at (UTC): 2026-12-30T02:04:05.615Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1482
+GET https://api.twitter.com/2/users/1471119488158425091/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T21:02:26.453Z to 2026-12-29T21:02:26.872Z, HTTP 200, SHA-256 4cb487e46686c6b9f35b0658d227ff9a78556843385aff25a2472260643793b2
+Page 2: 2026-12-29T21:02:26.877Z to 2026-12-29T21:02:27.238Z, HTTP 200, SHA-256 5a4ebbe313d49fe4afb52180202337f8e4500b502994f58e561f6c484a89cf91
+Private snapshot SHA-256 (uncompressed): 81e345cd119962dd243db30d2f955c33aadb6a982ba555830439343f79049ade
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1481
+GET https://api.twitter.com/2/users/1471119488158425091/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T02:04:04.773Z to 2026-12-30T02:04:05.232Z, HTTP 200, SHA-256 a816afb280b45af052237cfa6a2ef32998af2ee1f389552569dfccf358d14687
+Page 2: 2026-12-30T02:04:05.236Z to 2026-12-30T02:04:05.615Z, HTTP 200, SHA-256 8398918b02e164c14beb019f48edfe8471195c484acc081047223819dec51a00
+Private snapshot SHA-256 (uncompressed): d9cee51eef85f227a67dfc06bb39abb2dafd1be7c5d01dd41bbe55f625d22478
