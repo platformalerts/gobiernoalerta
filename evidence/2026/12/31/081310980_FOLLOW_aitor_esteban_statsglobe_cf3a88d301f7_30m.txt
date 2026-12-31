@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081310980_FOLLOW_aitor_esteban_statsglobe_cf3a88d301f7.txt
+Original SHA-256: ceb2813131ada67439dee52887f28fa51dd28e777615db9c7181054ddb900d7b
+Change: FOLLOW @aitor_esteban (ID 158442670) -> @statsglobe (ID 1700839809990766592)
+Original observation (UTC): 2026-12-31T08:13:10.980Z
+Verified at (UTC): 2026-12-31T08:43:18.122Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T08:13:21.070Z
+Profile response SHA-256: e54eac87683c572c549b0ddef956409e7e3b9a5beb3227411d2514f511c7f43d
+Latest visible post (UTC): 2026-12-31T08:00:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1982
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T08:43:17.098Z to 2026-12-31T08:43:17.757Z, HTTP 200, SHA-256 6457ed798fbf6df0bd6f8033ea240f4097ae3ed85c3d52849a3b9eae2ae5d673
+Page 2: 2026-12-31T08:43:17.761Z to 2026-12-31T08:43:18.122Z, HTTP 200, SHA-256 9f4a05060ec597f442129f04a7543f06dc5b9c059bda3001dfca211c29222af4
+Private snapshot SHA-256 (uncompressed): 5c5c1e7d630c588d5d6f7aa2991cdfafb853c64cbf548896ab32b1a957f86d88
