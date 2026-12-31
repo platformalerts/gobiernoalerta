@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122816454_UNFOLLOW_mjosecatala_GuilleSantroc_b246f794b892.txt
+Original SHA-256: d3409c2a3f04a17ac3782a17c2673354d837a187be9b030e8ae986a2cb2457a5
+Change: UNFOLLOW @mjosecatala (ID 129861742) -> @GuilleSantroc (ID 178386200)
+Original observation (UTC): 2026-12-31T12:28:16.454Z
+Verified at (UTC): 2026-12-31T12:58:21.026Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T12:28:20.195Z
+Profile response SHA-256: 9f91a834c059b4ba2a3693083d604641e48aeda677b1f43ea1eb03bc71ab8089
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2326
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T12:58:19.951Z to 2026-12-31T12:58:20.302Z, HTTP 200, SHA-256 ebf0cc7970c6329329ae73281d15a23e0a106394dccab1f4ea808956ae25f677
+Page 2: 2026-12-31T12:58:20.307Z to 2026-12-31T12:58:20.726Z, HTTP 200, SHA-256 efc1150b168036a4b00d13a35fcce7dc80c76d8ea02eba2eaa45135c68a165a4
+Page 3: 2026-12-31T12:58:20.731Z to 2026-12-31T12:58:21.026Z, HTTP 200, SHA-256 1a5721f1e64591af3680100247e4fa813054efa5687bad972091c4309df7c0db
+Private snapshot SHA-256 (uncompressed): add373f7d6ced5c11fadacf375c6fd59f9ec54dd4d6f5bfe52bf3f5bc9d21ad2
