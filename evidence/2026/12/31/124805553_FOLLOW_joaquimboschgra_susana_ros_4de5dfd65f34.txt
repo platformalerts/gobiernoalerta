@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 124805553_FOLLOW_joaquimboschgra_susana_ros_4de5dfd65f34
+Change: FOLLOW (inferred from account IDs)
+Source: @joaquimboschgra (ID 337016752) https://x.com/joaquimboschgra
+Target: @susana_ros (ID 365957901) https://x.com/susana_ros
+X account fields (JSON extract): {"id":"365957901","name":"Susana Ros","username":"susana_ros"}
+Observed at (UTC): 2026-12-31T12:48:05.553Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2569
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T14:48:08.684Z to 2026-12-30T14:48:09.050Z, HTTP 200, SHA-256 9736386aa4d4af56753a22abc4ab81bec2f1646fd0a128ce684f4a09be11e72c
+Page 2: 2026-12-30T14:48:09.054Z to 2026-12-30T14:48:09.598Z, HTTP 200, SHA-256 bbc697b1d00619656f2ddef9c536ea3b84d1abb7612f565699371c1ac9d2fb66
+Page 3: 2026-12-30T14:48:09.605Z to 2026-12-30T14:48:09.886Z, HTTP 200, SHA-256 27a0cd4b8b08e00c32c02b6e42c9e62350aabb85c8d1f98a4315ef3350854e2f
+Private snapshot SHA-256 (uncompressed): 7413b2712dfba18c6fe15d301e0e345977d953a346185b89eb59a8f662462135
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2571
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T12:48:04.218Z to 2026-12-31T12:48:04.575Z, HTTP 200, SHA-256 83e3291bf49597930008086f546fa4faf9619c1b629bc1c63f188fa544803fa2
+Page 2: 2026-12-31T12:48:04.581Z to 2026-12-31T12:48:05.160Z, HTTP 200, SHA-256 aeaa20b7656481026036d983dea28de95dc754aba060a8288d77c74f4a015255
+Page 3: 2026-12-31T12:48:05.167Z to 2026-12-31T12:48:05.553Z, HTTP 200, SHA-256 d923eaa62d6cc8ac43bae0fac5c31480c898ed5da5184264bbc879637720abcd
+Private snapshot SHA-256 (uncompressed): 8367462cbb5596b728e11ff87f75b5b30b1ad46755db042610efa6867baae609
