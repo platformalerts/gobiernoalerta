@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230617592_FOLLOW_adrianbarbon_Llinguasturiana_9a329a890647.txt
+Original SHA-256: 6207d5ff4b4cb7fbc45661505cc50ef4bffe35aa5e74306a24e6d4235b187d60
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @Llinguasturiana (ID 842278991855783936)
+Original observation (UTC): 2026-12-31T23:06:17.592Z
+Verified at (UTC): 2026-12-31T23:36:20.632Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:06:25.240Z
+Profile response SHA-256: f779b57a0833b588806dfad91b9f95e89fc2489738d7032511b951688aebac14
+Latest visible post (UTC): 2026-12-31T20:39:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5180
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T23:36:18.308Z to 2026-12-31T23:36:18.692Z, HTTP 200, SHA-256 99df4c35b106bdb24b854a11d9471b1f2b30d64ba9ce5db6a53d6710d52f4855
+Page 2: 2026-12-31T23:36:18.694Z to 2026-12-31T23:36:19.108Z, HTTP 200, SHA-256 ee0552f987d658f8125872c94d81ddd56ebbdbfb332a6f8c3a948d26ec2ab981
+Page 3: 2026-12-31T23:36:19.110Z to 2026-12-31T23:36:19.476Z, HTTP 200, SHA-256 c8c91c6219c30d3270806599b0a4630a1eb29fb4b08b91a7c36bb7595103d780
+Page 4: 2026-12-31T23:36:19.483Z to 2026-12-31T23:36:19.975Z, HTTP 200, SHA-256 9aae9f5267d04f25965ab79c93634f83979024d491c71f855b473da5bb7f479c
+Page 5: 2026-12-31T23:36:19.977Z to 2026-12-31T23:36:20.405Z, HTTP 200, SHA-256 463622b80b4b0cda561d966e9017974995fc52d30eb7b2b21f71b2d734842649
+Page 6: 2026-12-31T23:36:20.408Z to 2026-12-31T23:36:20.632Z, HTTP 200, SHA-256 4dac7c9380cb2c8ec79ec99a2cd3d3562a335692aab07142162dc6b4f31e85f9
+Private snapshot SHA-256 (uncompressed): 28e118cc30b1f63d656f670c082cfbe668f3c0084a9e58586092ef44b359b905
