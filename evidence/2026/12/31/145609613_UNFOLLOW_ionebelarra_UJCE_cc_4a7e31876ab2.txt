@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 145609613_UNFOLLOW_ionebelarra_UJCE_cc_4a7e31876ab2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ionebelarra (ID 344739325) https://x.com/ionebelarra
+Target: @UJCE_cc (ID 241621305) https://x.com/UJCE_cc
+X account fields (JSON extract): {"id":"241621305","name":"Juventud Comunista","username":"UJCE_cc"}
+Observed at (UTC): 2026-12-31T14:56:09.613Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2893
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T07:48:03.420Z to 2026-12-31T07:48:03.767Z, HTTP 200, SHA-256 ca482cc989017638f4b8f71ff02873e0e3a58872ca55bdbbb4d81cc6c91dafed
+Page 2: 2026-12-31T07:48:03.773Z to 2026-12-31T07:48:04.185Z, HTTP 200, SHA-256 02eda03673b91244ef6544f7c9b2ceb6e65adf790bf8aed0bc3d389d333b6787
+Page 3: 2026-12-31T07:48:04.188Z to 2026-12-31T07:48:04.607Z, HTTP 200, SHA-256 b65342b5c3a4f21e20ecf1076a32b61256f6cd7786dba39852e95db528b6360d
+Private snapshot SHA-256 (uncompressed): 5ed2884000838abb4c9e701e034000e924b257df8d43914d8f8f775cd689f8ba
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2892
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T14:56:08.235Z to 2026-12-31T14:56:08.687Z, HTTP 200, SHA-256 ca482cc989017638f4b8f71ff02873e0e3a58872ca55bdbbb4d81cc6c91dafed
+Page 2: 2026-12-31T14:56:08.690Z to 2026-12-31T14:56:09.239Z, HTTP 200, SHA-256 02eda03673b91244ef6544f7c9b2ceb6e65adf790bf8aed0bc3d389d333b6787
+Page 3: 2026-12-31T14:56:09.243Z to 2026-12-31T14:56:09.613Z, HTTP 200, SHA-256 3d0675252e65cf38644097b52165c011db942a5504e35f00f6c6e2f68b969997
+Private snapshot SHA-256 (uncompressed): 6109d3c35b859949343a6ab133a17888e57d622b1df5de17efc4edf2d165e6b8
