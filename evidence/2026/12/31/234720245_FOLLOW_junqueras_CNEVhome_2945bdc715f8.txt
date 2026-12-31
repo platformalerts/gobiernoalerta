@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 234720245_FOLLOW_junqueras_CNEVhome_2945bdc715f8
+Change: FOLLOW (inferred from account IDs)
+Source: @junqueras (ID 31416615) https://x.com/junqueras
+Target: @CNEVhome (ID 1882353145097109504) https://x.com/CNEVhome
+X account fields (JSON extract): {"id":"1882353145097109504","name":"ChinaEV Home","username":"CNEVhome"}
+Observed at (UTC): 2026-12-31T23:47:20.245Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1366
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:12:05.008Z to 2026-12-30T17:12:05.379Z, HTTP 200, SHA-256 a3a5ba28fc922646b8440424abfd62c0125f6630a5fecba7627a4e71110727a9
+Page 2: 2026-12-30T17:12:05.386Z to 2026-12-30T17:12:05.712Z, HTTP 200, SHA-256 155e3c142c768050d04bd1c3c9287691430731af36594e30af7ab193d1235505
+Private snapshot SHA-256 (uncompressed): 2ab9500929ad22feca9f04c696da1145d057d6c0337021e739cd89de096f68ed
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1367
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T23:47:19.574Z to 2026-12-31T23:47:19.930Z, HTTP 200, SHA-256 02a81d392848a83e19c2c9945322e7222f829fa69149b39bdddfcf4357d70854
+Page 2: 2026-12-31T23:47:19.938Z to 2026-12-31T23:47:20.245Z, HTTP 200, SHA-256 0c0e573d887803801cb7a286c110e4895ed39e6a73c1c9bb9f0811b2423ca2ff
+Private snapshot SHA-256 (uncompressed): 8520ce723281e88b671b6f855e9ce970d33fb83e4628043cd296baf7a5cd04d4
