@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084310615_FOLLOW_adrianbarbon_mariojimenez_b6d2a0f5e90f.txt
+Original SHA-256: 5951ecc96b029e6685a29dc7046764122c3253d1adb8f81ba8a3d8be52daff49
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @mariojimenez (ID 16620623)
+Original observation (UTC): 2026-12-31T08:43:10.615Z
+Verified at (UTC): 2026-12-31T09:13:21.931Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T08:43:18.584Z
+Profile response SHA-256: 39453e1a6592245b1282b22fcd4422ca2866b78d10beda444e938f0288dbf865
+Latest visible post (UTC): 2026-12-30T21:00:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5177
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T09:13:19.841Z to 2026-12-31T09:13:20.323Z, HTTP 200, SHA-256 79bc15f552d2179ce0cca9deab6a072acb0c0289504d1203eaa185c487e35ade
+Page 2: 2026-12-31T09:13:20.325Z to 2026-12-31T09:13:20.655Z, HTTP 200, SHA-256 2a6a036f2e834d84d96dd77343b49fee5d97044ed7805a85a4d20423f35ab784
+Page 3: 2026-12-31T09:13:20.661Z to 2026-12-31T09:13:21.041Z, HTTP 200, SHA-256 322c1eec6012870705b22c71bf13e6180bb623ee786e6ae09aa0e5fb584b29e3
+Page 4: 2026-12-31T09:13:21.045Z to 2026-12-31T09:13:21.361Z, HTTP 200, SHA-256 a0f03b08879eb29e6ad53e9924f44975614aa71892fd836be32cd1c319e6048a
+Page 5: 2026-12-31T09:13:21.365Z to 2026-12-31T09:13:21.693Z, HTTP 200, SHA-256 fd18b9b3ddda2511256f2411939b5824fec5ec75ce3d5504938a7f830d680b04
+Page 6: 2026-12-31T09:13:21.697Z to 2026-12-31T09:13:21.931Z, HTTP 200, SHA-256 f36757a6518db37945a48a681434fba4f458b64236ba0e65d33f6a2c054c1399
+Private snapshot SHA-256 (uncompressed): a3e663549ce81012312b0739072864b9d212b278e35f354520406b6da7dd6c5f
