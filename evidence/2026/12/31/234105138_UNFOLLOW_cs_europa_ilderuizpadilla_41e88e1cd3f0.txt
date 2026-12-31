@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 234105138_UNFOLLOW_cs_europa_ilderuizpadilla_41e88e1cd3f0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cs_europa (ID 4891553673) https://x.com/cs_europa
+Target: @ilderuizpadilla (ID 1327527535) https://x.com/ilderuizpadilla
+X account fields (JSON extract): {"id":"1327527535","name":"Ilde Ruiz Padilla","username":"ilderuizpadilla"}
+Observed at (UTC): 2026-12-31T23:41:05.138Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 983
+GET https://api.twitter.com/2/users/4891553673/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T18:09:25.030Z to 2026-12-31T18:09:25.432Z, HTTP 200, SHA-256 980f938096ed999cc24c18850400997ed9d9fdb83c4db2ffed70117997e92e93
+Private snapshot SHA-256 (uncompressed): 48eb2b30797fb5672b44bf1def193386a2656dad094d6159fe176d39645e90fc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 982
+GET https://api.twitter.com/2/users/4891553673/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T23:41:04.639Z to 2026-12-31T23:41:05.138Z, HTTP 200, SHA-256 c0eb612fb73c297f8714c0c46f5e9a2b7da49bc9983c9159d71370c7e40afebb
+Private snapshot SHA-256 (uncompressed): 91bf883ea078c3aa95b2916d3f51396fddf853c84b7b21148858dabdb1c8a787
