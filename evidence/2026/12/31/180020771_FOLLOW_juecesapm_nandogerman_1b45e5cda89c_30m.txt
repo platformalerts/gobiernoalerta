@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180020771_FOLLOW_juecesapm_nandogerman_1b45e5cda89c.txt
+Original SHA-256: 85c69271aa7d817cd0e3ed787333daa1d17683fef2c81236303bc30d8a349937
+Change: FOLLOW @juecesapm (ID 2392695583) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-31T18:00:20.771Z
+Verified at (UTC): 2026-12-31T18:30:24.945Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T18:00:26.056Z
+Profile response SHA-256: 4cefd259a89e227387f06943bcefd4e17cbd75a5587f66968480ba7d92f0fc8c
+Latest visible post (UTC): 2026-12-31T17:57:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4836
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T18:30:22.856Z to 2026-12-31T18:30:23.445Z, HTTP 200, SHA-256 bf0ac6bc25e3406bf829cf969536089a4ae48f4473c0fd37a4c9b77ea4b4d96f
+Page 2: 2026-12-31T18:30:23.449Z to 2026-12-31T18:30:23.806Z, HTTP 200, SHA-256 92e7fe5bb7d853efd2be377fffb153f9b7ffd0e85b79cca8e8356af2fa953e30
+Page 3: 2026-12-31T18:30:23.809Z to 2026-12-31T18:30:24.195Z, HTTP 200, SHA-256 3ea51f1ae0c03700db0bac1f2936c382cd55dc46b73a72c2469641b16b143a5a
+Page 4: 2026-12-31T18:30:24.201Z to 2026-12-31T18:30:24.577Z, HTTP 200, SHA-256 edf013e1cb87c5d75fbd1226279cf64aa3c1b96c8a81af53ad5445698f4e33a9
+Page 5: 2026-12-31T18:30:24.580Z to 2026-12-31T18:30:24.945Z, HTTP 200, SHA-256 e6f7434bf4e8afab15c85354aa083693eef1b9fac22cc3db635bb6d91bfa4084
+Private snapshot SHA-256 (uncompressed): ba137125bd3a1d9fbee81e40651415682fe10be9c1b494c042dc306046660a1b
