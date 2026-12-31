@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 015016854_UNFOLLOW_jorditurull_JuntsxHostalric_5e21d5e75583
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jorditurull (ID 1070697151) https://x.com/jorditurull
+Target: @JuntsxHostalric (ID 1608884290367938560) https://x.com/JuntsxHostalric
+X account fields (JSON extract): {"id":"1608884290367938560","name":"Junts per Hostalric","username":"JuntsxHostalric"}
+Observed at (UTC): 2026-12-31T01:50:16.854Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4530
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T13:26:04.452Z to 2026-12-30T13:26:04.786Z, HTTP 200, SHA-256 619add072610ccb1ac14b9a6558fc38d70e68a2e826e3207939947383dddbe28
+Page 2: 2026-12-30T13:26:04.789Z to 2026-12-30T13:26:05.264Z, HTTP 200, SHA-256 e6bc3f1ee1f387ffe74325d3695b0293f3965535f73a3850409048899802da94
+Page 3: 2026-12-30T13:26:05.271Z to 2026-12-30T13:26:05.611Z, HTTP 200, SHA-256 c611c69cb6c2d3ec984aa1b4630f10cba421786b2d3a21d36c9e6ce2e9320a1e
+Page 4: 2026-12-30T13:26:05.616Z to 2026-12-30T13:26:06.155Z, HTTP 200, SHA-256 a3def11dea09e90756b2b9f6cfc688d045f84960d24b4a90da1cf9bcafa66c48
+Page 5: 2026-12-30T13:26:06.158Z to 2026-12-30T13:26:06.491Z, HTTP 200, SHA-256 5ae4c1ac36fca1bc2a943afa7df955f2d28208550aa72039611a374c8a08310c
+Private snapshot SHA-256 (uncompressed): bd9f307f23d8bb07d7424f38b543bcb9ad41ce8be0bb77ccc901e2d6e3dd944e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4529
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T01:50:15.151Z to 2026-12-31T01:50:15.484Z, HTTP 200, SHA-256 430d42a6590337ab1a86fd0399e59f8c587b4d4ba85a503e791b23c27f681215
+Page 2: 2026-12-31T01:50:15.487Z to 2026-12-31T01:50:15.840Z, HTTP 200, SHA-256 750a58feb111897148925546cdf17c7f4e14375e89336e9ab97cb298b153e762
+Page 3: 2026-12-31T01:50:15.844Z to 2026-12-31T01:50:16.185Z, HTTP 200, SHA-256 dac2358a7d05eec3ae29f8c3b1e9a958a34ef1912dd8e1eeeaf67c3816c0bd98
+Page 4: 2026-12-31T01:50:16.188Z to 2026-12-31T01:50:16.532Z, HTTP 200, SHA-256 a7cdbcf98192f1ccb555c91f721ba7820d811e7d2a687d2d349d89ec27dfd158
+Page 5: 2026-12-31T01:50:16.535Z to 2026-12-31T01:50:16.854Z, HTTP 200, SHA-256 169d00c7571537e066d452af4826d8eafc1193eccdb68e575481af67e7f58756
+Private snapshot SHA-256 (uncompressed): 32ef4f2b51c44a18a166fd3b4de6b19e60e46cbd96ddab3037424cc1417929a4
