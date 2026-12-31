@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152023270_FOLLOW_santi_mbarajas_nandogerman_35bae8af6ad3.txt
+Original SHA-256: f2dd1da853f59bbab6f3e6aa221604fec8b785588af19f7849d57d8c4e318cd3
+Change: FOLLOW @santi_mbarajas (ID 853997057656401921) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-31T15:20:23.270Z
+Verified at (UTC): 2026-12-31T15:50:29.525Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T15:20:29.156Z
+Profile response SHA-256: 51ec8eab26fd4fb5dbaa1c6c7d02d3cbdcdc9aec067ea114f87e04bfdd217bf4
+Latest visible post (UTC): 2026-12-31T15:19:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1246
+GET https://api.twitter.com/2/users/853997057656401921/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T15:50:28.865Z to 2026-12-31T15:50:29.250Z, HTTP 200, SHA-256 086190595a4822f12ed1231957e24f297387f0bb984f91c3f1fc3e5ae8be079f
+Page 2: 2026-12-31T15:50:29.253Z to 2026-12-31T15:50:29.525Z, HTTP 200, SHA-256 182fd3b4479e61ec710ab12a5a66badf5a058f9a2dda28693feb4a4f3c7da831
+Private snapshot SHA-256 (uncompressed): be9881bb4d90a9b5e339cbff7a22b9288dade8ebf79f960073704fb23b2c73ce
