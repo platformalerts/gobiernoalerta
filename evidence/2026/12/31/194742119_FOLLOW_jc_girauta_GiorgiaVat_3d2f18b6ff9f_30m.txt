@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194742119_FOLLOW_jc_girauta_GiorgiaVat_3d2f18b6ff9f.txt
+Original SHA-256: a4e671fa55d4c269ade4cb037e7bdbf15a20ae07cc10a358364cac70e6f9720d
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @GiorgiaVat (ID 1539521424242577409)
+Original observation (UTC): 2026-12-31T19:47:42.119Z
+Verified at (UTC): 2026-12-31T20:17:48.695Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T19:47:49.039Z
+Profile response SHA-256: 97010cddf41af2dc89698546b4d05d80a1f1c659bf659b2435b5c4d63fb39264
+Latest visible post (UTC): 2026-12-31T18:48:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 928
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:17:48.354Z to 2026-12-31T20:17:48.695Z, HTTP 200, SHA-256 5e431d352bcaf147f8c9eb00351b2c3c0561bde6b5c242ff20684dbe8f50ef0c
+Private snapshot SHA-256 (uncompressed): 3529f0bee4c67a8229133ca4d3aeba3845024aabe48cf4876850de644010a5df
