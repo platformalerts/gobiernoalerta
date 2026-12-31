@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 070408199_FOLLOW_aee_gob_ateneodesevilla_853c9e3dab12
+Change: FOLLOW (inferred from account IDs)
+Source: @aee_gob (ID 1666370460802490371) https://x.com/aee_gob
+Target: @ateneodesevilla (ID 374433194) https://x.com/ateneodesevilla
+X account fields (JSON extract): {"id":"374433194","name":"Ateneo de Sevilla","username":"ateneodesevilla"}
+Observed at (UTC): 2026-12-31T07:04:08.199Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 151
+GET https://api.twitter.com/2/users/1666370460802490371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T07:53:16.827Z to 2026-12-29T07:53:17.090Z, HTTP 200, SHA-256 bd159276ac0c94d3622bdd2dbcbc344df856711f8e88eb56aad027690355db39
+Private snapshot SHA-256 (uncompressed): da0db0980d64b60f87c3473268d59e1ed9bd44db1ceb78978a8fba4a7e53ed23
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 152
+GET https://api.twitter.com/2/users/1666370460802490371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T07:04:07.947Z to 2026-12-31T07:04:08.199Z, HTTP 200, SHA-256 fe0186c64056b9158acc582d54b45b9f9369ef2e084f2ce9e234bc0ee0b34d74
+Private snapshot SHA-256 (uncompressed): d7361e90283080d389762f81fcebd882b24b81a81998e51deb6a8ecd66761670
