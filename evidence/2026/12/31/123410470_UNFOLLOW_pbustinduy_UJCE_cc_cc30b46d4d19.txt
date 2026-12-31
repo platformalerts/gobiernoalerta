@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 123410470_UNFOLLOW_pbustinduy_UJCE_cc_cc30b46d4d19
+Change: UNFOLLOW (inferred from account IDs)
+Source: @pbustinduy (ID 597499972) https://x.com/pbustinduy
+Target: @UJCE_cc (ID 241621305) https://x.com/UJCE_cc
+X account fields (JSON extract): {"id":"241621305","name":"Juventud Comunista","username":"UJCE_cc"}
+Observed at (UTC): 2026-12-31T12:34:10.470Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3248
+GET https://api.twitter.com/2/users/597499972/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T00:16:30.702Z to 2026-12-31T00:16:31.104Z, HTTP 200, SHA-256 d55c01ac4e765725fd3005f3ff3730e16fed50ec70f885fa0c16a22b012f3352
+Page 2: 2026-12-31T00:16:31.107Z to 2026-12-31T00:16:31.451Z, HTTP 200, SHA-256 551dae42c6975057bae2595e60402575737ca219049f163eb54d7ced047e72c4
+Page 3: 2026-12-31T00:16:31.454Z to 2026-12-31T00:16:31.838Z, HTTP 200, SHA-256 8eb5d74ccfcfae12ad9c56d54122c3bcb930b3ba860d657c683a48317f08d6e5
+Page 4: 2026-12-31T00:16:31.842Z to 2026-12-31T00:16:32.109Z, HTTP 200, SHA-256 45d4c0e4601ef291844fb9cd389dec1d4722ab0a65cec1f0db40eb91dc497124
+Private snapshot SHA-256 (uncompressed): acc7646b7df19e52505da4fae066b8d48f4eb9889672840bd814c6ac20afa7ef
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3247
+GET https://api.twitter.com/2/users/597499972/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T12:34:08.985Z to 2026-12-31T12:34:09.360Z, HTTP 200, SHA-256 d3f8bc63678157b5f92c73111fe60e25febe45259088cc9c466eb3afaa1fce97
+Page 2: 2026-12-31T12:34:09.365Z to 2026-12-31T12:34:09.824Z, HTTP 200, SHA-256 551dae42c6975057bae2595e60402575737ca219049f163eb54d7ced047e72c4
+Page 3: 2026-12-31T12:34:09.830Z to 2026-12-31T12:34:10.204Z, HTTP 200, SHA-256 f1d7930dc6bcec39118f6211f4fe9cbebe761c7104dfa717e42a7dff92674ad3
+Page 4: 2026-12-31T12:34:10.210Z to 2026-12-31T12:34:10.470Z, HTTP 200, SHA-256 b19442e92011c4ea0854e82a493af36b0c3f0508cd003b4fa8f81ad31eac6ff7
+Private snapshot SHA-256 (uncompressed): 66af0cbaaec737ccc9975510d0cf5bf46b0846c488b4c77ea4f5d9d50238460c
