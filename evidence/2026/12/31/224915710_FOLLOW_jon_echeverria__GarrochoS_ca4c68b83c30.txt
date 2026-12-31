@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 224915710_FOLLOW_jon_echeverria__GarrochoS_ca4c68b83c30
+Change: FOLLOW (inferred from account IDs)
+Source: @jon_echeverria_ (ID 1184913506522546176) https://x.com/jon_echeverria_
+Target: @GarrochoS (ID 1300386336214577153) https://x.com/GarrochoS
+X account fields (JSON extract): {"id":"1300386336214577153","name":"Diego S. Garrocho","username":"GarrochoS"}
+Observed at (UTC): 2026-12-31T22:49:15.710Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1095
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T09:27:18.444Z to 2026-12-31T09:27:18.841Z, HTTP 200, SHA-256 c503fc03a901525b19a9c276a47a2a840d9844c8a2f80f42ef62206a31160094
+Page 2: 2026-12-31T09:27:18.844Z to 2026-12-31T09:27:19.073Z, HTTP 200, SHA-256 b8352c385e4e39f91e83e341691a98547a66a9e8802fa30e2b881cd34065e114
+Private snapshot SHA-256 (uncompressed): c29586dc9f5b48dde2bfce93b7ec22f6a49696e334c49a3792b37dbd3435a03c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1096
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T22:49:15.126Z to 2026-12-31T22:49:15.476Z, HTTP 200, SHA-256 0ed0691781b40ec6b788780af1f576b8affe656c70f8a69ef197c27e5fb5839f
+Page 2: 2026-12-31T22:49:15.480Z to 2026-12-31T22:49:15.710Z, HTTP 200, SHA-256 2cb98cd9be05ef15d49ea858aa3e63bb8c912103515102b76c0271a647a23b05
+Private snapshot SHA-256 (uncompressed): c13d66aa49a27150f9b1d7c37174d2c615af741f7963e40d76c2d6f7abbe4ebc
