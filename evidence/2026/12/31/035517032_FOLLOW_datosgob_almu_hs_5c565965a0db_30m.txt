@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035517032_FOLLOW_datosgob_almu_hs_5c565965a0db.txt
+Original SHA-256: b24840cf57c44f4558f704567ebf7cc414fca7fccc37f134694ed7d64c9782c3
+Change: FOLLOW @datosgob (ID 38187876) -> @almu_hs (ID 298641701)
+Original observation (UTC): 2026-12-31T03:55:17.032Z
+Verified at (UTC): 2026-12-31T04:25:28.040Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T03:55:20.098Z
+Profile response SHA-256: b16ab8028d6d39c7af23ee7ca38518c40a29418981a69ad39f5c4711b017736d
+Latest visible post (UTC): 2026-12-31T02:11:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2841
+GET https://api.twitter.com/2/users/38187876/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T04:25:26.859Z to 2026-12-31T04:25:27.272Z, HTTP 200, SHA-256 dcacc715424bcd619917b1ce8df55e1aab0f80453f6d9a2487abcc578165b6e4
+Page 2: 2026-12-31T04:25:27.275Z to 2026-12-31T04:25:27.659Z, HTTP 200, SHA-256 de91565531e5c4df08806ddf85b0b9665835c5277a647514090579c8204fa732
+Page 3: 2026-12-31T04:25:27.662Z to 2026-12-31T04:25:28.040Z, HTTP 200, SHA-256 c10f5b62a41f6450731ac7f9d50f19ff94bf1e1dcac8bf0bcfc8b8c18b5325c6
+Private snapshot SHA-256 (uncompressed): a440e80f37d7e71091c678e7fab3d74128d129de420f285c9a771a21ffaaf75d
