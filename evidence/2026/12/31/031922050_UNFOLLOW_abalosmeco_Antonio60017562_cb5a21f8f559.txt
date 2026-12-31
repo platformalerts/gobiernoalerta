@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 031922050_UNFOLLOW_abalosmeco_Antonio60017562_cb5a21f8f559
+Change: UNFOLLOW (inferred from account IDs)
+Source: @abalosmeco (ID 202372417) https://x.com/abalosmeco
+Target: @Antonio60017562 (ID 705145820912467968) https://x.com/Antonio60017562
+X account fields (JSON extract): {"id":"705145820912467968","name":"Antonio Acuña\/♥️","username":"Antonio60017562"}
+Observed at (UTC): 2026-12-31T03:19:22.050Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1999
+GET https://api.twitter.com/2/users/202372417/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T14:27:24.343Z to 2026-12-29T14:27:24.774Z, HTTP 200, SHA-256 3fcab98cdbe450776c34f6275bec7424a7880da9b336d4016719052dd664b763
+Page 2: 2026-12-29T14:27:24.778Z to 2026-12-29T14:27:25.161Z, HTTP 200, SHA-256 8c4e8c664b74e551121bee4f065c2a565be004763a4250462a28c18741a83d36
+Private snapshot SHA-256 (uncompressed): b8107f1cb4a0416a7f9dc7e3baa80a21b88b63a69904a266944f69efb999c795
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1998
+GET https://api.twitter.com/2/users/202372417/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T03:19:21.296Z to 2026-12-31T03:19:21.648Z, HTTP 200, SHA-256 32f8768a7497ca9080357de1f21920c4b95f4490fdb65c1c6bbba43bf7eb95d8
+Page 2: 2026-12-31T03:19:21.651Z to 2026-12-31T03:19:22.050Z, HTTP 200, SHA-256 790840c94ea1f893e8d6b0b4ccd130f645d8719d7f0ce2fd7f04e2eaf4e5ece3
+Private snapshot SHA-256 (uncompressed): ee35a187b2e3dda0992a485484ad3a7acccc9a1a3f91642af7a7d64ba8835cdf
