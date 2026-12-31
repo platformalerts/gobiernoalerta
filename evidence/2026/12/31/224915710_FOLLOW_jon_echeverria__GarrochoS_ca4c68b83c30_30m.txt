@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224915710_FOLLOW_jon_echeverria__GarrochoS_ca4c68b83c30.txt
+Original SHA-256: f6a7e41d6f92abf46b2ab49d19fbdd7c5ce22bd662b879b5f7d3dc7aa42d9e5f
+Change: FOLLOW @jon_echeverria_ (ID 1184913506522546176) -> @GarrochoS (ID 1300386336214577153)
+Original observation (UTC): 2026-12-31T22:49:15.710Z
+Verified at (UTC): 2026-12-31T23:19:18.558Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:49:22.426Z
+Profile response SHA-256: eb6881ccd4ed2060c569d4b302fcabd0fa850c774d01857fd84552c85a9ae28d
+Latest visible post (UTC): 2026-12-31T10:33:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1096
+GET https://api.twitter.com/2/users/1184913506522546176/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T23:19:17.850Z to 2026-12-31T23:19:18.300Z, HTTP 200, SHA-256 0ed0691781b40ec6b788780af1f576b8affe656c70f8a69ef197c27e5fb5839f
+Page 2: 2026-12-31T23:19:18.303Z to 2026-12-31T23:19:18.558Z, HTTP 200, SHA-256 2cb98cd9be05ef15d49ea858aa3e63bb8c912103515102b76c0271a647a23b05
+Private snapshot SHA-256 (uncompressed): 0713c2870dc31129cfade5eccb23662b1bf37e5c33801b210cf4a17f54c63f54
