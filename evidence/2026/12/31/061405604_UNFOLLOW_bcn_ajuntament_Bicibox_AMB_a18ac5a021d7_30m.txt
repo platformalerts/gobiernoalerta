@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061405604_UNFOLLOW_bcn_ajuntament_Bicibox_AMB_a18ac5a021d7.txt
+Original SHA-256: 853000f44999f74f207d9a64634cbc27a0ff1528cb9cfab078336168d1b83aea
+Change: UNFOLLOW @bcn_ajuntament (ID 423369901) -> @Bicibox_AMB (ID 211301471)
+Original observation (UTC): 2026-12-31T06:14:05.604Z
+Verified at (UTC): 2026-12-31T06:44:10.894Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T06:14:09.430Z
+Profile response SHA-256: 476c382b1d9bb1c395dc7db10e6f2d37c64cb6afacece6cf65927a510c3d94d5
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2299
+GET https://api.twitter.com/2/users/423369901/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T06:44:09.598Z to 2026-12-31T06:44:09.992Z, HTTP 200, SHA-256 bc7e9871da269405f055c273e9e3f5b008758883714018edc59fc3c647cd0227
+Page 2: 2026-12-31T06:44:09.995Z to 2026-12-31T06:44:10.332Z, HTTP 200, SHA-256 37781a71e0f55bfda7461c869423e273def6c9e438f2aaab027b557d398a2362
+Page 3: 2026-12-31T06:44:10.334Z to 2026-12-31T06:44:10.894Z, HTTP 200, SHA-256 1582c125f4304f4af790f9328c35d89d57b360d38902d130e3310a97e475043a
+Private snapshot SHA-256 (uncompressed): 961d4f09831af1da48e40fa52c8ef6b7904c2d6fe91bd670c69a51ec8d0a0e3b
