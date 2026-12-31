@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091808393_FOLLOW_jmrdezuribes_heyxgrace_55a0a77c269f.txt
+Original SHA-256: b570931aa8545079668025b408a499eb13bc541dd1ad605dfb6ca0dce8b455c7
+Change: FOLLOW @jmrdezuribes (ID 480581884) -> @heyxgrace (ID 2110655408620871680)
+Original observation (UTC): 2026-12-31T09:18:08.393Z
+Verified at (UTC): 2026-12-31T09:48:17.718Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T09:18:17.797Z
+Profile response SHA-256: 91af9c4d20374b2f8a82ee2575aa9940640d4c26f50711b42815a8945ffd0ea7
+Latest visible post (UTC): 2026-12-31T01:47:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6127
+GET https://api.twitter.com/2/users/480581884/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-31T09:48:14.904Z to 2026-12-31T09:48:15.297Z, HTTP 200, SHA-256 e9ae99bc54eb24c23897eda0c6cb2c9d44db02e4b15fd69d2fd86188e238917b
+Page 2: 2026-12-31T09:48:15.299Z to 2026-12-31T09:48:15.722Z, HTTP 200, SHA-256 d7e2dc51964095682b999f4b1a5388893b060dfc3515aef192d910fd1ed9b789
+Page 3: 2026-12-31T09:48:15.725Z to 2026-12-31T09:48:16.107Z, HTTP 200, SHA-256 0af4e712065913515289b4707bd88473cceafcc1cd5c9ee82fcf374bd84a5284
+Page 4: 2026-12-31T09:48:16.109Z to 2026-12-31T09:48:16.524Z, HTTP 200, SHA-256 ec02bf1ed95514dd5d1689b8297e8e3226cfdfcb7e629930965cc897184d8789
+Page 5: 2026-12-31T09:48:16.527Z to 2026-12-31T09:48:16.969Z, HTTP 200, SHA-256 cc8f9f9bed948ed15628090fafaaf8c0728805b8f945796a05293919a9de9adb
+Page 6: 2026-12-31T09:48:16.972Z to 2026-12-31T09:48:17.466Z, HTTP 200, SHA-256 8af39b32e07d768264fe15ad77b8c1f872a944688d30075736ce12243d5b0e94
+Page 7: 2026-12-31T09:48:17.469Z to 2026-12-31T09:48:17.718Z, HTTP 200, SHA-256 a5ffee949cbd35d8d5e3a37212a2c41ae4a15ee0b58579ab71b3431f95177d2f
+Private snapshot SHA-256 (uncompressed): d26a1479e9b47886c8bb3736025243ea811c2d7e714145749084256fab2010a4
