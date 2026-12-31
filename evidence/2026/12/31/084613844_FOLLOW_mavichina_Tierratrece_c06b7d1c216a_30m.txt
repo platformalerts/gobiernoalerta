@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084613844_FOLLOW_mavichina_Tierratrece_c06b7d1c216a.txt
+Original SHA-256: 178c5470fd8a16d6441779a4131032024120dfec0665f998b5ffb5e1229f78d0
+Change: FOLLOW @mavichina (ID 121173499) -> @Tierratrece (ID 194940752)
+Original observation (UTC): 2026-12-31T08:46:13.844Z
+Verified at (UTC): 2026-12-31T09:16:18.516Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T08:46:21.958Z
+Profile response SHA-256: f60ddbc093af1ef5e06e32d1e93e44edf08a484e9d233af799b30508d6a7dd3c
+Latest visible post (UTC): 2026-11-09T01:01:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4122
+GET https://api.twitter.com/2/users/121173499/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T09:16:16.875Z to 2026-12-31T09:16:17.228Z, HTTP 200, SHA-256 9de721de5916877453cf22c1cc503f9c8372c8c36fe3267f236cbe18e5f85e3a
+Page 2: 2026-12-31T09:16:17.230Z to 2026-12-31T09:16:17.593Z, HTTP 200, SHA-256 64026c70a571261949a373c1cc94219a13117894c74b89e2ae202e0d5fdc0cbb
+Page 3: 2026-12-31T09:16:17.598Z to 2026-12-31T09:16:17.950Z, HTTP 200, SHA-256 de95b251c1da5246a80873c58b4d29eae492639d67e5659eb9e1d6743e55c360
+Page 4: 2026-12-31T09:16:17.952Z to 2026-12-31T09:16:18.281Z, HTTP 200, SHA-256 2e9bebbd34e10e49d5f3aa4c42c5298cb52b7a41180254c8a2607ad70404baa0
+Page 5: 2026-12-31T09:16:18.284Z to 2026-12-31T09:16:18.516Z, HTTP 200, SHA-256 c7cd528f71e1a5532ac9ee3014ee5ce275cdca296f817f46ebd3c4a6fb14daf2
+Private snapshot SHA-256 (uncompressed): 20d85225afc2d99fd632878054052006c10f8afb31fa3d92d61c4ac91623ee16
