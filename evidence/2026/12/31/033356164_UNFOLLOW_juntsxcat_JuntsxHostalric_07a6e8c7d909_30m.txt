@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033356164_UNFOLLOW_juntsxcat_JuntsxHostalric_07a6e8c7d909.txt
+Original SHA-256: 6553c7eda62914dd15bb57420f4212afc42c699b7748ef030fd40805d80999a0
+Change: UNFOLLOW @juntsxcat (ID 748256028786032640) -> @JuntsxHostalric (ID 1608884290367938560)
+Original observation (UTC): 2026-12-31T03:33:56.164Z
+Verified at (UTC): 2026-12-31T04:04:00.662Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T03:33:57.077Z
+Profile response SHA-256: 16d38d96224321e4933b8f98aa7185f3f571883f9b50b9b719ab30da00a1d50f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 636
+GET https://api.twitter.com/2/users/748256028786032640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T04:04:00.386Z to 2026-12-31T04:04:00.662Z, HTTP 200, SHA-256 63dbcc94082d1e50ad28b7494797e00765377007a41f1bdfc1ad12e2ec18180b
+Private snapshot SHA-256 (uncompressed): 1399a502be000d3505256f507f6c3de1aefedbcdd8884bc14f86f8d255c4cbfb
