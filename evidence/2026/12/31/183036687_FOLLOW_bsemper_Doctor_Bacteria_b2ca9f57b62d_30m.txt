@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183036687_FOLLOW_bsemper_Doctor_Bacteria_b2ca9f57b62d.txt
+Original SHA-256: 98498b3d915861afc79ac41f38ea393d2a372086bd000e85b626da1e6f9cda73
+Change: FOLLOW @bsemper (ID 1151557338) -> @Doctor_Bacteria (ID 875071811951763456)
+Original observation (UTC): 2026-12-31T18:30:36.687Z
+Verified at (UTC): 2026-12-31T19:00:39.447Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T18:30:46.870Z
+Profile response SHA-256: 965435f5bb4896e852b1e56ba5c836c43b72f94a5430073ebc9a57631233a38c
+Latest visible post (UTC): 2026-12-31T09:07:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2830
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T19:00:37.994Z to 2026-12-31T19:00:38.476Z, HTTP 200, SHA-256 d59fe5bb2111b9c3c9ca7a12a3f358adb71d27666c144106a399b5333fb03cd8
+Page 2: 2026-12-31T19:00:38.479Z to 2026-12-31T19:00:38.968Z, HTTP 200, SHA-256 17f5ce21ca1aad63d37e01f06c26c689e668da91ebff7b7bfb1e3c98098c6e01
+Page 3: 2026-12-31T19:00:38.970Z to 2026-12-31T19:00:39.447Z, HTTP 200, SHA-256 4958dc27d371b707c161664cbe856c3075ae2e20131a9f106eef695392e4d298
+Private snapshot SHA-256 (uncompressed): 4c1f9e1b6bdb7ab0fd9e5edaec5b06d47cc2868d9f3ae63d5586745b22f28599
