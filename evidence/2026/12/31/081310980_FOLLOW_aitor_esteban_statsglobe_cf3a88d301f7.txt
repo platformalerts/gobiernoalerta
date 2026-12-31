@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 081310980_FOLLOW_aitor_esteban_statsglobe_cf3a88d301f7
+Change: FOLLOW (inferred from account IDs)
+Source: @aitor_esteban (ID 158442670) https://x.com/aitor_esteban
+Target: @statsglobe (ID 1700839809990766592) https://x.com/statsglobe
+X account fields (JSON extract): {"id":"1700839809990766592","name":"Stats Globe","username":"statsglobe"}
+Observed at (UTC): 2026-12-31T08:13:10.980Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1981
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T04:33:07.080Z to 2026-12-30T04:33:07.478Z, HTTP 200, SHA-256 9a0878b2732f64198233e0e431e066a9dc17fdfe003d8adb597b79694bd9075a
+Page 2: 2026-12-30T04:33:07.484Z to 2026-12-30T04:33:07.860Z, HTTP 200, SHA-256 40743e231013a9d90750b0288517e582e0298dac04edd928b0da4d11bed66d59
+Private snapshot SHA-256 (uncompressed): 03b51eeb3737c556c4f3878e7c394ffd6dbecc729dc80d2d020f1d8a55f4ca03
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1982
+GET https://api.twitter.com/2/users/158442670/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T08:13:10.088Z to 2026-12-31T08:13:10.628Z, HTTP 200, SHA-256 6457ed798fbf6df0bd6f8033ea240f4097ae3ed85c3d52849a3b9eae2ae5d673
+Page 2: 2026-12-31T08:13:10.632Z to 2026-12-31T08:13:10.980Z, HTTP 200, SHA-256 9f4a05060ec597f442129f04a7543f06dc5b9c059bda3001dfca211c29222af4
+Private snapshot SHA-256 (uncompressed): 31d889f6c14c6ab67adff898735b36156f04159dd404057eea218f5189c1236a
