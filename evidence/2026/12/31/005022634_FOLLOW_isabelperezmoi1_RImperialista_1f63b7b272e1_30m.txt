@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005022634_FOLLOW_isabelperezmoi1_RImperialista_1f63b7b272e1.txt
+Original SHA-256: 4a2ac37088c9ce538d1f33f3a039d63628cc30c88ef2f23638db166b8966dada
+Change: FOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @RImperialista (ID 1865712566736961536)
+Original observation (UTC): 2026-12-31T00:50:22.634Z
+Verified at (UTC): 2026-12-31T01:20:34.850Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T00:50:29.796Z
+Profile response SHA-256: a009ac21c736173a2bdd84d4b93f98a5654daacf9bb7c09b6d1ae8b020220d06
+Latest visible post (UTC): 2026-12-04T13:16:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4998
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T01:20:32.850Z to 2026-12-31T01:20:33.231Z, HTTP 200, SHA-256 049d673b4db44e0034242e65056a57019f37594b96ceeda3fb1a15181c51224b
+Page 2: 2026-12-31T01:20:33.235Z to 2026-12-31T01:20:33.589Z, HTTP 200, SHA-256 31d56ddb170c4fea7d5affa81d3eb4b4e07638242fcf5c1de1215519cff7693c
+Page 3: 2026-12-31T01:20:33.599Z to 2026-12-31T01:20:33.944Z, HTTP 200, SHA-256 2f0e63dd76360efbc7684ff91fe631a48e0c88f232d24c60052f677d6d04cddf
+Page 4: 2026-12-31T01:20:33.953Z to 2026-12-31T01:20:34.321Z, HTTP 200, SHA-256 810da94961930025b49feacc473b6057575acf97ebe22048ce4faed73e1fc682
+Page 5: 2026-12-31T01:20:34.326Z to 2026-12-31T01:20:34.850Z, HTTP 200, SHA-256 41aecfe403ed3018206ac1c9abcc19aecc2cbf7a50ad0a55ecd4250aecc90e38
+Private snapshot SHA-256 (uncompressed): aa6b054371245da6b5aaf7f38a8332b06b1f06c77620bb3800a31f33e4dac631
