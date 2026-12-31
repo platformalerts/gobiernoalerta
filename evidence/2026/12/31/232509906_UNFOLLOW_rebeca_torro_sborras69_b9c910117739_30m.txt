@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232509906_UNFOLLOW_rebeca_torro_sborras69_b9c910117739.txt
+Original SHA-256: ede604dc2812ac9935da0b9d64aefb45d510c8757c748a88f51a37c0fd3af8a8
+Change: UNFOLLOW @rebeca_torro (ID 98963212) -> @sborras69 (ID 2340061824)
+Original observation (UTC): 2026-12-31T23:25:09.906Z
+Verified at (UTC): 2026-12-31T23:55:19.949Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:25:17.928Z
+Profile response SHA-256: 6ee147d237b1626e676ae1c576385d6d2274d97ec49267cdf67d3bd031aa1edd
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4737
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T23:55:18.054Z to 2026-12-31T23:55:18.524Z, HTTP 200, SHA-256 27a8b85421170a8e7639db3ccd9763cd9f4002283d0f181800148d27b7f66152
+Page 2: 2026-12-31T23:55:18.527Z to 2026-12-31T23:55:18.914Z, HTTP 200, SHA-256 b4554fdf9dc167e564a4aca55473b5e7ff4762cbdad568a7689724014d1c5615
+Page 3: 2026-12-31T23:55:18.920Z to 2026-12-31T23:55:19.270Z, HTTP 200, SHA-256 dbd168b046d030dbc6d1b35254050308b979577ccb072bb99a35bb7748af64cb
+Page 4: 2026-12-31T23:55:19.274Z to 2026-12-31T23:55:19.633Z, HTTP 200, SHA-256 007a024e14c547ad92ef5f5ff09e4019ed67f57a3d606e941338d802edbb6282
+Page 5: 2026-12-31T23:55:19.634Z to 2026-12-31T23:55:19.949Z, HTTP 200, SHA-256 8ca52c8ca78057bc3d4d66d32c0ea7069c765f6e467728e26e10f3276f7fb79e
+Private snapshot SHA-256 (uncompressed): bce76962a12cfed6239a8fba6d2f54a6a3c073cbcbc424aa0305d95d829e747c
