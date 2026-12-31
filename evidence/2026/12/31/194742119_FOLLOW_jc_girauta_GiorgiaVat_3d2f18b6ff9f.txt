@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 194742119_FOLLOW_jc_girauta_GiorgiaVat_3d2f18b6ff9f
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @GiorgiaVat (ID 1539521424242577409) https://x.com/GiorgiaVat
+X account fields (JSON extract): {"id":"1539521424242577409","name":"Gió","username":"GiorgiaVat"}
+Observed at (UTC): 2026-12-31T19:47:42.119Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 927
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:28:11.630Z to 2026-12-30T18:28:12.323Z, HTTP 200, SHA-256 45a0ec740800d898b344bbedc54dbe6d392ffe177f8b4f8c60aae7c6507adb51
+Private snapshot SHA-256 (uncompressed): 984b97d33c99f39022aac319b16ddbc4d37ca3c2c450970ae357020eebfad006
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 928
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T19:47:41.772Z to 2026-12-31T19:47:42.119Z, HTTP 200, SHA-256 5e431d352bcaf147f8c9eb00351b2c3c0561bde6b5c242ff20684dbe8f50ef0c
+Private snapshot SHA-256 (uncompressed): 6f4e272ef939f85c9830fae3de6603399087ea60fb81888df8ac48c266f9c698
