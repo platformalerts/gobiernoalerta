@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173106750_UNFOLLOW_mjmonteroc_PupilaAzul_9f1d83f8553c.txt
+Original SHA-256: 098c7d1fe5fb93268fbf996914b2dfbdb79aa99fb3dc4ff05547dd4974174fe1
+Change: UNFOLLOW @mjmonteroc (ID 310187114) -> @PupilaAzul (ID 260634195)
+Original observation (UTC): 2026-12-31T17:31:06.750Z
+Verified at (UTC): 2026-12-31T18:01:09.196Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-31T17:31:14.344Z
+Profile response SHA-256: 0ac1bbe2e0125f24370e8f3be90a4fbc58293ca96dd6bdfe45f4a28f71bcf857
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 569
+GET https://api.twitter.com/2/users/310187114/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T18:01:08.862Z to 2026-12-31T18:01:09.196Z, HTTP 200, SHA-256 1e8d6dccfb920d5b9819412f9030aa25421176c3219ab55a3262ea2401de4d3f
+Private snapshot SHA-256 (uncompressed): 07a3f3a50644fe42de3afd2582af05ffc0f05d3cc8bd533f771b6d800767d587
