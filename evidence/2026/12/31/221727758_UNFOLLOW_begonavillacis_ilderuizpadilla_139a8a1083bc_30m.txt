@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221727758_UNFOLLOW_begonavillacis_ilderuizpadilla_139a8a1083bc.txt
+Original SHA-256: 6e0237c63adec52eb4b74d057f89ffae6e86b17084ae8c67d40c9af7e026ff75
+Change: UNFOLLOW @begonavillacis (ID 2765834914) -> @ilderuizpadilla (ID 1327527535)
+Original observation (UTC): 2026-12-31T22:17:27.758Z
+Verified at (UTC): 2026-12-31T22:47:29.441Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T22:17:34.024Z
+Profile response SHA-256: 4e42e5464976c93e9fd4f159d8bda2991ff68b96be68a0744c328216048439a1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2008
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T22:47:28.441Z to 2026-12-31T22:47:28.830Z, HTTP 200, SHA-256 6fc4aba1d63213d25a37d3f03e8ffaba530ac4f0152c35e55eb11dd0b8ea29b6
+Page 2: 2026-12-31T22:47:28.832Z to 2026-12-31T22:47:29.233Z, HTTP 200, SHA-256 4a914ada7f1856bab03ffa746c65af58e8bfdd2a2bffa7930e756a67e62d6242
+Page 3: 2026-12-31T22:47:29.238Z to 2026-12-31T22:47:29.441Z, HTTP 200, SHA-256 f45548ab5f4b043c5321980f46bf18a89df087fdb2bc2a589e5e1b59749869f4
+Private snapshot SHA-256 (uncompressed): 27952cb8b5335b058cd982d68c67aabbc8a236e94dfa850409857d37365db476
