@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 173106750_UNFOLLOW_mjmonteroc_PupilaAzul_9f1d83f8553c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mjmonteroc (ID 310187114) https://x.com/mjmonteroc
+Target: @PupilaAzul (ID 260634195) https://x.com/PupilaAzul
+X account fields (JSON extract): {"id":"260634195","name":"开云体育🥢乐鱼体育🏒世界杯买球🤑百家乐↩六合彩➰👢排列5🐔排列3♿欧宝体育🥡牛牛🧥麻将胡了","username":"PupilaAzul"}
+Observed at (UTC): 2026-12-31T17:31:06.750Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 570
+GET https://api.twitter.com/2/users/310187114/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T06:43:07.667Z to 2026-12-31T06:43:07.965Z, HTTP 200, SHA-256 46222db9e29bdc14a87246c5fdd3bb21d667ebfe436b4ec620956b1674d28c85
+Private snapshot SHA-256 (uncompressed): ffe5064afae552e5b5ac14a589cdfddd0eef451ab89e24709db653d5ca1ba92a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 569
+GET https://api.twitter.com/2/users/310187114/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T17:31:06.397Z to 2026-12-31T17:31:06.750Z, HTTP 200, SHA-256 1e8d6dccfb920d5b9819412f9030aa25421176c3219ab55a3262ea2401de4d3f
+Private snapshot SHA-256 (uncompressed): 390e4a90791f483e988c92b809208f9ed9c8f1f58109fb2c2f69f497d5adcb74
