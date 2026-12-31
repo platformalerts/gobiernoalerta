@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 190819217_FOLLOW_monasterior_Darkfibr3_d761f8667115
+Change: FOLLOW (inferred from account IDs)
+Source: @monasterior (ID 2216589010) https://x.com/monasterior
+Target: @Darkfibr3 (ID 1600010602528792577) https://x.com/Darkfibr3
+X account fields (JSON extract): {"id":"1600010602528792577","name":"DarkFibre","username":"Darkfibr3"}
+Observed at (UTC): 2026-12-31T19:08:19.217Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2131
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T07:55:07.499Z to 2026-12-30T07:55:07.920Z, HTTP 200, SHA-256 1cc5e1909501d03e00d5983d17acd7c8d703eea0b7cb1c3dc5745460dd12ea9d
+Page 2: 2026-12-30T07:55:07.925Z to 2026-12-30T07:55:08.348Z, HTTP 200, SHA-256 dc6ad3cc3b575196c6019c1a312b74d4bc7bdc11aea7c111cc9935e884a271b5
+Page 3: 2026-12-30T07:55:08.353Z to 2026-12-30T07:55:08.650Z, HTTP 200, SHA-256 cf37eb5614fce0951f9217d6fb2eabbda6f39e4302755ba92a728f00591c2fab
+Private snapshot SHA-256 (uncompressed): 068aa3c62ea6a99a712939af9bb9c08061be73c8538fa4ec72769d08ad24bd2d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2133
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T19:08:18.161Z to 2026-12-31T19:08:18.555Z, HTTP 200, SHA-256 7137b7106188edabf25a451ac8b5c11e1211c60d1d536e8ba511e94a28c3399c
+Page 2: 2026-12-31T19:08:18.559Z to 2026-12-31T19:08:18.942Z, HTTP 200, SHA-256 1231c8380e3400d39ad1f893034290e0313549261ffd46649d855555a99bd44c
+Page 3: 2026-12-31T19:08:18.946Z to 2026-12-31T19:08:19.217Z, HTTP 200, SHA-256 b900224fabe688028c1333851e9ca6b81b4487a1d6d97d75d148c082d8c1fade
+Private snapshot SHA-256 (uncompressed): 9aeabc6e9776debdd0a3f9bd5191df98ec0d952a66ed397fcde237bbf91016f0
