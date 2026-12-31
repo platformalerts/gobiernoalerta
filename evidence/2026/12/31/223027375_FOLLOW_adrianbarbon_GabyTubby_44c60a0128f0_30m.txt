@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223027375_FOLLOW_adrianbarbon_GabyTubby_44c60a0128f0.txt
+Original SHA-256: 18b2f7b1bd2f444e3a0804543e820ead4647f8d6e3becc1fe3d7417749f6c03f
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @GabyTubby (ID 1028995292153049090)
+Original observation (UTC): 2026-12-31T22:30:27.375Z
+Verified at (UTC): 2026-12-31T23:00:39.130Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:30:33.048Z
+Profile response SHA-256: 47c0a8517e5321ced06f9a7832dd996e3be154efbd76143b4192bcf9198537fe
+Latest visible post (UTC): 2026-12-31T22:20:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5180
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T23:00:36.854Z to 2026-12-31T23:00:37.214Z, HTTP 200, SHA-256 99df4c35b106bdb24b854a11d9471b1f2b30d64ba9ce5db6a53d6710d52f4855
+Page 2: 2026-12-31T23:00:37.217Z to 2026-12-31T23:00:37.610Z, HTTP 200, SHA-256 ee0552f987d658f8125872c94d81ddd56ebbdbfb332a6f8c3a948d26ec2ab981
+Page 3: 2026-12-31T23:00:37.614Z to 2026-12-31T23:00:38.024Z, HTTP 200, SHA-256 c8c91c6219c30d3270806599b0a4630a1eb29fb4b08b91a7c36bb7595103d780
+Page 4: 2026-12-31T23:00:38.030Z to 2026-12-31T23:00:38.487Z, HTTP 200, SHA-256 9aae9f5267d04f25965ab79c93634f83979024d491c71f855b473da5bb7f479c
+Page 5: 2026-12-31T23:00:38.493Z to 2026-12-31T23:00:38.856Z, HTTP 200, SHA-256 463622b80b4b0cda561d966e9017974995fc52d30eb7b2b21f71b2d734842649
+Page 6: 2026-12-31T23:00:38.860Z to 2026-12-31T23:00:39.130Z, HTTP 200, SHA-256 4dac7c9380cb2c8ec79ec99a2cd3d3562a335692aab07142162dc6b4f31e85f9
+Private snapshot SHA-256 (uncompressed): c3807f5d91b19c9361253cb9d0257812134b52801febf74fcc3fc7d742ba6700
