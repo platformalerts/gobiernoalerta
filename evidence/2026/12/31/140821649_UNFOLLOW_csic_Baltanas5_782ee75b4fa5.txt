@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 140821649_UNFOLLOW_csic_Baltanas5_782ee75b4fa5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @csic (ID 191143493) https://x.com/csic
+Target: @Baltanas5 (ID 1223240803562205184) https://x.com/Baltanas5
+X account fields (JSON extract): {"id":"1223240803562205184","name":"Baltanas","username":"Baltanas5"}
+Observed at (UTC): 2026-12-31T14:08:21.649Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2258
+GET https://api.twitter.com/2/users/191143493/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T02:50:12.073Z to 2026-12-31T02:50:12.414Z, HTTP 200, SHA-256 f2737c463627896c58371b7070d45b36edb1f6e3cc449e0a237936b934591e5b
+Page 2: 2026-12-31T02:50:12.419Z to 2026-12-31T02:50:12.871Z, HTTP 200, SHA-256 7c0d49a605ad65d056d4f0c3d1f0d6d9f870a1b82a1570fd941cbf8967ee6d0b
+Page 3: 2026-12-31T02:50:12.875Z to 2026-12-31T02:50:13.165Z, HTTP 200, SHA-256 33f57cb8c2ece1e9a91743701a8105be201834d153040e2487f61ccc66d42a34
+Private snapshot SHA-256 (uncompressed): f0b42da9551f488932427f68c77b372685b4622deec238fde4470c3db4380508
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2257
+GET https://api.twitter.com/2/users/191143493/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T14:08:20.447Z to 2026-12-31T14:08:20.883Z, HTTP 200, SHA-256 3e14c56972c4771938493b8261519b4f418ba64c78120b655be3c055867ca184
+Page 2: 2026-12-31T14:08:20.886Z to 2026-12-31T14:08:21.343Z, HTTP 200, SHA-256 eca69b985fb5fdd40f2ab2c5c7d85da2074a3ecd152308e968239e0481dff030
+Page 3: 2026-12-31T14:08:21.347Z to 2026-12-31T14:08:21.649Z, HTTP 200, SHA-256 824cec953631f06c15bc89a03e0deac4c55918dd771fa41dc8421ec72aeb63df
+Private snapshot SHA-256 (uncompressed): 49bd3be76537e15a530face1ce8e6c941e9603889efadc9aea82b7c6d07da295
