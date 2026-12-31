@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073613589_FOLLOW_alejandrotgn_LaMadreDeSatan_2f53655c088d.txt
+Original SHA-256: 5901de50c70fa5a8b0c64599f2137d08d48aae601740d43d6fcc751efc923208
+Change: FOLLOW @alejandrotgn (ID 241043904) -> @LaMadreDeSatan (ID 1400034025671204865)
+Original observation (UTC): 2026-12-31T07:36:13.589Z
+Verified at (UTC): 2026-12-31T08:06:26.927Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T07:36:19.185Z
+Profile response SHA-256: a4aee4a201a56dee2a3375d4feda780b368704ff62a65aed3bb20d87caa38b4e
+Latest visible post (UTC): 2026-12-30T22:45:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7103
+GET https://api.twitter.com/2/users/241043904/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-31T08:06:23.856Z to 2026-12-31T08:06:24.211Z, HTTP 200, SHA-256 a096d6d846e981e40bd47c75059d1651743674e4460215f313bea525c0870dc9
+Page 2: 2026-12-31T08:06:24.214Z to 2026-12-31T08:06:24.686Z, HTTP 200, SHA-256 cd0c359b965e47eb5486b5b2148b28fa323736d0274f6fac2b1acd94ee215d51
+Page 3: 2026-12-31T08:06:24.694Z to 2026-12-31T08:06:25.078Z, HTTP 200, SHA-256 0490499a485005d29b28f114c44f157575145d876c24b118df4e5477d8df69d6
+Page 4: 2026-12-31T08:06:25.085Z to 2026-12-31T08:06:25.487Z, HTTP 200, SHA-256 3aaad7c7f2500563598b65143457febfe3c8cb232ea59daa1f09de245c25810d
+Page 5: 2026-12-31T08:06:25.491Z to 2026-12-31T08:06:25.852Z, HTTP 200, SHA-256 1f0313f9cc48c323f6d546fc1c2af28c0cc8c479ec23e426edc8abafa988ee3c
+Page 6: 2026-12-31T08:06:25.855Z to 2026-12-31T08:06:26.285Z, HTTP 200, SHA-256 9120bb3a4b69907a61277508e590a02fc1eb3b95057dc33305451c817182d11e
+Page 7: 2026-12-31T08:06:26.290Z to 2026-12-31T08:06:26.689Z, HTTP 200, SHA-256 db6c7b3eb62c9111f31e2f34fda9448a657fcb004b2391545db6d36fad6d9445
+Page 8: 2026-12-31T08:06:26.695Z to 2026-12-31T08:06:26.927Z, HTTP 200, SHA-256 ee1c88b80893498e3863ac6ac9e91fb7c31d047deb476c64a66254cd76e0e619
+Private snapshot SHA-256 (uncompressed): ca3b4fa96998d98de93bf6c60a1dd73610554fc63d3a51f48de2f38bcb2d9ae6
