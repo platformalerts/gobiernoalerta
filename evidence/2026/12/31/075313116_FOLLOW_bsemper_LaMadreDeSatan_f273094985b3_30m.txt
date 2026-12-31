@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075313116_FOLLOW_bsemper_LaMadreDeSatan_f273094985b3.txt
+Original SHA-256: fa6edfdd01cf15988219e2d76b999c275934d389b60c88b7c63e1ce8ce2a40c6
+Change: FOLLOW @bsemper (ID 1151557338) -> @LaMadreDeSatan (ID 1400034025671204865)
+Original observation (UTC): 2026-12-31T07:53:13.116Z
+Verified at (UTC): 2026-12-31T08:23:15.972Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T07:53:19.066Z
+Profile response SHA-256: a4aee4a201a56dee2a3375d4feda780b368704ff62a65aed3bb20d87caa38b4e
+Latest visible post (UTC): 2026-12-30T22:45:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2831
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T08:23:14.879Z to 2026-12-31T08:23:15.231Z, HTTP 200, SHA-256 e77f7396f3a51d5edd7dc9b585eac095301ad8967c90f746a5fb8857034f522f
+Page 2: 2026-12-31T08:23:15.234Z to 2026-12-31T08:23:15.573Z, HTTP 200, SHA-256 17f5ce21ca1aad63d37e01f06c26c689e668da91ebff7b7bfb1e3c98098c6e01
+Page 3: 2026-12-31T08:23:15.577Z to 2026-12-31T08:23:15.972Z, HTTP 200, SHA-256 806b81580653ffa014544bb9737db27ee7597e821d15bd665350f9a2b0b5c555
+Private snapshot SHA-256 (uncompressed): 8c6b9f32218744dc030b096ccd0f02dde8deaea8635935188630631ec18e1f21
