@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114418239_FOLLOW_victorcaminovlc_gascondaniel_a3b51423efcd.txt
+Original SHA-256: 8b03ed4d7c2cf57464fc04ddcdadd33e5b3f7d65f43130fb666c57b6bf562448
+Change: FOLLOW @victorcaminovlc (ID 295284777) -> @gascondaniel (ID 248744981)
+Original observation (UTC): 2026-12-31T11:44:18.239Z
+Verified at (UTC): 2026-12-31T12:14:21.265Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T11:44:22.683Z
+Profile response SHA-256: 2249f998a6d4bb15437957690f67d9f15ea7ae918c4ccdcb5155efb68bad45f3
+Latest visible post (UTC): 2026-12-31T09:25:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3620
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T12:14:19.854Z to 2026-12-31T12:14:20.213Z, HTTP 200, SHA-256 3908ca6e08b95ef6a0928845bb8be33986978980e2b67d02b0ec2ae1604ff223
+Page 2: 2026-12-31T12:14:20.216Z to 2026-12-31T12:14:20.606Z, HTTP 200, SHA-256 8e4754cd901dbcaf879b405b448f8a6bde2055ce269d516d060c00f7f883f6dc
+Page 3: 2026-12-31T12:14:20.611Z to 2026-12-31T12:14:20.936Z, HTTP 200, SHA-256 c3b4c67fb795e5977b32014b1d5cb3daa68d93732d817e9b90692216aaa644dd
+Page 4: 2026-12-31T12:14:20.939Z to 2026-12-31T12:14:21.265Z, HTTP 200, SHA-256 583c24d5bd7bd7a0e10ffa71177da43c498c4928881f189f731271e4c588321b
+Private snapshot SHA-256 (uncompressed): 3d5fd807a623e45f9056c59f8260c2fdb6917dd2f34091b30681eabaa46474a1
