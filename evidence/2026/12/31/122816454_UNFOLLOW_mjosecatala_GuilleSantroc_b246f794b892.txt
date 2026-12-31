@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 122816454_UNFOLLOW_mjosecatala_GuilleSantroc_b246f794b892
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mjosecatala (ID 129861742) https://x.com/mjosecatala
+Target: @GuilleSantroc (ID 178386200) https://x.com/GuilleSantroc
+X account fields (JSON extract): {"id":"178386200","name":"Guille Gran","username":"GuilleSantroc"}
+Observed at (UTC): 2026-12-31T12:28:16.454Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2327
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T19:17:14.097Z to 2026-12-30T19:17:14.464Z, HTTP 200, SHA-256 ebf0cc7970c6329329ae73281d15a23e0a106394dccab1f4ea808956ae25f677
+Page 2: 2026-12-30T19:17:14.466Z to 2026-12-30T19:17:14.815Z, HTTP 200, SHA-256 efc1150b168036a4b00d13a35fcce7dc80c76d8ea02eba2eaa45135c68a165a4
+Page 3: 2026-12-30T19:17:14.817Z to 2026-12-30T19:17:15.075Z, HTTP 200, SHA-256 4d81d5e00acc1a55ff303f8145066890a75f1dc7401eac0b16a2cef335ca4272
+Private snapshot SHA-256 (uncompressed): 0518de275bf054c4835d7c26fc51ce2e67180dc3d3119b4164a47e889a93bc2a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2326
+GET https://api.twitter.com/2/users/129861742/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T12:28:15.425Z to 2026-12-31T12:28:15.808Z, HTTP 200, SHA-256 ebf0cc7970c6329329ae73281d15a23e0a106394dccab1f4ea808956ae25f677
+Page 2: 2026-12-31T12:28:15.812Z to 2026-12-31T12:28:16.159Z, HTTP 200, SHA-256 efc1150b168036a4b00d13a35fcce7dc80c76d8ea02eba2eaa45135c68a165a4
+Page 3: 2026-12-31T12:28:16.161Z to 2026-12-31T12:28:16.454Z, HTTP 200, SHA-256 1a5721f1e64591af3680100247e4fa813054efa5687bad972091c4309df7c0db
+Private snapshot SHA-256 (uncompressed): d66ef7b4a3f39f4d5ce03b8c25e4555c02dde617bed83b05a56da3e5e8c00fc6
