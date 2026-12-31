@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 234005807_UNFOLLOW_enriquesantiago_UJCE_cc_c77221358d70
+Change: UNFOLLOW (inferred from account IDs)
+Source: @enriquesantiago (ID 293012562) https://x.com/enriquesantiago
+Target: @UJCE_cc (ID 241621305) https://x.com/UJCE_cc
+X account fields (JSON extract): {"id":"241621305","name":"Juventud Comunista","username":"UJCE_cc"}
+Observed at (UTC): 2026-12-31T23:40:05.807Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2358
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T01:52:14.912Z to 2026-12-31T01:52:15.261Z, HTTP 200, SHA-256 037c9f55930ecf639c377c37807b8f36c6b8fab5839d6c72304ff9f5c09e1f5d
+Page 2: 2026-12-31T01:52:15.265Z to 2026-12-31T01:52:15.597Z, HTTP 200, SHA-256 ce2d2e9f5835f0dc366c0b223d2121cc0069ea99e439e14477df87ebbb72dfbd
+Page 3: 2026-12-31T01:52:15.599Z to 2026-12-31T01:52:15.871Z, HTTP 200, SHA-256 f441a0936a89a256a4a567a06bf343a7c343d64dc66c6804befcbba76cfd128d
+Private snapshot SHA-256 (uncompressed): 1f89556e52cb72772aa76d5986923bc4ffc00df7e26974e9155af8814ab88dd7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2357
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T23:40:04.712Z to 2026-12-31T23:40:05.109Z, HTTP 200, SHA-256 037c9f55930ecf639c377c37807b8f36c6b8fab5839d6c72304ff9f5c09e1f5d
+Page 2: 2026-12-31T23:40:05.115Z to 2026-12-31T23:40:05.520Z, HTTP 200, SHA-256 ce2d2e9f5835f0dc366c0b223d2121cc0069ea99e439e14477df87ebbb72dfbd
+Page 3: 2026-12-31T23:40:05.523Z to 2026-12-31T23:40:05.807Z, HTTP 200, SHA-256 28a83e176294a81d371a6f4022fa2966469e6d0493bb73429c48f88bb37ae23b
+Private snapshot SHA-256 (uncompressed): 716523b5940d5f0be85383f3bfa95844838c50511dd750000f8d1e4c15ee4daf
