@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 061405604_UNFOLLOW_bcn_ajuntament_Bicibox_AMB_a18ac5a021d7
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bcn_ajuntament (ID 423369901) https://x.com/bcn_ajuntament
+Target: @Bicibox_AMB (ID 211301471) https://x.com/Bicibox_AMB
+X account fields (JSON extract): {"id":"211301471","name":"Bicibox_AMB","username":"Bicibox_AMB"}
+Observed at (UTC): 2026-12-31T06:14:05.604Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2300
+GET https://api.twitter.com/2/users/423369901/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T08:59:11.366Z to 2026-12-30T08:59:11.842Z, HTTP 200, SHA-256 67782e26c67c3172faca70eaae9e8613f8770ce1dbfb849bcfd29ce787bd7969
+Page 2: 2026-12-30T08:59:11.845Z to 2026-12-30T08:59:12.288Z, HTTP 200, SHA-256 f2f0ece2a1533d2d4de9c2a7c5d624eff46f73d326f1ca2426270d024d376013
+Page 3: 2026-12-30T08:59:12.295Z to 2026-12-30T08:59:12.555Z, HTTP 200, SHA-256 10a07254c850cd02a0d0c6f49820a9e4fa877841e3d3af17db7ac6debd41992c
+Private snapshot SHA-256 (uncompressed): 39f72fca92a7a6b97ca85238764e3a5324b765dc4e5fa968b7f771f8f0cbb5c4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2299
+GET https://api.twitter.com/2/users/423369901/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T06:14:04.530Z to 2026-12-31T06:14:04.855Z, HTTP 200, SHA-256 bc7e9871da269405f055c273e9e3f5b008758883714018edc59fc3c647cd0227
+Page 2: 2026-12-31T06:14:04.860Z to 2026-12-31T06:14:05.253Z, HTTP 200, SHA-256 37781a71e0f55bfda7461c869423e273def6c9e438f2aaab027b557d398a2362
+Page 3: 2026-12-31T06:14:05.259Z to 2026-12-31T06:14:05.604Z, HTTP 200, SHA-256 1582c125f4304f4af790f9328c35d89d57b360d38902d130e3310a97e475043a
+Private snapshot SHA-256 (uncompressed): 1099bf2a4d7e1cd0afe53f4d79c938fc031657e0f8ef5cd062e07f27ececa4e1
