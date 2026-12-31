@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 131214580_UNFOLLOW_jorgebuxade_NOTICIASTaiwan_7baebe17b920.txt
+Original SHA-256: 126704c12cf77e48e8af0bbed4c6d69f1cf42eb192c91189bcecc43ebf91bf6a
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @NOTICIASTaiwan (ID 128830350)
+Original observation (UTC): 2026-12-31T13:12:14.580Z
+Verified at (UTC): 2026-12-31T13:42:23.846Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T13:12:18.255Z
+Profile response SHA-256: 8e5897c4006a6da404c1269eeed45cb1fd041d527c6c2c80d58ed977138fc6bc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6329
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-31T13:42:20.848Z to 2026-12-31T13:42:21.278Z, HTTP 200, SHA-256 af02137cfa406923961a279db93e35b25a5a65e458209fc7e7ce19e5f1a7e6c1
+Page 2: 2026-12-31T13:42:21.282Z to 2026-12-31T13:42:21.649Z, HTTP 200, SHA-256 7d791ee1ea390140d5aab732542a1eff86ceddc996f36de53e2610811ffa1417
+Page 3: 2026-12-31T13:42:21.656Z to 2026-12-31T13:42:22.015Z, HTTP 200, SHA-256 a51e1a5408d4bf551630a88285b8a5db24cb0bdb32db2e6abcee954da18d7500
+Page 4: 2026-12-31T13:42:22.020Z to 2026-12-31T13:42:22.474Z, HTTP 200, SHA-256 8511974e71178b13e3bb46db00c94a70a9cfba95f0a2c69ba91c6f3292f169da
+Page 5: 2026-12-31T13:42:22.488Z to 2026-12-31T13:42:22.917Z, HTTP 200, SHA-256 14bc7ac078cd9bbb9d3206e12bfa961d9034f327b53b3ed6d51b6f71f3606e22
+Page 6: 2026-12-31T13:42:22.921Z to 2026-12-31T13:42:23.536Z, HTTP 200, SHA-256 7b6f90b85640a2dfe8a64af8336748201e4367e4bac4a89d34db0a51bf55c781
+Page 7: 2026-12-31T13:42:23.540Z to 2026-12-31T13:42:23.846Z, HTTP 200, SHA-256 2053e263f22811b2a2041c4aa2b9d53feb8524fe08c2606e7b2d2494f2b94b3b
+Private snapshot SHA-256 (uncompressed): c1de94fa8aabca64e020b0cc2bc90e65eff503e58178163adce410f97a072b14
