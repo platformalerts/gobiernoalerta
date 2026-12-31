@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 193812815_FOLLOW_f_armengol_GemmaMarchena_b6456190b9aa
+Change: FOLLOW (inferred from account IDs)
+Source: @f_armengol (ID 466593375) https://x.com/f_armengol
+Target: @GemmaMarchena (ID 242240839) https://x.com/GemmaMarchena
+X account fields (JSON extract): {"id":"242240839","name":"Gemma Marchena","username":"GemmaMarchena"}
+Observed at (UTC): 2026-12-31T19:38:12.815Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3133
+GET https://api.twitter.com/2/users/466593375/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T13:39:15.132Z to 2026-12-30T13:39:15.523Z, HTTP 200, SHA-256 c726a1735dba4e3d568aa39c5eb543ae404d4f5bbc96f5649fa650e4e8bc2515
+Page 2: 2026-12-30T13:39:15.525Z to 2026-12-30T13:39:15.893Z, HTTP 200, SHA-256 532baa77966556563f37ebe18cd708ce10434a8fffe2b7bdddb41c1cb9a03ee1
+Page 3: 2026-12-30T13:39:15.896Z to 2026-12-30T13:39:16.609Z, HTTP 200, SHA-256 b575c73515a4dee9b337c93b664c4a5267e7f44dbb61ce1e985eb123520a5848
+Page 4: 2026-12-30T13:39:16.613Z to 2026-12-30T13:39:16.867Z, HTTP 200, SHA-256 0886db8ab9207c4db198264cbf9e15b9a2ff0bb16af55f1fbd5d8d4843c1ffd1
+Private snapshot SHA-256 (uncompressed): c68dac37c0461b7b018fdb01f3512effca700fb1deace9d3d4cb7c364be4e01b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3134
+GET https://api.twitter.com/2/users/466593375/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T19:38:11.399Z to 2026-12-31T19:38:11.784Z, HTTP 200, SHA-256 c17e6b543155e3912e8e065dcef41ed91e5126326f095213d147b57955b5de69
+Page 2: 2026-12-31T19:38:11.787Z to 2026-12-31T19:38:12.190Z, HTTP 200, SHA-256 d0f480aeb2e40d3525ee9675375381f26fd1152140e40b7a58d713d9796ab92e
+Page 3: 2026-12-31T19:38:12.196Z to 2026-12-31T19:38:12.572Z, HTTP 200, SHA-256 edfcf75777a164212cddfd2c4715fdc4b8bdcb1b271e179e829bf09d68550e71
+Page 4: 2026-12-31T19:38:12.574Z to 2026-12-31T19:38:12.815Z, HTTP 200, SHA-256 3416f4bcd4da1a1b509cf5fb99a0752de868e6f942ced8f1ca561794fb655389
+Private snapshot SHA-256 (uncompressed): b121028d34930feca69fdf8b2f0aed88cbb56007b1f5ad8db102f47de0b9beea
