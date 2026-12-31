@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224513651_FOLLOW_juan_ggallardo_futureofads_77efeba1567c.txt
+Original SHA-256: 2165c056b37a561b20e58a77b1cd83858fa9c16d5db9bfd182dcb7621798a8fd
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @futureofads (ID 1507459987160842241)
+Original observation (UTC): 2026-12-31T22:45:13.651Z
+Verified at (UTC): 2026-12-31T23:15:19.371Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:45:20.042Z
+Profile response SHA-256: 0ffe550066420473addcb7a55d2183c120cd56b3e99d6e43e3571187fc077066
+Latest visible post (UTC): 2026-12-31T13:56:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3437
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T23:15:17.873Z to 2026-12-31T23:15:18.262Z, HTTP 200, SHA-256 98405d3b34ed85274d799aa85fc8283a602bde0ef6becd91a10aeba3de33a95a
+Page 2: 2026-12-31T23:15:18.265Z to 2026-12-31T23:15:18.601Z, HTTP 200, SHA-256 ca53979cf18dc6f50d92f0bd7e9c7ec34283c7dd0a453d788a35794a76a9d3d5
+Page 3: 2026-12-31T23:15:18.607Z to 2026-12-31T23:15:19.048Z, HTTP 200, SHA-256 41b82077fb304b3170425c6c0daac9db2b8388e1f400bd59352153c40f2012b6
+Page 4: 2026-12-31T23:15:19.057Z to 2026-12-31T23:15:19.371Z, HTTP 200, SHA-256 49d2e00c13c6c408d35a092d11bd961715477d9c5276bc597429354b50c6bac1
+Private snapshot SHA-256 (uncompressed): f8c878c56adba6516b912d00e27cc14b7da5124847ef2dae80a2434844ff148b
