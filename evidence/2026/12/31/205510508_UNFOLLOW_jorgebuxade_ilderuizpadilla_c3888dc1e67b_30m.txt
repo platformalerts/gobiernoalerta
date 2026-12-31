@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205510508_UNFOLLOW_jorgebuxade_ilderuizpadilla_c3888dc1e67b.txt
+Original SHA-256: 2dd0bfe21a4339b921f7b616380aa4c8b29a2b2a207dba79e85e8ad182e0ab5f
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @ilderuizpadilla (ID 1327527535)
+Original observation (UTC): 2026-12-31T20:55:10.508Z
+Verified at (UTC): 2026-12-31T21:25:22.397Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T20:55:19.024Z
+Profile response SHA-256: 4e42e5464976c93e9fd4f159d8bda2991ff68b96be68a0744c328216048439a1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6328
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-31T21:25:14.836Z to 2026-12-31T21:25:20.228Z, HTTP 200, SHA-256 c208776eaf9940fe270934b5204b92635b3dbc1c68abc003f9fabb8174b127b2
+Page 2: 2026-12-31T21:25:20.231Z to 2026-12-31T21:25:20.586Z, HTTP 200, SHA-256 b19b20c1956cbad895f1d78f01954a73be4b5b6e72e91d6a7ef92dc87767367a
+Page 3: 2026-12-31T21:25:20.592Z to 2026-12-31T21:25:20.939Z, HTTP 200, SHA-256 70e5243c9d34d80e6c7744a236a412720f68d835b02a842eb0c253b096afeb9a
+Page 4: 2026-12-31T21:25:20.948Z to 2026-12-31T21:25:21.290Z, HTTP 200, SHA-256 1994fd497693a6c16d80aa5e6461fa881df85befe11960818839a3f4612e763f
+Page 5: 2026-12-31T21:25:21.294Z to 2026-12-31T21:25:21.684Z, HTTP 200, SHA-256 926302265500e1295ffa201cd3aaa928146d48f1026ccf4ebf44f7c64527be21
+Page 6: 2026-12-31T21:25:21.695Z to 2026-12-31T21:25:22.073Z, HTTP 200, SHA-256 524ffa9a031c4eb93c74f6bb324fb33d7547ee5a9b71ce1fe1eb7572a2c1f48c
+Page 7: 2026-12-31T21:25:22.076Z to 2026-12-31T21:25:22.397Z, HTTP 200, SHA-256 844f06ffff56a2d13d75a3e7a0db482ead410cb6bf3a06a76d7f1f4690902c0c
+Private snapshot SHA-256 (uncompressed): 86f31a7804f76686fb6801f3c23fa2c79b69aec85817517ecb17c49c7cb09fb3
