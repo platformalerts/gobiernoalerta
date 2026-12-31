@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 194807746_UNFOLLOW_teshsidi_ViviAlfonsin_6c193edc02df
+Change: UNFOLLOW (inferred from account IDs)
+Source: @teshsidi (ID 1266577880) https://x.com/teshsidi
+Target: @ViviAlfonsin (ID 2571667680) https://x.com/ViviAlfonsin
+X account fields (JSON extract): {"id":"2571667680","name":"Vivi Alfonsin","username":"ViviAlfonsin"}
+Observed at (UTC): 2026-12-31T19:48:07.746Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2939
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T13:04:16.956Z to 2026-12-31T13:04:17.343Z, HTTP 200, SHA-256 722a2455abaeface751d5bf2310363318314083823f234ec2abc99aa03c07f5c
+Page 2: 2026-12-31T13:04:17.351Z to 2026-12-31T13:04:17.856Z, HTTP 200, SHA-256 545490faa7e46bf716cb2cb34426b6440a0ef00bcc11282d7c616695e81e8eb8
+Page 3: 2026-12-31T13:04:17.861Z to 2026-12-31T13:04:18.370Z, HTTP 200, SHA-256 1d47895bbaaa6f863a5b11ce5866dd25cf000c50fec7c320baffb2031dc227ee
+Private snapshot SHA-256 (uncompressed): 3fb5d99c9c0c9619dc9784b6d9e67cf00e70de3488e23ee903b74e19a149c786
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2937
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T19:48:06.631Z to 2026-12-31T19:48:07.006Z, HTTP 200, SHA-256 722a2455abaeface751d5bf2310363318314083823f234ec2abc99aa03c07f5c
+Page 2: 2026-12-31T19:48:07.009Z to 2026-12-31T19:48:07.402Z, HTTP 200, SHA-256 38ed98e3c72b19b1624bbab9984bd27c346e9a4c8a4f62043d4a252961793591
+Page 3: 2026-12-31T19:48:07.408Z to 2026-12-31T19:48:07.746Z, HTTP 200, SHA-256 3a8bd300a94af2960697f6f14f55a14dd016c7ef1463ce0545be2f2955b99567
+Private snapshot SHA-256 (uncompressed): b985b287626a96d4f961b624d83e651d1b41b1dcf30d0d4ab064c85eea4c3446
