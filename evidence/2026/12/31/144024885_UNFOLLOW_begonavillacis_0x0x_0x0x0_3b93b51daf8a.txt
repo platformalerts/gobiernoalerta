@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 144024885_UNFOLLOW_begonavillacis_0x0x_0x0x0_3b93b51daf8a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @begonavillacis (ID 2765834914) https://x.com/begonavillacis
+Target: @0x0x_0x0x0 (ID 854746255431315456) https://x.com/0x0x_0x0x0
+X account fields (JSON extract): {"id":"854746255431315456","name":"just zero","username":"0x0x_0x0x0"}
+Observed at (UTC): 2026-12-31T14:40:24.885Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2010
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T16:54:25.570Z to 2026-12-29T16:54:26.024Z, HTTP 200, SHA-256 8a059735c0df401f8cd427f6e000ea27cefe17a4adde57fd1662fa518d39b969
+Page 2: 2026-12-29T16:54:26.031Z to 2026-12-29T16:54:26.452Z, HTTP 200, SHA-256 5c51fb5ca4be5260368c93c14b9c8a6bf15220ecab46eb386b9f479a189caf62
+Page 3: 2026-12-29T16:54:26.458Z to 2026-12-29T16:54:26.676Z, HTTP 200, SHA-256 f0400426af650b416b55875b6d5fcaefdb05f9fdc24c046333c894d128bdc15d
+Private snapshot SHA-256 (uncompressed): 05d54769269ef3a437a90e109ea5e7b206541e8039fd8a1a7e5bd3130f1356a7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2009
+GET https://api.twitter.com/2/users/2765834914/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T14:40:23.888Z to 2026-12-31T14:40:24.286Z, HTTP 200, SHA-256 43595d47d2494f723efc162b42a7a8ff50d32893d3f42f99ef1a22bdfbd25b7e
+Page 2: 2026-12-31T14:40:24.290Z to 2026-12-31T14:40:24.675Z, HTTP 200, SHA-256 0b8bb6520272ae569d8e7319e6b537b7125f948b22509178558b82c95ff102a3
+Page 3: 2026-12-31T14:40:24.680Z to 2026-12-31T14:40:24.885Z, HTTP 200, SHA-256 51d1cd29d99992d7fa6ace1fba960c9e23f7b42a511ce4c79a77b4a9a12b4b76
+Private snapshot SHA-256 (uncompressed): 59111c20ae7a67423b2fad513236e4bc2b6adfe8028cd98b09fded42e807dbc4
