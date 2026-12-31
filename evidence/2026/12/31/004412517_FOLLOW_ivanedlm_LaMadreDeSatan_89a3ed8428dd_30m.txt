@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004412517_FOLLOW_ivanedlm_LaMadreDeSatan_89a3ed8428dd.txt
+Original SHA-256: 1b34388cf7f0456e6f8005cf9dff3dabdc5cd138f5af2d389c4f18dcca0a4e2c
+Change: FOLLOW @ivanedlm (ID 48976307) -> @LaMadreDeSatan (ID 1400034025671204865)
+Original observation (UTC): 2026-12-31T00:44:12.517Z
+Verified at (UTC): 2026-12-31T01:14:21.429Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T00:44:19.938Z
+Profile response SHA-256: a4aee4a201a56dee2a3375d4feda780b368704ff62a65aed3bb20d87caa38b4e
+Latest visible post (UTC): 2026-12-30T22:45:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4345
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T01:14:19.279Z to 2026-12-31T01:14:19.754Z, HTTP 200, SHA-256 01fe78c7ca21bb503f361be7dc3376613a55dbb16ee2558adeb7e94a4e35a2cf
+Page 2: 2026-12-31T01:14:19.757Z to 2026-12-31T01:14:20.202Z, HTTP 200, SHA-256 d73c89bf64d2d07a8381d072685a14e6e8373ac03b6dce1091aea668be9d01d5
+Page 3: 2026-12-31T01:14:20.208Z to 2026-12-31T01:14:20.717Z, HTTP 200, SHA-256 dfe9e3484d4e45ee37657429993358ccd634dd4cfb39918157f916eb56ed3461
+Page 4: 2026-12-31T01:14:20.721Z to 2026-12-31T01:14:21.123Z, HTTP 200, SHA-256 3465bbf1e1b8838ffefe6b7649a305f11f264c37f5197141f02d26a854161fb3
+Page 5: 2026-12-31T01:14:21.127Z to 2026-12-31T01:14:21.429Z, HTTP 200, SHA-256 1a490e88b50a833312d2a84105f7f6c63980959c3bc47b9688739eb21231e9d1
+Private snapshot SHA-256 (uncompressed): 79d8f7c8c907e119aadfafb20d9129b0ccfe2a6160afe47bb1daa664f74350e4
