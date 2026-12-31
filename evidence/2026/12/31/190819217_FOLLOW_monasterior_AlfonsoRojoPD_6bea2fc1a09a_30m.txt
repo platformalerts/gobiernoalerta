@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190819217_FOLLOW_monasterior_AlfonsoRojoPD_6bea2fc1a09a.txt
+Original SHA-256: b0cf53571eb4434caed36ad3a309870fb522b1ff5fac1aa7657bd5dc961f1fb3
+Change: FOLLOW @monasterior (ID 2216589010) -> @AlfonsoRojoPD (ID 2375108808)
+Original observation (UTC): 2026-12-31T19:08:19.217Z
+Verified at (UTC): 2026-12-31T19:38:27.976Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T19:08:25.042Z
+Profile response SHA-256: af9ebde689896c159814bb133e31e94d0a280607d8aa6ad5e0ea2868f63ffe80
+Latest visible post (UTC): 2026-12-31T14:15:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2133
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T19:38:26.858Z to 2026-12-31T19:38:27.234Z, HTTP 200, SHA-256 7137b7106188edabf25a451ac8b5c11e1211c60d1d536e8ba511e94a28c3399c
+Page 2: 2026-12-31T19:38:27.238Z to 2026-12-31T19:38:27.603Z, HTTP 200, SHA-256 1231c8380e3400d39ad1f893034290e0313549261ffd46649d855555a99bd44c
+Page 3: 2026-12-31T19:38:27.609Z to 2026-12-31T19:38:27.976Z, HTTP 200, SHA-256 b900224fabe688028c1333851e9ca6b81b4487a1d6d97d75d148c082d8c1fade
+Private snapshot SHA-256 (uncompressed): cd0dc4d9711fa16732e97d2bab9a2504c1901463906888ed063175fa642afbf6
