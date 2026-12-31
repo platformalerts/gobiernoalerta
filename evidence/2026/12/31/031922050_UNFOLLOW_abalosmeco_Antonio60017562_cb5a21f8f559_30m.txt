@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031922050_UNFOLLOW_abalosmeco_Antonio60017562_cb5a21f8f559.txt
+Original SHA-256: f49fc28849568d43644c23132f1e0b26c83610315da5434da74306cc59307a76
+Change: UNFOLLOW @abalosmeco (ID 202372417) -> @Antonio60017562 (ID 705145820912467968)
+Original observation (UTC): 2026-12-31T03:19:22.050Z
+Verified at (UTC): 2026-12-31T03:49:31.685Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T03:19:25.384Z
+Profile response SHA-256: d8ed5d58051488523cae94857d10ae7ef02d018adb49c9c2564b5bc078090de2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1998
+GET https://api.twitter.com/2/users/202372417/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T03:49:30.896Z to 2026-12-31T03:49:31.293Z, HTTP 200, SHA-256 32f8768a7497ca9080357de1f21920c4b95f4490fdb65c1c6bbba43bf7eb95d8
+Page 2: 2026-12-31T03:49:31.295Z to 2026-12-31T03:49:31.685Z, HTTP 200, SHA-256 790840c94ea1f893e8d6b0b4ccd130f645d8719d7f0ce2fd7f04e2eaf4e5ece3
+Private snapshot SHA-256 (uncompressed): 240606d5044fba02957265b653d0fe17710d8fbddd84bfaf1e8808c206f9e12a
