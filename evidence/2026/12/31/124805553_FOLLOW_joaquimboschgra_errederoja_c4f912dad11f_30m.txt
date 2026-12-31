@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124805553_FOLLOW_joaquimboschgra_errederoja_c4f912dad11f.txt
+Original SHA-256: f40f79bd91e7fc0acbcec06de70e64f2125040551822fb315d0667bdcb6fdb95
+Change: FOLLOW @joaquimboschgra (ID 337016752) -> @errederoja (ID 2831679666)
+Original observation (UTC): 2026-12-31T12:48:05.553Z
+Verified at (UTC): 2026-12-31T13:18:11.016Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T12:48:07.049Z
+Profile response SHA-256: d04efedc1c9d915104ca7e3e8b08ef6a9a318f1adcd818c7b598d86838971cd0
+Latest visible post (UTC): 2026-12-31T11:20:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2572
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T13:18:09.910Z to 2026-12-31T13:18:10.326Z, HTTP 200, SHA-256 83e3291bf49597930008086f546fa4faf9619c1b629bc1c63f188fa544803fa2
+Page 2: 2026-12-31T13:18:10.329Z to 2026-12-31T13:18:10.686Z, HTTP 200, SHA-256 aeaa20b7656481026036d983dea28de95dc754aba060a8288d77c74f4a015255
+Page 3: 2026-12-31T13:18:10.692Z to 2026-12-31T13:18:11.016Z, HTTP 200, SHA-256 cc5f80870d0667a305efdb604153906b7ea1dc2647f1413ce8809c4dac2051a8
+Private snapshot SHA-256 (uncompressed): 2939b34f5819c637865060604eeab1e90076ff47159a9575ca5822c620c54e8b
