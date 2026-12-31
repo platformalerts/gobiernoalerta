@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194807746_UNFOLLOW_teshsidi_ViviAlfonsin_6c193edc02df.txt
+Original SHA-256: ee6aad7cdb7a7605b56f8099f02192c84f7c9a4151ed7b5900babdc4b2a56a33
+Change: UNFOLLOW @teshsidi (ID 1266577880) -> @ViviAlfonsin (ID 2571667680)
+Original observation (UTC): 2026-12-31T19:48:07.746Z
+Verified at (UTC): 2026-12-31T20:18:11.013Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T19:48:10.544Z
+Profile response SHA-256: b7a1242f6c121c21a82eb8e46609e3588666f96e38ace324861acf3a38d3e646
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2937
+GET https://api.twitter.com/2/users/1266577880/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T20:18:09.849Z to 2026-12-31T20:18:10.198Z, HTTP 200, SHA-256 722a2455abaeface751d5bf2310363318314083823f234ec2abc99aa03c07f5c
+Page 2: 2026-12-31T20:18:10.201Z to 2026-12-31T20:18:10.619Z, HTTP 200, SHA-256 38ed98e3c72b19b1624bbab9984bd27c346e9a4c8a4f62043d4a252961793591
+Page 3: 2026-12-31T20:18:10.623Z to 2026-12-31T20:18:11.013Z, HTTP 200, SHA-256 3a8bd300a94af2960697f6f14f55a14dd016c7ef1463ce0545be2f2955b99567
+Private snapshot SHA-256 (uncompressed): 22ae717ba3887743802599b3bb5ac7dea33467d71da19088a0a77913bea995a0
