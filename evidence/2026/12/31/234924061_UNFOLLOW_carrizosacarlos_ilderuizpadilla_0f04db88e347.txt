@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 234924061_UNFOLLOW_carrizosacarlos_ilderuizpadilla_0f04db88e347
+Change: UNFOLLOW (inferred from account IDs)
+Source: @carrizosacarlos (ID 268927636) https://x.com/carrizosacarlos
+Target: @ilderuizpadilla (ID 1327527535) https://x.com/ilderuizpadilla
+X account fields (JSON extract): {"id":"1327527535","name":"Ilde Ruiz Padilla","username":"ilderuizpadilla"}
+Observed at (UTC): 2026-12-31T23:49:24.061Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1047
+GET https://api.twitter.com/2/users/268927636/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T02:09:07.104Z to 2026-12-31T02:09:07.680Z, HTTP 200, SHA-256 04a0a5de2417cd07b7a0b55becd9fd45192a836b0c4f983cb25f0ba0ead0c979
+Page 2: 2026-12-31T02:09:07.682Z to 2026-12-31T02:09:07.911Z, HTTP 200, SHA-256 eb16ff2591e42681b768a3fbd825d60429cf056d85a5c45a9af2e86d3a7cd55c
+Private snapshot SHA-256 (uncompressed): bbcb669a515f62cb0a84d2506d3d1d43e28876867bed30d7a027629d7c6125b9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1046
+GET https://api.twitter.com/2/users/268927636/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T23:49:23.404Z to 2026-12-31T23:49:23.838Z, HTTP 200, SHA-256 a74536e899312e92a2857ab3c31e8dddbb0b44267fbc495b24f54aa480a4b9b8
+Page 2: 2026-12-31T23:49:23.842Z to 2026-12-31T23:49:24.061Z, HTTP 200, SHA-256 9868fd42ff874a62b17de9ee87dae0958ad930a2e1b47901aa712800fa95fc76
+Private snapshot SHA-256 (uncompressed): 0f7836df6cfdc46b519e41ef3de4fa351807975ca131aeecaf8af15014a76e3e
