@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070408199_FOLLOW_aee_gob_ateneodesevilla_853c9e3dab12.txt
+Original SHA-256: 7b9670ff8ea1970b0cc3366ddf05a480698da5272f0d8fd9a10d2e30836d1690
+Change: FOLLOW @aee_gob (ID 1666370460802490371) -> @ateneodesevilla (ID 374433194)
+Original observation (UTC): 2026-12-31T07:04:08.199Z
+Verified at (UTC): 2026-12-31T07:34:19.110Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T07:04:18.841Z
+Profile response SHA-256: dc7edb8feea4c078a8d69905a4a9c98cdb014965c6c2976f152a2e81c14d5a8b
+Latest visible post (UTC): 2026-12-30T12:46:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 152
+GET https://api.twitter.com/2/users/1666370460802490371/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T07:34:18.853Z to 2026-12-31T07:34:19.110Z, HTTP 200, SHA-256 fe0186c64056b9158acc582d54b45b9f9369ef2e084f2ce9e234bc0ee0b34d74
+Private snapshot SHA-256 (uncompressed): b91bfac24dfb58947ecf2b1e2522c40a5997f3ddf95e9e64a9e42fb0febf77ae
