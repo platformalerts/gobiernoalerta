@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123410470_UNFOLLOW_pbustinduy_UJCE_cc_cc30b46d4d19.txt
+Original SHA-256: 64a0444473f8e5965ca413c92d07f5142fe0a725abba5a557a1a00042d6475fa
+Change: UNFOLLOW @pbustinduy (ID 597499972) -> @UJCE_cc (ID 241621305)
+Original observation (UTC): 2026-12-31T12:34:10.470Z
+Verified at (UTC): 2026-12-31T13:04:17.574Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-31T12:34:17.038Z
+Profile response SHA-256: c07d93eed846994b528484eb5eaf9454fc63c437db0e4d20a21e3f5a2f6346e4
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3247
+GET https://api.twitter.com/2/users/597499972/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T13:04:16.212Z to 2026-12-31T13:04:16.605Z, HTTP 200, SHA-256 d3f8bc63678157b5f92c73111fe60e25febe45259088cc9c466eb3afaa1fce97
+Page 2: 2026-12-31T13:04:16.607Z to 2026-12-31T13:04:16.947Z, HTTP 200, SHA-256 551dae42c6975057bae2595e60402575737ca219049f163eb54d7ced047e72c4
+Page 3: 2026-12-31T13:04:16.950Z to 2026-12-31T13:04:17.315Z, HTTP 200, SHA-256 f1d7930dc6bcec39118f6211f4fe9cbebe761c7104dfa717e42a7dff92674ad3
+Page 4: 2026-12-31T13:04:17.319Z to 2026-12-31T13:04:17.574Z, HTTP 200, SHA-256 b19442e92011c4ea0854e82a493af36b0c3f0508cd003b4fa8f81ad31eac6ff7
+Private snapshot SHA-256 (uncompressed): cf911c9be914143f47969c6eec63c03cfd3bedfac059f727c55e5020e9fd1834
