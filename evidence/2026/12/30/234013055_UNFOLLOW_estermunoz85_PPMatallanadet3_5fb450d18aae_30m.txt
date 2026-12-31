@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234013055_UNFOLLOW_estermunoz85_PPMatallanadet3_5fb450d18aae.txt
+Original SHA-256: 06878897a6b15d6446556e8af202d7ed70baf4eacfdd93eb5fc83754e0dd6132
+Change: UNFOLLOW @estermunoz85 (ID 96952331) -> @PPMatallanadet3 (ID 4245228831)
+Original observation (UTC): 2026-12-30T23:40:13.055Z
+Verified at (UTC): 2026-12-31T00:10:23.599Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T23:40:18.060Z
+Profile response SHA-256: 0a300d7e08c4c573e6438e80f428419d2875d3ec0eb5659765d2c0cf579f7311
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2897
+GET https://api.twitter.com/2/users/96952331/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T00:10:22.315Z to 2026-12-31T00:10:22.835Z, HTTP 200, SHA-256 9f786cb8692f6f085d71dff9b691d1cab1726a92b11a67297b03e0a0614f29cf
+Page 2: 2026-12-31T00:10:22.838Z to 2026-12-31T00:10:23.248Z, HTTP 200, SHA-256 a3c970b95546193cbae5ef29f214bee8c831a058e655032727577c562a11f7b0
+Page 3: 2026-12-31T00:10:23.251Z to 2026-12-31T00:10:23.599Z, HTTP 200, SHA-256 0f0b5d1f6c64c7b7a844252b7fb0dd07e12baa1c2caabc5344d3bf8baba64647
+Private snapshot SHA-256 (uncompressed): 27edbc68206f3ad079d70cc175a2c8b1fadd47d5dd3ded156e091cd8d2d6aa66
