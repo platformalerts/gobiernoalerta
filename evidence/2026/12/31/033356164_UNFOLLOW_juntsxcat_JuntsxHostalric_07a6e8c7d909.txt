@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 033356164_UNFOLLOW_juntsxcat_JuntsxHostalric_07a6e8c7d909
+Change: UNFOLLOW (inferred from account IDs)
+Source: @juntsxcat (ID 748256028786032640) https://x.com/juntsxcat
+Target: @JuntsxHostalric (ID 1608884290367938560) https://x.com/JuntsxHostalric
+X account fields (JSON extract): {"id":"1608884290367938560","name":"Junts per Hostalric","username":"JuntsxHostalric"}
+Observed at (UTC): 2026-12-31T03:33:56.164Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 637
+GET https://api.twitter.com/2/users/748256028786032640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:10:05.244Z to 2026-12-30T10:10:05.620Z, HTTP 200, SHA-256 9f0f33279d15309e3a2e4a64484d12afa3734ff053fcca618173466816a57181
+Private snapshot SHA-256 (uncompressed): 5680b72ce64b5285ee9db84e34e761d3f6880d9fd31ebb0d511b6dbfdd9f36fb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 636
+GET https://api.twitter.com/2/users/748256028786032640/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T03:33:55.877Z to 2026-12-31T03:33:56.164Z, HTTP 200, SHA-256 63dbcc94082d1e50ad28b7494797e00765377007a41f1bdfc1ad12e2ec18180b
+Private snapshot SHA-256 (uncompressed): 56c0d345b1fca7647e4d7912841e9f7e22c0dbf1985f398071c02026e31a2e82
