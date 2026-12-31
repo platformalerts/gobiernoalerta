@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233424271_FOLLOW_hermanntertsch_JMauricioGaona_c869be417408.txt
+Original SHA-256: ef558862fe4488466e1d4d9df7412c2761d390f5c0e22d1f83069a9d41d4c438
+Change: FOLLOW @hermanntertsch (ID 257332880) -> @JMauricioGaona (ID 1499197926261858307)
+Original observation (UTC): 2026-12-30T23:34:24.271Z
+Verified at (UTC): 2026-12-31T00:04:28.865Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T23:34:32.344Z
+Profile response SHA-256: 0809ca4087d0ab7d087a51ed9d313d9a5eef2b72ea3883fa31e8e9a926b16d24
+Latest visible post (UTC): 2026-12-30T16:11:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4797
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T00:04:27.018Z to 2026-12-31T00:04:27.379Z, HTTP 200, SHA-256 64413a39bf2edcf22c0237419385d1225a062cf298b0f875e5d17d135d327671
+Page 2: 2026-12-31T00:04:27.381Z to 2026-12-31T00:04:27.716Z, HTTP 200, SHA-256 07317f18c55bb68b3f8b698c97478363ef1c4fcd5e840fef9dee31ca8de1c084
+Page 3: 2026-12-31T00:04:27.720Z to 2026-12-31T00:04:28.089Z, HTTP 200, SHA-256 512a0cc5302afd46d29df6fb772a323ca6060dac17627e8d185cbf4009d30345
+Page 4: 2026-12-31T00:04:28.092Z to 2026-12-31T00:04:28.446Z, HTTP 200, SHA-256 c82247f560b5f5e59332c46b87c497e648540561cdb75c97dff84b6c338c6b3c
+Page 5: 2026-12-31T00:04:28.450Z to 2026-12-31T00:04:28.865Z, HTTP 200, SHA-256 50d067f31eaeb8153b0ec0d288015a0dab519ce260b3e2f337bda13777c224a2
+Private snapshot SHA-256 (uncompressed): f2923b1cc18b22aab4840269bfe19f90c5bc4e1899175364936ebcfa82f829b0
