@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 084613844_FOLLOW_mavichina_Tierratrece_c06b7d1c216a
+Change: FOLLOW (inferred from account IDs)
+Source: @mavichina (ID 121173499) https://x.com/mavichina
+Target: @Tierratrece (ID 194940752) https://x.com/Tierratrece
+X account fields (JSON extract): {"id":"194940752","name":"✪ 𝕥𝕚𝕖𝕣𝕣𝕒𝕥𝕣𝕖𝕔𝕖 ✪","username":"Tierratrece"}
+Observed at (UTC): 2026-12-31T08:46:13.844Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4121
+GET https://api.twitter.com/2/users/121173499/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T20:29:24.104Z to 2026-12-30T20:29:24.604Z, HTTP 200, SHA-256 9de721de5916877453cf22c1cc503f9c8372c8c36fe3267f236cbe18e5f85e3a
+Page 2: 2026-12-30T20:29:24.606Z to 2026-12-30T20:29:25.152Z, HTTP 200, SHA-256 64026c70a571261949a373c1cc94219a13117894c74b89e2ae202e0d5fdc0cbb
+Page 3: 2026-12-30T20:29:25.156Z to 2026-12-30T20:29:25.547Z, HTTP 200, SHA-256 de95b251c1da5246a80873c58b4d29eae492639d67e5659eb9e1d6743e55c360
+Page 4: 2026-12-30T20:29:25.551Z to 2026-12-30T20:29:25.916Z, HTTP 200, SHA-256 7dd051b3c0652ba8de2c8af4e2b53e33cfb4054b76083d1534b01012c30dbbb2
+Page 5: 2026-12-30T20:29:25.918Z to 2026-12-30T20:29:26.151Z, HTTP 200, SHA-256 f3505b25e02fd6e3a6c5761460c9f31fe867932c48d8cda18b6a98e5d333f361
+Private snapshot SHA-256 (uncompressed): ee4f0f23afd635c54e59d64c8d83aee399804ce0ed9345404e790764bb7e2969
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4122
+GET https://api.twitter.com/2/users/121173499/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T08:46:11.955Z to 2026-12-31T08:46:12.298Z, HTTP 200, SHA-256 9de721de5916877453cf22c1cc503f9c8372c8c36fe3267f236cbe18e5f85e3a
+Page 2: 2026-12-31T08:46:12.305Z to 2026-12-31T08:46:12.708Z, HTTP 200, SHA-256 64026c70a571261949a373c1cc94219a13117894c74b89e2ae202e0d5fdc0cbb
+Page 3: 2026-12-31T08:46:12.710Z to 2026-12-31T08:46:13.143Z, HTTP 200, SHA-256 de95b251c1da5246a80873c58b4d29eae492639d67e5659eb9e1d6743e55c360
+Page 4: 2026-12-31T08:46:13.145Z to 2026-12-31T08:46:13.616Z, HTTP 200, SHA-256 2e9bebbd34e10e49d5f3aa4c42c5298cb52b7a41180254c8a2607ad70404baa0
+Page 5: 2026-12-31T08:46:13.618Z to 2026-12-31T08:46:13.844Z, HTTP 200, SHA-256 c7cd528f71e1a5532ac9ee3014ee5ce275cdca296f817f46ebd3c4a6fb14daf2
+Private snapshot SHA-256 (uncompressed): ef65de756315b3c5ec311bfb7e5f9a0c3d04f6370b83501d7fb5fad57cc33866
