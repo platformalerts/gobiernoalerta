@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165515971_FOLLOW_notarios_es_nandogerman_853f27010df5.txt
+Original SHA-256: 252d4fbcaaf1ffe16aae958d4b3949c97c7e6efa3cd5faa35e85dcbcbea72a91
+Change: FOLLOW @notarios_es (ID 929576971) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-31T16:55:15.971Z
+Verified at (UTC): 2026-12-31T17:25:26.552Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T16:55:26.129Z
+Profile response SHA-256: ce5429d7b57fea9aa9b89d14e6475cdd94d02fe970fafdbf93865a05caa3377d
+Latest visible post (UTC): 2026-12-31T15:52:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1577
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T17:25:25.851Z to 2026-12-31T17:25:26.242Z, HTTP 200, SHA-256 5fdcb3828d0f99e32477da3b99599b1e2d52e24b96b5c8950d7639948be5562c
+Page 2: 2026-12-31T17:25:26.245Z to 2026-12-31T17:25:26.552Z, HTTP 200, SHA-256 7059c1e281b66cfc2329cfc30b272c2f6f732dd87c74b9e9c06bae5d125a2f5c
+Private snapshot SHA-256 (uncompressed): 02351f82a8b5888c678d1b0f630aea1f3480e292669772a2b5f6c10aff9c25c7
