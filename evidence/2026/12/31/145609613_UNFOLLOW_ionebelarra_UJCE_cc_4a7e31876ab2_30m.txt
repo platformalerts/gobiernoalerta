@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 145609613_UNFOLLOW_ionebelarra_UJCE_cc_4a7e31876ab2.txt
+Original SHA-256: bc0bf87ce854dcd496e0f23fbfed1ff6b7d373b202ecd887abb39fc28a22d636
+Change: UNFOLLOW @ionebelarra (ID 344739325) -> @UJCE_cc (ID 241621305)
+Original observation (UTC): 2026-12-31T14:56:09.613Z
+Verified at (UTC): 2026-12-31T15:26:18.438Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-31T14:56:15.289Z
+Profile response SHA-256: c07d93eed846994b528484eb5eaf9454fc63c437db0e4d20a21e3f5a2f6346e4
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2892
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T15:26:16.883Z to 2026-12-31T15:26:17.273Z, HTTP 200, SHA-256 ca482cc989017638f4b8f71ff02873e0e3a58872ca55bdbbb4d81cc6c91dafed
+Page 2: 2026-12-31T15:26:17.276Z to 2026-12-31T15:26:17.893Z, HTTP 200, SHA-256 02eda03673b91244ef6544f7c9b2ceb6e65adf790bf8aed0bc3d389d333b6787
+Page 3: 2026-12-31T15:26:17.897Z to 2026-12-31T15:26:18.438Z, HTTP 200, SHA-256 3d0675252e65cf38644097b52165c011db942a5504e35f00f6c6e2f68b969997
+Private snapshot SHA-256 (uncompressed): b9bf9ccf3ad4bdedd41acb8c69a417fc5701a2eeec6c97883f79ea7f3d1223c6
