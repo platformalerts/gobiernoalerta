@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201910397_FOLLOW_jg_opihe_nandogerman_b4a1383ac25b.txt
+Original SHA-256: 7be5025423e5dcb4342f8c5c1497399eef9303805b971fe1434beeadecd33f4a
+Change: FOLLOW @jg_opihe (ID 985537280) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-31T20:19:10.397Z
+Verified at (UTC): 2026-12-31T20:49:17.544Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:19:15.720Z
+Profile response SHA-256: ceb45ac3e637e5f54b48d0e20e0dce05029a6c67acbcdd7b3ae05bcd91323193
+Latest visible post (UTC): 2026-12-31T20:06:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1527
+GET https://api.twitter.com/2/users/985537280/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T20:49:16.865Z to 2026-12-31T20:49:17.240Z, HTTP 200, SHA-256 e9820342c0d7b58946a0e43d1210ff5c60e2115d842858dfad841bcdd15eebb9
+Page 2: 2026-12-31T20:49:17.244Z to 2026-12-31T20:49:17.544Z, HTTP 200, SHA-256 1e190ac870e8a5bf4f0a949613ef1d16d42a329fcbbf0fa60be197d44637a8fb
+Private snapshot SHA-256 (uncompressed): 30d49edbf2a0e2cb8731b3c0457e42695b2fc67e25c224f29af64742203569b8
