@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132910168_FOLLOW_parlamentib_GemmaMarchena_6f7de1529c19.txt
+Original SHA-256: c230f92be041c1001ccf7b06138b207e20af50007311f9ba758b64424f89dab1
+Change: FOLLOW @parlamentib (ID 434873644) -> @GemmaMarchena (ID 242240839)
+Original observation (UTC): 2026-12-31T13:29:10.168Z
+Verified at (UTC): 2026-12-31T13:59:19.144Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T13:29:20.031Z
+Profile response SHA-256: 4947703d65f9d923e1e938ad18e9d8535fa09a2c1a77903f23268c121d87f412
+Latest visible post (UTC): 2026-12-30T04:50:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 419
+GET https://api.twitter.com/2/users/434873644/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T13:59:18.840Z to 2026-12-31T13:59:19.144Z, HTTP 200, SHA-256 dfd17459c1127601d48fcf2d650f1f264b8af9f229643c160995616329f1a36f
+Private snapshot SHA-256 (uncompressed): 0028eaba4cc84f5646ef0e636806e03dd8655a420be0f0c5c4a477c1f6969dc2
