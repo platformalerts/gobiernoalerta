@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130716801_FOLLOW_afiscales_nandogerman_e0020aa05c45.txt
+Original SHA-256: f4277117a3b74b2134ce75d39accbb1c4e3b8ee879d4fb2e5000685bed48f6a6
+Change: FOLLOW @afiscales (ID 925634497) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2026-12-31T13:07:16.801Z
+Verified at (UTC): 2026-12-31T13:37:17.182Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T13:07:26.027Z
+Profile response SHA-256: 64a536515cefcc3d51c9951050eabe1b8818a68ddb6ac18daafff18e59f59603
+Latest visible post (UTC): 2026-12-31T13:04:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 397
+GET https://api.twitter.com/2/users/925634497/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T13:37:16.871Z to 2026-12-31T13:37:17.182Z, HTTP 200, SHA-256 8d1c49a24a8d6e2da082b8eda590173ef1b19d02e493e80fff1295f2178c9923
+Private snapshot SHA-256 (uncompressed): daf73242b0a46ac3f9b84c105bcd79281b86805e9179951f6b8b6c3499920bea
