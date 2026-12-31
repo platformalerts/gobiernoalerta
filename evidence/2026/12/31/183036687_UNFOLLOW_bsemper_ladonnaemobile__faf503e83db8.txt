@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 183036687_UNFOLLOW_bsemper_ladonnaemobile__faf503e83db8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bsemper (ID 1151557338) https://x.com/bsemper
+Target: @ladonnaemobile_ (ID 283701345) https://x.com/ladonnaemobile_
+X account fields (JSON extract): {"id":"283701345","name":"La donna è mobile 🪡","username":"ladonnaemobile_"}
+Observed at (UTC): 2026-12-31T18:30:36.687Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2831
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T07:53:11.885Z to 2026-12-31T07:53:12.377Z, HTTP 200, SHA-256 e77f7396f3a51d5edd7dc9b585eac095301ad8967c90f746a5fb8857034f522f
+Page 2: 2026-12-31T07:53:12.379Z to 2026-12-31T07:53:12.787Z, HTTP 200, SHA-256 17f5ce21ca1aad63d37e01f06c26c689e668da91ebff7b7bfb1e3c98098c6e01
+Page 3: 2026-12-31T07:53:12.793Z to 2026-12-31T07:53:13.116Z, HTTP 200, SHA-256 806b81580653ffa014544bb9737db27ee7597e821d15bd665350f9a2b0b5c555
+Private snapshot SHA-256 (uncompressed): a5d3acee93c9c8da9b29581984ad93959f40fd5736aa58033b9af349356705e3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2830
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T18:30:35.375Z to 2026-12-31T18:30:35.855Z, HTTP 200, SHA-256 d59fe5bb2111b9c3c9ca7a12a3f358adb71d27666c144106a399b5333fb03cd8
+Page 2: 2026-12-31T18:30:35.857Z to 2026-12-31T18:30:36.291Z, HTTP 200, SHA-256 17f5ce21ca1aad63d37e01f06c26c689e668da91ebff7b7bfb1e3c98098c6e01
+Page 3: 2026-12-31T18:30:36.293Z to 2026-12-31T18:30:36.687Z, HTTP 200, SHA-256 4958dc27d371b707c161664cbe856c3075ae2e20131a9f106eef695392e4d298
+Private snapshot SHA-256 (uncompressed): eb8d7bdb8f4146b5f314ed2d55c98a6bd170de660f11a18b1e2c794d5f579111
