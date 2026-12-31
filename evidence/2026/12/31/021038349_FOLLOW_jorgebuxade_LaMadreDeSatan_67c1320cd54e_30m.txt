@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021038349_FOLLOW_jorgebuxade_LaMadreDeSatan_67c1320cd54e.txt
+Original SHA-256: accbba46e68cec51ecab536b16d506c2434604ded95b054a66102d0964a91960
+Change: FOLLOW @jorgebuxade (ID 154110601) -> @LaMadreDeSatan (ID 1400034025671204865)
+Original observation (UTC): 2026-12-31T02:10:38.349Z
+Verified at (UTC): 2026-12-31T02:40:42.678Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T02:10:46.087Z
+Profile response SHA-256: a4aee4a201a56dee2a3375d4feda780b368704ff62a65aed3bb20d87caa38b4e
+Latest visible post (UTC): 2026-12-30T22:45:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 6331
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2026-12-31T02:40:39.814Z to 2026-12-31T02:40:40.299Z, HTTP 200, SHA-256 af02137cfa406923961a279db93e35b25a5a65e458209fc7e7ce19e5f1a7e6c1
+Page 2: 2026-12-31T02:40:40.302Z to 2026-12-31T02:40:40.695Z, HTTP 200, SHA-256 05ca49565f9e66ebfd17d65c02a6bbc00084b2ac0a1657b4454fe2252d9610c7
+Page 3: 2026-12-31T02:40:40.711Z to 2026-12-31T02:40:41.137Z, HTTP 200, SHA-256 ce175e809fbe14ac6fee8daab350cb56231775e3b360815466822e2d607eff1c
+Page 4: 2026-12-31T02:40:41.145Z to 2026-12-31T02:40:41.537Z, HTTP 200, SHA-256 42f7f973c8bf72b3aafabf6e4571e2c725dafff8bcbd3dbd813fa81a7095a188
+Page 5: 2026-12-31T02:40:41.542Z to 2026-12-31T02:40:41.954Z, HTTP 200, SHA-256 9c7dd06d296749287fab83ce0266d9138923d0bbd68e655842aed8c6276714c1
+Page 6: 2026-12-31T02:40:41.958Z to 2026-12-31T02:40:42.415Z, HTTP 200, SHA-256 985bc950420ad5ba620759862371b31857176cb260b5ecdbd032bbf25500b031
+Page 7: 2026-12-31T02:40:42.421Z to 2026-12-31T02:40:42.678Z, HTTP 200, SHA-256 e82a8e67e2c8f015fcf77c9ff1dd6124355ef0d4b907b81478a3e0c8732dba0b
+Private snapshot SHA-256 (uncompressed): 3b32d78d2f7a95d1b1e4b729cf91b082e625d7da8599aee7dbd64ee2f849503f
