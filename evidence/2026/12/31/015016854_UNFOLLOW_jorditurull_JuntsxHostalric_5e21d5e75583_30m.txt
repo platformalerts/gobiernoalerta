@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015016854_UNFOLLOW_jorditurull_JuntsxHostalric_5e21d5e75583.txt
+Original SHA-256: f20773f88107dfeeed97927d49d56e791af53591a43ecf3813faa0604ff4699f
+Change: UNFOLLOW @jorditurull (ID 1070697151) -> @JuntsxHostalric (ID 1608884290367938560)
+Original observation (UTC): 2026-12-31T01:50:16.854Z
+Verified at (UTC): 2026-12-31T02:20:19.889Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T01:50:21.216Z
+Profile response SHA-256: 16d38d96224321e4933b8f98aa7185f3f571883f9b50b9b719ab30da00a1d50f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4529
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T02:20:17.859Z to 2026-12-31T02:20:18.254Z, HTTP 200, SHA-256 430d42a6590337ab1a86fd0399e59f8c587b4d4ba85a503e791b23c27f681215
+Page 2: 2026-12-31T02:20:18.257Z to 2026-12-31T02:20:18.646Z, HTTP 200, SHA-256 750a58feb111897148925546cdf17c7f4e14375e89336e9ab97cb298b153e762
+Page 3: 2026-12-31T02:20:18.650Z to 2026-12-31T02:20:18.997Z, HTTP 200, SHA-256 dac2358a7d05eec3ae29f8c3b1e9a958a34ef1912dd8e1eeeaf67c3816c0bd98
+Page 4: 2026-12-31T02:20:18.999Z to 2026-12-31T02:20:19.558Z, HTTP 200, SHA-256 a7cdbcf98192f1ccb555c91f721ba7820d811e7d2a687d2d349d89ec27dfd158
+Page 5: 2026-12-31T02:20:19.560Z to 2026-12-31T02:20:19.889Z, HTTP 200, SHA-256 169d00c7571537e066d452af4826d8eafc1193eccdb68e575481af67e7f58756
+Private snapshot SHA-256 (uncompressed): 005f3f14b1f2e6f9658f446cba5ff4e8509259c222c3896994fe1c25f2c6697e
