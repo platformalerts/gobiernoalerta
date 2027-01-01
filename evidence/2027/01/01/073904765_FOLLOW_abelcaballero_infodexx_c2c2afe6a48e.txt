@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 073904765_FOLLOW_abelcaballero_infodexx_c2c2afe6a48e
+Change: FOLLOW (inferred from account IDs)
+Source: @abelcaballero (ID 42845105) https://x.com/abelcaballero
+Target: @infodexx (ID 1931640894966616064) https://x.com/infodexx
+X account fields (JSON extract): {"id":"1931640894966616064","name":"Infodex","username":"infodexx"}
+Observed at (UTC): 2027-01-01T07:39:04.765Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 149
+GET https://api.twitter.com/2/users/42845105/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T22:40:26.977Z to 2026-12-31T22:40:27.253Z, HTTP 200, SHA-256 19246b4b1bc5e971b3b31570fd156a8b2b4c4cbd37245f3b426882fdc3ba287a
+Private snapshot SHA-256 (uncompressed): eedd4e0efbb44696213022c5a4ebdfff9b7a20b8de75795bd7d58f0008d5c190
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 150
+GET https://api.twitter.com/2/users/42845105/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T07:39:04.541Z to 2027-01-01T07:39:04.765Z, HTTP 200, SHA-256 c560139ee8bcad14d0f4e08f2963baa250319298af2465d32e0f0aabbe4c4bc7
+Private snapshot SHA-256 (uncompressed): 39d97677f20e90085c21c6d5d7ee9cf72c4e59def4aabfc2e46bc75e648f0d1c
