@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192811890_UNFOLLOW_nucleonesp_nucleosocialarg_5b6419af04e8.txt
+Original SHA-256: 2d80b517215d3de62e94b85b542d6a02ce5e282b7d3d4a694818bbf13b100bd5
+Change: UNFOLLOW @nucleonesp (ID 1567928927225618433) -> @nucleosocialarg (ID 1456711622622425091)
+Original observation (UTC): 2027-01-01T19:28:11.890Z
+Verified at (UTC): 2027-01-01T19:58:13.022Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T19:28:23.310Z
+Profile response SHA-256: bc46e26b4f1900600ec6812aedfb9002471254d2b6bb5c0895db969498e1bdac
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 206
+GET https://api.twitter.com/2/users/1567928927225618433/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T19:58:12.775Z to 2027-01-01T19:58:13.022Z, HTTP 200, SHA-256 f097121d7e4fa9c460a60fdec3f49c027ca0785e3d9d311c8950f396b20b13f1
+Private snapshot SHA-256 (uncompressed): 93b6ebb38f34d6d45ec38a2918891c984f6f3a2ce2b24095882dcf0fadbf1114
