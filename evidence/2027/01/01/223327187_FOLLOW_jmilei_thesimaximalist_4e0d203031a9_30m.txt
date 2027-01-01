@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223327187_FOLLOW_jmilei_thesimaximalist_4e0d203031a9.txt
+Original SHA-256: a8cb4ead2867a5f08048f41ef94f855ce21f434df77236219982b314662a7bf6
+Change: FOLLOW @jmilei (ID 4020276615) -> @thesimaximalist (ID 417508671)
+Original observation (UTC): 2027-01-01T22:33:27.187Z
+Verified at (UTC): 2027-01-01T23:03:31.009Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T22:33:37.815Z
+Profile response SHA-256: 93d31854dea7b13b7f8d9b0ae0e7c2d558493aaee597e9cef450ca06b43b745e
+Latest visible post (UTC): 2027-01-01T22:33:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1460
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:03:30.339Z to 2027-01-01T23:03:30.715Z, HTTP 200, SHA-256 9962e9e7d9e778021ec8ffee68c7e7d9aa6b3748c87bef5fd44a89bcb2bc85e2
+Page 2: 2027-01-01T23:03:30.717Z to 2027-01-01T23:03:31.009Z, HTTP 200, SHA-256 3a8daca4e3e6f9e0b2fdf00647f468801494fb132a4eb9b9bf7b55b00797af5e
+Private snapshot SHA-256 (uncompressed): ab6be76636bcc37b91c78e0c33ce21818a7bfdcf74a4c55df2257a9eff7acd93
