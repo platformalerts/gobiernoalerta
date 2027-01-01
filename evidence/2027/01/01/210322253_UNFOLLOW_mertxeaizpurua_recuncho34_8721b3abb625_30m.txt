@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210322253_UNFOLLOW_mertxeaizpurua_recuncho34_8721b3abb625.txt
+Original SHA-256: d9ac7255681bf99dcb32633d1ebce5b104f61cc442ee61b61b5f651a0ead278e
+Change: UNFOLLOW @mertxeaizpurua (ID 555326714) -> @recuncho34 (ID 1962846388859162624)
+Original observation (UTC): 2027-01-01T21:03:22.253Z
+Verified at (UTC): 2027-01-01T21:33:23.456Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-01T21:03:26.064Z
+Profile response SHA-256: 5e4dbdac3a6f4e4fa8e20f2dc62c56f75e1b51be27efa4505e32f98fca700a4f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1523
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T21:33:22.848Z to 2027-01-01T21:33:23.171Z, HTTP 200, SHA-256 6f99ad67e43e8193b8136195623fd10e6b7b5777ecadd59ed142a83bada95cb6
+Page 2: 2027-01-01T21:33:23.174Z to 2027-01-01T21:33:23.456Z, HTTP 200, SHA-256 1fad7716fe1feeb58567a3ea9b8a7cb53ca5881b69dfee5891bbae2c56a0e96d
+Private snapshot SHA-256 (uncompressed): 5d2c70ddbfeffd21ba131cbcfe4241abda5078e668661261d7851e192903d26e
