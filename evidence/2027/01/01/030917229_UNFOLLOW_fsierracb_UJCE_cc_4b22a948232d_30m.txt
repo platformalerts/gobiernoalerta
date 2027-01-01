@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030917229_UNFOLLOW_fsierracb_UJCE_cc_4b22a948232d.txt
+Original SHA-256: e566a339c87b7f7272e0e02c18e9977a8ab010b56ee58994f02fbb02e8ee525f
+Change: UNFOLLOW @fsierracb (ID 1061334733) -> @UJCE_cc (ID 241621305)
+Original observation (UTC): 2027-01-01T03:09:17.229Z
+Verified at (UTC): 2027-01-01T03:39:25.244Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-01T03:09:26.416Z
+Profile response SHA-256: c07d93eed846994b528484eb5eaf9454fc63c437db0e4d20a21e3f5a2f6346e4
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 981
+GET https://api.twitter.com/2/users/1061334733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T03:39:24.852Z to 2027-01-01T03:39:25.244Z, HTTP 200, SHA-256 05c8bae8ab15ba22824ea9a013701d227a9639d1e3f1afafd8d84dbe5c3e647e
+Private snapshot SHA-256 (uncompressed): 7d55c158d6451efe1206102b1cc07f2a5b23002013f70fe7f1e8b06d3a6b8530
