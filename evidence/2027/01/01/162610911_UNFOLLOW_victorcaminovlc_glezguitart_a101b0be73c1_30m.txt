@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162610911_UNFOLLOW_victorcaminovlc_glezguitart_a101b0be73c1.txt
+Original SHA-256: 8ccd88aeedbf326a53f3fc8d96b38118102e343b21a57fa0aaa1a52b1bef4dc9
+Change: UNFOLLOW @victorcaminovlc (ID 295284777) -> @glezguitart (ID 976814858284032000)
+Original observation (UTC): 2027-01-01T16:26:10.911Z
+Verified at (UTC): 2027-01-01T16:56:23.364Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T16:26:18.119Z
+Profile response SHA-256: 0b785c5c1cd4f272089c1ea1c8c0eb51149d743643465ccaee7964da83f3d075
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3620
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T16:56:21.710Z to 2027-01-01T16:56:22.100Z, HTTP 200, SHA-256 d4ec1376fae286f32013dd0f790ae74d93768271796f0e28a2dfd0f5622b5b59
+Page 2: 2027-01-01T16:56:22.105Z to 2027-01-01T16:56:22.534Z, HTTP 200, SHA-256 3becdab55f19a3c9a1ef71ec720b5dcdd0335a80612b7904807384103c93fdff
+Page 3: 2027-01-01T16:56:22.543Z to 2027-01-01T16:56:22.991Z, HTTP 200, SHA-256 c3b4c67fb795e5977b32014b1d5cb3daa68d93732d817e9b90692216aaa644dd
+Page 4: 2027-01-01T16:56:22.993Z to 2027-01-01T16:56:23.364Z, HTTP 200, SHA-256 583c24d5bd7bd7a0e10ffa71177da43c498c4928881f189f731271e4c588321b
+Private snapshot SHA-256 (uncompressed): 01865b3dd84b4c3e537584892341e94f1799cf75fef6495fe33bcf9c73ecb0fa
