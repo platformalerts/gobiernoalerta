@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163111303_FOLLOW_meerrocio_ariohispano_dbb417b24c94.txt
+Original SHA-256: e8251661e7537c5f5ec770f6a3ae90a6650245776c2c6873209d7c7cee56bb57
+Change: FOLLOW @meerrocio (ID 4525423215) -> @ariohispano (ID 1928423344426352640)
+Original observation (UTC): 2027-01-01T16:31:11.303Z
+Verified at (UTC): 2027-01-01T17:01:17.775Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T16:31:16.112Z
+Profile response SHA-256: d6511530271e53614858f95be65a443fd7d0ceacd8e5ddb47f143ebb8889ef39
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1947
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T17:01:16.884Z to 2027-01-01T17:01:17.319Z, HTTP 200, SHA-256 bb1aded37028dcbe1669ee842f234e079a3cc5906ab2327a31d746c9b30f6602
+Page 2: 2027-01-01T17:01:17.325Z to 2027-01-01T17:01:17.775Z, HTTP 200, SHA-256 f316c9e7f448529405fa56963008a6c2ab86e12d2af91af5094c1aad65598035
+Private snapshot SHA-256 (uncompressed): 03e8f02b02bae07fe184407c467334e1a3c13bace4dfeb62aedf9d25aa79e86c
