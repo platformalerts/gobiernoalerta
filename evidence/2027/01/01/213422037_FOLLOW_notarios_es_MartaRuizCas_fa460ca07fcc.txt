@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 213422037_FOLLOW_notarios_es_MartaRuizCas_fa460ca07fcc
+Change: FOLLOW (inferred from account IDs)
+Source: @notarios_es (ID 929576971) https://x.com/notarios_es
+Target: @MartaRuizCas (ID 2929279156) https://x.com/MartaRuizCas
+X account fields (JSON extract): {"id":"2929279156","name":"MRC","username":"MartaRuizCas"}
+Observed at (UTC): 2027-01-01T21:34:22.037Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1577
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T11:01:10.315Z to 2027-01-01T11:01:10.763Z, HTTP 200, SHA-256 5fdcb3828d0f99e32477da3b99599b1e2d52e24b96b5c8950d7639948be5562c
+Page 2: 2027-01-01T11:01:10.768Z to 2027-01-01T11:01:11.136Z, HTTP 200, SHA-256 7059c1e281b66cfc2329cfc30b272c2f6f732dd87c74b9e9c06bae5d125a2f5c
+Private snapshot SHA-256 (uncompressed): b4726eae00d600c11656a6324c2b9bbd38d94e0711279861d4ad459543b797a1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1578
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T21:34:21.209Z to 2027-01-01T21:34:21.682Z, HTTP 200, SHA-256 573c8801c089e8565b4bc0dc757784b3856cca4a96856804716c1506a8a1a68d
+Page 2: 2027-01-01T21:34:21.684Z to 2027-01-01T21:34:22.037Z, HTTP 200, SHA-256 59c7fd3acbd27e340eba9193c089ea54cb67e51c427f0d543bf28799f652eadb
+Private snapshot SHA-256 (uncompressed): 82ef6e134eb0f6990aebef2b8d514353fa12844bde9e111b91e46cdd44b81db6
