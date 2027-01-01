@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160108343_UNFOLLOW_jmrdezuribes_always_iris_97b91f0e7bfd.txt
+Original SHA-256: b38200131e353c02357bb97cfc9c72371d8f9781d3266d50aeb7327ce9f8f544
+Change: UNFOLLOW @jmrdezuribes (ID 480581884) -> @always_iris (ID 253107329)
+Original observation (UTC): 2027-01-01T16:01:08.343Z
+Verified at (UTC): 2027-01-01T16:31:15.449Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T16:01:18.030Z
+Profile response SHA-256: e668c355a4b7997e7a7252ecefd1fbec46eb87601092b30b57d6d6563c3bf022
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6125
+GET https://api.twitter.com/2/users/480581884/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-01T16:31:12.832Z to 2027-01-01T16:31:13.239Z, HTTP 200, SHA-256 c4ac9c35277b2dc8968b4df3467f9814d1ab10578ef6af40bb0c18b1888c67b9
+Page 2: 2027-01-01T16:31:13.241Z to 2027-01-01T16:31:13.647Z, HTTP 200, SHA-256 4712f30ccebc2f966e97e54db2c3c29ca164917b4cbb851962de906c023ecd84
+Page 3: 2027-01-01T16:31:13.653Z to 2027-01-01T16:31:14.050Z, HTTP 200, SHA-256 a3ac3562e61c37c23ad4fc73edc56a0ff750179466d000604e5242ff5017b22b
+Page 4: 2027-01-01T16:31:14.053Z to 2027-01-01T16:31:14.409Z, HTTP 200, SHA-256 a238f334f67dcc41a51810251cac7405f3ace73bf84516ccec6fc049427a01a0
+Page 5: 2027-01-01T16:31:14.414Z to 2027-01-01T16:31:14.797Z, HTTP 200, SHA-256 fc4afeef719ca9fc80939a983438f322cf2998658e29acb092e438ff7cdec2ef
+Page 6: 2027-01-01T16:31:14.801Z to 2027-01-01T16:31:15.196Z, HTTP 200, SHA-256 d44e7dfd4fdc8c7a77d9e7865982c514b7f9edb11c41e6e4dbcdd1fc9e4844b5
+Page 7: 2027-01-01T16:31:15.199Z to 2027-01-01T16:31:15.449Z, HTTP 200, SHA-256 133f4dc3bda0b7494c6ee3e69484746e82e7a71b5119ef6105e27caeec582ee3
+Private snapshot SHA-256 (uncompressed): 72c387ce5bd0ed21df506739f86b7393fd1d5b1141aa2a75686695f72b271766
