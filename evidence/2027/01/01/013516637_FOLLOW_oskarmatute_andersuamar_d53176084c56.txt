@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 013516637_FOLLOW_oskarmatute_andersuamar_d53176084c56
+Change: FOLLOW (inferred from account IDs)
+Source: @oskarmatute (ID 27675374) https://x.com/oskarmatute
+Target: @andersuamar (ID 19262480) https://x.com/andersuamar
+X account fields (JSON extract): {"id":"19262480","name":"Ander Suárez","username":"andersuamar"}
+Observed at (UTC): 2027-01-01T01:35:16.637Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4119
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T15:26:02.033Z to 2026-12-30T15:26:02.629Z, HTTP 200, SHA-256 85c92cbf766dc8a083ab6c3b18539e861e45b98db66100394f8d5491d8fe3e58
+Page 2: 2026-12-30T15:26:02.635Z to 2026-12-30T15:26:02.983Z, HTTP 200, SHA-256 a9ffcc21c444b7d65ef61a16ab97830ff959e0e872b67c3eeeba6c73f0391742
+Page 3: 2026-12-30T15:26:02.988Z to 2026-12-30T15:26:03.581Z, HTTP 200, SHA-256 c90a640312b0ff0f98d8acae2633e591704be60b571b3c46f05491e429421f3c
+Page 4: 2026-12-30T15:26:03.586Z to 2026-12-30T15:26:03.923Z, HTTP 200, SHA-256 8d6084213732a9bcc7d64edca040f7e974e902f8cc6eefc03574a8b59b656160
+Page 5: 2026-12-30T15:26:03.928Z to 2026-12-30T15:26:04.215Z, HTTP 200, SHA-256 8e67a9f155ab6ca3ed44746a0cc5c85bd059f0c9e14a07c8aae7e2c38b787d51
+Private snapshot SHA-256 (uncompressed): 7a4d6c5f01f5ed956e9606a59cc0ffa5e9f0499f0c8c9844b765658ca28bdf57
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4121
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T01:35:14.644Z to 2027-01-01T01:35:15.121Z, HTTP 200, SHA-256 12aab048130aca2b6fb0bae96a8b8016317060954172c9afda2cb86cbb97b3ca
+Page 2: 2027-01-01T01:35:15.123Z to 2027-01-01T01:35:15.542Z, HTTP 200, SHA-256 340a2af1d83ca05ef7b43ff9e0b1199b725d794171d71e1f7eff6589144aa568
+Page 3: 2027-01-01T01:35:15.544Z to 2027-01-01T01:35:15.867Z, HTTP 200, SHA-256 c5cc592397254bcc92c7f1a23931ea02248ad0b15c8384e8b29320ceb90a81ae
+Page 4: 2027-01-01T01:35:15.871Z to 2027-01-01T01:35:16.377Z, HTTP 200, SHA-256 ca18d19a03357c99cb1e37a2b7745d4d2f469df306a582dcb59b3236cffed74b
+Page 5: 2027-01-01T01:35:16.380Z to 2027-01-01T01:35:16.637Z, HTTP 200, SHA-256 6464e75c0faae691b920e948b432e419c516b1cfe1159b2fb9b2d110ddb453e9
+Private snapshot SHA-256 (uncompressed): d90211cb75b8ec62c7fc40a528a680afd2efa1866a089c97d3f3e4b0d223da5f
