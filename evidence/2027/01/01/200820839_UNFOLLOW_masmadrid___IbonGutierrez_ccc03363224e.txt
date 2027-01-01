@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200820839_UNFOLLOW_masmadrid___IbonGutierrez_ccc03363224e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @masmadrid__ (ID 1083706989589483523) https://x.com/masmadrid__
+Target: @IbonGutierrez (ID 2889443158) https://x.com/IbonGutierrez
+X account fields (JSON extract): {"id":"2889443158","name":"Ibnn","username":"IbonGutierrez"}
+Observed at (UTC): 2027-01-01T20:08:20.839Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 520
+GET https://api.twitter.com/2/users/1083706989589483523/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T14:30:10.718Z to 2027-01-01T14:30:11.095Z, HTTP 200, SHA-256 400d90e4eb758a3a28b68743fa511e0d97c6b9b508edf1903dabf8577ef82b12
+Private snapshot SHA-256 (uncompressed): f2bb7b1e8e610f5307e2b5956ee52fc42fb0a09bf122619e444f82ee22f1062a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 519
+GET https://api.twitter.com/2/users/1083706989589483523/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T20:08:20.321Z to 2027-01-01T20:08:20.839Z, HTTP 200, SHA-256 20a373e949debbd31e990c9cceae716e07f6d576e9216fefc106d495e3313349
+Private snapshot SHA-256 (uncompressed): 4ff5bd61bbc44d254de8e579a0f3901053292c81045be0698cc3f4f73e05797f
