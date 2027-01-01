@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 030917229_UNFOLLOW_fsierracb_UJCE_cc_4b22a948232d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fsierracb (ID 1061334733) https://x.com/fsierracb
+Target: @UJCE_cc (ID 241621305) https://x.com/UJCE_cc
+X account fields (JSON extract): {"id":"241621305","name":"Juventud Comunista","username":"UJCE_cc"}
+Observed at (UTC): 2027-01-01T03:09:17.229Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 982
+GET https://api.twitter.com/2/users/1061334733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T09:28:13.421Z to 2026-12-31T09:28:13.941Z, HTTP 200, SHA-256 6e736c2066241a269d5b5e381ccfa659feb6384cff81779a5a9b62ee5d7e9ac1
+Private snapshot SHA-256 (uncompressed): 74b1c32e06dba6f7717b1342407558a881fdb6a485c25eee6f39395719e75eb6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 981
+GET https://api.twitter.com/2/users/1061334733/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T03:09:16.929Z to 2027-01-01T03:09:17.229Z, HTTP 200, SHA-256 05c8bae8ab15ba22824ea9a013701d227a9639d1e3f1afafd8d84dbe5c3e647e
+Private snapshot SHA-256 (uncompressed): 65cd902ece03238097ce2f013cc066365075e29c7de2f17de33f29831061601f
