@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 141211063_FOLLOW_pujolbonell_polalcoverro_05fb30171e14
+Change: FOLLOW (inferred from account IDs)
+Source: @pujolbonell (ID 769612830563790848) https://x.com/pujolbonell
+Target: @polalcoverro (ID 1844310197398822918) https://x.com/polalcoverro
+X account fields (JSON extract): {"id":"1844310197398822918","name":"Pol Alcoverro","username":"polalcoverro"}
+Observed at (UTC): 2027-01-01T14:12:11.063Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1876
+GET https://api.twitter.com/2/users/769612830563790848/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T18:22:28.987Z to 2026-12-31T18:22:29.341Z, HTTP 200, SHA-256 ff7852339baad51f163e59dcd7ae356016970b428dd74144950457efbef8c737
+Page 2: 2026-12-31T18:22:29.344Z to 2026-12-31T18:22:29.687Z, HTTP 200, SHA-256 4b6128411748bd7bffe60e5863e74388dc8d7e859642ee099a778542be1ce846
+Private snapshot SHA-256 (uncompressed): f96a9ab2c11d2daaf3cb824d0840088f12a8b5f5036e05b3eecb2e3bd0cce882
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1877
+GET https://api.twitter.com/2/users/769612830563790848/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:12:10.243Z to 2027-01-01T14:12:10.667Z, HTTP 200, SHA-256 985130c9309810f58a2ffe9feb751e6ebe81866706b6a8e24db12deddd45bc7e
+Page 2: 2027-01-01T14:12:10.672Z to 2027-01-01T14:12:11.063Z, HTTP 200, SHA-256 0dee910895283f636e9f9c6aaaccdb7b20dc0f05bb685abe021e26ec74f454a8
+Private snapshot SHA-256 (uncompressed): 2f5ac68c9641c3ab3c412c7f62102482b2b215ef106e32d22ba0dfbadebdd206
