@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092826173_UNFOLLOW_jmilei_vikytar_2824c66a6055.txt
+Original SHA-256: 9c7a06ea67cf328b9fefef0d0714a5d429f99c198ebd7a55ac544780ab738d1d
+Change: UNFOLLOW @jmilei (ID 4020276615) -> @vikytar (ID 34656458)
+Original observation (UTC): 2027-01-01T09:28:26.173Z
+Verified at (UTC): 2027-01-01T09:58:31.362Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T09:28:32.747Z
+Profile response SHA-256: 3ba66cc6bc38f4521c00ced4074619eb624006e984930f304947258a2f3a68c4
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1459
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:58:30.607Z to 2027-01-01T09:58:31.091Z, HTTP 200, SHA-256 3219a0fc752d199a15b6ccb9f5586e2040543ae18c13dcef277b2c5bfea90407
+Page 2: 2027-01-01T09:58:31.095Z to 2027-01-01T09:58:31.362Z, HTTP 200, SHA-256 2d6095e27931cd678d355e60da2a84544d23b69e65fb95e43fef9299bcfa5c2c
+Private snapshot SHA-256 (uncompressed): 48c4921205ecd9a411d099b64eb18ae91ae0b7c554fbaee3f05881733431a7c3
