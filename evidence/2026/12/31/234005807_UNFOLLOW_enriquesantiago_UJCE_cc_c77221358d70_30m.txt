@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234005807_UNFOLLOW_enriquesantiago_UJCE_cc_c77221358d70.txt
+Original SHA-256: 26897577e7d5e711fd5a447a4e1218a4554d4fd3ec3c77356e8eb8f133cd4a4a
+Change: UNFOLLOW @enriquesantiago (ID 293012562) -> @UJCE_cc (ID 241621305)
+Original observation (UTC): 2026-12-31T23:40:05.807Z
+Verified at (UTC): 2027-01-01T00:10:11.054Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-31T23:40:14.011Z
+Profile response SHA-256: c07d93eed846994b528484eb5eaf9454fc63c437db0e4d20a21e3f5a2f6346e4
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2357
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T00:10:09.885Z to 2027-01-01T00:10:10.294Z, HTTP 200, SHA-256 037c9f55930ecf639c377c37807b8f36c6b8fab5839d6c72304ff9f5c09e1f5d
+Page 2: 2027-01-01T00:10:10.298Z to 2027-01-01T00:10:10.706Z, HTTP 200, SHA-256 ce2d2e9f5835f0dc366c0b223d2121cc0069ea99e439e14477df87ebbb72dfbd
+Page 3: 2027-01-01T00:10:10.709Z to 2027-01-01T00:10:11.054Z, HTTP 200, SHA-256 28a83e176294a81d371a6f4022fa2966469e6d0493bb73429c48f88bb37ae23b
+Private snapshot SHA-256 (uncompressed): 971d976b1cacde5aa024336efc9cfb060a49b6e2e406db88d686127d26556069
