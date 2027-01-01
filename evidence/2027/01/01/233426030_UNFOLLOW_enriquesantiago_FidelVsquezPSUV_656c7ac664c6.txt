@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 233426030_UNFOLLOW_enriquesantiago_FidelVsquezPSUV_656c7ac664c6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @enriquesantiago (ID 293012562) https://x.com/enriquesantiago
+Target: @FidelVsquezPSUV (ID 148098956) https://x.com/FidelVsquezPSUV
+X account fields (JSON extract): {"id":"148098956","name":"FIDEL E. VASQUEZ I.","username":"FidelVsquezPSUV"}
+Observed at (UTC): 2027-01-01T23:34:26.030Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2358
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T18:58:05.445Z to 2027-01-01T18:58:05.867Z, HTTP 200, SHA-256 037c9f55930ecf639c377c37807b8f36c6b8fab5839d6c72304ff9f5c09e1f5d
+Page 2: 2027-01-01T18:58:05.870Z to 2027-01-01T18:58:06.194Z, HTTP 200, SHA-256 7df50ad101882416b339bfe06e5eb949fb84c4bb99d7023e19db07166574d9a9
+Page 3: 2027-01-01T18:58:06.196Z to 2027-01-01T18:58:06.509Z, HTTP 200, SHA-256 d562f54363656c5e0cef8e1e29f18415d99dd0a3d5660a890a5943ca600f6d16
+Private snapshot SHA-256 (uncompressed): ca06c85af2dbc256eeb3535f9a2f4b6a3f05e515f853fcbe9364dfb16448736c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2357
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T23:34:24.723Z to 2027-01-01T23:34:25.314Z, HTTP 200, SHA-256 037c9f55930ecf639c377c37807b8f36c6b8fab5839d6c72304ff9f5c09e1f5d
+Page 2: 2027-01-01T23:34:25.319Z to 2027-01-01T23:34:25.726Z, HTTP 200, SHA-256 ce2d2e9f5835f0dc366c0b223d2121cc0069ea99e439e14477df87ebbb72dfbd
+Page 3: 2027-01-01T23:34:25.731Z to 2027-01-01T23:34:26.030Z, HTTP 200, SHA-256 28a83e176294a81d371a6f4022fa2966469e6d0493bb73429c48f88bb37ae23b
+Private snapshot SHA-256 (uncompressed): 15dd26888bcd38f495b19ca9fa3d44459f6676ab008b9b10d1ec88283d5d9ecd
