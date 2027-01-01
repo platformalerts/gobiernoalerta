@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234105138_UNFOLLOW_cs_europa_ilderuizpadilla_41e88e1cd3f0.txt
+Original SHA-256: e322c108c0dde99b901ac51cff9a0656c7e6edd5874b639c3f677a2f7286f2b8
+Change: UNFOLLOW @cs_europa (ID 4891553673) -> @ilderuizpadilla (ID 1327527535)
+Original observation (UTC): 2026-12-31T23:41:05.138Z
+Verified at (UTC): 2027-01-01T00:11:15.464Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T23:41:08.935Z
+Profile response SHA-256: 4e42e5464976c93e9fd4f159d8bda2991ff68b96be68a0744c328216048439a1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 982
+GET https://api.twitter.com/2/users/4891553673/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T00:11:14.984Z to 2027-01-01T00:11:15.464Z, HTTP 200, SHA-256 c0eb612fb73c297f8714c0c46f5e9a2b7da49bc9983c9159d71370c7e40afebb
+Private snapshot SHA-256 (uncompressed): 20d21c1a237ae219211cf3db7c53e9da6b9bd0aedb61f4d395f8d4f62f0c6cd7
