@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200317882_UNFOLLOW_monica_garcia_g_IbonGutierrez_1c6d00af60e7.txt
+Original SHA-256: fb52658f604c113a6904e7d9139ef79d4a8b4a4d275146c120931c7f7b66d88e
+Change: UNFOLLOW @monica_garcia_g (ID 561857372) -> @IbonGutierrez (ID 2889443158)
+Original observation (UTC): 2027-01-01T20:03:17.882Z
+Verified at (UTC): 2027-01-01T20:33:20.328Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T20:03:22.308Z
+Profile response SHA-256: afc91b5d3ef3dec1733aa5c4735d65ebb7d88c3138e8e48c6011d7d9d912a29a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3245
+GET https://api.twitter.com/2/users/561857372/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T20:33:18.865Z to 2027-01-01T20:33:19.226Z, HTTP 200, SHA-256 74d496afa4c8d2fa29479cf4f62c3c839e4ccc44e75d3047250b3729aa5d2bf8
+Page 2: 2027-01-01T20:33:19.229Z to 2027-01-01T20:33:19.630Z, HTTP 200, SHA-256 f2b96de30b3c93a05fc357f75fee5d84b7832e706d4b5491f40bf704c2b80d4e
+Page 3: 2027-01-01T20:33:19.632Z to 2027-01-01T20:33:20.030Z, HTTP 200, SHA-256 809b22416668c47be34c77276e16a72a76ff8872f45fa9a1f111ecacd17e9ff9
+Page 4: 2027-01-01T20:33:20.035Z to 2027-01-01T20:33:20.328Z, HTTP 200, SHA-256 73e4bc2cda54f5f3b65beb05a848612c58249e7875535d487dc7bbb504f93537
+Private snapshot SHA-256 (uncompressed): 02ab795f06c352e561121c9cf6d16d24c34f95eb0a0a40f49e1bca34c333172a
