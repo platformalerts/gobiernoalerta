@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 183613836_FOLLOW_jorditurull_manel_herrero_421cb9bc6ddf
+Change: FOLLOW (inferred from account IDs)
+Source: @jorditurull (ID 1070697151) https://x.com/jorditurull
+Target: @manel_herrero (ID 131445514) https://x.com/manel_herrero
+X account fields (JSON extract): {"id":"131445514","name":"manel herrero","username":"manel_herrero"}
+Observed at (UTC): 2027-01-01T18:36:13.836Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4529
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T21:25:27.330Z to 2026-12-31T21:25:27.673Z, HTTP 200, SHA-256 430d42a6590337ab1a86fd0399e59f8c587b4d4ba85a503e791b23c27f681215
+Page 2: 2026-12-31T21:25:27.678Z to 2026-12-31T21:25:28.019Z, HTTP 200, SHA-256 750a58feb111897148925546cdf17c7f4e14375e89336e9ab97cb298b153e762
+Page 3: 2026-12-31T21:25:28.026Z to 2026-12-31T21:25:28.439Z, HTTP 200, SHA-256 f04009b00d779bf9f1f9881eb4e251b4805ba29b332ee9ebd4be507d6ff327a2
+Page 4: 2026-12-31T21:25:28.442Z to 2026-12-31T21:25:28.830Z, HTTP 200, SHA-256 a7cdbcf98192f1ccb555c91f721ba7820d811e7d2a687d2d349d89ec27dfd158
+Page 5: 2026-12-31T21:25:28.834Z to 2026-12-31T21:25:29.122Z, HTTP 200, SHA-256 169d00c7571537e066d452af4826d8eafc1193eccdb68e575481af67e7f58756
+Private snapshot SHA-256 (uncompressed): 2318e6453ffff2db69be412d575707f7ec2e7e822b2320312f95345c28472e04
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4530
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T18:36:11.983Z to 2027-01-01T18:36:12.354Z, HTTP 200, SHA-256 430d42a6590337ab1a86fd0399e59f8c587b4d4ba85a503e791b23c27f681215
+Page 2: 2027-01-01T18:36:12.358Z to 2027-01-01T18:36:12.737Z, HTTP 200, SHA-256 750a58feb111897148925546cdf17c7f4e14375e89336e9ab97cb298b153e762
+Page 3: 2027-01-01T18:36:12.741Z to 2027-01-01T18:36:13.158Z, HTTP 200, SHA-256 f04009b00d779bf9f1f9881eb4e251b4805ba29b332ee9ebd4be507d6ff327a2
+Page 4: 2027-01-01T18:36:13.159Z to 2027-01-01T18:36:13.528Z, HTTP 200, SHA-256 95905ea053e79480f25aa4810f2bcd7791c5aadf10786574e323cc5ee64b9c08
+Page 5: 2027-01-01T18:36:13.532Z to 2027-01-01T18:36:13.836Z, HTTP 200, SHA-256 5ae4c1ac36fca1bc2a943afa7df955f2d28208550aa72039611a374c8a08310c
+Private snapshot SHA-256 (uncompressed): 78f00f574fce06d58397c18ccfa347ceea520b6c304b1d7503f6ba8de89ecc56
