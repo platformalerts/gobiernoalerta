@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162919145_UNFOLLOW_mavichina_ARDirectivos_9e28f314af12.txt
+Original SHA-256: f47e373b358d18aebc1bd27204ffe6ec9b261d8499fae40a243aa8bd329dbe56
+Change: UNFOLLOW @mavichina (ID 121173499) -> @ARDirectivos (ID 707518938037485568)
+Original observation (UTC): 2027-01-01T16:29:19.145Z
+Verified at (UTC): 2027-01-01T16:59:29.810Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T16:29:23.035Z
+Profile response SHA-256: de73f1eb20c53a2b82a72f5aac1a3f3fcca14f2e6767e1091854e4d3fbe60d7d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4121
+GET https://api.twitter.com/2/users/121173499/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T16:59:27.870Z to 2027-01-01T16:59:28.229Z, HTTP 200, SHA-256 cbb3a60375ccf2843d469fee8cc1a648f2e4fab1ba25fddfa2de631e0b38b330
+Page 2: 2027-01-01T16:59:28.230Z to 2027-01-01T16:59:28.783Z, HTTP 200, SHA-256 0fbdb948b53a83e9c66a54016fe226e2803edf0a93f4ea8328a84e87e20636c0
+Page 3: 2027-01-01T16:59:28.787Z to 2027-01-01T16:59:29.195Z, HTTP 200, SHA-256 1c4d71fbaf3213d4ac7a1e4daced6065e7e5bb6cc8cd1702320d360b205b334b
+Page 4: 2027-01-01T16:59:29.197Z to 2027-01-01T16:59:29.569Z, HTTP 200, SHA-256 1db6b28fb0181d28984aa36e8aaa982a5741311417191704764b088c98831222
+Page 5: 2027-01-01T16:59:29.571Z to 2027-01-01T16:59:29.810Z, HTTP 200, SHA-256 f3505b25e02fd6e3a6c5761460c9f31fe867932c48d8cda18b6a98e5d333f361
+Private snapshot SHA-256 (uncompressed): 9f64e8473b5f6bdc5074c34f52d2551d8e457e5a20d40797c24d28e7561997b2
