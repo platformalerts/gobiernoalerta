@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185806509_FOLLOW_enriquesantiago_FidelVsquezPSUV_41edb9f867ef.txt
+Original SHA-256: 2e4baa81e858ce74c29184fab1e55ec314f8c0c091bcfed7771567e120b1c3d2
+Change: FOLLOW @enriquesantiago (ID 293012562) -> @FidelVsquezPSUV (ID 148098956)
+Original observation (UTC): 2027-01-01T18:58:06.509Z
+Verified at (UTC): 2027-01-01T19:28:12.880Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-01T18:58:12.154Z
+Profile response SHA-256: e3e24c02ca69a80ea8c830e94891a1a4d03effb1d7393096dca3cb37b11a9383
+Latest visible post (UTC): 2025-05-20T21:18:28Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2358
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T19:28:11.832Z to 2027-01-01T19:28:12.190Z, HTTP 200, SHA-256 037c9f55930ecf639c377c37807b8f36c6b8fab5839d6c72304ff9f5c09e1f5d
+Page 2: 2027-01-01T19:28:12.192Z to 2027-01-01T19:28:12.568Z, HTTP 200, SHA-256 7df50ad101882416b339bfe06e5eb949fb84c4bb99d7023e19db07166574d9a9
+Page 3: 2027-01-01T19:28:12.573Z to 2027-01-01T19:28:12.880Z, HTTP 200, SHA-256 d562f54363656c5e0cef8e1e29f18415d99dd0a3d5660a890a5943ca600f6d16
+Private snapshot SHA-256 (uncompressed): 96bac81de5cc2dbf4ddc954f03c7d0f498bb3d2fa8bffe544cd302b02274db94
