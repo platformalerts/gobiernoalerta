@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080507148_FOLLOW_adrianbarbon_olivvvvvx_ef9e12c59870.txt
+Original SHA-256: 678b83b154436f2ef669098de77a082f49ed02849b9ca9ca4c6bf76b02ce41c6
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @olivvvvvx (ID 1830740855885283328)
+Original observation (UTC): 2027-01-01T08:05:07.148Z
+Verified at (UTC): 2027-01-01T08:35:13.996Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T08:05:13.071Z
+Profile response SHA-256: 33ab3d71cde01de75c6032d5630d04830b843165d4a0f603288451b0c8da0fd9
+Latest visible post (UTC): 2027-01-01T02:53:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5181
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T08:35:11.850Z to 2027-01-01T08:35:12.213Z, HTTP 200, SHA-256 cf38fa8983c591e1ff2fce284b0145e3bc646f5463d4517c6bb4863b69ec6438
+Page 2: 2027-01-01T08:35:12.216Z to 2027-01-01T08:35:12.572Z, HTTP 200, SHA-256 665c529c0fd419781deed2de7342bfefd5af4fa66005d1d27b50fe7122ce659b
+Page 3: 2027-01-01T08:35:12.579Z to 2027-01-01T08:35:13.000Z, HTTP 200, SHA-256 4170ce354026b3785ed0c179181f4080c8409c47a379eda9e45c912be7c9e767
+Page 4: 2027-01-01T08:35:13.003Z to 2027-01-01T08:35:13.371Z, HTTP 200, SHA-256 62adb6e7d5ba1f7796e6fe7237799268c29ab38c5914f326e384801d40278da7
+Page 5: 2027-01-01T08:35:13.374Z to 2027-01-01T08:35:13.755Z, HTTP 200, SHA-256 9b5479ffe91c8e4a9d9f6380193a34b66bcbaa60f6a1fb138a8e4cf84a1342ed
+Page 6: 2027-01-01T08:35:13.761Z to 2027-01-01T08:35:13.996Z, HTTP 200, SHA-256 8c748641044b8fb7a0d39af0f0df099c4d1a81690df3430aab9fb1b21d2081dc
+Private snapshot SHA-256 (uncompressed): 448137901b582ec06e1d1924d04e55cf53a79b63191e29bd8610d1188f0a1052
