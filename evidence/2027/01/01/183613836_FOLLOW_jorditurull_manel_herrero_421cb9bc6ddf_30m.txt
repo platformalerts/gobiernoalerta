@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183613836_FOLLOW_jorditurull_manel_herrero_421cb9bc6ddf.txt
+Original SHA-256: 7c89f570f9cdc6a74516aff2150284066a24808ddcaee7be40ea2778e4e46ccf
+Change: FOLLOW @jorditurull (ID 1070697151) -> @manel_herrero (ID 131445514)
+Original observation (UTC): 2027-01-01T18:36:13.836Z
+Verified at (UTC): 2027-01-01T19:06:22.842Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-01T18:36:21.037Z
+Profile response SHA-256: a4c0755cdc405bb978ce96546d4a10c750f952d58b2a49c5fe25b7f199abc895
+Latest visible post (UTC): 2022-10-26T22:47:07Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4530
+GET https://api.twitter.com/2/users/1070697151/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T19:06:20.852Z to 2027-01-01T19:06:21.282Z, HTTP 200, SHA-256 430d42a6590337ab1a86fd0399e59f8c587b4d4ba85a503e791b23c27f681215
+Page 2: 2027-01-01T19:06:21.286Z to 2027-01-01T19:06:21.666Z, HTTP 200, SHA-256 750a58feb111897148925546cdf17c7f4e14375e89336e9ab97cb298b153e762
+Page 3: 2027-01-01T19:06:21.677Z to 2027-01-01T19:06:22.030Z, HTTP 200, SHA-256 f04009b00d779bf9f1f9881eb4e251b4805ba29b332ee9ebd4be507d6ff327a2
+Page 4: 2027-01-01T19:06:22.032Z to 2027-01-01T19:06:22.410Z, HTTP 200, SHA-256 95905ea053e79480f25aa4810f2bcd7791c5aadf10786574e323cc5ee64b9c08
+Page 5: 2027-01-01T19:06:22.412Z to 2027-01-01T19:06:22.842Z, HTTP 200, SHA-256 5ae4c1ac36fca1bc2a943afa7df955f2d28208550aa72039611a374c8a08310c
+Private snapshot SHA-256 (uncompressed): e617d5c6db6d78126cb9d0c88e7812a61edfe9d3f298ba7f8fef41f1c857ee4d
