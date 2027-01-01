@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220411336_FOLLOW_meerrocio_JonaLionDE_5f9511ff7cbf.txt
+Original SHA-256: f087aa911dbd839b2ccaca34b4b14f40263932c0cf72cbe19a158562e0dd8bad
+Change: FOLLOW @meerrocio (ID 4525423215) -> @JonaLionDE (ID 2166528643)
+Original observation (UTC): 2027-01-01T22:04:11.336Z
+Verified at (UTC): 2027-01-01T22:34:22.734Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T22:04:19.071Z
+Profile response SHA-256: 789e313729ea2e1a1e88c93a7b4f6c875f7a3d3ca49106212c437a9f7266733a
+Latest visible post (UTC): 2027-01-01T02:35:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1949
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T22:34:21.855Z to 2027-01-01T22:34:22.286Z, HTTP 200, SHA-256 f589b9bbbe5d94563e12a328814fd8d6a51bd171a7319bf76b4f3a45773ca589
+Page 2: 2027-01-01T22:34:22.288Z to 2027-01-01T22:34:22.734Z, HTTP 200, SHA-256 ae25231bc88ca2e453ea73c8acd2f0e48f22599f00306e5ac3ea09d2d1d590ea
+Private snapshot SHA-256 (uncompressed): fcd1ed0cbbc57dcf44022a7c061cf2937f18467d1924e515a9379698d2c23cfc
