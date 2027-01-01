@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 011706122_FOLLOW_cepedaue_nandogerman_9f7bc807babe
+Change: FOLLOW (inferred from account IDs)
+Source: @cepedaue (ID 912313223155736576) https://x.com/cepedaue
+Target: @nandogerman (ID 388222859) https://x.com/nandogerman
+X account fields (JSON extract): {"id":"388222859","name":"nandogerman","username":"nandogerman"}
+Observed at (UTC): 2027-01-01T01:17:06.122Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1191
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T14:53:22.815Z to 2026-12-30T14:53:23.260Z, HTTP 200, SHA-256 e17bc204ff526f2ba5b9d226ec7d2b388d87e23acbc4f3a49c935de5bebbbe1a
+Page 2: 2026-12-30T14:53:23.263Z to 2026-12-30T14:53:23.504Z, HTTP 200, SHA-256 547633d3b5fb83507932138040938b031e49d9ce8589da867904493e31733784
+Private snapshot SHA-256 (uncompressed): 284de891773fb05e9f2b27a5cf8719c79bdc127fa8018e30ac78dcf4f3009337
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1192
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T01:17:05.404Z to 2027-01-01T01:17:05.867Z, HTTP 200, SHA-256 75d7544360522d01d58fbde83c8fa30dfbe8e5e5f330d43ca25b5a9025ffd7da
+Page 2: 2027-01-01T01:17:05.870Z to 2027-01-01T01:17:06.122Z, HTTP 200, SHA-256 0a534539dc408f0d5cdc8af2d5b09986cf560cfa330a19fbb44a7a7a9f1c81fa
+Private snapshot SHA-256 (uncompressed): 4687999b9103bfae2502daef4c23d2a462b0839706a258e2ed5edbfc8e9f7660
