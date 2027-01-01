@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 110437526_UNFOLLOW_oskarmatute_AnderGurusa_754c543d3153
+Change: UNFOLLOW (inferred from account IDs)
+Source: @oskarmatute (ID 27675374) https://x.com/oskarmatute
+Target: @AnderGurusa (ID 2605981251) https://x.com/AnderGurusa
+X account fields (JSON extract): {"id":"2605981251","name":"Ander Gurusa","username":"AnderGurusa"}
+Observed at (UTC): 2027-01-01T11:04:37.526Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4121
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T06:50:48.156Z to 2027-01-01T06:50:48.521Z, HTTP 200, SHA-256 12aab048130aca2b6fb0bae96a8b8016317060954172c9afda2cb86cbb97b3ca
+Page 2: 2027-01-01T06:50:48.526Z to 2027-01-01T06:50:48.862Z, HTTP 200, SHA-256 340a2af1d83ca05ef7b43ff9e0b1199b725d794171d71e1f7eff6589144aa568
+Page 3: 2027-01-01T06:50:48.864Z to 2027-01-01T06:50:49.253Z, HTTP 200, SHA-256 c5cc592397254bcc92c7f1a23931ea02248ad0b15c8384e8b29320ceb90a81ae
+Page 4: 2027-01-01T06:50:49.257Z to 2027-01-01T06:50:49.730Z, HTTP 200, SHA-256 ca18d19a03357c99cb1e37a2b7745d4d2f469df306a582dcb59b3236cffed74b
+Page 5: 2027-01-01T06:50:49.732Z to 2027-01-01T06:50:50.080Z, HTTP 200, SHA-256 6464e75c0faae691b920e948b432e419c516b1cfe1159b2fb9b2d110ddb453e9
+Private snapshot SHA-256 (uncompressed): 3979b58e2c661bee87f07bba733d0dab06dc50b344d8f789113b28296ffc8439
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4120
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T11:04:35.783Z to 2027-01-01T11:04:36.162Z, HTTP 200, SHA-256 12aab048130aca2b6fb0bae96a8b8016317060954172c9afda2cb86cbb97b3ca
+Page 2: 2027-01-01T11:04:36.167Z to 2027-01-01T11:04:36.510Z, HTTP 200, SHA-256 a9ffcc21c444b7d65ef61a16ab97830ff959e0e872b67c3eeeba6c73f0391742
+Page 3: 2027-01-01T11:04:36.516Z to 2027-01-01T11:04:36.840Z, HTTP 200, SHA-256 2c331688e51f95a32e0f71cb7d60b6f93f78a6b17890a9805eac5712d9e71a06
+Page 4: 2027-01-01T11:04:36.844Z to 2027-01-01T11:04:37.261Z, HTTP 200, SHA-256 d54e81ec7e7c077ef3297adb24b84d6f3178c9ad7196408a3bf2d52628fa4d35
+Page 5: 2027-01-01T11:04:37.265Z to 2027-01-01T11:04:37.526Z, HTTP 200, SHA-256 7fb9075f34ee57ee4424b2b4618502618c6fea5f5100f899476e0d72bd27cbe8
+Private snapshot SHA-256 (uncompressed): 275a9b5a63f0194547cec8465fe7bf90bdc59e48635e5fec17986fceea8a754f
