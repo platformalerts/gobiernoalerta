@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 064229796_UNFOLLOW_garciapage_bocanegraEmi_794463029fbc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @garciapage (ID 162409872) https://x.com/garciapage
+Target: @bocanegraEmi (ID 149150028) https://x.com/bocanegraEmi
+X account fields (JSON extract): {"id":"149150028","name":"Emilio Bocanegra","username":"bocanegraEmi"}
+Observed at (UTC): 2027-01-01T06:42:29.796Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4137
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T14:18:06.233Z to 2026-12-31T14:18:06.603Z, HTTP 200, SHA-256 bcb8adfba3f79901d5f35e332ec5d1838fe14f721443bed22884a8c83080b77e
+Page 2: 2026-12-31T14:18:06.606Z to 2026-12-31T14:18:07.009Z, HTTP 200, SHA-256 614ce924de9fb85311708c7239b333b83bea4556d05532f4bf7eb2e0af856fbc
+Page 3: 2026-12-31T14:18:07.013Z to 2026-12-31T14:18:07.390Z, HTTP 200, SHA-256 5272b1ad0554105cb704cb5802ec1689856c04c64ce30bd4e48e7b78da2a16a0
+Page 4: 2026-12-31T14:18:07.392Z to 2026-12-31T14:18:07.852Z, HTTP 200, SHA-256 982e8860d4cec276a5e0ed36d44fbb4572e9fa52519699d0f491f129fabe38cf
+Page 5: 2026-12-31T14:18:07.859Z to 2026-12-31T14:18:08.121Z, HTTP 200, SHA-256 4a3787650833df26d6019d409e9da2ec0218aa5d3f05c694ee8c2cfc64640bbd
+Private snapshot SHA-256 (uncompressed): 5167a12a6135a262a46a58c28a131067caa3dc0f12fe1537bfaab736536ac0ff
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4136
+GET https://api.twitter.com/2/users/162409872/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T06:42:27.905Z to 2027-01-01T06:42:28.454Z, HTTP 200, SHA-256 bcb8adfba3f79901d5f35e332ec5d1838fe14f721443bed22884a8c83080b77e
+Page 2: 2027-01-01T06:42:28.456Z to 2027-01-01T06:42:28.845Z, HTTP 200, SHA-256 614ce924de9fb85311708c7239b333b83bea4556d05532f4bf7eb2e0af856fbc
+Page 3: 2027-01-01T06:42:28.848Z to 2027-01-01T06:42:29.210Z, HTTP 200, SHA-256 7489f06c1d32b54ee5bfdc21db0d9e7936ca7162f67bcc2bc0e2c1a15d0c3b90
+Page 4: 2027-01-01T06:42:29.212Z to 2027-01-01T06:42:29.571Z, HTTP 200, SHA-256 7c302ce9d83870b6f9291aeb4bc3d30314691bce22075382b3dc6fbda9a52e31
+Page 5: 2027-01-01T06:42:29.574Z to 2027-01-01T06:42:29.796Z, HTTP 200, SHA-256 f962dfdf671df373cee03a84b137e5f94beba331052d24069b1e4b9b1d88e930
+Private snapshot SHA-256 (uncompressed): 451ca40e0ca5f30580f9fc190bf09c217c9351f0e3bf92b656d094db2f5aad30
