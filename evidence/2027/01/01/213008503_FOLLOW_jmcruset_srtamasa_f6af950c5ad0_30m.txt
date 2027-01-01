@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213008503_FOLLOW_jmcruset_srtamasa_f6af950c5ad0.txt
+Original SHA-256: e3daa3299e5276a26f60c588a4ef924e604833f5ba1c7137c90a5b923c1ef248
+Change: FOLLOW @jmcruset (ID 894032443) -> @srtamasa (ID 1247120797)
+Original observation (UTC): 2027-01-01T21:30:08.503Z
+Verified at (UTC): 2027-01-01T22:00:15.466Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T21:30:18.055Z
+Profile response SHA-256: 9a5ad4473c27c8bb98d0c2d4f73137d7458eb686e4ff0e25590751de2bbfc217
+Latest visible post (UTC): 2027-01-01T21:03:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3568
+GET https://api.twitter.com/2/users/894032443/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T22:00:13.842Z to 2027-01-01T22:00:14.201Z, HTTP 200, SHA-256 664b97c96d87fa9b90b93716a5841ffc473baf2b485429a1cbecfe3e1d1593e1
+Page 2: 2027-01-01T22:00:14.204Z to 2027-01-01T22:00:14.665Z, HTTP 200, SHA-256 638e8c21e7e34346a78bf62596d26789a3384d7ec7defee971ecea71e5c34390
+Page 3: 2027-01-01T22:00:14.669Z to 2027-01-01T22:00:15.113Z, HTTP 200, SHA-256 a4bda53417589d5732a10dfafdf09df13b9ba77938bcab6fbd5af85e309b7baf
+Page 4: 2027-01-01T22:00:15.115Z to 2027-01-01T22:00:15.466Z, HTTP 200, SHA-256 1a56395c5b3f041e485cbc73380720d1b45759ee5dd35a22c7bbfd799fc84770
+Private snapshot SHA-256 (uncompressed): 354f484b44d6346217a1c1e3f8c9f175ed87a4bc25b17673c454012c04a6abe8
