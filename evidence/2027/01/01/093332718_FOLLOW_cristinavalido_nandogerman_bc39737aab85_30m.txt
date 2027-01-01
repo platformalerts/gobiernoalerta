@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093332718_FOLLOW_cristinavalido_nandogerman_bc39737aab85.txt
+Original SHA-256: c59abc01cdfacf45f1d3e4efa281d244675926d173e2eb939bc22d1f2264930e
+Change: FOLLOW @cristinavalido (ID 141594768) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2027-01-01T09:33:32.718Z
+Verified at (UTC): 2027-01-01T10:03:42.539Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T09:33:37.285Z
+Profile response SHA-256: 5658d9814a9181037b529026033418b6fea47355419a0d09bb6ea097127612e5
+Latest visible post (UTC): 2027-01-01T09:22:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1834
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T10:03:41.849Z to 2027-01-01T10:03:42.214Z, HTTP 200, SHA-256 ba8af2fc9a3933c7b4757bb922d813192ecf3d19ae1319192bb8ffdb92c931bf
+Page 2: 2027-01-01T10:03:42.217Z to 2027-01-01T10:03:42.539Z, HTTP 200, SHA-256 60c85df49a5154d3541ca15815884f2b39abd185d401b5f9afb83351390e69fc
+Private snapshot SHA-256 (uncompressed): e9baaeee3f0a851a228de8e489faefc43fb77a42db6a2adc65eef744a3a6b48f
