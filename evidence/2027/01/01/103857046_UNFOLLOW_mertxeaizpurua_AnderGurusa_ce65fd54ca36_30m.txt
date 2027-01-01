@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103857046_UNFOLLOW_mertxeaizpurua_AnderGurusa_ce65fd54ca36.txt
+Original SHA-256: af4802642d8d8ce155d2a1d8cb0a8e45b6cb8573d6c2e3207ee9ea5a960dd9dc
+Change: UNFOLLOW @mertxeaizpurua (ID 555326714) -> @AnderGurusa (ID 2605981251)
+Original observation (UTC): 2027-01-01T10:38:57.046Z
+Verified at (UTC): 2027-01-01T11:09:06.919Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T10:39:07.074Z
+Profile response SHA-256: 502306fc1795a580fdb6811d327ed2494962a4b0a9ffee8ecceec1102122dbbe
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1524
+GET https://api.twitter.com/2/users/555326714/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T11:09:06.205Z to 2027-01-01T11:09:06.631Z, HTTP 200, SHA-256 6f3ed8b027af82bd8cf42cbcf4b4c4d1aa0e303cea04ebe3aa6e11f503abaad7
+Page 2: 2027-01-01T11:09:06.634Z to 2027-01-01T11:09:06.919Z, HTTP 200, SHA-256 1fad7716fe1feeb58567a3ea9b8a7cb53ca5881b69dfee5891bbae2c56a0e96d
+Private snapshot SHA-256 (uncompressed): c3faf9c2e9bf728e7998d8df84dcf36b2bef5688043d6d38452b500314d56877
