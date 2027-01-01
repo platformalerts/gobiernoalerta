@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125314868_FOLLOW_andaluciajunta_franalhendin_7bc4bc3babe6.txt
+Original SHA-256: 389e151927688f9511b73c20025142ccedf4366911eadb49709844cc96dad789
+Change: FOLLOW @andaluciajunta (ID 384257137) -> @franalhendin (ID 477970232)
+Original observation (UTC): 2027-01-01T12:53:14.868Z
+Verified at (UTC): 2027-01-01T13:23:27.474Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T12:53:24.260Z
+Profile response SHA-256: 686d9e09b8c47a37b057fafc7206f06fc97db46b39ef3fedfe753591230a8d0e
+Latest visible post (UTC): 2026-12-31T20:06:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3683
+GET https://api.twitter.com/2/users/384257137/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T13:23:25.861Z to 2027-01-01T13:23:26.301Z, HTTP 200, SHA-256 aa311545437e07fbb72cf49a486b25a998a318862d9fbff6231701e68df60c00
+Page 2: 2027-01-01T13:23:26.304Z to 2027-01-01T13:23:26.751Z, HTTP 200, SHA-256 2c5f40a5688a44f97820fad84b4a5766657e95e9720ec117a899f3e917321150
+Page 3: 2027-01-01T13:23:26.756Z to 2027-01-01T13:23:27.171Z, HTTP 200, SHA-256 34b875a99563f34fdce443c3664bf7123a0290a7e7c72351c86a18257c0d60ae
+Page 4: 2027-01-01T13:23:27.173Z to 2027-01-01T13:23:27.474Z, HTTP 200, SHA-256 46607fc7238293a7ecc0b93c6c9922530c02d3de027f95b663ca13188d598edd
+Private snapshot SHA-256 (uncompressed): 3cde2fa9777bb7705593c5e562bb252709c919c3263c17233f1adc73ffb9acf1
