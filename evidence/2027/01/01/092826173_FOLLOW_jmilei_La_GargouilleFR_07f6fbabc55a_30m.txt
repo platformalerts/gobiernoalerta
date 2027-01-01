@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092826173_FOLLOW_jmilei_La_GargouilleFR_07f6fbabc55a.txt
+Original SHA-256: c3effe4dcb07098c5501e392240c68ee6aed934006d5ed2798e74eb288f261e0
+Change: FOLLOW @jmilei (ID 4020276615) -> @La_GargouilleFR (ID 2116990422845100032)
+Original observation (UTC): 2027-01-01T09:28:26.173Z
+Verified at (UTC): 2027-01-01T09:58:31.362Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T09:28:32.279Z
+Profile response SHA-256: 330109dc20dccafcd841712f57f88fe5a05bac73b55d1a5cfbefa84ac7f217ef
+Latest visible post (UTC): 2027-01-01T08:40:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1459
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:58:30.607Z to 2027-01-01T09:58:31.091Z, HTTP 200, SHA-256 3219a0fc752d199a15b6ccb9f5586e2040543ae18c13dcef277b2c5bfea90407
+Page 2: 2027-01-01T09:58:31.095Z to 2027-01-01T09:58:31.362Z, HTTP 200, SHA-256 2d6095e27931cd678d355e60da2a84544d23b69e65fb95e43fef9299bcfa5c2c
+Private snapshot SHA-256 (uncompressed): 48c4921205ecd9a411d099b64eb18ae91ae0b7c554fbaee3f05881733431a7c3
