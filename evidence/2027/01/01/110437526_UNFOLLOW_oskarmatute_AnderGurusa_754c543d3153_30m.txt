@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110437526_UNFOLLOW_oskarmatute_AnderGurusa_754c543d3153.txt
+Original SHA-256: 3c2bf01cd72c50393a14f5065cad2d6cd8dc41b3ba8d1d343bd9f8bd98533f59
+Change: UNFOLLOW @oskarmatute (ID 27675374) -> @AnderGurusa (ID 2605981251)
+Original observation (UTC): 2027-01-01T11:04:37.526Z
+Verified at (UTC): 2027-01-01T11:34:44.927Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T11:04:47.225Z
+Profile response SHA-256: 502306fc1795a580fdb6811d327ed2494962a4b0a9ffee8ecceec1102122dbbe
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4120
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T11:34:43.161Z to 2027-01-01T11:34:43.543Z, HTTP 200, SHA-256 12aab048130aca2b6fb0bae96a8b8016317060954172c9afda2cb86cbb97b3ca
+Page 2: 2027-01-01T11:34:43.550Z to 2027-01-01T11:34:43.903Z, HTTP 200, SHA-256 a9ffcc21c444b7d65ef61a16ab97830ff959e0e872b67c3eeeba6c73f0391742
+Page 3: 2027-01-01T11:34:43.908Z to 2027-01-01T11:34:44.268Z, HTTP 200, SHA-256 2c331688e51f95a32e0f71cb7d60b6f93f78a6b17890a9805eac5712d9e71a06
+Page 4: 2027-01-01T11:34:44.275Z to 2027-01-01T11:34:44.690Z, HTTP 200, SHA-256 d54e81ec7e7c077ef3297adb24b84d6f3178c9ad7196408a3bf2d52628fa4d35
+Page 5: 2027-01-01T11:34:44.694Z to 2027-01-01T11:34:44.927Z, HTTP 200, SHA-256 7fb9075f34ee57ee4424b2b4618502618c6fea5f5100f899476e0d72bd27cbe8
+Private snapshot SHA-256 (uncompressed): c698330ef559d5ac993c05835d5879c14737706139ca6274fc9135d03fda1fb3
