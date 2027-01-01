@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061924516_UNFOLLOW_hermanntertsch_farzlicioustahe_dada49c221d0.txt
+Original SHA-256: bf1c0cc39f5a5bab6fa1b8f8c865f285f92c87dd66fea3255e3307084df9ef56
+Change: UNFOLLOW @hermanntertsch (ID 257332880) -> @farzlicioustahe (ID 1771658267216732160)
+Original observation (UTC): 2027-01-01T06:19:24.516Z
+Verified at (UTC): 2027-01-01T06:49:33.773Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T06:19:28.844Z
+Profile response SHA-256: ec531655d9307a3dc884d41792133d6fe2fd9c47dd7dc64bb3a4a011b2e5d76b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4798
+GET https://api.twitter.com/2/users/257332880/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T06:49:31.854Z to 2027-01-01T06:49:32.298Z, HTTP 200, SHA-256 a2774cf58df32d0d14a67f76288258157537cb66ee185b2daaeb885536365323
+Page 2: 2027-01-01T06:49:32.302Z to 2027-01-01T06:49:32.663Z, HTTP 200, SHA-256 d080381c445016f4317688f8b8b4b7dc4697f62b1de64a18500e0d2e219153a8
+Page 3: 2027-01-01T06:49:32.669Z to 2027-01-01T06:49:33.071Z, HTTP 200, SHA-256 cf9eedb1bfba6a394bea2cb2b2468a1b2fb2e0ca094ee7459597ba9b837c6399
+Page 4: 2027-01-01T06:49:33.076Z to 2027-01-01T06:49:33.460Z, HTTP 200, SHA-256 5232f157d217ce444ccf5262ab98e701049c38a5af241d136f4b3ad81921c58e
+Page 5: 2027-01-01T06:49:33.463Z to 2027-01-01T06:49:33.773Z, HTTP 200, SHA-256 8c84c58745ead86134a9af43e1ed73654980028ad2bb0bcce0b57bc98eb3316e
+Private snapshot SHA-256 (uncompressed): 958b86a0f2ef8a9991a8c6b87780b572cd6c47e33eb630d51ca1269b13f53a06
