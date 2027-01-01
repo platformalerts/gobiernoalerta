@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 162526127_FOLLOW_vox_es_VOXVacarisses_8612aa16344f
+Change: FOLLOW (inferred from account IDs)
+Source: @vox_es (ID 2201623465) https://x.com/vox_es
+Target: @VOXVacarisses (ID 1630294323756515329) https://x.com/VOXVacarisses
+X account fields (JSON extract): {"id":"1630294323756515329","name":"VOX Vacarisses","username":"VOXVacarisses"}
+Observed at (UTC): 2027-01-01T16:25:26.127Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1915
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T06:12:07.959Z to 2027-01-01T06:12:08.452Z, HTTP 200, SHA-256 a34c8d37db1d784087da8608747ab3567bd577bdaa5574ed095d86782b209db5
+Page 2: 2027-01-01T06:12:08.458Z to 2027-01-01T06:12:08.872Z, HTTP 200, SHA-256 ccb304962ff9b8bfe865475e9424ab66089d3189fddb1caaf3a2357ee0b2557a
+Private snapshot SHA-256 (uncompressed): 644a87e62936b2210b28d85c095c3090550ee4a698d6819e7c1cbd7d001d79eb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1916
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T16:25:25.305Z to 2027-01-01T16:25:25.691Z, HTTP 200, SHA-256 0da9261834a18dc9d5d07222f9b34b0d73ca7ae64383218beb10ba28ed95867e
+Page 2: 2027-01-01T16:25:25.700Z to 2027-01-01T16:25:26.127Z, HTTP 200, SHA-256 3780d031e7fe1305136dd1a37b41541c501601184980091800174bfa81e926b1
+Private snapshot SHA-256 (uncompressed): 59ed45444c9721e24d572f2971f9b3eb3a30b2dc61a0130cc77834413b891244
