@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 030415217_FOLLOW_catalunyaac_lopezbofill_4240b01d6fb7
+Change: FOLLOW (inferred from account IDs)
+Source: @catalunyaac (ID 1242495397056204803) https://x.com/catalunyaac
+Target: @lopezbofill (ID 179955791) https://x.com/lopezbofill
+X account fields (JSON extract): {"id":"179955791","name":"Hèctor López Bofill","username":"lopezbofill"}
+Observed at (UTC): 2027-01-01T03:04:15.217Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 338
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T22:11:08.289Z to 2026-12-31T22:11:08.560Z, HTTP 200, SHA-256 d779c3f9105e5897312d4539dfd340450074dbf8229f0398075627a84cc98a7e
+Private snapshot SHA-256 (uncompressed): b682c16fae88e8890528d038aab1b0d52f91b9bbab511a3a50b9df50c80b6bc9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 339
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T03:04:14.950Z to 2027-01-01T03:04:15.217Z, HTTP 200, SHA-256 6ec7dc07027f7a321378b9ed6240f989981c2017bf11d4a89f3f1b0d2dd3c87d
+Private snapshot SHA-256 (uncompressed): cbff64402ccddc821c723bc6db8b86726dfb47bd01f13e4943afcf732bda397d
