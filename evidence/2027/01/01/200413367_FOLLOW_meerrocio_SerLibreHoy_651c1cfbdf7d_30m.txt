@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200413367_FOLLOW_meerrocio_SerLibreHoy_651c1cfbdf7d.txt
+Original SHA-256: 53c1899cebf87814a5a2eea0500ce8795ced2060a02ee3e89d8cc92010983be4
+Change: FOLLOW @meerrocio (ID 4525423215) -> @SerLibreHoy (ID 291083106)
+Original observation (UTC): 2027-01-01T20:04:13.367Z
+Verified at (UTC): 2027-01-01T20:34:14.845Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T20:04:17.043Z
+Profile response SHA-256: f76a48754c8e474f2010d13169b9debbf79fe191e0bd82a3c1cb194acacc9bf9
+Latest visible post (UTC): 2027-01-01T19:09:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1948
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T20:34:13.880Z to 2027-01-01T20:34:14.435Z, HTTP 200, SHA-256 bfcf51a6964314e949db2a8c7b5d79ec019ba80e94de5e657314d320fa5f1961
+Page 2: 2027-01-01T20:34:14.440Z to 2027-01-01T20:34:14.845Z, HTTP 200, SHA-256 f012968a58cf93e952f8d86d1917158116237198b32e5fc82791d865cf5e2a4d
+Private snapshot SHA-256 (uncompressed): b89f935f222e9ccc8ecb106c92b07ba831cb633833a94705da0401bb647bdc1f
