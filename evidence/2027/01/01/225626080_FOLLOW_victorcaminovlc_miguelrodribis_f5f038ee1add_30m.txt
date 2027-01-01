@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225626080_FOLLOW_victorcaminovlc_miguelrodribis_f5f038ee1add.txt
+Original SHA-256: 70d0f2a8e2a849a108c1becfc057c68cf546227139416205f0ccad0f91ec2228
+Change: FOLLOW @victorcaminovlc (ID 295284777) -> @miguelrodribis (ID 3652540996)
+Original observation (UTC): 2027-01-01T22:56:26.080Z
+Verified at (UTC): 2027-01-01T23:26:37.580Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T22:56:30.499Z
+Profile response SHA-256: 09c570d5a2897a6f4821a126293e5946f895076633a79a8d0cfac1be6e8618e3
+Latest visible post (UTC): 2026-12-31T12:32:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3620
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T23:26:35.855Z to 2027-01-01T23:26:36.350Z, HTTP 200, SHA-256 d4ec1376fae286f32013dd0f790ae74d93768271796f0e28a2dfd0f5622b5b59
+Page 2: 2027-01-01T23:26:36.355Z to 2027-01-01T23:26:36.824Z, HTTP 200, SHA-256 3becdab55f19a3c9a1ef71ec720b5dcdd0335a80612b7904807384103c93fdff
+Page 3: 2027-01-01T23:26:36.828Z to 2027-01-01T23:26:37.236Z, HTTP 200, SHA-256 c3b4c67fb795e5977b32014b1d5cb3daa68d93732d817e9b90692216aaa644dd
+Page 4: 2027-01-01T23:26:37.242Z to 2027-01-01T23:26:37.580Z, HTTP 200, SHA-256 583c24d5bd7bd7a0e10ffa71177da43c498c4928881f189f731271e4c588321b
+Private snapshot SHA-256 (uncompressed): a44b49463e731c6aba0f57a205afada8fa3184bcaecb657e482d98e7106b0fc1
