@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 163111303_FOLLOW_meerrocio_ariohispano_dbb417b24c94
+Change: FOLLOW (inferred from account IDs)
+Source: @meerrocio (ID 4525423215) https://x.com/meerrocio
+Target: @ariohispano (ID 1928423344426352640) https://x.com/ariohispano
+X account fields (JSON extract): {"id":"1928423344426352640","name":"Jorgeaba ꥟ 𐃯","username":"ariohispano"}
+Observed at (UTC): 2027-01-01T16:31:11.303Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1946
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:09:21.942Z to 2027-01-01T14:09:22.299Z, HTTP 200, SHA-256 58451d6c120bb021f970f994d3dfd2605eba0b4df85534dc1ef52e322361c837
+Page 2: 2027-01-01T14:09:22.304Z to 2027-01-01T14:09:22.695Z, HTTP 200, SHA-256 060b742c04217854692cc92cf1680574b502ead8444640760c46eb7dc8cd5895
+Private snapshot SHA-256 (uncompressed): 8d710d9a1317f542de8ff77111a34e9ba3428012aee77154f056f5058b2ccc9f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1947
+GET https://api.twitter.com/2/users/4525423215/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T16:31:10.511Z to 2027-01-01T16:31:10.905Z, HTTP 200, SHA-256 bb1aded37028dcbe1669ee842f234e079a3cc5906ab2327a31d746c9b30f6602
+Page 2: 2027-01-01T16:31:10.911Z to 2027-01-01T16:31:11.303Z, HTTP 200, SHA-256 f316c9e7f448529405fa56963008a6c2ab86e12d2af91af5094c1aad65598035
+Private snapshot SHA-256 (uncompressed): 1422e678664609ec79e78c17984e7b73e5e1e8a501f2ded73c6361a8ff36ed3c
