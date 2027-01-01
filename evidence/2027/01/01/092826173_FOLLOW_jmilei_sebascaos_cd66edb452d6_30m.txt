@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092826173_FOLLOW_jmilei_sebascaos_cd66edb452d6.txt
+Original SHA-256: f523064ea8a57b5272fed29584be178f0f4fb8f3aa080028effa13216a14868b
+Change: FOLLOW @jmilei (ID 4020276615) -> @sebascaos (ID 553616410)
+Original observation (UTC): 2027-01-01T09:28:26.173Z
+Verified at (UTC): 2027-01-01T09:58:31.362Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T09:28:32.517Z
+Profile response SHA-256: 665c94f246f81e2d39a2a0f0686fb781397c14619971ee76757712e75d90e48c
+Latest visible post (UTC): 2027-01-01T08:32:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1459
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:58:30.607Z to 2027-01-01T09:58:31.091Z, HTTP 200, SHA-256 3219a0fc752d199a15b6ccb9f5586e2040543ae18c13dcef277b2c5bfea90407
+Page 2: 2027-01-01T09:58:31.095Z to 2027-01-01T09:58:31.362Z, HTTP 200, SHA-256 2d6095e27931cd678d355e60da2a84544d23b69e65fb95e43fef9299bcfa5c2c
+Private snapshot SHA-256 (uncompressed): 48c4921205ecd9a411d099b64eb18ae91ae0b7c554fbaee3f05881733431a7c3
