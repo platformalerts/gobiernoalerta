@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 092826173_FOLLOW_jmilei_La_GargouilleFR_07f6fbabc55a
+Change: FOLLOW (inferred from account IDs)
+Source: @jmilei (ID 4020276615) https://x.com/jmilei
+Target: @La_GargouilleFR (ID 2116990422845100032) https://x.com/La_GargouilleFR
+X account fields (JSON extract): {"id":"2116990422845100032","name":"La Gargouille","username":"La_GargouilleFR"}
+Observed at (UTC): 2027-01-01T09:28:26.173Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1458
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T11:50:18.018Z to 2026-12-31T11:50:18.403Z, HTTP 200, SHA-256 7ffb0d59f85e1a3489ada3cb3614be130e19a223e867bec683321b830992f1d4
+Page 2: 2026-12-31T11:50:18.407Z to 2026-12-31T11:50:18.688Z, HTTP 200, SHA-256 1eab0dadc73115f453ae145041016239af6631613aabb22693e75fc34d721d8a
+Private snapshot SHA-256 (uncompressed): ad70e727bf5712122ae9786415540e66e35f089988c57bda806bf71a04d19361
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1459
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:28:25.431Z to 2027-01-01T09:28:25.828Z, HTTP 200, SHA-256 3219a0fc752d199a15b6ccb9f5586e2040543ae18c13dcef277b2c5bfea90407
+Page 2: 2027-01-01T09:28:25.833Z to 2027-01-01T09:28:26.173Z, HTTP 200, SHA-256 2d6095e27931cd678d355e60da2a84544d23b69e65fb95e43fef9299bcfa5c2c
+Private snapshot SHA-256 (uncompressed): 737588c4c13be94f84b6eb60ce47ba8938bf5cb724642b6a92d54976c3ea513d
