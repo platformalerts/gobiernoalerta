@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110755795_UNFOLLOW_jorgebuxade_Julio3531217805_455fc7c0802a.txt
+Original SHA-256: abe3a3c4a94f068159d24140cccf80ec5856c1d4ab944d2b0444a59083a86718
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @Julio3531217805 (ID 1794057576893530112)
+Original observation (UTC): 2027-01-01T11:07:55.795Z
+Verified at (UTC): 2027-01-01T11:38:02.934Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T11:08:02.358Z
+Profile response SHA-256: 0b7e435cc1f2be4965943f879f5eac01015dac04520c2a2462898b6456fe2976
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6327
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-01T11:37:59.847Z to 2027-01-01T11:38:00.299Z, HTTP 200, SHA-256 5c3a4deda4a4dc7923f018bf9262342ac7378659b28f24d7def42cb2e96e5db4
+Page 2: 2027-01-01T11:38:00.302Z to 2027-01-01T11:38:00.805Z, HTTP 200, SHA-256 3361870aff5317988869a4ac7ecd841742238923a9c5103d9124367966ea1c54
+Page 3: 2027-01-01T11:38:00.815Z to 2027-01-01T11:38:01.241Z, HTTP 200, SHA-256 131eaa1f9dda1a36f4bae708d8b14909f05ec30910f01cd5073ec71d1c63f14a
+Page 4: 2027-01-01T11:38:01.245Z to 2027-01-01T11:38:01.618Z, HTTP 200, SHA-256 7f8ac8e8ae2f15fdf357351c8e3a7053751e562d1205de87b2e67d407ea0897e
+Page 5: 2027-01-01T11:38:01.624Z to 2027-01-01T11:38:02.239Z, HTTP 200, SHA-256 f24e6ecb43573df93ff30303ebe735ac01b0c59ff1a85dbe71edba16461c2498
+Page 6: 2027-01-01T11:38:02.248Z to 2027-01-01T11:38:02.659Z, HTTP 200, SHA-256 f3fe740623ab60c5f84518292165d977a541b9da748bf9a0265fce1164b4f0c3
+Page 7: 2027-01-01T11:38:02.663Z to 2027-01-01T11:38:02.934Z, HTTP 200, SHA-256 cc0bb029fc49368511570e535290b42e4cf393c45d11ddb738c7218f902abd93
+Private snapshot SHA-256 (uncompressed): ac995cea7831a83f8091c26c0eb1f6594f6b20bec6e7e36cf7f5c52f7598cc79
