@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031230017_FOLLOW_gabrielrufian_nandogerman_3dcf1e3cea19.txt
+Original SHA-256: f81a60da44041cc5a129e0906d61d5c3727ecff1fce24dd657d604f2c4508c66
+Change: FOLLOW @gabrielrufian (ID 2904896141) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2027-01-01T03:12:30.017Z
+Verified at (UTC): 2027-01-01T03:42:32.773Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T03:12:35.018Z
+Profile response SHA-256: bf7ca7bd7735d45517ae72ac4fbda628283128adae823645b51d801714b99981
+Latest visible post (UTC): 2026-12-31T23:55:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4888
+GET https://api.twitter.com/2/users/2904896141/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T03:42:30.838Z to 2027-01-01T03:42:31.276Z, HTTP 200, SHA-256 6de30a7397558235dbd79e9a60df158592159ebdbeba685f05f89ad6cf742bea
+Page 2: 2027-01-01T03:42:31.279Z to 2027-01-01T03:42:31.628Z, HTTP 200, SHA-256 3b340c503b2388db586cbdce444657f00799bfee0a4bddac7bc59b896a458a81
+Page 3: 2027-01-01T03:42:31.633Z to 2027-01-01T03:42:31.998Z, HTTP 200, SHA-256 251b5ea77e8fd5d3eb7d05c12feedc602a63fb70ca4e61dfad6dda4918bb573b
+Page 4: 2027-01-01T03:42:32.002Z to 2027-01-01T03:42:32.454Z, HTTP 200, SHA-256 048a447a2e5c3ca11a208e4693b83d7094c4135a8b15688a7cf76afad6b8be2a
+Page 5: 2027-01-01T03:42:32.456Z to 2027-01-01T03:42:32.773Z, HTTP 200, SHA-256 c38bfd705fef3090c3cd1d6c111c470ca3003cd27e55a3f79af797830c620544
+Private snapshot SHA-256 (uncompressed): 0b602911e6f411f05b25c2da4eb4d0d3b7ba6aa43163f725d18b1c8c38bb6db5
