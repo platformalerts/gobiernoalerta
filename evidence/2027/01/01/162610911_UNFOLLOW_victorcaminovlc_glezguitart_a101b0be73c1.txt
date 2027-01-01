@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 162610911_UNFOLLOW_victorcaminovlc_glezguitart_a101b0be73c1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @victorcaminovlc (ID 295284777) https://x.com/victorcaminovlc
+Target: @glezguitart (ID 976814858284032000) https://x.com/glezguitart
+X account fields (JSON extract): {"id":"976814858284032000","name":"Esteban González Guitart","username":"glezguitart"}
+Observed at (UTC): 2027-01-01T16:26:10.911Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3620
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T08:28:06.463Z to 2027-01-01T08:28:06.875Z, HTTP 200, SHA-256 3908ca6e08b95ef6a0928845bb8be33986978980e2b67d02b0ec2ae1604ff223
+Page 2: 2027-01-01T08:28:06.878Z to 2027-01-01T08:28:07.448Z, HTTP 200, SHA-256 8e4754cd901dbcaf879b405b448f8a6bde2055ce269d516d060c00f7f883f6dc
+Page 3: 2027-01-01T08:28:07.451Z to 2027-01-01T08:28:07.856Z, HTTP 200, SHA-256 c3b4c67fb795e5977b32014b1d5cb3daa68d93732d817e9b90692216aaa644dd
+Page 4: 2027-01-01T08:28:07.859Z to 2027-01-01T08:28:08.148Z, HTTP 200, SHA-256 583c24d5bd7bd7a0e10ffa71177da43c498c4928881f189f731271e4c588321b
+Private snapshot SHA-256 (uncompressed): 0021bdedb63b9bdd10b897942d7151a60a6ecbefa7fc1e00a7fcd664eb1c11bb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3619
+GET https://api.twitter.com/2/users/295284777/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T16:26:09.353Z to 2027-01-01T16:26:09.730Z, HTTP 200, SHA-256 3908ca6e08b95ef6a0928845bb8be33986978980e2b67d02b0ec2ae1604ff223
+Page 2: 2027-01-01T16:26:09.732Z to 2027-01-01T16:26:10.146Z, HTTP 200, SHA-256 e14235f0a1cb2d875865f8406ce78ce0da86e04fe512d924e0a7424bfe02923c
+Page 3: 2027-01-01T16:26:10.148Z to 2027-01-01T16:26:10.588Z, HTTP 200, SHA-256 db99226f3e8994724fb02bf5e11ff53e8eb12cd637320989971c4c229bfa43ef
+Page 4: 2027-01-01T16:26:10.591Z to 2027-01-01T16:26:10.911Z, HTTP 200, SHA-256 27244780aaab5ebb72be9904c4ae1b0b2720d61d7cf4ad569d05721ccd889028
+Private snapshot SHA-256 (uncompressed): 965111ad2a3847d9c24473177ee2273f0fdb916d322a39cff96efaf7faf8a33f
