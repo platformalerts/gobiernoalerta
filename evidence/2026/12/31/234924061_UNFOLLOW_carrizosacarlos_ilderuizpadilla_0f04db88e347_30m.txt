@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234924061_UNFOLLOW_carrizosacarlos_ilderuizpadilla_0f04db88e347.txt
+Original SHA-256: c1c35bf3d2ef5e6632c1485b879af618b94d870c4fc7010624fd70bd7c1a009e
+Change: UNFOLLOW @carrizosacarlos (ID 268927636) -> @ilderuizpadilla (ID 1327527535)
+Original observation (UTC): 2026-12-31T23:49:24.061Z
+Verified at (UTC): 2027-01-01T00:19:32.548Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T23:49:31.027Z
+Profile response SHA-256: 4e42e5464976c93e9fd4f159d8bda2991ff68b96be68a0744c328216048439a1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1046
+GET https://api.twitter.com/2/users/268927636/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T00:19:31.843Z to 2027-01-01T00:19:32.322Z, HTTP 200, SHA-256 a74536e899312e92a2857ab3c31e8dddbb0b44267fbc495b24f54aa480a4b9b8
+Page 2: 2027-01-01T00:19:32.327Z to 2027-01-01T00:19:32.548Z, HTTP 200, SHA-256 9868fd42ff874a62b17de9ee87dae0958ad930a2e1b47901aa712800fa95fc76
+Private snapshot SHA-256 (uncompressed): b66e8f3445a39e8094055a1fecb82cb6f064aa7d0616b47d10ec226c91b0c2e1
