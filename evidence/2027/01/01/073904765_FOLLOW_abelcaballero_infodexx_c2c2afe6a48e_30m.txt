@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073904765_FOLLOW_abelcaballero_infodexx_c2c2afe6a48e.txt
+Original SHA-256: 769d446d907525dac8a9934888958e7b6e2f5728734d95c2d49707537cedb52c
+Change: FOLLOW @abelcaballero (ID 42845105) -> @infodexx (ID 1931640894966616064)
+Original observation (UTC): 2027-01-01T07:39:04.765Z
+Verified at (UTC): 2027-01-01T08:09:12.089Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T07:39:14.072Z
+Profile response SHA-256: 734755d16ba8ffbf8fbd69196fe901d6f3774022e0070ea8728ae19c842d9e6c
+Latest visible post (UTC): 2027-01-01T05:39:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 150
+GET https://api.twitter.com/2/users/42845105/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T08:09:11.860Z to 2027-01-01T08:09:12.089Z, HTTP 200, SHA-256 c560139ee8bcad14d0f4e08f2963baa250319298af2465d32e0f0aabbe4c4bc7
+Private snapshot SHA-256 (uncompressed): c71e7ea58623040b42615d8328a0b508bbfbf5b58bff88818820405e821ac5e5
