@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 223327187_FOLLOW_jmilei_thesimaximalist_4e0d203031a9
+Change: FOLLOW (inferred from account IDs)
+Source: @jmilei (ID 4020276615) https://x.com/jmilei
+Target: @thesimaximalist (ID 417508671) https://x.com/thesimaximalist
+X account fields (JSON extract): {"id":"417508671","name":"The SI Maximalist 🎬💙","username":"thesimaximalist"}
+Observed at (UTC): 2027-01-01T22:33:27.187Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1459
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T12:47:17.892Z to 2027-01-01T12:47:18.259Z, HTTP 200, SHA-256 3219a0fc752d199a15b6ccb9f5586e2040543ae18c13dcef277b2c5bfea90407
+Page 2: 2027-01-01T12:47:18.264Z to 2027-01-01T12:47:18.620Z, HTTP 200, SHA-256 2d6095e27931cd678d355e60da2a84544d23b69e65fb95e43fef9299bcfa5c2c
+Private snapshot SHA-256 (uncompressed): 54558e71bbbc51e3e51835f4ef89deec66666e14bded843538655171b278688a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1460
+GET https://api.twitter.com/2/users/4020276615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T22:33:26.527Z to 2027-01-01T22:33:26.865Z, HTTP 200, SHA-256 9962e9e7d9e778021ec8ffee68c7e7d9aa6b3748c87bef5fd44a89bcb2bc85e2
+Page 2: 2027-01-01T22:33:26.868Z to 2027-01-01T22:33:27.187Z, HTTP 200, SHA-256 3a8daca4e3e6f9e0b2fdf00647f468801494fb132a4eb9b9bf7b55b00797af5e
+Private snapshot SHA-256 (uncompressed): f35149a4f2e4c170f9ed0d43bd7652a4bc66020796b6df1041b9df9c7515fbb4
