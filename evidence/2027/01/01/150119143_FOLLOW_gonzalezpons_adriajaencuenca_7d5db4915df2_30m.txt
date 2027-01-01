@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150119143_FOLLOW_gonzalezpons_adriajaencuenca_7d5db4915df2.txt
+Original SHA-256: fb13adce54ca73a292a8cde974bba52898ebe117681bca409985af8abc93c253
+Change: FOLLOW @gonzalezpons (ID 106231214) -> @adriajaencuenca (ID 781568384370634752)
+Original observation (UTC): 2027-01-01T15:01:19.143Z
+Verified at (UTC): 2027-01-01T15:31:29.728Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T15:01:26.078Z
+Profile response SHA-256: 4b47636ad85ae9f6977057bd05e91f185746770f5286f6efe5d3d2903e2a9293
+Latest visible post (UTC): 2026-08-13T09:27:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5525
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T15:31:27.427Z to 2027-01-01T15:31:27.836Z, HTTP 200, SHA-256 136b182595b4736a0e9985d8a1bfb60beab9626f516294c2d976a888554a2ea8
+Page 2: 2027-01-01T15:31:27.838Z to 2027-01-01T15:31:28.228Z, HTTP 200, SHA-256 574b5b47ffc23e0777bbf414a19aa0a552110e5b50fb9c6056b25a26f7b0e2da
+Page 3: 2027-01-01T15:31:28.234Z to 2027-01-01T15:31:28.631Z, HTTP 200, SHA-256 a14796bff3be1185162542fb8973c5b42f72e9808bb98edd2876c2c81e74209c
+Page 4: 2027-01-01T15:31:28.633Z to 2027-01-01T15:31:28.999Z, HTTP 200, SHA-256 189c99f29327dd903c1ff11e06acf40785107baf2901345eb5e64f6444451652
+Page 5: 2027-01-01T15:31:29.003Z to 2027-01-01T15:31:29.408Z, HTTP 200, SHA-256 2a12e3e94840ac6abdcf4421fe7517f252528db5d3af83d9645b3bfa025d9eb1
+Page 6: 2027-01-01T15:31:29.413Z to 2027-01-01T15:31:29.728Z, HTTP 200, SHA-256 fb1ea87464cf2aef80fc7262377295eb6171dcae624823cdbb2d32adfb03a17f
+Private snapshot SHA-256 (uncompressed): 137986ad465fc9de052770c0b54300bd13b8d5205802e1b903ed31fac1a4cb99
