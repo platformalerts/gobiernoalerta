@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030415217_FOLLOW_catalunyaac_lopezbofill_4240b01d6fb7.txt
+Original SHA-256: edb97ac285f9c6fac90fa24085ce0c6fec8570060170e8679070142a7b3f33e5
+Change: FOLLOW @catalunyaac (ID 1242495397056204803) -> @lopezbofill (ID 179955791)
+Original observation (UTC): 2027-01-01T03:04:15.217Z
+Verified at (UTC): 2027-01-01T03:34:19.108Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T03:04:20.023Z
+Profile response SHA-256: 1f3e66469873b4c78823cb4bd36ae2ff12d3ff8f15cb86b2004e1f5a2a28a014
+Latest visible post (UTC): 2026-12-31T10:56:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 339
+GET https://api.twitter.com/2/users/1242495397056204803/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T03:34:18.856Z to 2027-01-01T03:34:19.108Z, HTTP 200, SHA-256 6ec7dc07027f7a321378b9ed6240f989981c2017bf11d4a89f3f1b0d2dd3c87d
+Private snapshot SHA-256 (uncompressed): 588dacaaafa91abe33488ef65510c554f936a9f110c44eff9d1ccced6f1f6efb
