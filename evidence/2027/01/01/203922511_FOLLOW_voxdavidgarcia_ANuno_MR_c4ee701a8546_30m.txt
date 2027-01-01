@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203922511_FOLLOW_voxdavidgarcia_ANuno_MR_c4ee701a8546.txt
+Original SHA-256: db13860007dd49ad9caa3f952c3f27d7047618e26716ca421725c94446cbef8d
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @ANuno_MR (ID 801351665546854400)
+Original observation (UTC): 2027-01-01T20:39:22.511Z
+Verified at (UTC): 2027-01-01T21:09:32.028Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T20:39:29.173Z
+Profile response SHA-256: 49f005590338200dae8dd08de9c4ced9aa7b91b283b498b80fdb1aeb826e96c9
+Latest visible post (UTC): 2027-01-01T18:06:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2872
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T21:09:30.849Z to 2027-01-01T21:09:31.272Z, HTTP 200, SHA-256 59e4ba0ed9a175225dd2682fd9a5615e17624abd77fb5f8551604217ee44e307
+Page 2: 2027-01-01T21:09:31.275Z to 2027-01-01T21:09:31.661Z, HTTP 200, SHA-256 e967f42bf4d361030cbb97a2d174049c3b8852ae9765720407b1e640d22cfb4e
+Page 3: 2027-01-01T21:09:31.665Z to 2027-01-01T21:09:32.028Z, HTTP 200, SHA-256 4e3dd13560ce1d641ea878ac327846e9de0359855f345e8d4f042e4e23c6b538
+Private snapshot SHA-256 (uncompressed): e72d27110a93b3616224c50c9a0114962cff21587b77be4687845c60233119cf
