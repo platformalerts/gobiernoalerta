@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 203922511_FOLLOW_voxdavidgarcia_Macarenaguelav_f564c81bf12c
+Change: FOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @Macarenaguelav (ID 2072264594144292864) https://x.com/Macarenaguelav
+X account fields (JSON extract): {"id":"2072264594144292864","name":"Macarena M Guerrero-Laverat","username":"Macarenaguelav"}
+Observed at (UTC): 2027-01-01T20:39:22.511Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2870
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T04:39:18.881Z to 2027-01-01T04:39:19.210Z, HTTP 200, SHA-256 c32a365889ff273f7f34209b1407390b6bd5cb50da767030b3e39814e5dbe5d7
+Page 2: 2027-01-01T04:39:19.213Z to 2027-01-01T04:39:19.567Z, HTTP 200, SHA-256 6675164f58107529c18ffa7ce92852fab11e9174b622be946506234b3d9480be
+Page 3: 2027-01-01T04:39:19.570Z to 2027-01-01T04:39:19.882Z, HTTP 200, SHA-256 c20622088d5daced2d8008a11f0ef47ccfe3d94c3e89756c244d59d9faebe0ff
+Private snapshot SHA-256 (uncompressed): d059917f36b39378650225b0c0f935c066a811a86e461a898a3bb44c9dc0e6fb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2872
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T20:39:21.210Z to 2027-01-01T20:39:21.577Z, HTTP 200, SHA-256 59e4ba0ed9a175225dd2682fd9a5615e17624abd77fb5f8551604217ee44e307
+Page 2: 2027-01-01T20:39:21.583Z to 2027-01-01T20:39:21.999Z, HTTP 200, SHA-256 e967f42bf4d361030cbb97a2d174049c3b8852ae9765720407b1e640d22cfb4e
+Page 3: 2027-01-01T20:39:22.008Z to 2027-01-01T20:39:22.511Z, HTTP 200, SHA-256 4e3dd13560ce1d641ea878ac327846e9de0359855f345e8d4f042e4e23c6b538
+Private snapshot SHA-256 (uncompressed): 03211b2a0d5ac6bf86a8f3b70759445a29f392e98eccdfd54f74cec8bf9fbe01
