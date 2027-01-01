@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135216439_FOLLOW_rita_maestre_IbonGutierrez_ed746712fdd9.txt
+Original SHA-256: c8bfde0c28457357de6533d5b4664fb8cc11233a86900c5ca3b9070758396278
+Change: FOLLOW @rita_maestre (ID 2495032879) -> @IbonGutierrez (ID 2889443158)
+Original observation (UTC): 2027-01-01T13:52:16.439Z
+Verified at (UTC): 2027-01-01T14:22:25.051Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T13:52:26.248Z
+Profile response SHA-256: 62eeeb2d2d20f9929ae40e05223cda796c2619c0fb280a174b39eb0f3a325179
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2547
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T14:22:23.851Z to 2027-01-01T14:22:24.205Z, HTTP 200, SHA-256 e08101cf0ad6ac50bfbd4a4c1f484601894f18ceaf2d94ad1ca3990f903a344b
+Page 2: 2027-01-01T14:22:24.208Z to 2027-01-01T14:22:24.636Z, HTTP 200, SHA-256 c240d6a1798b8640b2b606b56c604a5b3fd4e28cf7cc27f98c0fdc87ce8d70d3
+Page 3: 2027-01-01T14:22:24.642Z to 2027-01-01T14:22:25.051Z, HTTP 200, SHA-256 5a0e883de3c63726e1182bb54db2a3f7d51beea2f6f9e16beed13d628708bd0d
+Private snapshot SHA-256 (uncompressed): c154a8f0e31c703547dd2137f41be5caa4b9e5568bebddb97d7900b1437ac0d1
