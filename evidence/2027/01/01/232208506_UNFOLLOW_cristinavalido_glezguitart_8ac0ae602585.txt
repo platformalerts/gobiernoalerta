@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 232208506_UNFOLLOW_cristinavalido_glezguitart_8ac0ae602585
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cristinavalido (ID 141594768) https://x.com/cristinavalido
+Target: @glezguitart (ID 976814858284032000) https://x.com/glezguitart
+X account fields (JSON extract): {"id":"976814858284032000","name":"Esteban González Guitart","username":"glezguitart"}
+Observed at (UTC): 2027-01-01T23:22:08.506Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1834
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:33:31.888Z to 2027-01-01T09:33:32.304Z, HTTP 200, SHA-256 ba8af2fc9a3933c7b4757bb922d813192ecf3d19ae1319192bb8ffdb92c931bf
+Page 2: 2027-01-01T09:33:32.308Z to 2027-01-01T09:33:32.718Z, HTTP 200, SHA-256 60c85df49a5154d3541ca15815884f2b39abd185d401b5f9afb83351390e69fc
+Private snapshot SHA-256 (uncompressed): 1aa1f095c98672239510c79a898f1e04c7a28215ecb31f86f40c609220f4b830
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1833
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:22:07.832Z to 2027-01-01T23:22:08.185Z, HTTP 200, SHA-256 39d536fdab9f21bd6bda6d85b9bb2b06c8ef63c3a22d651857bb8d5643374ad4
+Page 2: 2027-01-01T23:22:08.186Z to 2027-01-01T23:22:08.506Z, HTTP 200, SHA-256 f76eb16e90f2a1b9ae0808e948a0f16368f531808201f28ae032c2cc14b52bc4
+Private snapshot SHA-256 (uncompressed): ab538c88b71047b93af7165e9453c21c0ec2b2f49785902a11ef766d93ed231c
