@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141211063_FOLLOW_pujolbonell_polalcoverro_05fb30171e14.txt
+Original SHA-256: 27b2611c528bc48fda42aa73d4d95d28b9b06430fcedbad49d2d65631d26c115
+Change: FOLLOW @pujolbonell (ID 769612830563790848) -> @polalcoverro (ID 1844310197398822918)
+Original observation (UTC): 2027-01-01T14:12:11.063Z
+Verified at (UTC): 2027-01-01T14:42:19.575Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T14:12:15.230Z
+Profile response SHA-256: b9726e31f5cb6b9b213aa018f55b141e1ceffea59041e3ef34c649d44b8e5593
+Latest visible post (UTC): 2026-12-31T10:15:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1877
+GET https://api.twitter.com/2/users/769612830563790848/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:42:18.854Z to 2027-01-01T14:42:19.252Z, HTTP 200, SHA-256 985130c9309810f58a2ffe9feb751e6ebe81866706b6a8e24db12deddd45bc7e
+Page 2: 2027-01-01T14:42:19.256Z to 2027-01-01T14:42:19.575Z, HTTP 200, SHA-256 0dee910895283f636e9f9c6aaaccdb7b20dc0f05bb685abe021e26ec74f454a8
+Private snapshot SHA-256 (uncompressed): b020046530af287e290a8ee739d58e1a151ec080ba47b5c7172319b6b7eb0948
