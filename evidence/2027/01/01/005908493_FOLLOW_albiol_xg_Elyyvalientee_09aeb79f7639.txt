@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 005908493_FOLLOW_albiol_xg_Elyyvalientee_09aeb79f7639
+Change: FOLLOW (inferred from account IDs)
+Source: @albiol_xg (ID 243153735) https://x.com/albiol_xg
+Target: @Elyyvalientee (ID 1392785590651871236) https://x.com/Elyyvalientee
+X account fields (JSON extract): {"id":"1392785590651871236","name":"👽","username":"Elyyvalientee"}
+Observed at (UTC): 2027-01-01T00:59:08.493Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1522
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T16:08:25.411Z to 2026-12-31T16:08:25.770Z, HTTP 200, SHA-256 f6ed0542bb4f13df5b2bd6215d0e6be850bcfb5e78f5ad21d665b281dd096716
+Page 2: 2026-12-31T16:08:25.774Z to 2026-12-31T16:08:26.050Z, HTTP 200, SHA-256 b8d0f53fc5f26291c16dd13dbbec35b7e448756810adf9a2b767cdb5a19a1e0c
+Private snapshot SHA-256 (uncompressed): 3155f24ea799b3f90f9f86c34102fe5f23f93e23c03f44254e439a57753cb12d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1523
+GET https://api.twitter.com/2/users/243153735/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T00:59:07.846Z to 2027-01-01T00:59:08.195Z, HTTP 200, SHA-256 e1dcbb4843a0ce8714c05202203fafa0293e2246f3d693955d59abf738f96aed
+Page 2: 2027-01-01T00:59:08.199Z to 2027-01-01T00:59:08.493Z, HTTP 200, SHA-256 6ee844e95b30263c47a1dad74afc3561f4e9d8d7dd0736fd4f5213dc2ed054c1
+Private snapshot SHA-256 (uncompressed): 71b5903baaf95cf9d8e17ecf6a010d7f8c9611599c31dc24da14efacc89ffd9b
