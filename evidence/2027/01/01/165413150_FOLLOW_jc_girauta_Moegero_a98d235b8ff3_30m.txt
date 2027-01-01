@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165413150_FOLLOW_jc_girauta_Moegero_a98d235b8ff3.txt
+Original SHA-256: 0c1d6ec7e090d77f22383a235c9a43aa8d9d0e1a23ddc2a9e297378ae8ba460a
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @Moegero (ID 1965875933597818880)
+Original observation (UTC): 2027-01-01T16:54:13.150Z
+Verified at (UTC): 2027-01-01T17:24:24.250Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T16:54:22.985Z
+Profile response SHA-256: 8a248167e40e93151de4107f58457b0ee187812d7093190ca9d6f9fe94b00f61
+Latest visible post (UTC): 2027-01-01T16:17:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 930
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T17:24:23.868Z to 2027-01-01T17:24:24.250Z, HTTP 200, SHA-256 ec3882288fa098ba7876942fe8ddf07296ce1db32fc399232bc4a0b1b34b7b3c
+Private snapshot SHA-256 (uncompressed): 35ca7eb066a7f8db0642db5e364b328035530af59faa6e9f4c28ce617b8c11cb
