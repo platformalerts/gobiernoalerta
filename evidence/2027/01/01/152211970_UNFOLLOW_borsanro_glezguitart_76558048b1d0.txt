@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 152211970_UNFOLLOW_borsanro_glezguitart_76558048b1d0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @borsanro (ID 353645938) https://x.com/borsanro
+Target: @glezguitart (ID 976814858284032000) https://x.com/glezguitart
+X account fields (JSON extract): {"id":"976814858284032000","name":"Esteban González Guitart","username":"glezguitart"}
+Observed at (UTC): 2027-01-01T15:22:11.970Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2817
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T10:48:04.866Z to 2027-01-01T10:48:05.209Z, HTTP 200, SHA-256 bffce84e6813fc3095f03efa14771dd1ec1d06be92f649354abff7e622d78307
+Page 2: 2027-01-01T10:48:05.216Z to 2027-01-01T10:48:05.599Z, HTTP 200, SHA-256 0887a16aa42f6297baeffb174e85333318745b1d3de27d95edf967d9334db6b8
+Page 3: 2027-01-01T10:48:05.604Z to 2027-01-01T10:48:05.936Z, HTTP 200, SHA-256 cc2ea721b92f200b06fd27190c82dc16b2c1e5f9d4ff1daf58b48eff186ccffe
+Private snapshot SHA-256 (uncompressed): 554b5882e875d714006cfd3f3fc0a872baa309552ac666326d46cbe9456afef3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2816
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T15:22:10.669Z to 2027-01-01T15:22:11.148Z, HTTP 200, SHA-256 bffce84e6813fc3095f03efa14771dd1ec1d06be92f649354abff7e622d78307
+Page 2: 2027-01-01T15:22:11.152Z to 2027-01-01T15:22:11.533Z, HTTP 200, SHA-256 660468801d885099fe3e082393b5b674b8e0bd10c9e883965bff8771d9833f7a
+Page 3: 2027-01-01T15:22:11.538Z to 2027-01-01T15:22:11.970Z, HTTP 200, SHA-256 33dae4e7112c00d0637a0776fec2c1770870d05f540ffc3bceb6a4280e9aa1d1
+Private snapshot SHA-256 (uncompressed): ecf5b80018a3a485720e5a185f2d4ee05dbe726dc14871103aeb17650ac1dd47
