@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231911753_FOLLOW_jrgomezbesteiro_wonderhub2gt_b11e9ed9cff3.txt
+Original SHA-256: 06080fd0f8477cd0f9f56545a07b8494fa1c5afaec6752192f78d3aba4a843f0
+Change: FOLLOW @jrgomezbesteiro (ID 388247359) -> @wonderhub2gt (ID 2124774458326126593)
+Original observation (UTC): 2027-01-01T23:19:11.753Z
+Verified at (UTC): 2027-01-01T23:49:21.607Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T23:19:20.751Z
+Profile response SHA-256: 686261af9342a45be890d3bcd143228de098281eae1996c115739ea628869e15
+Latest visible post (UTC): 2027-01-01T18:42:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1474
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:49:20.848Z to 2027-01-01T23:49:21.340Z, HTTP 200, SHA-256 dc5d7207fd0e92746a5f255d136ec945d827c1f6016a48316b5e0620c7b77b69
+Page 2: 2027-01-01T23:49:21.342Z to 2027-01-01T23:49:21.607Z, HTTP 200, SHA-256 ada6f2b95c09e8e89284a0c269fd25d46cabc17649a752ede0380ef9c842a9e0
+Private snapshot SHA-256 (uncompressed): b2125772fb8727177c9358ed165f5aa035a6a0312a4e45235338b4a6b263e88c
