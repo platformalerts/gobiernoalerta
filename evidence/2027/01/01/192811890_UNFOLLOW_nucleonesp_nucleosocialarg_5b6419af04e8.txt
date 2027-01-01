@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 192811890_UNFOLLOW_nucleonesp_nucleosocialarg_5b6419af04e8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nucleonesp (ID 1567928927225618433) https://x.com/nucleonesp
+Target: @nucleosocialarg (ID 1456711622622425091) https://x.com/nucleosocialarg
+X account fields (JSON extract): {"id":"1456711622622425091","name":"Núcleo Social Argentina","username":"nucleosocialarg"}
+Observed at (UTC): 2027-01-01T19:28:11.890Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 207
+GET https://api.twitter.com/2/users/1567928927225618433/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T09:44:09.559Z to 2026-12-31T09:44:09.799Z, HTTP 200, SHA-256 7aa94e0c53f658714de3757a10d0bfe2d8539b011670b9788b4f7f4071c47052
+Private snapshot SHA-256 (uncompressed): be12567ba19f3f5f43c64920966a02bb696b64ca0f0cc9cf598b53025973f50d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 206
+GET https://api.twitter.com/2/users/1567928927225618433/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T19:28:11.628Z to 2027-01-01T19:28:11.890Z, HTTP 200, SHA-256 f097121d7e4fa9c460a60fdec3f49c027ca0785e3d9d311c8950f396b20b13f1
+Private snapshot SHA-256 (uncompressed): fb494024d6998540ba85ceea937e03216569a1b7b9b96894b590af522acedb48
