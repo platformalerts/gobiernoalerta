@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213422037_FOLLOW_notarios_es_MartaRuizCas_fa460ca07fcc.txt
+Original SHA-256: c5097dc4273d9c265bf5c232d7eefed85c37e594819339b04acc1ec265b7e2bf
+Change: FOLLOW @notarios_es (ID 929576971) -> @MartaRuizCas (ID 2929279156)
+Original observation (UTC): 2027-01-01T21:34:22.037Z
+Verified at (UTC): 2027-01-01T22:04:30.482Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T21:34:30.046Z
+Profile response SHA-256: aedc54891b621bb10cfddfd649bc09042fbe49ddf7bbece8e61e09eb1ceb34ff
+Latest visible post (UTC): 2026-12-22T23:43:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1578
+GET https://api.twitter.com/2/users/929576971/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T22:04:29.857Z to 2027-01-01T22:04:30.185Z, HTTP 200, SHA-256 573c8801c089e8565b4bc0dc757784b3856cca4a96856804716c1506a8a1a68d
+Page 2: 2027-01-01T22:04:30.187Z to 2027-01-01T22:04:30.482Z, HTTP 200, SHA-256 59c7fd3acbd27e340eba9193c089ea54cb67e51c427f0d543bf28799f652eadb
+Private snapshot SHA-256 (uncompressed): cbce658b99ec7ce0414a66e48ab838e3d16ecff61d27d78706b02514844e5de7
