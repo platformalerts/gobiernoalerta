@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152211970_UNFOLLOW_borsanro_glezguitart_76558048b1d0.txt
+Original SHA-256: 637d35fffc1b62fa67ecd499899238eba5a9a3dbefb59989a2b1b85207c3599d
+Change: UNFOLLOW @borsanro (ID 353645938) -> @glezguitart (ID 976814858284032000)
+Original observation (UTC): 2027-01-01T15:22:11.970Z
+Verified at (UTC): 2027-01-01T15:52:13.913Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T15:22:15.059Z
+Profile response SHA-256: 0b785c5c1cd4f272089c1ea1c8c0eb51149d743643465ccaee7964da83f3d075
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2816
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T15:52:12.852Z to 2027-01-01T15:52:13.197Z, HTTP 200, SHA-256 bffce84e6813fc3095f03efa14771dd1ec1d06be92f649354abff7e622d78307
+Page 2: 2027-01-01T15:52:13.201Z to 2027-01-01T15:52:13.543Z, HTTP 200, SHA-256 660468801d885099fe3e082393b5b674b8e0bd10c9e883965bff8771d9833f7a
+Page 3: 2027-01-01T15:52:13.549Z to 2027-01-01T15:52:13.913Z, HTTP 200, SHA-256 33dae4e7112c00d0637a0776fec2c1770870d05f540ffc3bceb6a4280e9aa1d1
+Private snapshot SHA-256 (uncompressed): e5de284000fe23b1e2f4baf50df00625c21b6b2696ac6672fdc3fbe214f64bbc
