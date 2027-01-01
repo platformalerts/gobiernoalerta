@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 020455918_FOLLOW_fiscal_es_nandogerman_316ad1f429c4
+Change: FOLLOW (inferred from account IDs)
+Source: @fiscal_es (ID 969654082901299202) https://x.com/fiscal_es
+Target: @nandogerman (ID 388222859) https://x.com/nandogerman
+X account fields (JSON extract): {"id":"388222859","name":"nandogerman","username":"nandogerman"}
+Observed at (UTC): 2027-01-01T02:04:55.918Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 191
+GET https://api.twitter.com/2/users/969654082901299202/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T12:34:18.517Z to 2026-12-31T12:34:18.803Z, HTTP 200, SHA-256 14321fc4da427f8dce56461ef7bc8a66518b347f234be38d41cdfada240e2918
+Private snapshot SHA-256 (uncompressed): 543f362983e76cd1dc1992bbc5b5e5c8844cd651db345cb792b143f727e35a12
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 192
+GET https://api.twitter.com/2/users/969654082901299202/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T02:04:55.570Z to 2027-01-01T02:04:55.918Z, HTTP 200, SHA-256 538aaa5ce4c070cc5eed85325f0b84f22f9c36fbd4a7b3af5a5a8f4f9370aa70
+Private snapshot SHA-256 (uncompressed): f2e6c7218e72521b694f5452d49a15a1360fb1fd1815fa80f9ab6a631787d4df
