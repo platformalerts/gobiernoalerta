@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014434680_FOLLOW_joaquimboschgra_jmaei_m_f02918058d06.txt
+Original SHA-256: 62b00b69013c24eea7157d0bafb0aba07b590fac672408c369728320213ef2d8
+Change: FOLLOW @joaquimboschgra (ID 337016752) -> @jmaei_m (ID 818268979)
+Original observation (UTC): 2027-01-01T01:44:34.680Z
+Verified at (UTC): 2027-01-01T02:14:41.048Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T01:44:37.606Z
+Profile response SHA-256: 44eed09bcd442005af266d4d489e824c8c007cdb05e103f3c39f501f256a9664
+Latest visible post (UTC): 2026-12-31T18:09:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2573
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T02:14:39.872Z to 2027-01-01T02:14:40.219Z, HTTP 200, SHA-256 65d24771784687de090c5685094ddf84c94be8a880401ccf99932241201b4f58
+Page 2: 2027-01-01T02:14:40.221Z to 2027-01-01T02:14:40.728Z, HTTP 200, SHA-256 ad529ab32518f6f97f6ff112102b984dfd43af0c46e21f05d3dbf964e999b548
+Page 3: 2027-01-01T02:14:40.732Z to 2027-01-01T02:14:41.048Z, HTTP 200, SHA-256 dc1110b3fb17e65c562f246ab31f9801a61d1b100a6570c883ae1aa7bb270243
+Private snapshot SHA-256 (uncompressed): b1694791abda45d50b0244ee2cab833caaf6a6ac5b39f8bac9ebbfe9e59c85a8
