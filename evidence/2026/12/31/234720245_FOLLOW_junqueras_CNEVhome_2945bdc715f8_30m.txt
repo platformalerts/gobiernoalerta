@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234720245_FOLLOW_junqueras_CNEVhome_2945bdc715f8.txt
+Original SHA-256: 3b8fea60dbed50b863ea69ae15a41e11d3320238ad44bb530f31014e6dd43de9
+Change: FOLLOW @junqueras (ID 31416615) -> @CNEVhome (ID 1882353145097109504)
+Original observation (UTC): 2026-12-31T23:47:20.245Z
+Verified at (UTC): 2027-01-01T00:17:30.732Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:47:31.036Z
+Profile response SHA-256: 02f8162ef031a6f34e674bc7cd02d3e236f2c97dd182cf4192f57c2e95cf368e
+Latest visible post (UTC): 2026-12-31T16:51:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1367
+GET https://api.twitter.com/2/users/31416615/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T00:17:30.070Z to 2027-01-01T00:17:30.480Z, HTTP 200, SHA-256 02a81d392848a83e19c2c9945322e7222f829fa69149b39bdddfcf4357d70854
+Page 2: 2027-01-01T00:17:30.483Z to 2027-01-01T00:17:30.732Z, HTTP 200, SHA-256 0c0e573d887803801cb7a286c110e4895ed39e6a73c1c9bb9f0811b2423ca2ff
+Private snapshot SHA-256 (uncompressed): 1c2830a18cc552d44f78f5ad0822ba9661ebad6fbe005522dad2c1eac7dc5d8d
