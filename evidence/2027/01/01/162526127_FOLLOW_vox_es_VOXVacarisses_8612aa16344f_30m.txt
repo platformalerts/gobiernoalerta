@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162526127_FOLLOW_vox_es_VOXVacarisses_8612aa16344f.txt
+Original SHA-256: dc6865055540729eb7fc1aae16395fb3de68fde051c00ec2d7356afdaa14a712
+Change: FOLLOW @vox_es (ID 2201623465) -> @VOXVacarisses (ID 1630294323756515329)
+Original observation (UTC): 2027-01-01T16:25:26.127Z
+Verified at (UTC): 2027-01-01T16:55:29.378Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T16:25:35.126Z
+Profile response SHA-256: a9d8245f945f0b3651bceeaf6e2bef79b3d6bf2dc3a3ab839fa2134cc5e2ef37
+Latest visible post (UTC): 2026-12-28T12:44:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1916
+GET https://api.twitter.com/2/users/2201623465/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T16:55:28.578Z to 2027-01-01T16:55:28.992Z, HTTP 200, SHA-256 0da9261834a18dc9d5d07222f9b34b0d73ca7ae64383218beb10ba28ed95867e
+Page 2: 2027-01-01T16:55:28.994Z to 2027-01-01T16:55:29.378Z, HTTP 200, SHA-256 3780d031e7fe1305136dd1a37b41541c501601184980091800174bfa81e926b1
+Private snapshot SHA-256 (uncompressed): fc7397f6012beea45ff46e78b801dbffe4db0675ddb8e9cd43e9c087f1eea3b4
