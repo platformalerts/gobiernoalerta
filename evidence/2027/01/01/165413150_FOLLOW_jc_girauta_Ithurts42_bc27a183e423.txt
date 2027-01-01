@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 165413150_FOLLOW_jc_girauta_Ithurts42_bc27a183e423
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @Ithurts42 (ID 1933125535426629632) https://x.com/Ithurts42
+X account fields (JSON extract): {"id":"1933125535426629632","name":"Healing","username":"Ithurts42"}
+Observed at (UTC): 2027-01-01T16:54:13.150Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 928
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T13:51:26.398Z to 2027-01-01T13:51:26.802Z, HTTP 200, SHA-256 5e431d352bcaf147f8c9eb00351b2c3c0561bde6b5c242ff20684dbe8f50ef0c
+Private snapshot SHA-256 (uncompressed): 0e30fbb9dcf66ce76f437a4d73be7e91c23e0a332042c1ec732aa7b23376cfd2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 930
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T16:54:12.651Z to 2027-01-01T16:54:13.150Z, HTTP 200, SHA-256 ec3882288fa098ba7876942fe8ddf07296ce1db32fc399232bc4a0b1b34b7b3c
+Private snapshot SHA-256 (uncompressed): 7da478fafde739ff4a38980554d9f627704405f906424b6b666d35c520307627
