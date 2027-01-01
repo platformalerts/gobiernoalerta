@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091322497_UNFOLLOW_ehbilducongreso_AnderGurusa_b541f734f361.txt
+Original SHA-256: c60b0cfb8599b0e2cded6982439b5cbdf8cfd5ab6e3fabf2e4e290d2b5769648
+Change: UNFOLLOW @ehbilducongreso (ID 381128084) -> @AnderGurusa (ID 2605981251)
+Original observation (UTC): 2027-01-01T09:13:22.497Z
+Verified at (UTC): 2027-01-01T09:43:30.956Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T09:13:29.519Z
+Profile response SHA-256: 502306fc1795a580fdb6811d327ed2494962a4b0a9ffee8ecceec1102122dbbe
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2982
+GET https://api.twitter.com/2/users/381128084/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T09:43:29.852Z to 2027-01-01T09:43:30.190Z, HTTP 200, SHA-256 15028fb8f84ef98f74453e756989c60b930e7444f82a83b16d5fc5890dabe97e
+Page 2: 2027-01-01T09:43:30.193Z to 2027-01-01T09:43:30.597Z, HTTP 200, SHA-256 e2b1dc70ea6f2dfd4ec0662cba959cdbcba54cc1435d5a76b5f47c1fd3fb1a33
+Page 3: 2027-01-01T09:43:30.602Z to 2027-01-01T09:43:30.956Z, HTTP 200, SHA-256 1cdbd056af4b8e34563fceef8c03de36651923b45453b0471ff9f0eb513068c9
+Private snapshot SHA-256 (uncompressed): b85a7c10b4353eeef3ef4907af00a7a6dbd5036c03317dc3426ba9a300fdf14a
