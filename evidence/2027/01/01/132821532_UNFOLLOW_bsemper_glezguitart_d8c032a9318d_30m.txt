@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 132821532_UNFOLLOW_bsemper_glezguitart_d8c032a9318d.txt
+Original SHA-256: eb4dd54449ac30b4a0d141afd4d8d6deb7497c8bab3a19d1553fad8e79de499d
+Change: UNFOLLOW @bsemper (ID 1151557338) -> @glezguitart (ID 976814858284032000)
+Original observation (UTC): 2027-01-01T13:28:21.532Z
+Verified at (UTC): 2027-01-01T13:58:25.200Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T13:28:32.408Z
+Profile response SHA-256: 0b785c5c1cd4f272089c1ea1c8c0eb51149d743643465ccaee7964da83f3d075
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2830
+GET https://api.twitter.com/2/users/1151557338/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T13:58:23.859Z to 2027-01-01T13:58:24.329Z, HTTP 200, SHA-256 832404da033068b314aea138925475452a8da7416ebd9b5caf5e4b8c5e597506
+Page 2: 2027-01-01T13:58:24.334Z to 2027-01-01T13:58:24.744Z, HTTP 200, SHA-256 25f7c170eaaf83d7798c6763f4dd37189fbd744a3296d17150bc05a682a282cf
+Page 3: 2027-01-01T13:58:24.749Z to 2027-01-01T13:58:25.200Z, HTTP 200, SHA-256 8fe678e720db1f7adac8c4bc1eda83bee25d8175abfb18f711926b30a3f8e6af
+Private snapshot SHA-256 (uncompressed): 53ae9ed4f06c1bfc862c29b10df065b19327156ea885bc9af4a1d0356818e0b8
