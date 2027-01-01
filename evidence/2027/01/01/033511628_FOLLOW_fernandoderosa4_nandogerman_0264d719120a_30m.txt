@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033511628_FOLLOW_fernandoderosa4_nandogerman_0264d719120a.txt
+Original SHA-256: 21ea86ef6170362721cce88ddc14370333f9ca45552cdca608a082b39ed2ae07
+Change: FOLLOW @fernandoderosa4 (ID 1034480870) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2027-01-01T03:35:11.628Z
+Verified at (UTC): 2027-01-01T04:05:12.823Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T03:35:21.794Z
+Profile response SHA-256: bf7ca7bd7735d45517ae72ac4fbda628283128adae823645b51d801714b99981
+Latest visible post (UTC): 2026-12-31T23:55:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2055
+GET https://api.twitter.com/2/users/1034480870/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T04:05:11.856Z to 2027-01-01T04:05:12.251Z, HTTP 200, SHA-256 00a67a161ee9b0fce83cbb7e163812ed8be5818c69554858f5a1202b9b88ac9c
+Page 2: 2027-01-01T04:05:12.253Z to 2027-01-01T04:05:12.600Z, HTTP 200, SHA-256 a4096cab0aa9b132c61c2f34739f3c9d26aa902e91f604d679309b50f5c004d6
+Page 3: 2027-01-01T04:05:12.603Z to 2027-01-01T04:05:12.823Z, HTTP 200, SHA-256 93acd94e7c2c24a0caf540bf508a327eecaf904b83314b3e97cfbe89ac023497
+Private snapshot SHA-256 (uncompressed): fa7defce617b3905a9966cae44eaece5f7d40669a713276ecdbbbacad5d789b4
