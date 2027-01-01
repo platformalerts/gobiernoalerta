@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013516637_FOLLOW_oskarmatute_AnderGurusa_df975f73b249.txt
+Original SHA-256: 6e0d190abd8b1313fcdd9c169b988a345b5ed405827ac7d4c2f971f4b65c210d
+Change: FOLLOW @oskarmatute (ID 27675374) -> @AnderGurusa (ID 2605981251)
+Original observation (UTC): 2027-01-01T01:35:16.637Z
+Verified at (UTC): 2027-01-01T02:05:26.096Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T01:35:20.033Z
+Profile response SHA-256: 8bb32a129dfea110e22024728532d6fe16ed0b8466ede72f4bbf450c5c2a8e80
+Latest visible post (UTC): 2026-11-01T15:22:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4121
+GET https://api.twitter.com/2/users/27675374/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T02:05:24.125Z to 2027-01-01T02:05:24.618Z, HTTP 200, SHA-256 12aab048130aca2b6fb0bae96a8b8016317060954172c9afda2cb86cbb97b3ca
+Page 2: 2027-01-01T02:05:24.622Z to 2027-01-01T02:05:24.949Z, HTTP 200, SHA-256 340a2af1d83ca05ef7b43ff9e0b1199b725d794171d71e1f7eff6589144aa568
+Page 3: 2027-01-01T02:05:24.955Z to 2027-01-01T02:05:25.519Z, HTTP 200, SHA-256 c5cc592397254bcc92c7f1a23931ea02248ad0b15c8384e8b29320ceb90a81ae
+Page 4: 2027-01-01T02:05:25.521Z to 2027-01-01T02:05:25.846Z, HTTP 200, SHA-256 ca18d19a03357c99cb1e37a2b7745d4d2f469df306a582dcb59b3236cffed74b
+Page 5: 2027-01-01T02:05:25.850Z to 2027-01-01T02:05:26.096Z, HTTP 200, SHA-256 6464e75c0faae691b920e948b432e419c516b1cfe1159b2fb9b2d110ddb453e9
+Private snapshot SHA-256 (uncompressed): c563b90ed7117240557abbea9955a76743ce2a9483180916b8c70423aa6a8bc6
