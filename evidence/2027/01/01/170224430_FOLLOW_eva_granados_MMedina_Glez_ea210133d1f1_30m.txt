@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170224430_FOLLOW_eva_granados_MMedina_Glez_ea210133d1f1.txt
+Original SHA-256: c8ba26b3b7b12be843a208fe8fe58d79763033e34565551930a533e4d22bf44c
+Change: FOLLOW @eva_granados (ID 210607838) -> @MMedina_Glez (ID 736549291171270657)
+Original observation (UTC): 2027-01-01T17:02:24.430Z
+Verified at (UTC): 2027-01-01T17:32:32.317Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T17:02:35.111Z
+Profile response SHA-256: dbf6718dbe431349230cccef2b85b9ab2c164ffd6eb2ef7d8dd4b7a77391144d
+Latest visible post (UTC): 2027-01-01T12:27:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5819
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T17:32:29.855Z to 2027-01-01T17:32:30.258Z, HTTP 200, SHA-256 c97c3518d4ce64b0c84260963b0c96e1c0f3f88024bdb15f4255b66328a0b22d
+Page 2: 2027-01-01T17:32:30.261Z to 2027-01-01T17:32:30.652Z, HTTP 200, SHA-256 ed93083acf15be542e9f87ea8856a3cd0b823e3d827ce801038e7321f6f5fd83
+Page 3: 2027-01-01T17:32:30.659Z to 2027-01-01T17:32:31.152Z, HTTP 200, SHA-256 8c9216512425f9f8ad7fda3cdb11395f62171f656d809e6810afaf91c7bff7f4
+Page 4: 2027-01-01T17:32:31.155Z to 2027-01-01T17:32:31.519Z, HTTP 200, SHA-256 567689c9d422957ce4540d8d03beccea2344d9a5f38be1a19f20692c8cd3e29f
+Page 5: 2027-01-01T17:32:31.523Z to 2027-01-01T17:32:31.940Z, HTTP 200, SHA-256 8f82b48ba1b958d802d0d51743989fb97ac182d821176a1a748a834a52d2bf19
+Page 6: 2027-01-01T17:32:31.944Z to 2027-01-01T17:32:32.317Z, HTTP 200, SHA-256 e061a43ff62835c0ab9de12aae19638e527abde617463dd110a6b65242d8f077
+Private snapshot SHA-256 (uncompressed): f30afa3e855c8742ae92f9e92afa48b15fe1fbc3011f87b3171c3f211910a2b1
