@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232208506_UNFOLLOW_cristinavalido_glezguitart_8ac0ae602585.txt
+Original SHA-256: f79b027b36f465730d705812336560b08cd32079b64f32f857eb86cd479f2692
+Change: UNFOLLOW @cristinavalido (ID 141594768) -> @glezguitart (ID 976814858284032000)
+Original observation (UTC): 2027-01-01T23:22:08.506Z
+Verified at (UTC): 2027-01-01T23:52:16.659Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T23:22:13.980Z
+Profile response SHA-256: 0b785c5c1cd4f272089c1ea1c8c0eb51149d743643465ccaee7964da83f3d075
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1833
+GET https://api.twitter.com/2/users/141594768/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:52:15.900Z to 2027-01-01T23:52:16.317Z, HTTP 200, SHA-256 39d536fdab9f21bd6bda6d85b9bb2b06c8ef63c3a22d651857bb8d5643374ad4
+Page 2: 2027-01-01T23:52:16.322Z to 2027-01-01T23:52:16.659Z, HTTP 200, SHA-256 f76eb16e90f2a1b9ae0808e948a0f16368f531808201f28ae032c2cc14b52bc4
+Private snapshot SHA-256 (uncompressed): 80ab52cc03baef9e5dc12c9237b2697211a0519cc8f90cc3069c92e6fade6c9d
