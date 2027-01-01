@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095708925_UNFOLLOW_jmcruset____Arnau____0ef548e0b25e.txt
+Original SHA-256: 0a0cf8b8a9af9050a7550c8420f212b9a3aebdbeb525a320501d73b76df944c9
+Change: UNFOLLOW @jmcruset (ID 894032443) -> @___Arnau___ (ID 490711319)
+Original observation (UTC): 2027-01-01T09:57:08.925Z
+Verified at (UTC): 2027-01-01T10:27:20.261Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T09:57:18.010Z
+Profile response SHA-256: f313439338891fad70af35b20e00117637d5ac22e64224df45840f77911e513c
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3567
+GET https://api.twitter.com/2/users/894032443/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T10:27:18.855Z to 2027-01-01T10:27:19.250Z, HTTP 200, SHA-256 664b97c96d87fa9b90b93716a5841ffc473baf2b485429a1cbecfe3e1d1593e1
+Page 2: 2027-01-01T10:27:19.255Z to 2027-01-01T10:27:19.599Z, HTTP 200, SHA-256 638e8c21e7e34346a78bf62596d26789a3384d7ec7defee971ecea71e5c34390
+Page 3: 2027-01-01T10:27:19.606Z to 2027-01-01T10:27:19.951Z, HTTP 200, SHA-256 0634ae1560170fc7cb59876c023ac907d05af411364cf1757721a80510333324
+Page 4: 2027-01-01T10:27:19.955Z to 2027-01-01T10:27:20.261Z, HTTP 200, SHA-256 df96f84bba22648759eceea216dd47b130c5e719d6be3260ee94af09c88a9b7d
+Private snapshot SHA-256 (uncompressed): de88273c0edc3ff3d43c286906b48701dcd64c870bdc4b93ab36c749a433dd0d
