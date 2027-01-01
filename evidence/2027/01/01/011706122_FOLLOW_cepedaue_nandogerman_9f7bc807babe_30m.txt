@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011706122_FOLLOW_cepedaue_nandogerman_9f7bc807babe.txt
+Original SHA-256: 5a61cfd83893c3e3e9a5b8a44aea411d0a1f17c40b9ecd11f2f0e7919de8a7fa
+Change: FOLLOW @cepedaue (ID 912313223155736576) -> @nandogerman (ID 388222859)
+Original observation (UTC): 2027-01-01T01:17:06.122Z
+Verified at (UTC): 2027-01-01T01:47:09.507Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T01:17:08.079Z
+Profile response SHA-256: bf7ca7bd7735d45517ae72ac4fbda628283128adae823645b51d801714b99981
+Latest visible post (UTC): 2026-12-31T23:55:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1192
+GET https://api.twitter.com/2/users/912313223155736576/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T01:47:08.866Z to 2027-01-01T01:47:09.246Z, HTTP 200, SHA-256 75d7544360522d01d58fbde83c8fa30dfbe8e5e5f330d43ca25b5a9025ffd7da
+Page 2: 2027-01-01T01:47:09.248Z to 2027-01-01T01:47:09.507Z, HTTP 200, SHA-256 0a534539dc408f0d5cdc8af2d5b09986cf560cfa330a19fbb44a7a7a9f1c81fa
+Private snapshot SHA-256 (uncompressed): 3e5bb5b0462bfbad895b20da7091ce3cda6ce6c6d64cd9c9aeb69b55a051347b
