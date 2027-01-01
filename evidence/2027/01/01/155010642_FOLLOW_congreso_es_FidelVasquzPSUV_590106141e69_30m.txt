@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155010642_FOLLOW_congreso_es_FidelVasquzPSUV_590106141e69.txt
+Original SHA-256: 7a2ba5b779a5295eb38c5e08931f2a3b890fe1d17b5f0ad7d2baf4d40e8cab9e
+Change: FOLLOW @congreso_es (ID 44091448) -> @FidelVasquzPSUV (ID 129863001)
+Original observation (UTC): 2027-01-01T15:50:10.642Z
+Verified at (UTC): 2027-01-01T16:20:18.625Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-01T15:50:12.772Z
+Profile response SHA-256: 8adb9eec0102a8198aeee84b1458ba095c0b0d7797e2ddf3ed1cee4c1901d319
+Latest visible post (UTC): 2025-05-20T21:17:55Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1371
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T16:20:17.936Z to 2027-01-01T16:20:18.322Z, HTTP 200, SHA-256 6e740b4077901d9d3b0b6df45f72c9d27d954939c4785b142710caa9986c689a
+Page 2: 2027-01-01T16:20:18.324Z to 2027-01-01T16:20:18.625Z, HTTP 200, SHA-256 6cc9798ecad9038cf1e8d267053ecc8967e06e16a39aa56866c48a538cfde3b7
+Private snapshot SHA-256 (uncompressed): 2efd3bf63c99ffbad187836a5282889c6ddc463d1e43490f3238fd60a3f3bef7
