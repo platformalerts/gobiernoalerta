@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 033511628_FOLLOW_fernandoderosa4_nandogerman_0264d719120a
+Change: FOLLOW (inferred from account IDs)
+Source: @fernandoderosa4 (ID 1034480870) https://x.com/fernandoderosa4
+Target: @nandogerman (ID 388222859) https://x.com/nandogerman
+X account fields (JSON extract): {"id":"388222859","name":"nandogerman","username":"nandogerman"}
+Observed at (UTC): 2027-01-01T03:35:11.628Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2054
+GET https://api.twitter.com/2/users/1034480870/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T02:17:24.654Z to 2026-12-31T02:17:25.083Z, HTTP 200, SHA-256 9d963290343992bd125aa46fbe0ff91bb1ae45f013a328a6bf689f61c663cbe8
+Page 2: 2026-12-31T02:17:25.085Z to 2026-12-31T02:17:25.412Z, HTTP 200, SHA-256 20abf82b435b91fd7deda3a2bd9d7e3cd59d981a401c971d51b80d9ff0244293
+Page 3: 2026-12-31T02:17:25.415Z to 2026-12-31T02:17:25.640Z, HTTP 200, SHA-256 ce60d8fdb044f9797555c99297f5bb61f5f88a62ca4ca9345b4185a41359b879
+Private snapshot SHA-256 (uncompressed): 72837b93da39926a75d7f3953e16914bebce66633c974d8787f53b7ebf5b7989
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2055
+GET https://api.twitter.com/2/users/1034480870/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T03:35:10.682Z to 2027-01-01T03:35:11.038Z, HTTP 200, SHA-256 00a67a161ee9b0fce83cbb7e163812ed8be5818c69554858f5a1202b9b88ac9c
+Page 2: 2027-01-01T03:35:11.041Z to 2027-01-01T03:35:11.413Z, HTTP 200, SHA-256 a4096cab0aa9b132c61c2f34739f3c9d26aa902e91f604d679309b50f5c004d6
+Page 3: 2027-01-01T03:35:11.416Z to 2027-01-01T03:35:11.628Z, HTTP 200, SHA-256 93acd94e7c2c24a0caf540bf508a327eecaf904b83314b3e97cfbe89ac023497
+Private snapshot SHA-256 (uncompressed): 6fd28faa7218f05c285ee989a490fdc4c54b2d02861555c07ee2733ad9d2df38
