@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 231911753_FOLLOW_jrgomezbesteiro_wonderhub2gt_b11e9ed9cff3
+Change: FOLLOW (inferred from account IDs)
+Source: @jrgomezbesteiro (ID 388247359) https://x.com/jrgomezbesteiro
+Target: @wonderhub2gt (ID 2124774458326126593) https://x.com/wonderhub2gt
+X account fields (JSON extract): {"id":"2124774458326126593","name":"wonder hub","username":"wonderhub2gt"}
+Observed at (UTC): 2027-01-01T23:19:11.753Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1473
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T10:48:13.016Z to 2027-01-01T10:48:13.404Z, HTTP 200, SHA-256 06995af8db01ef0a2cfaa91e8e4f91e5c9d0544489d5d7922fe1d490ca8cff6b
+Page 2: 2027-01-01T10:48:13.411Z to 2027-01-01T10:48:13.684Z, HTTP 200, SHA-256 7210511da65f172910a735145a8557fd6987ec5628ad0beb3eb2d486209c2506
+Private snapshot SHA-256 (uncompressed): 953c49ba55c75cc797479ce4542a354abb7e6741345aab23c5375d26c55c6710
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1474
+GET https://api.twitter.com/2/users/388247359/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T23:19:11.114Z to 2027-01-01T23:19:11.479Z, HTTP 200, SHA-256 dc5d7207fd0e92746a5f255d136ec945d827c1f6016a48316b5e0620c7b77b69
+Page 2: 2027-01-01T23:19:11.486Z to 2027-01-01T23:19:11.753Z, HTTP 200, SHA-256 ada6f2b95c09e8e89284a0c269fd25d46cabc17649a752ede0380ef9c842a9e0
+Private snapshot SHA-256 (uncompressed): c6d82b15788e129c231196734b90dda78bb00e9ce0ea4bb598996a300e105268
