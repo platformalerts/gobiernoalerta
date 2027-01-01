@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153924949_FOLLOW_jaumecollboni_manel_herrero_45f171262ed1.txt
+Original SHA-256: d866b827aead1ea9a5f1a5887b96abc1d6944c115a6fb4fa470ccdb2bc16e58f
+Change: FOLLOW @jaumecollboni (ID 16200585) -> @manel_herrero (ID 131445514)
+Original observation (UTC): 2027-01-01T15:39:24.949Z
+Verified at (UTC): 2027-01-01T16:09:36.727Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-01T15:39:26.839Z
+Profile response SHA-256: a4c0755cdc405bb978ce96546d4a10c750f952d58b2a49c5fe25b7f199abc895
+Latest visible post (UTC): 2022-10-26T22:47:07Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4997
+GET https://api.twitter.com/2/users/16200585/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T16:09:34.858Z to 2027-01-01T16:09:35.187Z, HTTP 200, SHA-256 bb3f1b01e1dc032a279d61f4e97864bac281624e03ddcf6d6e98128361f780c1
+Page 2: 2027-01-01T16:09:35.189Z to 2027-01-01T16:09:35.592Z, HTTP 200, SHA-256 89b21054a31b34a8ed8cfa0714110a4f3147bed2f30b5501e7247ac9a3481256
+Page 3: 2027-01-01T16:09:35.597Z to 2027-01-01T16:09:35.975Z, HTTP 200, SHA-256 d8044cc402554b6e46e3e0fa3e3fda703f5c9bd1448c16d35e2edce68475f30d
+Page 4: 2027-01-01T16:09:35.979Z to 2027-01-01T16:09:36.355Z, HTTP 200, SHA-256 9e7cf5970556e5e00402b6dfd608d40ff6e26101562f54543701e786eb0d2e60
+Page 5: 2027-01-01T16:09:36.357Z to 2027-01-01T16:09:36.727Z, HTTP 200, SHA-256 cdd35c375940f01f622f3d4290cde2bc066c66b63b48aebf516bbcadfda0df49
+Private snapshot SHA-256 (uncompressed): b404f1bb48529c0da2cf0cb23a7defb37749a01e757a607cc1e10f67e4070d0d
