@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 001231725_UNFOLLOW_santi_abascal_ilderuizpadilla_233c50ad8f49
+Change: UNFOLLOW (inferred from account IDs)
+Source: @santi_abascal (ID 260788584) https://x.com/santi_abascal
+Target: @ilderuizpadilla (ID 1327527535) https://x.com/ilderuizpadilla
+X account fields (JSON extract): {"id":"1327527535","name":"Ilde Ruiz Padilla","username":"ilderuizpadilla"}
+Observed at (UTC): 2027-01-01T00:12:31.725Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4448
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T20:24:07.496Z to 2026-12-31T20:24:07.983Z, HTTP 200, SHA-256 743a305294309bdde310afb696231a6db54bb8ec1f7adc7d99c5ec02ae40763a
+Page 2: 2026-12-31T20:24:07.988Z to 2026-12-31T20:24:08.395Z, HTTP 200, SHA-256 e9a6405d66980d4d2403255945b388c83fa8d1d9618f4330077e166825c803d1
+Page 3: 2026-12-31T20:24:08.397Z to 2026-12-31T20:24:08.809Z, HTTP 200, SHA-256 b42dee89264b4fd0544d025acffc9d2a6e2d4e1aedcb06211f327315395d4f53
+Page 4: 2026-12-31T20:24:08.813Z to 2026-12-31T20:24:09.283Z, HTTP 200, SHA-256 2085902d1013afbcd3c1733bdfce1b8a5efe2aaf3c4ab4acb16185b01e294ea1
+Page 5: 2026-12-31T20:24:09.285Z to 2026-12-31T20:24:09.575Z, HTTP 200, SHA-256 fa0a91a0a36a2b3da11b00c7b0deee6917f751fe457024c358e0fbe89311efb8
+Private snapshot SHA-256 (uncompressed): ce81de14ab0daf62c85d62502768d208e14d60dcc93cf4dc22090a4a3a5b22ce
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4447
+GET https://api.twitter.com/2/users/260788584/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T00:12:29.658Z to 2027-01-01T00:12:30.125Z, HTTP 200, SHA-256 712754c8fc49a2e91c9028ebff1a0595897436a0a340203234b0aa9a5f9b5efe
+Page 2: 2027-01-01T00:12:30.131Z to 2027-01-01T00:12:30.666Z, HTTP 200, SHA-256 f61168f7dd6ecc26f227ccc7df5570ed860ec84e696e35868420ea56f6bc4283
+Page 3: 2027-01-01T00:12:30.672Z to 2027-01-01T00:12:31.087Z, HTTP 200, SHA-256 297c3e175c58ded6db1811a2f000b63b5e55d65a573ee216d921835cce0b4871
+Page 4: 2027-01-01T00:12:31.092Z to 2027-01-01T00:12:31.436Z, HTTP 200, SHA-256 84c34ace4a61a8d976871eea65bdf452dd093a1107d382cbabf525aceb16e8c3
+Page 5: 2027-01-01T00:12:31.440Z to 2027-01-01T00:12:31.725Z, HTTP 200, SHA-256 d88a1b7e370c42d9f8944e3f4813ee5cd288b77b9a1445c622b6438a399d6eca
+Private snapshot SHA-256 (uncompressed): 4255391f1ca80a560207e92ca83ab909ec5a9c940770873d48dc00ca5bea5c30
