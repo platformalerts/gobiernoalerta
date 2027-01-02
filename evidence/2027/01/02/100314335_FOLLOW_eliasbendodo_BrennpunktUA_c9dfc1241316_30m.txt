@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100314335_FOLLOW_eliasbendodo_BrennpunktUA_c9dfc1241316.txt
+Original SHA-256: 627271777781be7cec5632806ef12dfbaafd5833640d228f2494f12430a86392
+Change: FOLLOW @eliasbendodo (ID 172378536) -> @BrennpunktUA (ID 1360804620155695106)
+Original observation (UTC): 2027-01-02T10:03:14.335Z
+Verified at (UTC): 2027-01-02T10:33:24.211Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T10:03:22.975Z
+Profile response SHA-256: 8e879b0851901515ab380957b7a18bbfa87ec63126572e12d0c872531bfd95f4
+Latest visible post (UTC): 2027-01-02T04:02:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7403
+GET https://api.twitter.com/2/users/172378536/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2027-01-02T10:33:21.099Z to 2027-01-02T10:33:21.501Z, HTTP 200, SHA-256 dace19390f4569656517d44a5e06c85ba63d8b062efb5eca5173eabf4efae5fd
+Page 2: 2027-01-02T10:33:21.504Z to 2027-01-02T10:33:21.916Z, HTTP 200, SHA-256 22b091b2849cbf1e7bc57ee5bd310d44f5528314a8cd7fb31e0cb19346bb5f4a
+Page 3: 2027-01-02T10:33:21.920Z to 2027-01-02T10:33:22.263Z, HTTP 200, SHA-256 41de738b7cdbc79fd89e44b96b636f1f3228defe80fee511b467e63b59fcd1c8
+Page 4: 2027-01-02T10:33:22.269Z to 2027-01-02T10:33:22.673Z, HTTP 200, SHA-256 dc2876085ccc28bd8a9860610c6bb712f98fc1d2abb95f5ea1504ff41ebcd8c1
+Page 5: 2027-01-02T10:33:22.680Z to 2027-01-02T10:33:23.032Z, HTTP 200, SHA-256 3e201a448ef107c8467501d27701232a1ab6a6ee53c9fe2df653471d986ccdc2
+Page 6: 2027-01-02T10:33:23.038Z to 2027-01-02T10:33:23.501Z, HTTP 200, SHA-256 0fd14b56e8acd9fe5cc7ffb236ae659c3e2f43b9e277aaf42fa8e596e373d14b
+Page 7: 2027-01-02T10:33:23.505Z to 2027-01-02T10:33:23.915Z, HTTP 200, SHA-256 6ad087ea3592199116d328a555890f9297b8d3f9c2dfe321d4c4686209f99cad
+Page 8: 2027-01-02T10:33:23.918Z to 2027-01-02T10:33:24.211Z, HTTP 200, SHA-256 16752af1a0fd5e3d1aa282a1438062d06d3c5fa7300e5cb2262ed8198e9a7291
+Private snapshot SHA-256 (uncompressed): 4d18c5d57cdf56da9f72d0a1f7e732b0b77b651e3d61e38ff40557523f60db45
