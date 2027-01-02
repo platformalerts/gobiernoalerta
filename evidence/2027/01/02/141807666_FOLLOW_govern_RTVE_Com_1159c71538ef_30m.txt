@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141807666_FOLLOW_govern_RTVE_Com_1159c71538ef.txt
+Original SHA-256: c5813839fdbd575bfbf9612a760a377059357bf2f53d15be284f0dd520f8746b
+Change: FOLLOW @govern (ID 145670919) -> @RTVE_Com (ID 2987183079)
+Original observation (UTC): 2027-01-02T14:18:07.666Z
+Verified at (UTC): 2027-01-02T14:48:08.094Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T14:18:16.849Z
+Profile response SHA-256: 40a86ebe5aa9178ffb6e0fdb6c66af66bb607fcda7f552cd4add03d092546f6e
+Latest visible post (UTC): 2027-01-02T14:08:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 151
+GET https://api.twitter.com/2/users/145670919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T14:48:07.853Z to 2027-01-02T14:48:08.094Z, HTTP 200, SHA-256 7b12f64309698573b6f0917de373d584d67b6650aef54ad7d70905464224abde
+Private snapshot SHA-256 (uncompressed): b53ce9d6573aa1abdde791b5f75e0e6f7a5e50bd893a670f8e0ad6572a2b6ec8
