@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154812133_FOLLOW_voxdavidgarcia_Ana_Karenina___dc1f1bfede57.txt
+Original SHA-256: 858ae1dce6f7e32c3418dc079d1b05630d3bb411ede86c750068ed1f145821c0
+Change: FOLLOW @voxdavidgarcia (ID 1107360054993477632) -> @Ana_Karenina__ (ID 1294711097971347462)
+Original observation (UTC): 2027-01-02T15:48:12.133Z
+Verified at (UTC): 2027-01-02T16:18:18.123Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T15:48:14.073Z
+Profile response SHA-256: d9fb44d25fdac38f0c53718e762263a191e6d2412c3a18a5c2b8225f740c49de
+Latest visible post (UTC): 2026-12-29T12:12:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2873
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T16:18:16.879Z to 2027-01-02T16:18:17.309Z, HTTP 200, SHA-256 e02743bb32a0246fdb348e04ba82e8fcefba8c494d72b0991f9732f87258ebcd
+Page 2: 2027-01-02T16:18:17.312Z to 2027-01-02T16:18:17.740Z, HTTP 200, SHA-256 0710a5e43398ca2321d8d5195e02d6620cf1f2e69b2992a0668acc61b3fa0b99
+Page 3: 2027-01-02T16:18:17.750Z to 2027-01-02T16:18:18.123Z, HTTP 200, SHA-256 b7b6f548edd7dc6f89cc814f8b1e03fd822b269e86ebe75f4c3245237c0ff005
+Private snapshot SHA-256 (uncompressed): 8bbfdd233943aa967b7661ca1ecb98706db2ffdc1f2c97f88310c4a9cf0ba6eb
