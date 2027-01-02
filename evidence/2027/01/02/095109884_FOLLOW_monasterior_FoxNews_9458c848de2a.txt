@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 095109884_FOLLOW_monasterior_FoxNews_9458c848de2a
+Change: FOLLOW (inferred from account IDs)
+Source: @monasterior (ID 2216589010) https://x.com/monasterior
+Target: @FoxNews (ID 1367531) https://x.com/FoxNews
+X account fields (JSON extract): {"id":"1367531","name":"Fox News","username":"FoxNews"}
+Observed at (UTC): 2027-01-02T09:51:09.884Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2133
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T20:27:21.286Z to 2027-01-01T20:27:21.649Z, HTTP 200, SHA-256 7137b7106188edabf25a451ac8b5c11e1211c60d1d536e8ba511e94a28c3399c
+Page 2: 2027-01-01T20:27:21.653Z to 2027-01-01T20:27:22.066Z, HTTP 200, SHA-256 1231c8380e3400d39ad1f893034290e0313549261ffd46649d855555a99bd44c
+Page 3: 2027-01-01T20:27:22.070Z to 2027-01-01T20:27:22.324Z, HTTP 200, SHA-256 b900224fabe688028c1333851e9ca6b81b4487a1d6d97d75d148c082d8c1fade
+Private snapshot SHA-256 (uncompressed): c7f949eb79a575966e1f142aecf1048a5d768b8e697f5dba26dffac67df3c583
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2136
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T09:51:08.852Z to 2027-01-02T09:51:09.209Z, HTTP 200, SHA-256 923e86b43b7564324be76dd8814c2cd6a0cd86cbc083fc5309520cb0aaf4a123
+Page 2: 2027-01-02T09:51:09.212Z to 2027-01-02T09:51:09.582Z, HTTP 200, SHA-256 fe2d8a5136c536060ead27c714685727e7e3d29007b218c169397a7ad261ea88
+Page 3: 2027-01-02T09:51:09.587Z to 2027-01-02T09:51:09.884Z, HTTP 200, SHA-256 e297f2bd856331c430e736744d9d1edd128e30cf096981dc3781d724777f98eb
+Private snapshot SHA-256 (uncompressed): 56be8685f0785fa9f25721e622635c269ec6550f8fef6da7e9a4c0df4dacbf81
