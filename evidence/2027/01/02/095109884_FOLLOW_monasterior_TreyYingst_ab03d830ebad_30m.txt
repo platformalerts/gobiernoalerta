@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095109884_FOLLOW_monasterior_TreyYingst_ab03d830ebad.txt
+Original SHA-256: 29cb988ae971477dc090e1dfa2326d62987ead544ac5ecac5b07f33296ae4c70
+Change: FOLLOW @monasterior (ID 2216589010) -> @TreyYingst (ID 47233194)
+Original observation (UTC): 2027-01-02T09:51:09.884Z
+Verified at (UTC): 2027-01-02T10:21:19.246Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T09:51:12.287Z
+Profile response SHA-256: 464bf03b2cb64e0799086e8526a3213365035ecc607ccd91511938ca35e77cb2
+Latest visible post (UTC): 2027-01-02T09:34:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2136
+GET https://api.twitter.com/2/users/2216589010/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T10:21:17.855Z to 2027-01-02T10:21:18.568Z, HTTP 200, SHA-256 923e86b43b7564324be76dd8814c2cd6a0cd86cbc083fc5309520cb0aaf4a123
+Page 2: 2027-01-02T10:21:18.571Z to 2027-01-02T10:21:18.974Z, HTTP 200, SHA-256 fe2d8a5136c536060ead27c714685727e7e3d29007b218c169397a7ad261ea88
+Page 3: 2027-01-02T10:21:18.979Z to 2027-01-02T10:21:19.246Z, HTTP 200, SHA-256 e297f2bd856331c430e736744d9d1edd128e30cf096981dc3781d724777f98eb
+Private snapshot SHA-256 (uncompressed): ba733df9a1c31ff9ef1ab8aaefff4aadf5594597d975d84ab6d31993a1283604
