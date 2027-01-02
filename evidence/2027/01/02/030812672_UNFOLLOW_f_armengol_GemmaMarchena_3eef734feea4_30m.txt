@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030812672_UNFOLLOW_f_armengol_GemmaMarchena_3eef734feea4.txt
+Original SHA-256: 0d044a0423b8a4b8d51d7951c7e2499b915ebb9e0ac6cd4d280a696cc8bb1de3
+Change: UNFOLLOW @f_armengol (ID 466593375) -> @GemmaMarchena (ID 242240839)
+Original observation (UTC): 2027-01-02T03:08:12.672Z
+Verified at (UTC): 2027-01-02T03:38:22.181Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T03:08:15.045Z
+Profile response SHA-256: f7c8bfca8571c175ae4f5ba923968bbbae298b39ff57ec65fa4e48ae868467fb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3132
+GET https://api.twitter.com/2/users/466593375/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T03:38:20.849Z to 2027-01-02T03:38:21.214Z, HTTP 200, SHA-256 c726a1735dba4e3d568aa39c5eb543ae404d4f5bbc96f5649fa650e4e8bc2515
+Page 2: 2027-01-02T03:38:21.217Z to 2027-01-02T03:38:21.591Z, HTTP 200, SHA-256 c32007fb11b67c2af9f1e0d6ea36e81a9a233982dc521b0f7f6340a76d8b166a
+Page 3: 2027-01-02T03:38:21.596Z to 2027-01-02T03:38:21.942Z, HTTP 200, SHA-256 4a84e6dcbd753f2e3e7790d9e995c437320b64fe392dcaa353cce722d1499b90
+Page 4: 2027-01-02T03:38:21.944Z to 2027-01-02T03:38:22.181Z, HTTP 200, SHA-256 94a36c7dafcc0be002d3a273125cac998db082e1b835fc2ffbf4daf4e5e6a50e
+Private snapshot SHA-256 (uncompressed): f179a0dfc1f295fcf60850e3e1f48fbda06a16f61f973ca451828fc962b391fe
