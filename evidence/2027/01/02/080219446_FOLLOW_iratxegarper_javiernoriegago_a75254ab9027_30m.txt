@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080219446_FOLLOW_iratxegarper_javiernoriegago_a75254ab9027.txt
+Original SHA-256: 802941d86430f55785f5676181d9d7f7a0d3db1d069a2d8eaebf2197d430cc73
+Change: FOLLOW @iratxegarper (ID 900231078) -> @javiernoriegago (ID 426938213)
+Original observation (UTC): 2027-01-02T08:02:19.446Z
+Verified at (UTC): 2027-01-02T08:32:27.877Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T08:02:26.655Z
+Profile response SHA-256: eba6bd57b0eeccf520e1d81f80f427e3737ea01b13f30afd788ee55cad7bc44a
+Latest visible post (UTC): 2027-01-02T07:57:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3452
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T08:32:26.305Z to 2027-01-02T08:32:26.652Z, HTTP 200, SHA-256 771e71d9d95c1a4ac8db46792429b96df98fd826fd2b27446d725609ad75afa4
+Page 2: 2027-01-02T08:32:26.655Z to 2027-01-02T08:32:27.056Z, HTTP 200, SHA-256 a861a461e095275a2019fd1913ea56728aa5f7f6f5de121ba838e3ff2aeb1055
+Page 3: 2027-01-02T08:32:27.060Z to 2027-01-02T08:32:27.450Z, HTTP 200, SHA-256 a6325b366e7ab44e748f700ab6f4876a7ffd228192c57a8c83a99e0e3e036dfb
+Page 4: 2027-01-02T08:32:27.454Z to 2027-01-02T08:32:27.877Z, HTTP 200, SHA-256 1b9957be47b78a1a0908eb3527bc05cec5b70d8f8ae416fa7f54752e67fa7e74
+Private snapshot SHA-256 (uncompressed): ece9daf56c39d8615395c687d56ef28efa27f5c55caadaf035f98ddb038d8d92
