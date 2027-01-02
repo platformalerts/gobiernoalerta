@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124617815_UNFOLLOW_juan_ggallardo_AlbertoPriego_ff96d3f1c229.txt
+Original SHA-256: a81a70131951fe4d76103523055399439cd3b05ee4e37e7768270ffef9994254
+Change: UNFOLLOW @juan_ggallardo (ID 207116400) -> @AlbertoPriego (ID 140880778)
+Original observation (UTC): 2027-01-02T12:46:17.815Z
+Verified at (UTC): 2027-01-02T13:16:22.753Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T12:46:25.225Z
+Profile response SHA-256: 72277a3c177e1bbb7ccf5a78ca8bf48d71fb944fd63460b0222041868fe517f0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3435
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T13:16:21.023Z to 2027-01-02T13:16:21.464Z, HTTP 200, SHA-256 4cb25498a0d0d98b15af7cf6eedcada665057b3449803f780b88d4cf62983584
+Page 2: 2027-01-02T13:16:21.467Z to 2027-01-02T13:16:22.049Z, HTTP 200, SHA-256 289207d308a361e7f12318acb0a2912c0e78752ee1fda47550af7b6c0ca5fe77
+Page 3: 2027-01-02T13:16:22.057Z to 2027-01-02T13:16:22.494Z, HTTP 200, SHA-256 56cd7fba0092df3574146d47e37b859832900d76d4c8f0c5c02f35b2ede825db
+Page 4: 2027-01-02T13:16:22.497Z to 2027-01-02T13:16:22.753Z, HTTP 200, SHA-256 d0f52115554d10a4147cc59a4704fdda9b140906c48f912a2db68152bac077f1
+Private snapshot SHA-256 (uncompressed): dc4b428e11f4f45da4e113ed2eba993e9408cd91d41aa85b20c64ef6df83ed7e
