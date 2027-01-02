@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235006820_FOLLOW_alviseperez_JavierSanz_d738f5fc23a0.txt
+Original SHA-256: dc14aa8341c4172755dae61cc8163797a9b5a96fc865adaa40c9f60be1e14605
+Change: FOLLOW @alviseperez (ID 1807776840083447808) -> @JavierSanz (ID 19414148)
+Original observation (UTC): 2027-01-01T23:50:06.820Z
+Verified at (UTC): 2027-01-02T00:20:11.934Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T23:50:16.928Z
+Profile response SHA-256: f4d2adfc03243cef94e2d485fb2fdc6bedd9af368f9a20b06321dc0c9b88fc66
+Latest visible post (UTC): 2027-01-01T23:41:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 250
+GET https://api.twitter.com/2/users/1807776840083447808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:20:11.666Z to 2027-01-02T00:20:11.934Z, HTTP 200, SHA-256 9ca6a40b3f059e6a974acd2417829813e96bb97348dcda116044d6ab5422b962
+Private snapshot SHA-256 (uncompressed): d7a725f38e286909fd41b90d8b8c9d432902d3acabce15b1f1a161fc5aeb3e9b
