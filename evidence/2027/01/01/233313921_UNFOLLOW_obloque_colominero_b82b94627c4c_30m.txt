@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233313921_UNFOLLOW_obloque_colominero_b82b94627c4c.txt
+Original SHA-256: 8f07e3c33bb3c7364a408bdd5cbe9290e6719bf020a18877639199c13e14ba67
+Change: UNFOLLOW @obloque (ID 155544328) -> @colominero (ID 300644127)
+Original observation (UTC): 2027-01-01T23:33:13.921Z
+Verified at (UTC): 2027-01-02T00:03:27.114Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T23:33:18.109Z
+Profile response SHA-256: ac0881ab2eedf095d9bc490f1e9787af76efdff3d95f6ac478f90a65930474db
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5543
+GET https://api.twitter.com/2/users/155544328/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T00:03:24.854Z to 2027-01-02T00:03:25.279Z, HTTP 200, SHA-256 c15118984fc86ec3f3e358232099b6a4a2fbd39d8a077810c12b57569e3a2ad8
+Page 2: 2027-01-02T00:03:25.283Z to 2027-01-02T00:03:25.636Z, HTTP 200, SHA-256 8fcbb48eb7f5bc1117d120a4756358e42aef5ec6e3dc9728896890d1528bd3d9
+Page 3: 2027-01-02T00:03:25.640Z to 2027-01-02T00:03:25.980Z, HTTP 200, SHA-256 2348116f9c95a7794bffba85c926795f78a001258f2311b8a108403d1a5acfb6
+Page 4: 2027-01-02T00:03:25.984Z to 2027-01-02T00:03:26.382Z, HTTP 200, SHA-256 a275c705be1f6096e70cdf32a528898d25162cb7448fb8041d73b221a144de1d
+Page 5: 2027-01-02T00:03:26.388Z to 2027-01-02T00:03:26.807Z, HTTP 200, SHA-256 6c909037d991cd87e95d816827aab3043b4cbe55e4feae5263dad74b2c1cdcfc
+Page 6: 2027-01-02T00:03:26.813Z to 2027-01-02T00:03:27.114Z, HTTP 200, SHA-256 aa423f541c6e23977dcad9d25cd5cebbcf3782651075524858d1106c3efabe27
+Private snapshot SHA-256 (uncompressed): b47ff4c4833e32f31ecbce8719b228cbaf2546f8a6478054b8f227e3fb943561
