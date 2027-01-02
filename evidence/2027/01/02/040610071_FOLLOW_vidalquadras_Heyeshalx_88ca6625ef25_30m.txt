@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040610071_FOLLOW_vidalquadras_Heyeshalx_88ca6625ef25.txt
+Original SHA-256: b7f28f7182478ea5588bed7f5dc69e4e3edbdd3290afe2c0d44438af2d2b3688
+Change: FOLLOW @vidalquadras (ID 166100601) -> @Heyeshalx (ID 2060060488726368256)
+Original observation (UTC): 2027-01-02T04:06:10.071Z
+Verified at (UTC): 2027-01-02T04:36:11.443Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T04:06:20.484Z
+Profile response SHA-256: bf0af8098c28618b42d081a65faf534fb94bf062072641ed8189015ed0b64fe6
+Latest visible post (UTC): 2027-01-02T02:18:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 715
+GET https://api.twitter.com/2/users/166100601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T04:36:11.004Z to 2027-01-02T04:36:11.443Z, HTTP 200, SHA-256 2c50a51d78c54a6e085ec04e65171a0d572ca79e7d5d73cb2dd59f8975aa1115
+Private snapshot SHA-256 (uncompressed): 740a5ee8e1dee08a3c9435b489b4ce7efdea26a1e8cf8e68fe030b66311400e9
