@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003108764_FOLLOW_juanfernandezb_UgaitzCrespo_01841589a0e3.txt
+Original SHA-256: 28eaa33375f074c6c0d7ac0aafa4ee9fc1e6f5daa08b6fdf58fe273f64a4e74b
+Change: FOLLOW @juanfernandezb (ID 186380974) -> @UgaitzCrespo (ID 137429106)
+Original observation (UTC): 2027-01-02T00:31:08.764Z
+Verified at (UTC): 2027-01-02T01:01:18.735Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:31:11.222Z
+Profile response SHA-256: cfc00c6300710be07573a2ab789617af7c40a0ba605e5b803a1eb565d818add8
+Latest visible post (UTC): 2027-01-02T00:15:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1310
+GET https://api.twitter.com/2/users/186380974/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:01:17.861Z to 2027-01-02T01:01:18.414Z, HTTP 200, SHA-256 2646850a51141f1ca53e53040be577abb81a84b5a29ed318017c83c8b6f46414
+Page 2: 2027-01-02T01:01:18.416Z to 2027-01-02T01:01:18.735Z, HTTP 200, SHA-256 7c40d2bf121f63705c80bf20043e934789a75993364dd5230f6a83375c7a535a
+Private snapshot SHA-256 (uncompressed): 591f2eaef2ced93e7bfdd463e49fd398bce0acf3a5c20d0c97f5c54a80eab4ec
