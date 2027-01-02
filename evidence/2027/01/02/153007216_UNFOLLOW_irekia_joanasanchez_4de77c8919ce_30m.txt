@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153007216_UNFOLLOW_irekia_joanasanchez_4de77c8919ce.txt
+Original SHA-256: 8a8334ebaacfc9f8df518becb91df9dc1d4ceefecbb0a322646ee51e60b4d1ec
+Change: UNFOLLOW @irekia (ID 73089796) -> @joanasanchez (ID 15253942)
+Original observation (UTC): 2027-01-02T15:30:07.216Z
+Verified at (UTC): 2027-01-02T16:00:09.185Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T15:30:12.147Z
+Profile response SHA-256: 3c87c9d8064359b24f8f68851b669e938933a78b4f3f18a1218decc0a8a184cc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2666
+GET https://api.twitter.com/2/users/73089796/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T16:00:07.972Z to 2027-01-02T16:00:08.411Z, HTTP 200, SHA-256 6c2c7a811a9256c67baa25d5d634e20b63c6d9d0f83cb281ccca771013bfeae6
+Page 2: 2027-01-02T16:00:08.420Z to 2027-01-02T16:00:08.823Z, HTTP 200, SHA-256 6dd6b32b681bdf3fa7fa6af94b4ac15bc6730d3b6b7f430f426aaa1a7f2e4ff7
+Page 3: 2027-01-02T16:00:08.827Z to 2027-01-02T16:00:09.185Z, HTTP 200, SHA-256 1f64fc8d32f14c69a869576f6bb45f5290cc7493b8246d910b850a606c38389c
+Private snapshot SHA-256 (uncompressed): c1910aa1e2d426409c33f5bf68ae210c42b2a7d7fcea9157273c65357bcefbaa
