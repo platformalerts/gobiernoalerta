@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000435021_UNFOLLOW_ionebelarra_recuncho34_be8b2c385e6c.txt
+Original SHA-256: 6fc072763e879b332a9a3df9c7ecea01a898b5ea477d8fb1b354852b1e6237a8
+Change: UNFOLLOW @ionebelarra (ID 344739325) -> @recuncho34 (ID 1962846388859162624)
+Original observation (UTC): 2027-01-02T00:04:35.021Z
+Verified at (UTC): 2027-01-02T00:34:38.511Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-02T00:04:43.963Z
+Profile response SHA-256: 5e4dbdac3a6f4e4fa8e20f2dc62c56f75e1b51be27efa4505e32f98fca700a4f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2891
+GET https://api.twitter.com/2/users/344739325/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T00:34:37.311Z to 2027-01-02T00:34:37.737Z, HTTP 200, SHA-256 271a652f099782b9bf4f22a072d11702a6ad8822fba90d0ae1410d6c96e8fbd8
+Page 2: 2027-01-02T00:34:37.740Z to 2027-01-02T00:34:38.137Z, HTTP 200, SHA-256 9bd2523c7531601ad1a664763139ff09c4ff666c3c449a26cfb577f6ee869d7d
+Page 3: 2027-01-02T00:34:38.142Z to 2027-01-02T00:34:38.511Z, HTTP 200, SHA-256 f7dc5aa82bc804b1b4134199d8b207c19e487ba58684ec3ff9461f8be699ccd5
+Private snapshot SHA-256 (uncompressed): b92daa4e90521ba1b73874f6491c3d13c96b5a1b346ed09f0b86780c74d6feea
