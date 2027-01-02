@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002513288_UNFOLLOW_gonzalezpons_adriajaencuenca_d4db07bf0b43.txt
+Original SHA-256: db8bb27711e5e7c2a2bef6c2dfa6fe3dd3c23d8fde079c06ef51c62ddec4b854
+Change: UNFOLLOW @gonzalezpons (ID 106231214) -> @adriajaencuenca (ID 781568384370634752)
+Original observation (UTC): 2027-01-02T00:25:13.288Z
+Verified at (UTC): 2027-01-02T00:55:21.189Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T00:25:14.032Z
+Profile response SHA-256: ff39a8a54fc7c9692be2c9fd78631c29d50a67c20140b883befa4c3c1941f79a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5523
+GET https://api.twitter.com/2/users/106231214/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T00:55:18.848Z to 2027-01-02T00:55:19.212Z, HTTP 200, SHA-256 136b182595b4736a0e9985d8a1bfb60beab9626f516294c2d976a888554a2ea8
+Page 2: 2027-01-02T00:55:19.214Z to 2027-01-02T00:55:19.579Z, HTTP 200, SHA-256 0fff7f8005c40c69e7951da86236685a26c045fb518f72eefbe8d96400b9a53f
+Page 3: 2027-01-02T00:55:19.583Z to 2027-01-02T00:55:20.015Z, HTTP 200, SHA-256 56472122cc8fdc02f3f6b25d182bc5aaaca2b28ccd0b45688169699cbe5716c0
+Page 4: 2027-01-02T00:55:20.019Z to 2027-01-02T00:55:20.455Z, HTTP 200, SHA-256 bf65916946382dda863908129700fd359e3f1151da1bfc295c13434e6d324258
+Page 5: 2027-01-02T00:55:20.460Z to 2027-01-02T00:55:20.850Z, HTTP 200, SHA-256 58e775f14690fd6267057788c56f28af308c1616326f72b6801bba422b81edb0
+Page 6: 2027-01-02T00:55:20.855Z to 2027-01-02T00:55:21.189Z, HTTP 200, SHA-256 6c03bd0c0587f619d64061b32c887a2174d0f04d9000ff58b11b9b84f08dfffb
+Private snapshot SHA-256 (uncompressed): 6749c87485941a65a560f1c9c813dfa34581d719baa674523bbba8cdffdb210d
