@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233426030_UNFOLLOW_enriquesantiago_FidelVsquezPSUV_656c7ac664c6.txt
+Original SHA-256: 61c710c3b60baa979612dacd893bacdc0714ae0b4acca1435e932b30a314abe8
+Change: UNFOLLOW @enriquesantiago (ID 293012562) -> @FidelVsquezPSUV (ID 148098956)
+Original observation (UTC): 2027-01-01T23:34:26.030Z
+Verified at (UTC): 2027-01-02T00:04:32.800Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T23:34:34.050Z
+Profile response SHA-256: 43592aacb3557522c8e9595559ddf08972fb34ba38f4f240df6496cbcf1c68b5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2357
+GET https://api.twitter.com/2/users/293012562/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T00:04:31.611Z to 2027-01-02T00:04:32.028Z, HTTP 200, SHA-256 037c9f55930ecf639c377c37807b8f36c6b8fab5839d6c72304ff9f5c09e1f5d
+Page 2: 2027-01-02T00:04:32.030Z to 2027-01-02T00:04:32.490Z, HTTP 200, SHA-256 ce2d2e9f5835f0dc366c0b223d2121cc0069ea99e439e14477df87ebbb72dfbd
+Page 3: 2027-01-02T00:04:32.494Z to 2027-01-02T00:04:32.800Z, HTTP 200, SHA-256 28a83e176294a81d371a6f4022fa2966469e6d0493bb73429c48f88bb37ae23b
+Private snapshot SHA-256 (uncompressed): 21e9856ed39e65831bbbd49f8f2f89ece3756d77c9f7778bdcda8b2b9c1eeb4b
