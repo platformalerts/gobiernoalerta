@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 023424785_UNFOLLOW_congreso_es_FidelVasquzPSUV_5552ae63caec
+Change: UNFOLLOW (inferred from account IDs)
+Source: @congreso_es (ID 44091448) https://x.com/congreso_es
+Target: @FidelVasquzPSUV (ID 129863001) https://x.com/FidelVasquzPSUV
+X account fields (JSON extract): {"id":"129863001","name":"FIDEL E. VASQUEZ I.","username":"FidelVasquzPSUV"}
+Observed at (UTC): 2027-01-02T02:34:24.785Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1371
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T19:15:21.411Z to 2027-01-01T19:15:21.826Z, HTTP 200, SHA-256 6e740b4077901d9d3b0b6df45f72c9d27d954939c4785b142710caa9986c689a
+Page 2: 2027-01-01T19:15:21.828Z to 2027-01-01T19:15:22.134Z, HTTP 200, SHA-256 6cc9798ecad9038cf1e8d267053ecc8967e06e16a39aa56866c48a538cfde3b7
+Private snapshot SHA-256 (uncompressed): 0b4b128b267c51f64ab4c3f54eb72ae9aed4819a9b3483477bb916b9e074f7a5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1370
+GET https://api.twitter.com/2/users/44091448/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T02:34:24.099Z to 2027-01-02T02:34:24.477Z, HTTP 200, SHA-256 6e740b4077901d9d3b0b6df45f72c9d27d954939c4785b142710caa9986c689a
+Page 2: 2027-01-02T02:34:24.479Z to 2027-01-02T02:34:24.785Z, HTTP 200, SHA-256 64d7e86df4ffa1bdc8f48ab6f1d94a8e0ae940cd089dd2b9ed8daa2c97bd65c3
+Private snapshot SHA-256 (uncompressed): 7577145740c857c8a83e23762eceb8163f0d12f00933cfae7526a2dc3e3dd26d
