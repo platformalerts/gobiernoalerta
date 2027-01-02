@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060514178_UNFOLLOW_rebeca_torro_glezguitart_dc3720566f9b.txt
+Original SHA-256: 5b6a14b69177ce5860fe36b5fc57c7aaf2db17715f01af76e029ae9ec99585b8
+Change: UNFOLLOW @rebeca_torro (ID 98963212) -> @glezguitart (ID 976814858284032000)
+Original observation (UTC): 2027-01-02T06:05:14.178Z
+Verified at (UTC): 2027-01-02T06:35:22.901Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T06:05:15.715Z
+Profile response SHA-256: 0b785c5c1cd4f272089c1ea1c8c0eb51149d743643465ccaee7964da83f3d075
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4736
+GET https://api.twitter.com/2/users/98963212/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T06:35:20.849Z to 2027-01-02T06:35:21.356Z, HTTP 200, SHA-256 974f46e58d24ddee5b994daa323b49ae8ec69619d42047085841a34ac9d1c7e8
+Page 2: 2027-01-02T06:35:21.357Z to 2027-01-02T06:35:21.698Z, HTTP 200, SHA-256 2e5aae6711744a6a1b60bd65869dfe58176a2a0c32dd55169871691fa0353662
+Page 3: 2027-01-02T06:35:21.706Z to 2027-01-02T06:35:22.088Z, HTTP 200, SHA-256 fd87ec02de75ca545d2b961757ae40962f184983ff85712f82a1a72c76bb3c0e
+Page 4: 2027-01-02T06:35:22.093Z to 2027-01-02T06:35:22.561Z, HTTP 200, SHA-256 cb4ea10161e111b663be9b9288aa4a0c2dcd7287a83c029ddcd7f593607aac51
+Page 5: 2027-01-02T06:35:22.566Z to 2027-01-02T06:35:22.901Z, HTTP 200, SHA-256 c032075842ff493b02e59c2a9845cf536d95348f5db922cb11f86410ae2b93db
+Private snapshot SHA-256 (uncompressed): f228a65a2da409ca0437fe4c03b351c7f83af1bb30071951258535d73387589b
