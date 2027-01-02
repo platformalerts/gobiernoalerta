@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 103316129_UNFOLLOW_dolorsmm_raul_lucena_c34c16c8b847
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dolorsmm (ID 283559538) https://x.com/dolorsmm
+Target: @raul_lucena (ID 184409620) https://x.com/raul_lucena
+X account fields (JSON extract): {"id":"184409620","name":"Raúl LM","username":"raul_lucena"}
+Observed at (UTC): 2027-01-02T10:33:16.129Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1276
+GET https://api.twitter.com/2/users/283559538/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T15:21:11.957Z to 2027-01-01T15:21:12.351Z, HTTP 200, SHA-256 b662b68968e93f560fa5504d1df2e0d56fdf12fed5a1f354ea2bafc9eaff3975
+Page 2: 2027-01-01T15:21:12.356Z to 2027-01-01T15:21:12.612Z, HTTP 200, SHA-256 59ffda2caf499df943652426aaeaba26678cac854f916ccbdc28f9fba8b2fb4e
+Private snapshot SHA-256 (uncompressed): c13f046d76a759b9fef52acf1106441bcfebd485b54bed99b23374b532b0d4a4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1275
+GET https://api.twitter.com/2/users/283559538/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T10:33:15.357Z to 2027-01-02T10:33:15.870Z, HTTP 200, SHA-256 205cb3b4473b714b3dae8b425ae43c4db3c38c50d6339394da214730e7df44bd
+Page 2: 2027-01-02T10:33:15.872Z to 2027-01-02T10:33:16.129Z, HTTP 200, SHA-256 cf15deb09dad09bfb1fcacc3d2c35ca8a90208ebc38c6d84fb5b17d6c850ec5d
+Private snapshot SHA-256 (uncompressed): d4e4b22abb5836ab506ecb13fcaac7749b5036c81266d6542e03d9bf73fd95bb
