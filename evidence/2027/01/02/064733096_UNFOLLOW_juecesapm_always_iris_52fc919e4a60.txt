@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 064733096_UNFOLLOW_juecesapm_always_iris_52fc919e4a60
+Change: UNFOLLOW (inferred from account IDs)
+Source: @juecesapm (ID 2392695583) https://x.com/juecesapm
+Target: @always_iris (ID 253107329) https://x.com/always_iris
+X account fields (JSON extract): {"id":"253107329","name":"Iris","username":"always_iris"}
+Observed at (UTC): 2027-01-02T06:47:33.096Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4836
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T04:32:10.019Z to 2027-01-01T04:32:10.616Z, HTTP 200, SHA-256 bf0ac6bc25e3406bf829cf969536089a4ae48f4473c0fd37a4c9b77ea4b4d96f
+Page 2: 2027-01-01T04:32:10.619Z to 2027-01-01T04:32:11.015Z, HTTP 200, SHA-256 92e7fe5bb7d853efd2be377fffb153f9b7ffd0e85b79cca8e8356af2fa953e30
+Page 3: 2027-01-01T04:32:11.017Z to 2027-01-01T04:32:11.444Z, HTTP 200, SHA-256 3ea51f1ae0c03700db0bac1f2936c382cd55dc46b73a72c2469641b16b143a5a
+Page 4: 2027-01-01T04:32:11.450Z to 2027-01-01T04:32:11.853Z, HTTP 200, SHA-256 edf013e1cb87c5d75fbd1226279cf64aa3c1b96c8a81af53ad5445698f4e33a9
+Page 5: 2027-01-01T04:32:11.860Z to 2027-01-01T04:32:12.210Z, HTTP 200, SHA-256 e6f7434bf4e8afab15c85354aa083693eef1b9fac22cc3db635bb6d91bfa4084
+Private snapshot SHA-256 (uncompressed): e4d196f3e73e24cf6b9a9727461fd8d0b758f3f5b2d2afa81539b39779bad3be
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4835
+GET https://api.twitter.com/2/users/2392695583/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T06:47:30.810Z to 2027-01-02T06:47:31.343Z, HTTP 200, SHA-256 bf0ac6bc25e3406bf829cf969536089a4ae48f4473c0fd37a4c9b77ea4b4d96f
+Page 2: 2027-01-02T06:47:31.345Z to 2027-01-02T06:47:31.728Z, HTTP 200, SHA-256 a082c3b23b91d1eff78184bcae4e50ce8715e3532a1b3678b5979430a8615dd0
+Page 3: 2027-01-02T06:47:31.734Z to 2027-01-02T06:47:32.304Z, HTTP 200, SHA-256 48d6a14509550270513406e39b930bbe9ade2300435ca43779604f8f3cc23cdf
+Page 4: 2027-01-02T06:47:32.309Z to 2027-01-02T06:47:32.703Z, HTTP 200, SHA-256 94e4d1791584ad505599dab73ddac87c1558ba28bdf00ebc4d02a898ac6f19b3
+Page 5: 2027-01-02T06:47:32.707Z to 2027-01-02T06:47:33.096Z, HTTP 200, SHA-256 e9eb6e34b42456aab8f7a7005fa9f75c63af471b335ef977e91eab214791c39c
+Private snapshot SHA-256 (uncompressed): 9538980b9b70654dea464ce45ba97a8a751de0b7de53475ba28e2141fbe0c952
