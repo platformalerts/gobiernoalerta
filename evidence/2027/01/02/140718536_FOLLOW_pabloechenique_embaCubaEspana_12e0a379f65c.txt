@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 140718536_FOLLOW_pabloechenique_embaCubaEspana_12e0a379f65c
+Change: FOLLOW (inferred from account IDs)
+Source: @pabloechenique (ID 25555639) https://x.com/pabloechenique
+Target: @embaCubaEspana (ID 3130741565) https://x.com/embaCubaEspana
+X account fields (JSON extract): {"id":"3130741565","name":"EmbaCubaEspaña","username":"embaCubaEspana"}
+Observed at (UTC): 2027-01-02T14:07:18.536Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2600
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T19:21:22.733Z to 2027-01-01T19:21:23.098Z, HTTP 200, SHA-256 18e0da14e33ab1f116e9d8c83e4efb4f4ef0826955283a5d8942a0a4a22202ce
+Page 2: 2027-01-01T19:21:23.102Z to 2027-01-01T19:21:23.595Z, HTTP 200, SHA-256 fa738b3301306619df618744816c3d7f31e97cba5f7d02980f6a8cb150c70c48
+Page 3: 2027-01-01T19:21:23.597Z to 2027-01-01T19:21:23.902Z, HTTP 200, SHA-256 20ff2f25dd4cbcc7961c74b9ee644c8cbc1256bd386a78d9999baefa45e7dd94
+Private snapshot SHA-256 (uncompressed): 55e54f86b2571026c9fe6b3e1cfa799f26e9d008205a1dcf60988b4e19833fbf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2601
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T14:07:17.339Z to 2027-01-02T14:07:17.756Z, HTTP 200, SHA-256 dce53ab95e2a10fa014dcef8ac33c0c5efa263b9ff15abe4ca475c22df4843e0
+Page 2: 2027-01-02T14:07:17.761Z to 2027-01-02T14:07:18.149Z, HTTP 200, SHA-256 966bc33e9dee6019824844bc4e3be177aac47667cf03eaa2c50a3422008ce88a
+Page 3: 2027-01-02T14:07:18.152Z to 2027-01-02T14:07:18.536Z, HTTP 200, SHA-256 1be3394b0f1505f58d75d9be9aa92afca3636f75ad370de06529819a465ae7d9
+Private snapshot SHA-256 (uncompressed): 37680a1a596bc5fec81acace93b5e7a46ef2c154dc598f6155151d17419170a8
