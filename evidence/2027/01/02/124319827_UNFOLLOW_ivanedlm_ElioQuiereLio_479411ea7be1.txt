@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 124319827_UNFOLLOW_ivanedlm_ElioQuiereLio_479411ea7be1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ivanedlm (ID 48976307) https://x.com/ivanedlm
+Target: @ElioQuiereLio (ID 870994853576011778) https://x.com/ElioQuiereLio
+X account fields (JSON extract): {"id":"870994853576011778","name":"Elio","username":"ElioQuiereLio"}
+Observed at (UTC): 2027-01-02T12:43:19.827Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4346
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T12:50:07.003Z to 2027-01-01T12:50:07.347Z, HTTP 200, SHA-256 7cee751dc2b2433dc6f199b187c3fd92e13dc88bb5af2a49b6aa595a94ab197e
+Page 2: 2027-01-01T12:50:07.353Z to 2027-01-01T12:50:07.792Z, HTTP 200, SHA-256 9a680ed481f7a34a96ceb5b207605b7cef007255c3aacf49b68725bb0f412ac5
+Page 3: 2027-01-01T12:50:07.798Z to 2027-01-01T12:50:08.246Z, HTTP 200, SHA-256 faf4ac4a6e03c69a5c744d2d8fa6ca7b82ae93c0d36bb516aabda05fb5e1c90e
+Page 4: 2027-01-01T12:50:08.252Z to 2027-01-01T12:50:08.603Z, HTTP 200, SHA-256 9adf14d6c54e55f49de5d8444cc8ff3582d70e1df04f7d06226f7f2d05da96cc
+Page 5: 2027-01-01T12:50:08.608Z to 2027-01-01T12:50:08.912Z, HTTP 200, SHA-256 b5c7709c325118756769b45c9cb67a7ffc9cb71f9f8b642d44b9c80697d0b37d
+Private snapshot SHA-256 (uncompressed): 27871dfc29f64f8ee1688a5e6f04da7f6c1eae6d593e81486caec5922d9cd4ff
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4345
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T12:43:17.744Z to 2027-01-02T12:43:18.211Z, HTTP 200, SHA-256 7cee751dc2b2433dc6f199b187c3fd92e13dc88bb5af2a49b6aa595a94ab197e
+Page 2: 2027-01-02T12:43:18.216Z to 2027-01-02T12:43:18.654Z, HTTP 200, SHA-256 88685bbf5319c2fbe65af2ef342f4d92886ab59ed82ca8160583bfec9c46220e
+Page 3: 2027-01-02T12:43:18.661Z to 2027-01-02T12:43:19.077Z, HTTP 200, SHA-256 c7b5aa2801dbda265593d223911db9bdeeb89096e51a55b6a29a4ba87eaaed64
+Page 4: 2027-01-02T12:43:19.079Z to 2027-01-02T12:43:19.544Z, HTTP 200, SHA-256 3465bbf1e1b8838ffefe6b7649a305f11f264c37f5197141f02d26a854161fb3
+Page 5: 2027-01-02T12:43:19.548Z to 2027-01-02T12:43:19.827Z, HTTP 200, SHA-256 fef041b622ac716e5311874c9d1435df8927cce67014d1ec15eb2266f765efe3
+Private snapshot SHA-256 (uncompressed): 030152e11fb388c2e3bfb1d2a9cc2c278651615c7f8c49ef7c124ce8a841807e
