@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 040610071_FOLLOW_vidalquadras_Heyeshalx_88ca6625ef25
+Change: FOLLOW (inferred from account IDs)
+Source: @vidalquadras (ID 166100601) https://x.com/vidalquadras
+Target: @Heyeshalx (ID 2060060488726368256) https://x.com/Heyeshalx
+X account fields (JSON extract): {"id":"2060060488726368256","name":"Eshal clips","username":"Heyeshalx"}
+Observed at (UTC): 2027-01-02T04:06:10.071Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 714
+GET https://api.twitter.com/2/users/166100601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T19:10:16.972Z to 2027-01-01T19:10:17.346Z, HTTP 200, SHA-256 f13e9cb45f42764abb70159d5ac88edc1d8043576db58d8b71aefba268ca8df6
+Private snapshot SHA-256 (uncompressed): 0cd7f12b003fae32cbf6d16daeede3e5f6b91f6cd8f211b85da4073bd1c01bd2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 715
+GET https://api.twitter.com/2/users/166100601/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T04:06:09.684Z to 2027-01-02T04:06:10.071Z, HTTP 200, SHA-256 2c50a51d78c54a6e085ec04e65171a0d572ca79e7d5d73cb2dd59f8975aa1115
+Private snapshot SHA-256 (uncompressed): 9246fa521da2bb4f72903c5e7f983670035c4731af666ee1cae74b89372ee23e
