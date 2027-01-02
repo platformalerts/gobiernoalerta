@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000712265_FOLLOW_juan_ggallardo_mediterraneanAE_4040308c88e5.txt
+Original SHA-256: db89d730dda82a970a08f9c51cfa11e6ec25baca2be2c9d25bbc6b1ca4a4bf25
+Change: FOLLOW @juan_ggallardo (ID 207116400) -> @mediterraneanAE (ID 1502580158330458115)
+Original observation (UTC): 2027-01-02T00:07:12.265Z
+Verified at (UTC): 2027-01-02T00:37:14.174Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:07:17.353Z
+Profile response SHA-256: e0eb6d00d98c6ce8fd5fb32522fa9c2d39fd9199f2b3bcdc6f2873b4c76af4a1
+Latest visible post (UTC): 2027-01-01T22:17:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3437
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T00:37:12.453Z to 2027-01-02T00:37:12.874Z, HTTP 200, SHA-256 1c35f669706ae6e076fa53187ee06a7b6815e8fd59721f8c5ca99ebf60b2e507
+Page 2: 2027-01-02T00:37:12.879Z to 2027-01-02T00:37:13.259Z, HTTP 200, SHA-256 4725952f32705a4a6074c2271f9653b382a06b531471e23f38c75b855cf9e6e1
+Page 3: 2027-01-02T00:37:13.262Z to 2027-01-02T00:37:13.760Z, HTTP 200, SHA-256 41b82077fb304b3170425c6c0daac9db2b8388e1f400bd59352153c40f2012b6
+Page 4: 2027-01-02T00:37:13.762Z to 2027-01-02T00:37:14.174Z, HTTP 200, SHA-256 49d2e00c13c6c408d35a092d11bd961715477d9c5276bc597429354b50c6bac1
+Private snapshot SHA-256 (uncompressed): e60842fc3c2283ce278885a76e0dd208cd3b6ec14376d28956aa5a20f4598dc6
