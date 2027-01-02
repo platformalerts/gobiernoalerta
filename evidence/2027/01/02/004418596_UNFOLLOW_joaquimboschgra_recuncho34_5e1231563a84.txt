@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 004418596_UNFOLLOW_joaquimboschgra_recuncho34_5e1231563a84
+Change: UNFOLLOW (inferred from account IDs)
+Source: @joaquimboschgra (ID 337016752) https://x.com/joaquimboschgra
+Target: @recuncho34 (ID 1962846388859162624) https://x.com/recuncho34
+X account fields (JSON extract): {"id":"1962846388859162624","name":"Davizz66 🔻","username":"recuncho34"}
+Observed at (UTC): 2027-01-02T00:44:18.596Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2573
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T19:45:11.177Z to 2027-01-01T19:45:11.639Z, HTTP 200, SHA-256 65d24771784687de090c5685094ddf84c94be8a880401ccf99932241201b4f58
+Page 2: 2027-01-01T19:45:11.644Z to 2027-01-01T19:45:12.083Z, HTTP 200, SHA-256 506514d8422a670497356e3c4a734a4087431aaa0defc8ac37506a97387e6196
+Page 3: 2027-01-01T19:45:12.089Z to 2027-01-01T19:45:12.417Z, HTTP 200, SHA-256 dc1110b3fb17e65c562f246ab31f9801a61d1b100a6570c883ae1aa7bb270243
+Private snapshot SHA-256 (uncompressed): f2c6d36fd5bee06cf269f7a718555b438f9ef472f7b7fdc45e362805f612c050
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2572
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T00:44:17.405Z to 2027-01-02T00:44:17.780Z, HTTP 200, SHA-256 87b8402963dac4ae5305c14d7edc47e15dac1aa2a0e23492ee758aac82a8d8d1
+Page 2: 2027-01-02T00:44:17.785Z to 2027-01-02T00:44:18.232Z, HTTP 200, SHA-256 506514d8422a670497356e3c4a734a4087431aaa0defc8ac37506a97387e6196
+Page 3: 2027-01-02T00:44:18.238Z to 2027-01-02T00:44:18.596Z, HTTP 200, SHA-256 dc1110b3fb17e65c562f246ab31f9801a61d1b100a6570c883ae1aa7bb270243
+Private snapshot SHA-256 (uncompressed): a156f3f793098ead002e24def795d38fcdc1c889b7bfad53d6fda8df97e0851a
