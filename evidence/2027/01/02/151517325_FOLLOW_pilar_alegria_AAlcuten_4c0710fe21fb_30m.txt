@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151517325_FOLLOW_pilar_alegria_AAlcuten_4c0710fe21fb.txt
+Original SHA-256: b02ebb38e4524ce44fd308a622f127c1f035904c96be7ad60e1b5933a51119fe
+Change: FOLLOW @pilar_alegria (ID 399370765) -> @AAlcuten (ID 1547293200729214977)
+Original observation (UTC): 2027-01-02T15:15:17.325Z
+Verified at (UTC): 2027-01-02T15:45:21.894Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-02T15:15:20.810Z
+Profile response SHA-256: 6520c010771082db615c0d57316e11683c6fbcf8386c88cd5edc331590173bce
+Latest visible post (UTC): 2025-03-01T20:21:02Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2266
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T15:45:20.845Z to 2027-01-02T15:45:21.249Z, HTTP 200, SHA-256 5db229aa80bf7501485cdb9ec3fa28341c22c65f9dd471861f6d22cf6a2ba2c8
+Page 2: 2027-01-02T15:45:21.252Z to 2027-01-02T15:45:21.635Z, HTTP 200, SHA-256 1330bb08a725515acef497ed56668575189c687e8a1e050d925a1a76d7c7b814
+Page 3: 2027-01-02T15:45:21.640Z to 2027-01-02T15:45:21.894Z, HTTP 200, SHA-256 2fc625d6059603e380da6e58acd0450b45429e519808544caacb4d037349c49f
+Private snapshot SHA-256 (uncompressed): c0bae82945edddf786d9b90a68c64a719e782759128719fb8a57b143d4c7d37c
