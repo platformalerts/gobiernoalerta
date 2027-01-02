@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 153007216_UNFOLLOW_irekia_joanasanchez_4de77c8919ce
+Change: UNFOLLOW (inferred from account IDs)
+Source: @irekia (ID 73089796) https://x.com/irekia
+Target: @joanasanchez (ID 15253942) https://x.com/joanasanchez
+X account fields (JSON extract): {"id":"15253942","name":"Joan-Anton Sanchez","username":"joanasanchez"}
+Observed at (UTC): 2027-01-02T15:30:07.216Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2667
+GET https://api.twitter.com/2/users/73089796/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T10:55:21.926Z to 2027-01-02T10:55:22.299Z, HTTP 200, SHA-256 6c2c7a811a9256c67baa25d5d634e20b63c6d9d0f83cb281ccca771013bfeae6
+Page 2: 2027-01-02T10:55:22.306Z to 2027-01-02T10:55:22.674Z, HTTP 200, SHA-256 5c065d52523e2aab3140fb1ceebb6254b52f096d25409f74f8f4babe6d4ae1ec
+Page 3: 2027-01-02T10:55:22.679Z to 2027-01-02T10:55:22.997Z, HTTP 200, SHA-256 87b5d2c8472c650572eeaf00f1f4675c44c7358e3d580978645027a0613553b3
+Private snapshot SHA-256 (uncompressed): 22dd4403767a4a95bc092b8330d6a8191cd9db1dbabd89c9648c8e229de4728d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2666
+GET https://api.twitter.com/2/users/73089796/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T15:30:05.751Z to 2027-01-02T15:30:06.316Z, HTTP 200, SHA-256 6c2c7a811a9256c67baa25d5d634e20b63c6d9d0f83cb281ccca771013bfeae6
+Page 2: 2027-01-02T15:30:06.318Z to 2027-01-02T15:30:06.887Z, HTTP 200, SHA-256 6dd6b32b681bdf3fa7fa6af94b4ac15bc6730d3b6b7f430f426aaa1a7f2e4ff7
+Page 3: 2027-01-02T15:30:06.889Z to 2027-01-02T15:30:07.216Z, HTTP 200, SHA-256 1f64fc8d32f14c69a869576f6bb45f5290cc7493b8246d910b850a606c38389c
+Private snapshot SHA-256 (uncompressed): 9e743ba973cb3eedd6b0415f7312f69eeae5b07e9ed3ec90c4367afaac39cef8
