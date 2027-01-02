@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114609786_FOLLOW_eva_granados_BackTwoTheRoot_1dbad371d47e.txt
+Original SHA-256: 871f575040694e85e77990e126bcdb525a6134307154b37c61f4328e474bc3e8
+Change: FOLLOW @eva_granados (ID 210607838) -> @BackTwoTheRoot (ID 1947288176680140800)
+Original observation (UTC): 2027-01-02T11:46:09.786Z
+Verified at (UTC): 2027-01-02T12:16:14.392Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T11:46:16.870Z
+Profile response SHA-256: 45f7f3f3766505163f4a1e63319374c180091ec0728477885ccc7f0d75ada005
+Latest visible post (UTC): 2027-01-01T11:22:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5820
+GET https://api.twitter.com/2/users/210607838/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T12:16:11.853Z to 2027-01-02T12:16:12.436Z, HTTP 200, SHA-256 f227b8c8b6b5dee2f18e7eac9984ca01b3a00bd5e81b45d57209fed474778a4d
+Page 2: 2027-01-02T12:16:12.442Z to 2027-01-02T12:16:12.801Z, HTTP 200, SHA-256 269dca7e065cccff14c1e0f9ef5622d4d9b7eef081f7e55e0d9fd15cad65c1d8
+Page 3: 2027-01-02T12:16:12.805Z to 2027-01-02T12:16:13.201Z, HTTP 200, SHA-256 d3e2581c5616ca15c017b1ceaadf5575a2fa15ab0ebc3c6a0bf93dad53573788
+Page 4: 2027-01-02T12:16:13.208Z to 2027-01-02T12:16:13.620Z, HTTP 200, SHA-256 4e3cbc872f3058aa66c2e5165f8a16d88e12127a7e4dd41d49d247ad8881bd00
+Page 5: 2027-01-02T12:16:13.624Z to 2027-01-02T12:16:14.069Z, HTTP 200, SHA-256 ad36974260875021724a86ee78c1ab00fa7ddc67eb1446436b5e877ba09e6f50
+Page 6: 2027-01-02T12:16:14.072Z to 2027-01-02T12:16:14.392Z, HTTP 200, SHA-256 ec043be54e60cae71e315330223980d9264f416c76287fc1ba11a103fe269904
+Private snapshot SHA-256 (uncompressed): 741d27f516bc7a6ba373249ab0d5ba519bffae0d20a471c6b90490f818608df4
