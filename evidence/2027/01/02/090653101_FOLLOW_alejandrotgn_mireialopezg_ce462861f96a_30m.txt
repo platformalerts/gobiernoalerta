@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090653101_FOLLOW_alejandrotgn_mireialopezg_ce462861f96a.txt
+Original SHA-256: d5fb382b4f28f3a9688859b55143c972b796e4244507a81296114b73eeab8732
+Change: FOLLOW @alejandrotgn (ID 241043904) -> @mireialopezg (ID 1844822838601035791)
+Original observation (UTC): 2027-01-02T09:06:53.101Z
+Verified at (UTC): 2027-01-02T09:37:01.088Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T09:07:04.758Z
+Profile response SHA-256: c746006e06f8c63cf1d222a6b3b2cf2c0d6287cef7351e252848d07f02421934
+Latest visible post (UTC): 2026-12-19T21:54:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7100
+GET https://api.twitter.com/2/users/241043904/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2027-01-02T09:36:57.855Z to 2027-01-02T09:36:58.320Z, HTTP 200, SHA-256 999563da0a32d1f8c65a78bb093939244c45df3ccacb1e0265b5e8ca14f2c1a3
+Page 2: 2027-01-02T09:36:58.323Z to 2027-01-02T09:36:58.720Z, HTTP 200, SHA-256 d9e462c009506d9f09f4f700b7d5c77b62b4cde988f0ef4763fd6d4b098237d6
+Page 3: 2027-01-02T09:36:58.724Z to 2027-01-02T09:36:59.070Z, HTTP 200, SHA-256 0b15e56ff9a2a9a8c06a3da57d4e9f8bef50336d4b4bbc00ad7f502a0e041300
+Page 4: 2027-01-02T09:36:59.077Z to 2027-01-02T09:36:59.464Z, HTTP 200, SHA-256 776792cbab6f14ecc0c3407b251f6be8b4a21889f72867a1a210bf737097052a
+Page 5: 2027-01-02T09:36:59.472Z to 2027-01-02T09:36:59.904Z, HTTP 200, SHA-256 3fee61616edb81d23cf81ca6fac88ba0f7e8bb365cc639ae14f865ebd0a8c1d4
+Page 6: 2027-01-02T09:36:59.907Z to 2027-01-02T09:37:00.416Z, HTTP 200, SHA-256 f22c0913878a40eb2f205f33ccf06455d44eb263f79962db3dab54e0dee2a98e
+Page 7: 2027-01-02T09:37:00.422Z to 2027-01-02T09:37:00.836Z, HTTP 200, SHA-256 78f148a2d7f36280ccef723d818a4b0433c04b11bffb057fec446d8c587c05a9
+Page 8: 2027-01-02T09:37:00.840Z to 2027-01-02T09:37:01.088Z, HTTP 200, SHA-256 c14fc8523fd37198c7f692173562b62875b7f91153eba663ef5e90415661dc4c
+Private snapshot SHA-256 (uncompressed): 584a2ad8419a0ba4a0a36e86997c38e0588c2edb6bd1b348ba79a81ce5d49084
