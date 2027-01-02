@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 151517325_FOLLOW_pilar_alegria_AAlcuten_4c0710fe21fb
+Change: FOLLOW (inferred from account IDs)
+Source: @pilar_alegria (ID 399370765) https://x.com/pilar_alegria
+Target: @AAlcuten (ID 1547293200729214977) https://x.com/AAlcuten
+X account fields (JSON extract): {"id":"1547293200729214977","name":"Alberto Sabio Alcutén","username":"AAlcuten"}
+Observed at (UTC): 2027-01-02T15:15:17.325Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2265
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T07:26:06.780Z to 2027-01-02T07:26:07.175Z, HTTP 200, SHA-256 9d4d39c229b9714289b30079920ef2be7dd5a3b27a06b54a9568ad06a27dcfdb
+Page 2: 2027-01-02T07:26:07.180Z to 2027-01-02T07:26:07.614Z, HTTP 200, SHA-256 60c2f87ecd022bd5dd2a44dcf2fcdd36379ae2f40ccb8eaafce6ebc2b1d1d5ec
+Page 3: 2027-01-02T07:26:07.619Z to 2027-01-02T07:26:07.893Z, HTTP 200, SHA-256 9b124988d0ee77c9080d82a0b81ac6872ebf766fa48fee831a94f61916770bde
+Private snapshot SHA-256 (uncompressed): f31f2d34faa718d085081759b8d4a446b27f190aa1be3f8147d62a97060d1a34
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2266
+GET https://api.twitter.com/2/users/399370765/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T15:15:16.106Z to 2027-01-02T15:15:16.593Z, HTTP 200, SHA-256 5db229aa80bf7501485cdb9ec3fa28341c22c65f9dd471861f6d22cf6a2ba2c8
+Page 2: 2027-01-02T15:15:16.598Z to 2027-01-02T15:15:17.048Z, HTTP 200, SHA-256 1330bb08a725515acef497ed56668575189c687e8a1e050d925a1a76d7c7b814
+Page 3: 2027-01-02T15:15:17.054Z to 2027-01-02T15:15:17.325Z, HTTP 200, SHA-256 2fc625d6059603e380da6e58acd0450b45429e519808544caacb4d037349c49f
+Private snapshot SHA-256 (uncompressed): c45b6a1e668f81ed2b3fe3e3f713d7dfb34d26603ac3388f84bcb778033a758a
