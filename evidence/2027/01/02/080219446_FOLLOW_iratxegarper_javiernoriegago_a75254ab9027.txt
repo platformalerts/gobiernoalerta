@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 080219446_FOLLOW_iratxegarper_javiernoriegago_a75254ab9027
+Change: FOLLOW (inferred from account IDs)
+Source: @iratxegarper (ID 900231078) https://x.com/iratxegarper
+Target: @javiernoriegago (ID 426938213) https://x.com/javiernoriegago
+X account fields (JSON extract): {"id":"426938213","name":"Javier Noriega Gómez","username":"javiernoriegago"}
+Observed at (UTC): 2027-01-02T08:02:19.446Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3451
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T08:59:16.504Z to 2027-01-01T08:59:16.897Z, HTTP 200, SHA-256 115cc419a33bcd76c7dcb917f948aa555e8906b3be9bff551e4971d554e44b33
+Page 2: 2027-01-01T08:59:16.901Z to 2027-01-01T08:59:17.249Z, HTTP 200, SHA-256 7f280e5d9121188b77aa7160770d70baee530547edd5fe64aa80d09c86230932
+Page 3: 2027-01-01T08:59:17.255Z to 2027-01-01T08:59:17.708Z, HTTP 200, SHA-256 4c92cabf014c846c90711268a83aa7dc359b47f17b32b96716c97fa285a40f3d
+Page 4: 2027-01-01T08:59:17.712Z to 2027-01-01T08:59:17.984Z, HTTP 200, SHA-256 624d3537c8822cb517867154afe1e4ee32c3ecfb136d63b3f37891faf455f2b5
+Private snapshot SHA-256 (uncompressed): 71d0485dc0f23f463dbfb4fc601e359c10e5c7088202571a277fbf8c36f1f9b0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3452
+GET https://api.twitter.com/2/users/900231078/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T08:02:17.870Z to 2027-01-02T08:02:18.248Z, HTTP 200, SHA-256 771e71d9d95c1a4ac8db46792429b96df98fd826fd2b27446d725609ad75afa4
+Page 2: 2027-01-02T08:02:18.252Z to 2027-01-02T08:02:18.639Z, HTTP 200, SHA-256 a861a461e095275a2019fd1913ea56728aa5f7f6f5de121ba838e3ff2aeb1055
+Page 3: 2027-01-02T08:02:18.642Z to 2027-01-02T08:02:19.113Z, HTTP 200, SHA-256 a6325b366e7ab44e748f700ab6f4876a7ffd228192c57a8c83a99e0e3e036dfb
+Page 4: 2027-01-02T08:02:19.118Z to 2027-01-02T08:02:19.446Z, HTTP 200, SHA-256 1b9957be47b78a1a0908eb3527bc05cec5b70d8f8ae416fa7f54752e67fa7e74
+Private snapshot SHA-256 (uncompressed): 0bc6a7586b14b53d64be8bb01dd0e50b7c9c5512f11be73ffca90dcd8eb09152
