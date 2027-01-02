@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 000712265_FOLLOW_juan_ggallardo_mediterraneanAE_4040308c88e5
+Change: FOLLOW (inferred from account IDs)
+Source: @juan_ggallardo (ID 207116400) https://x.com/juan_ggallardo
+Target: @mediterraneanAE (ID 1502580158330458115) https://x.com/mediterraneanAE
+X account fields (JSON extract): {"id":"1502580158330458115","name":"Mediterranean Aesthetics","username":"mediterraneanAE"}
+Observed at (UTC): 2027-01-02T00:07:12.265Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3437
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T22:45:12.001Z to 2026-12-31T22:45:12.446Z, HTTP 200, SHA-256 98405d3b34ed85274d799aa85fc8283a602bde0ef6becd91a10aeba3de33a95a
+Page 2: 2026-12-31T22:45:12.450Z to 2026-12-31T22:45:12.949Z, HTTP 200, SHA-256 ca53979cf18dc6f50d92f0bd7e9c7ec34283c7dd0a453d788a35794a76a9d3d5
+Page 3: 2026-12-31T22:45:12.954Z to 2026-12-31T22:45:13.321Z, HTTP 200, SHA-256 41b82077fb304b3170425c6c0daac9db2b8388e1f400bd59352153c40f2012b6
+Page 4: 2026-12-31T22:45:13.324Z to 2026-12-31T22:45:13.651Z, HTTP 200, SHA-256 49d2e00c13c6c408d35a092d11bd961715477d9c5276bc597429354b50c6bac1
+Private snapshot SHA-256 (uncompressed): bd6202942c774c56df9082e69e196143de6754eec1ab8e3fa6cfd25d7c93fd83
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3437
+GET https://api.twitter.com/2/users/207116400/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T00:07:10.654Z to 2027-01-02T00:07:11.139Z, HTTP 200, SHA-256 1c35f669706ae6e076fa53187ee06a7b6815e8fd59721f8c5ca99ebf60b2e507
+Page 2: 2027-01-02T00:07:11.142Z to 2027-01-02T00:07:11.533Z, HTTP 200, SHA-256 4725952f32705a4a6074c2271f9653b382a06b531471e23f38c75b855cf9e6e1
+Page 3: 2027-01-02T00:07:11.540Z to 2027-01-02T00:07:11.961Z, HTTP 200, SHA-256 41b82077fb304b3170425c6c0daac9db2b8388e1f400bd59352153c40f2012b6
+Page 4: 2027-01-02T00:07:11.966Z to 2027-01-02T00:07:12.265Z, HTTP 200, SHA-256 49d2e00c13c6c408d35a092d11bd961715477d9c5276bc597429354b50c6bac1
+Private snapshot SHA-256 (uncompressed): 2fc19b68ec81bb84275a266d2625de0481b6d74fa9d68d7187232bb191a673de
