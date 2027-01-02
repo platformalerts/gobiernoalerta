@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141018274_FOLLOW_chuecanatalia_Virgen_Pilar_cadc33d4ef66.txt
+Original SHA-256: 6d10628034469dee83f797fa9842828bfddaf024b01413a46e3a7b8e347c6ef2
+Change: FOLLOW @chuecanatalia (ID 1090647522425622529) -> @Virgen_Pilar (ID 1860664544)
+Original observation (UTC): 2027-01-02T14:10:18.274Z
+Verified at (UTC): 2027-01-02T14:40:20.123Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T14:10:19.055Z
+Profile response SHA-256: 9b48a9497a5c53dda5fa7f719e14c899b3235eed7154a1fd49d9180aedbe8886
+Latest visible post (UTC): 2027-01-02T14:08:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 389
+GET https://api.twitter.com/2/users/1090647522425622529/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T14:40:19.854Z to 2027-01-02T14:40:20.123Z, HTTP 200, SHA-256 c14799cd9c52f21162da5550f6966bf0a11525564a8893d0203ce50c4953fd65
+Private snapshot SHA-256 (uncompressed): 8c955c25ac053b830481f12908c75075632e8aaf927d06375694bb6245f3bd2c
