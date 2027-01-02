@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 020808852_UNFOLLOW_nngg_es_raul_lucena_b278c2b0520c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nngg_es (ID 109286281) https://x.com/nngg_es
+Target: @raul_lucena (ID 184409620) https://x.com/raul_lucena
+X account fields (JSON extract): {"id":"184409620","name":"Raúl LM","username":"raul_lucena"}
+Observed at (UTC): 2027-01-02T02:08:08.852Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2035
+GET https://api.twitter.com/2/users/109286281/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T15:32:08.969Z to 2027-01-01T15:32:09.484Z, HTTP 200, SHA-256 726395632fb170a7313fac7880afed09c5adeb757cff75e17f36637ebf72fc0f
+Page 2: 2027-01-01T15:32:09.487Z to 2027-01-01T15:32:09.941Z, HTTP 200, SHA-256 7000e29acee1cae2438307a408c2b2b7580d3a855be8d6b1a479907cbe29ef07
+Page 3: 2027-01-01T15:32:09.946Z to 2027-01-01T15:32:10.179Z, HTTP 200, SHA-256 ee94d21a73df31caaea936537339cfcc3601de5ad937552725e2e97e8be69d57
+Private snapshot SHA-256 (uncompressed): 18a1b6285d790531dfec559b90f1b451787c485f301b7c567a81d67f83d18ab5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2034
+GET https://api.twitter.com/2/users/109286281/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T02:08:07.385Z to 2027-01-02T02:08:08.155Z, HTTP 200, SHA-256 726395632fb170a7313fac7880afed09c5adeb757cff75e17f36637ebf72fc0f
+Page 2: 2027-01-02T02:08:08.159Z to 2027-01-02T02:08:08.604Z, HTTP 200, SHA-256 5d5d01019f766427cbdc193f8145c47e347aecf3fc1a43685ecca87087cf6bc3
+Page 3: 2027-01-02T02:08:08.608Z to 2027-01-02T02:08:08.852Z, HTTP 200, SHA-256 d700d7af82cd720177dca9cb9668d5eb0697a2dc67f5f2992489e2394320a325
+Private snapshot SHA-256 (uncompressed): 8195145fb0699159481f222d2a18c3b776590d86edfa46ae6678899989e90b50
