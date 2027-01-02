@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 003108764_FOLLOW_juanfernandezb_UgaitzCrespo_01841589a0e3
+Change: FOLLOW (inferred from account IDs)
+Source: @juanfernandezb (ID 186380974) https://x.com/juanfernandezb
+Target: @UgaitzCrespo (ID 137429106) https://x.com/UgaitzCrespo
+X account fields (JSON extract): {"id":"137429106","name":"Uga","username":"UgaitzCrespo"}
+Observed at (UTC): 2027-01-02T00:31:08.764Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1309
+GET https://api.twitter.com/2/users/186380974/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T11:26:06.288Z to 2027-01-01T11:26:06.647Z, HTTP 200, SHA-256 8c03d6f89a1e5db66123009b34392a21d056b91f268c5c11980f8a514d5b8ef4
+Page 2: 2027-01-01T11:26:06.652Z to 2027-01-01T11:26:06.923Z, HTTP 200, SHA-256 dde95f1a676f8b85c405e9236b1f0264c912d064042c8df5e9ed6a7a1c91ace9
+Private snapshot SHA-256 (uncompressed): f469f57a0c15f2a7ca73aa0c3d4c1ae1e1b53210b6dc2a35ad1f59d0fc893fea
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1310
+GET https://api.twitter.com/2/users/186380974/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:31:07.976Z to 2027-01-02T00:31:08.488Z, HTTP 200, SHA-256 2646850a51141f1ca53e53040be577abb81a84b5a29ed318017c83c8b6f46414
+Page 2: 2027-01-02T00:31:08.491Z to 2027-01-02T00:31:08.764Z, HTTP 200, SHA-256 7c40d2bf121f63705c80bf20043e934789a75993364dd5230f6a83375c7a535a
+Private snapshot SHA-256 (uncompressed): faa894680fd7270e6561de27128a7fea9468589928e7d5e1a8b7d81254b09330
