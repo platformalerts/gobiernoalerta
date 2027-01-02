@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004418596_UNFOLLOW_joaquimboschgra_recuncho34_5e1231563a84.txt
+Original SHA-256: a92adc25685b59cdf9b73cbc5c7c2ef90e2e5197fa3473a73cabc58061efeeba
+Change: UNFOLLOW @joaquimboschgra (ID 337016752) -> @recuncho34 (ID 1962846388859162624)
+Original observation (UTC): 2027-01-02T00:44:18.596Z
+Verified at (UTC): 2027-01-02T01:14:20.841Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-02T00:44:26.287Z
+Profile response SHA-256: 5e4dbdac3a6f4e4fa8e20f2dc62c56f75e1b51be27efa4505e32f98fca700a4f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2572
+GET https://api.twitter.com/2/users/337016752/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T01:14:19.651Z to 2027-01-02T01:14:20.093Z, HTTP 200, SHA-256 87b8402963dac4ae5305c14d7edc47e15dac1aa2a0e23492ee758aac82a8d8d1
+Page 2: 2027-01-02T01:14:20.097Z to 2027-01-02T01:14:20.511Z, HTTP 200, SHA-256 506514d8422a670497356e3c4a734a4087431aaa0defc8ac37506a97387e6196
+Page 3: 2027-01-02T01:14:20.515Z to 2027-01-02T01:14:20.841Z, HTTP 200, SHA-256 dc1110b3fb17e65c562f246ab31f9801a61d1b100a6570c883ae1aa7bb270243
+Private snapshot SHA-256 (uncompressed): f4e8bcdad8b49b688d5118aee70ed22b9194b995b45f0da0f548aed878fb5910
