@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060034982_UNFOLLOW_jorgebuxade_Julio3531217805_61956a9f5dfd.txt
+Original SHA-256: b3b8e9413b6ff7213f1e9a327e8ad47224f4dd0913484910570306bb906f134d
+Change: UNFOLLOW @jorgebuxade (ID 154110601) -> @Julio3531217805 (ID 1794057576893530112)
+Original observation (UTC): 2027-01-02T06:00:34.982Z
+Verified at (UTC): 2027-01-02T06:30:39.862Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T06:00:36.446Z
+Profile response SHA-256: 0b7e435cc1f2be4965943f879f5eac01015dac04520c2a2462898b6456fe2976
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6330
+GET https://api.twitter.com/2/users/154110601/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-02T06:30:36.862Z to 2027-01-02T06:30:37.471Z, HTTP 200, SHA-256 b8be8201a7f8788260f9db50cd05ce1d67ee8a0675581361b6cfa462bc9209d3
+Page 2: 2027-01-02T06:30:37.475Z to 2027-01-02T06:30:37.853Z, HTTP 200, SHA-256 e6939c97bb514c8c7032b9837d1c85e8c50bc1be30daf5f5cba1df13104a1468
+Page 3: 2027-01-02T06:30:37.862Z to 2027-01-02T06:30:38.396Z, HTTP 200, SHA-256 8c041340bef0f8d10ecdb75b9f7cddb883150d6ced65829289b5e3f5e2da894f
+Page 4: 2027-01-02T06:30:38.404Z to 2027-01-02T06:30:38.766Z, HTTP 200, SHA-256 42f7f973c8bf72b3aafabf6e4571e2c725dafff8bcbd3dbd813fa81a7095a188
+Page 5: 2027-01-02T06:30:38.774Z to 2027-01-02T06:30:39.185Z, HTTP 200, SHA-256 72e0c9b55ee6f8b42f3eb32aa78b3a0ff4148696cd5dd41ce6bb0a7a82369c6b
+Page 6: 2027-01-02T06:30:39.193Z to 2027-01-02T06:30:39.557Z, HTTP 200, SHA-256 605bc82530bf60cbd4342cc9bfc4589ce0385a367b31ec38a889da75c1b274a5
+Page 7: 2027-01-02T06:30:39.566Z to 2027-01-02T06:30:39.862Z, HTTP 200, SHA-256 1651b53867f5cbd04145a4660cf0a4b140e16bee4a5a4eb571a30d954d94530b
+Private snapshot SHA-256 (uncompressed): 4deefb58e616c39e2b4e52186279b2751cfbbf047fd60c8adb6370beff454210
