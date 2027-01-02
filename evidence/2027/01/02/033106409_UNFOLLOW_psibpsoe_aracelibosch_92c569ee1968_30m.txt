@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033106409_UNFOLLOW_psibpsoe_aracelibosch_92c569ee1968.txt
+Original SHA-256: d17bea338af01ac04395f9db37deb3ad2324ef70f706592e239e429654af4ad6
+Change: UNFOLLOW @psibpsoe (ID 36335926) -> @aracelibosch (ID 277590309)
+Original observation (UTC): 2027-01-02T03:31:06.409Z
+Verified at (UTC): 2027-01-02T04:01:17.529Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T03:31:12.112Z
+Profile response SHA-256: 27f209285f53099e0014a7a8f38eeead813bd35982abfd3e6ce011f80e752548
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1540
+GET https://api.twitter.com/2/users/36335926/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T04:01:16.863Z to 2027-01-02T04:01:17.218Z, HTTP 200, SHA-256 f6e4c36f59befaf802b2e9d7ba412bcbd599801c947cece32b819e4d9eac9ade
+Page 2: 2027-01-02T04:01:17.220Z to 2027-01-02T04:01:17.529Z, HTTP 200, SHA-256 53bf3c2c6cab05f0c66ebe98254c4fdd862c7f1f1fad7cd28983ff8ed85a3403
+Private snapshot SHA-256 (uncompressed): 09029ea2379fb7b8f8d7f381803f9dd258ee05d0e9ae54e597c27e91541db017
