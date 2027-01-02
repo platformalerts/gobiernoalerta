@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005311811_UNFOLLOW_ierrejon_itwalks_37d9d111a306.txt
+Original SHA-256: f78109de2b2370e9792f96c0a784ae922c2a947c20c52d557ed7937cef95035b
+Change: UNFOLLOW @ierrejon (ID 482389606) -> @itwalks (ID 14083868)
+Original observation (UTC): 2027-01-02T00:53:11.811Z
+Verified at (UTC): 2027-01-02T01:23:23.992Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T00:53:19.048Z
+Profile response SHA-256: 7de2599bd745840aa6999b355e45a94beeaf868e71ca084eaf54361eb7478ca8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5025
+GET https://api.twitter.com/2/users/482389606/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T01:23:21.865Z to 2027-01-02T01:23:22.245Z, HTTP 200, SHA-256 0081a2ffa03dcdb51c034da4e2da798936cfb165b9460024e3cfa34ed5728bbf
+Page 2: 2027-01-02T01:23:22.247Z to 2027-01-02T01:23:22.608Z, HTTP 200, SHA-256 d1da234e7036840477c8a9eddd68f474dfd9c1e67f5a0762a3d55840f3a8d750
+Page 3: 2027-01-02T01:23:22.614Z to 2027-01-02T01:23:22.967Z, HTTP 200, SHA-256 4575950bb1f6e71046ec8d4b21d81e071f72b9f625b37ba219cf6539fd74dafd
+Page 4: 2027-01-02T01:23:22.970Z to 2027-01-02T01:23:23.331Z, HTTP 200, SHA-256 9ac94c5b91deaa92caec67c58be6b730494d94a07b2929e9488d09fbfa8ab2b9
+Page 5: 2027-01-02T01:23:23.336Z to 2027-01-02T01:23:23.751Z, HTTP 200, SHA-256 90c36e3a94844b3a1eb95819df1c3ef3c622f3965e5b796c5fb0eeb28435c1b0
+Page 6: 2027-01-02T01:23:23.756Z to 2027-01-02T01:23:23.992Z, HTTP 200, SHA-256 e77dfdf559f23be2d39d5c6d65a81b1132cb7b18e276c14b22260aa6f841bb79
+Private snapshot SHA-256 (uncompressed): 0e43c8cfe3abf37167b977162cdfd027290564c57fbbc12f7aaa13c740afbb52
