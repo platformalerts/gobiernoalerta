@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141029595_FOLLOW_rita_maestre_marinetondelier_1c48827be921.txt
+Original SHA-256: be45920bb20f2cb102fafb02cb99e8611cb5fd55d608a536579d62820f55dfa6
+Change: FOLLOW @rita_maestre (ID 2495032879) -> @marinetondelier (ID 95293570)
+Original observation (UTC): 2027-01-02T14:10:29.595Z
+Verified at (UTC): 2027-01-02T14:40:31.782Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T14:10:31.381Z
+Profile response SHA-256: a9eaedb1b7a35af3b709e65731360ae60849fccaebe6b19aedca0ed69509b0fc
+Latest visible post (UTC): 2027-01-02T01:58:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2547
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T14:40:30.593Z to 2027-01-02T14:40:31.020Z, HTTP 200, SHA-256 070122330075d9540af4da982cd767a3965b1445e3111181e2ad77631dde858c
+Page 2: 2027-01-02T14:40:31.022Z to 2027-01-02T14:40:31.407Z, HTTP 200, SHA-256 c240d6a1798b8640b2b606b56c604a5b3fd4e28cf7cc27f98c0fdc87ce8d70d3
+Page 3: 2027-01-02T14:40:31.415Z to 2027-01-02T14:40:31.782Z, HTTP 200, SHA-256 5a0e883de3c63726e1182bb54db2a3f7d51beea2f6f9e16beed13d628708bd0d
+Private snapshot SHA-256 (uncompressed): f193c7089ecf0e2ae950b9a7be8adde524bdfa6528c6821de37554ff985db63b
