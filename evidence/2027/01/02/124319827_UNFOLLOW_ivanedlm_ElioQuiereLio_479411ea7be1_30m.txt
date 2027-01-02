@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124319827_UNFOLLOW_ivanedlm_ElioQuiereLio_479411ea7be1.txt
+Original SHA-256: 50862f8a285703d565848105e96117ad302f085dba30c11fd825e888326331ff
+Change: UNFOLLOW @ivanedlm (ID 48976307) -> @ElioQuiereLio (ID 870994853576011778)
+Original observation (UTC): 2027-01-02T12:43:19.827Z
+Verified at (UTC): 2027-01-02T13:13:25.850Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T12:43:29.931Z
+Profile response SHA-256: b2d610d77b11d50560e47131d5c5bd3e5a4ca6068191b273ef5c573f7faf80ef
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4345
+GET https://api.twitter.com/2/users/48976307/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T13:13:23.846Z to 2027-01-02T13:13:24.215Z, HTTP 200, SHA-256 7cee751dc2b2433dc6f199b187c3fd92e13dc88bb5af2a49b6aa595a94ab197e
+Page 2: 2027-01-02T13:13:24.219Z to 2027-01-02T13:13:24.627Z, HTTP 200, SHA-256 88685bbf5319c2fbe65af2ef342f4d92886ab59ed82ca8160583bfec9c46220e
+Page 3: 2027-01-02T13:13:24.634Z to 2027-01-02T13:13:25.056Z, HTTP 200, SHA-256 c7b5aa2801dbda265593d223911db9bdeeb89096e51a55b6a29a4ba87eaaed64
+Page 4: 2027-01-02T13:13:25.059Z to 2027-01-02T13:13:25.573Z, HTTP 200, SHA-256 3465bbf1e1b8838ffefe6b7649a305f11f264c37f5197141f02d26a854161fb3
+Page 5: 2027-01-02T13:13:25.577Z to 2027-01-02T13:13:25.850Z, HTTP 200, SHA-256 1a490e88b50a833312d2a84105f7f6c63980959c3bc47b9688739eb21231e9d1
+Private snapshot SHA-256 (uncompressed): ad97be0bfc19fec10438dd2b1eb7ece3d2471688adfd36fe3c5c9637691e79b7
