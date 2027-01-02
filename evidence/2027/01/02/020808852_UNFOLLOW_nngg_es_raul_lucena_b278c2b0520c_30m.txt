@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020808852_UNFOLLOW_nngg_es_raul_lucena_b278c2b0520c.txt
+Original SHA-256: a832a78e62a47108a82b2762af416fc86e3ab4161d5b4dd7df7bf1c50e985233
+Change: UNFOLLOW @nngg_es (ID 109286281) -> @raul_lucena (ID 184409620)
+Original observation (UTC): 2027-01-02T02:08:08.852Z
+Verified at (UTC): 2027-01-02T02:38:17.871Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T02:08:11.558Z
+Profile response SHA-256: 46f67f7f9b763faa072e275b9303764f1d34a6f050c05c77f9a503281d4ef5a5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2034
+GET https://api.twitter.com/2/users/109286281/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T02:38:16.856Z to 2027-01-02T02:38:17.236Z, HTTP 200, SHA-256 726395632fb170a7313fac7880afed09c5adeb757cff75e17f36637ebf72fc0f
+Page 2: 2027-01-02T02:38:17.239Z to 2027-01-02T02:38:17.613Z, HTTP 200, SHA-256 5d5d01019f766427cbdc193f8145c47e347aecf3fc1a43685ecca87087cf6bc3
+Page 3: 2027-01-02T02:38:17.618Z to 2027-01-02T02:38:17.871Z, HTTP 200, SHA-256 d700d7af82cd720177dca9cb9668d5eb0697a2dc67f5f2992489e2394320a325
+Private snapshot SHA-256 (uncompressed): e25777e53680d64a74aa3b040c632f1488b7a3fd72df80034a9678deca042e37
