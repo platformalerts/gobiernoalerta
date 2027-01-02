@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 141029595_FOLLOW_rita_maestre_marinetondelier_1c48827be921
+Change: FOLLOW (inferred from account IDs)
+Source: @rita_maestre (ID 2495032879) https://x.com/rita_maestre
+Target: @marinetondelier (ID 95293570) https://x.com/marinetondelier
+X account fields (JSON extract): {"id":"95293570","name":"Marine Tondelier","username":"marinetondelier"}
+Observed at (UTC): 2027-01-02T14:10:29.595Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2546
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T01:07:46.244Z to 2027-01-02T01:07:46.637Z, HTTP 200, SHA-256 3612de7d8bbb77e801b893527eed6899d75b4216427e9d84776b7259dda35a40
+Page 2: 2027-01-02T01:07:46.642Z to 2027-01-02T01:07:47.151Z, HTTP 200, SHA-256 61941d0557a2626b262e1ad27c224aec776b720c0f5f66c73314027a97722afc
+Page 3: 2027-01-02T01:07:47.156Z to 2027-01-02T01:07:47.611Z, HTTP 200, SHA-256 f4b2166e602664c2d2313685b4f6e9fdd1b61bb3fa70fbe508aeb9ea67c41354
+Private snapshot SHA-256 (uncompressed): 8c313fda41ad36c35ae7a7a450b4cdd7a9c7c4e1370434c8f18726967fbec4ab
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2547
+GET https://api.twitter.com/2/users/2495032879/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T14:10:28.486Z to 2027-01-02T14:10:28.895Z, HTTP 200, SHA-256 070122330075d9540af4da982cd767a3965b1445e3111181e2ad77631dde858c
+Page 2: 2027-01-02T14:10:28.902Z to 2027-01-02T14:10:29.290Z, HTTP 200, SHA-256 c240d6a1798b8640b2b606b56c604a5b3fd4e28cf7cc27f98c0fdc87ce8d70d3
+Page 3: 2027-01-02T14:10:29.297Z to 2027-01-02T14:10:29.595Z, HTTP 200, SHA-256 5a0e883de3c63726e1182bb54db2a3f7d51beea2f6f9e16beed13d628708bd0d
+Private snapshot SHA-256 (uncompressed): c22421464372dcf154e4f77f26a258439b36a910067381b73b351e5d93fe7003
