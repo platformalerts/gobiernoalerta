@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141807666_FOLLOW_govern_RTVE_Com_1159c71538ef
+Change: FOLLOW (inferred from account IDs)
+Source: @govern (ID 145670919) https://x.com/govern
+Target: @RTVE_Com (ID 2987183079) https://x.com/RTVE_Com
+X account fields (JSON extract): {"id":"2987183079","name":"RTVE Comunicación y Participación","username":"RTVE_Com"}
+Observed at (UTC): 2027-01-02T14:18:07.666Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 150
+GET https://api.twitter.com/2/users/145670919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T08:13:14.086Z to 2027-01-02T08:13:14.342Z, HTTP 200, SHA-256 7bbc19ee26a5c951ad993e2ab1aaa9e9f56f6dcef0d0edb3bee7cd5032ee1f41
+Private snapshot SHA-256 (uncompressed): b937270843fce1a79e6eb5bc99f457940ba54b1b37100617c5ec06d37fd6f5c2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 151
+GET https://api.twitter.com/2/users/145670919/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T14:18:07.348Z to 2027-01-02T14:18:07.666Z, HTTP 200, SHA-256 7b12f64309698573b6f0917de373d584d67b6650aef54ad7d70905464224abde
+Private snapshot SHA-256 (uncompressed): 2061e38632c8cc78579b05ca6b82f2ea06582240cf9f007bffa2ae1486f7ee87
