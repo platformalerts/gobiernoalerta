@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104206515_FOLLOW_jc_girauta_Jorgee111223_738079014033.txt
+Original SHA-256: 06810f46e81572cde971c61e2bba4833e2af334adf3a79a6eba0de8c6ed53d47
+Change: FOLLOW @jc_girauta (ID 1833826504737738752) -> @Jorgee111223 (ID 2084932079066742784)
+Original observation (UTC): 2027-01-02T10:42:06.515Z
+Verified at (UTC): 2027-01-02T11:12:10.330Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T10:42:14.071Z
+Profile response SHA-256: 18782351b97ef1324b6a777151d39b40af04e41a35be228b3f3f1e2ccb6e9560
+Latest visible post (UTC): 2027-01-02T10:36:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 931
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T11:12:09.853Z to 2027-01-02T11:12:10.330Z, HTTP 200, SHA-256 a738e6b8430bef67d502033fdcf7180f8493c600cc2ac848a96f143cc07ca9d3
+Private snapshot SHA-256 (uncompressed): c60664cd574eca9c257d6d6344319b7ceedf4d5ba85bd927b069d3486a26ed46
