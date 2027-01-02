@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032508479_UNFOLLOW_ppmadrid_AlbertoPedro_b3ae93468711.txt
+Original SHA-256: ba6806cf42ac95d1c59768c714dbc0805c38b3beccd825190eb2c636f03e9471
+Change: UNFOLLOW @ppmadrid (ID 18979745) -> @AlbertoPedro (ID 15437920)
+Original observation (UTC): 2027-01-02T03:25:08.479Z
+Verified at (UTC): 2027-01-02T03:55:22.857Z
+Elapsed seconds: 1814
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T03:25:12.099Z
+Profile response SHA-256: dff31f6a6f035000c79bd5b0453866f0753bee05e472061879e7d6e15b750e1b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 6131
+GET https://api.twitter.com/2/users/18979745/following?max_results=1000
+Pages: 7 (no further token)
+Page 1: 2027-01-02T03:55:20.190Z to 2027-01-02T03:55:20.582Z, HTTP 200, SHA-256 053867a6f66e5ee3c8840ee94a782e78c7ae836cc9a4d2b81b9a7038c856a8a1
+Page 2: 2027-01-02T03:55:20.584Z to 2027-01-02T03:55:20.965Z, HTTP 200, SHA-256 3c4a33e7cfd52153da1b2d727f2dd6d79448693a81ba5ccceffaf625246be758
+Page 3: 2027-01-02T03:55:20.967Z to 2027-01-02T03:55:21.418Z, HTTP 200, SHA-256 a9957e198f30caa4353d546189e51156d7b2c615897adbca309fc2f737e6e45b
+Page 4: 2027-01-02T03:55:21.424Z to 2027-01-02T03:55:21.806Z, HTTP 200, SHA-256 391ba48baac60b2da69e8ff48601daed80173b80ebd6aa1de7c2facf1602785e
+Page 5: 2027-01-02T03:55:21.809Z to 2027-01-02T03:55:22.201Z, HTTP 200, SHA-256 551d2cec6f6867e76870b28cc1321ed5ff881ee89071021da0253cb5a5879d01
+Page 6: 2027-01-02T03:55:22.204Z to 2027-01-02T03:55:22.624Z, HTTP 200, SHA-256 08fefdca5bb4a7309df39a69094873abd0802348f7d64caf2941a7339ee4e34a
+Page 7: 2027-01-02T03:55:22.626Z to 2027-01-02T03:55:22.857Z, HTTP 200, SHA-256 42f8311cac40e7dc9a92dcadac2b21221892902447335da898f7a487468017d5
+Private snapshot SHA-256 (uncompressed): eca4bee9bc73ade2ad769235229685b07291b2801a5f1646088d9448ffe65d78
