@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133827415_FOLLOW_isabelperezmoi1_JGMaiquez_f7067a44667b.txt
+Original SHA-256: 4f179a3fe30c4b1745ebf74956566a742004b4aa6154444b81d6e8e687a6ba44
+Change: FOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @JGMaiquez (ID 1507797397644140549)
+Original observation (UTC): 2027-01-02T13:38:27.415Z
+Verified at (UTC): 2027-01-02T14:08:32.990Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T13:38:38.312Z
+Profile response SHA-256: b49a9c2d9814854097aeb5d7406451c15344a96252302c1a58d59864ea8c1b2d
+Latest visible post (UTC): 2027-01-01T15:40:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4999
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T14:08:30.851Z to 2027-01-02T14:08:31.343Z, HTTP 200, SHA-256 981937b48032142fbd3d482c5a6455bbaf4382a64c923734d78f66ea539b176b
+Page 2: 2027-01-02T14:08:31.349Z to 2027-01-02T14:08:31.787Z, HTTP 200, SHA-256 e78cef2442273324ce6e080f1cafbdd05db8a2f7b74531533f6b304da7bc35ca
+Page 3: 2027-01-02T14:08:31.798Z to 2027-01-02T14:08:32.197Z, HTTP 200, SHA-256 7f63e4ed76f42c31e68ef940fdedb5c5408803aa1793f975bd37d0a1adc219f3
+Page 4: 2027-01-02T14:08:32.205Z to 2027-01-02T14:08:32.621Z, HTTP 200, SHA-256 cbe492ffc2cf0f341beb013e96f0d1411ad790710cff29a8f59bd5c0228dd124
+Page 5: 2027-01-02T14:08:32.626Z to 2027-01-02T14:08:32.990Z, HTTP 200, SHA-256 82ec867d73eeb120f36b9312497218287c2a36c4061482ba702ed95f398981d1
+Private snapshot SHA-256 (uncompressed): 769067320e01a7d4b2e18316b220ed06c0f813e83a857f785148f337e948ed96
