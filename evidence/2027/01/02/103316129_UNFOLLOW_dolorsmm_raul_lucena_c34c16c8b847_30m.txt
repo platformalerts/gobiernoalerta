@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103316129_UNFOLLOW_dolorsmm_raul_lucena_c34c16c8b847.txt
+Original SHA-256: f87f59422c480a8f3ddeb6512a3d1de7766a25c99e340cfebe43140137375a68
+Change: UNFOLLOW @dolorsmm (ID 283559538) -> @raul_lucena (ID 184409620)
+Original observation (UTC): 2027-01-02T10:33:16.129Z
+Verified at (UTC): 2027-01-02T11:03:23.232Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T10:33:25.638Z
+Profile response SHA-256: 46f67f7f9b763faa072e275b9303764f1d34a6f050c05c77f9a503281d4ef5a5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1275
+GET https://api.twitter.com/2/users/283559538/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T11:03:22.598Z to 2027-01-02T11:03:22.947Z, HTTP 200, SHA-256 205cb3b4473b714b3dae8b425ae43c4db3c38c50d6339394da214730e7df44bd
+Page 2: 2027-01-02T11:03:22.950Z to 2027-01-02T11:03:23.232Z, HTTP 200, SHA-256 cf15deb09dad09bfb1fcacc3d2c35ca8a90208ebc38c6d84fb5b17d6c850ec5d
+Private snapshot SHA-256 (uncompressed): 75c2508b855a8f8e115ce9f1aff8461389b97cc2abe67fcbb4a167a885c804e1
