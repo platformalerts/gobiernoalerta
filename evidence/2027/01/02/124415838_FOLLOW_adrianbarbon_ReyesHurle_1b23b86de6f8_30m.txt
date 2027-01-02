@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124415838_FOLLOW_adrianbarbon_ReyesHurle_1b23b86de6f8.txt
+Original SHA-256: 1e636b1dad881def47e8647222df8064ee2b325b80d133b2173df9cb2aff3e02
+Change: FOLLOW @adrianbarbon (ID 211250630) -> @ReyesHurle (ID 366870865)
+Original observation (UTC): 2027-01-02T12:44:15.838Z
+Verified at (UTC): 2027-01-02T13:14:22.890Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T12:44:26.491Z
+Profile response SHA-256: af7a53fe347a6e2aa47350a0394b6bce591fb210c31d9b60816ec3485d53108e
+Latest visible post (UTC): 2026-12-31T13:25:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5186
+GET https://api.twitter.com/2/users/211250630/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T13:14:20.604Z to 2027-01-02T13:14:21.035Z, HTTP 200, SHA-256 98a1804ee6a2c5451f4dd18e21ccd589a2918e1d15dd1ced37b62fdfd81a051d
+Page 2: 2027-01-02T13:14:21.039Z to 2027-01-02T13:14:21.385Z, HTTP 200, SHA-256 e1a88ea65bba2099322050a7d6f1c9d031ab03427b6e4cd2cb1341558c231041
+Page 3: 2027-01-02T13:14:21.390Z to 2027-01-02T13:14:21.834Z, HTTP 200, SHA-256 0c5c9307f3e4d0b801beef8327cdc8ec5aa2e51dc7ec993ad36bf58c1dfa35ab
+Page 4: 2027-01-02T13:14:21.840Z to 2027-01-02T13:14:22.225Z, HTTP 200, SHA-256 36893f33765df8f67795c6dde3144165d22bcf1bdc920abb7541a5cd134693b5
+Page 5: 2027-01-02T13:14:22.228Z to 2027-01-02T13:14:22.618Z, HTTP 200, SHA-256 c2f7793d2e3ad30935d0c78d6194d7d240eb57eea966affd795e9835cccceecd
+Page 6: 2027-01-02T13:14:22.620Z to 2027-01-02T13:14:22.890Z, HTTP 200, SHA-256 7cbc9417e5ef00223a5518dad07e7e03b6f6c8a26b5b867f234f54f1f725e374
+Private snapshot SHA-256 (uncompressed): ba2420af65b75a5d477419ae10aa9c691a4e7d2d07f3058a6dd1f1a5843ef04d
