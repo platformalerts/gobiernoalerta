@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 173217705_FOLLOW_borsanro_GonzaloFanjul_d8d4a5fbd7d1
+Change: FOLLOW (inferred from account IDs)
+Source: @borsanro (ID 353645938) https://x.com/borsanro
+Target: @GonzaloFanjul (ID 160708074) https://x.com/GonzaloFanjul
+X account fields (JSON extract): {"id":"160708074","name":"Gonzalo Fanjul","username":"GonzaloFanjul"}
+Observed at (UTC): 2027-01-02T17:32:17.705Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2816
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T13:37:24.484Z to 2027-01-02T13:37:24.889Z, HTTP 200, SHA-256 bffce84e6813fc3095f03efa14771dd1ec1d06be92f649354abff7e622d78307
+Page 2: 2027-01-02T13:37:24.896Z to 2027-01-02T13:37:25.375Z, HTTP 200, SHA-256 660468801d885099fe3e082393b5b674b8e0bd10c9e883965bff8771d9833f7a
+Page 3: 2027-01-02T13:37:25.376Z to 2027-01-02T13:37:25.723Z, HTTP 200, SHA-256 33dae4e7112c00d0637a0776fec2c1770870d05f540ffc3bceb6a4280e9aa1d1
+Private snapshot SHA-256 (uncompressed): c91479f8914c4aca8be2b59bbdc053f4f42fc56505bc1419976f3a35042e71eb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2817
+GET https://api.twitter.com/2/users/353645938/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T17:32:16.460Z to 2027-01-02T17:32:16.919Z, HTTP 200, SHA-256 750bb9b49685885d98e2e6fe1874a7947cdc108720e82564b33a9bbb530a4ee3
+Page 2: 2027-01-02T17:32:16.923Z to 2027-01-02T17:32:17.340Z, HTTP 200, SHA-256 77d2435263dc2fa8fe8d3166a6915f180a9a6b9f003b3e8bff19252c98b71c09
+Page 3: 2027-01-02T17:32:17.347Z to 2027-01-02T17:32:17.705Z, HTTP 200, SHA-256 cc2ea721b92f200b06fd27190c82dc16b2c1e5f9d4ff1daf58b48eff186ccffe
+Private snapshot SHA-256 (uncompressed): 51d8b21cc21612f3b4c7b3447114ce5a77c40ebf022bbf10255f0f5250e6b967
