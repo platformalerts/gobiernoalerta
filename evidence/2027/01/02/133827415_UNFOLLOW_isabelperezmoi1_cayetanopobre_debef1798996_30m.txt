@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133827415_UNFOLLOW_isabelperezmoi1_cayetanopobre_debef1798996.txt
+Original SHA-256: d7dd01892df738c8d86916097f2d966536a5fdaade4525710563183afe85669b
+Change: UNFOLLOW @isabelperezmoi1 (ID 1138024185148641280) -> @cayetanopobre (ID 887045212475969536)
+Original observation (UTC): 2027-01-02T13:38:27.415Z
+Verified at (UTC): 2027-01-02T14:08:32.990Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T13:38:38.506Z
+Profile response SHA-256: b789383ab0a3e9f03daad3e742dcf8ce7119c7043009a7fec3cbadc2114a4de7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4999
+GET https://api.twitter.com/2/users/1138024185148641280/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T14:08:30.851Z to 2027-01-02T14:08:31.343Z, HTTP 200, SHA-256 981937b48032142fbd3d482c5a6455bbaf4382a64c923734d78f66ea539b176b
+Page 2: 2027-01-02T14:08:31.349Z to 2027-01-02T14:08:31.787Z, HTTP 200, SHA-256 e78cef2442273324ce6e080f1cafbdd05db8a2f7b74531533f6b304da7bc35ca
+Page 3: 2027-01-02T14:08:31.798Z to 2027-01-02T14:08:32.197Z, HTTP 200, SHA-256 7f63e4ed76f42c31e68ef940fdedb5c5408803aa1793f975bd37d0a1adc219f3
+Page 4: 2027-01-02T14:08:32.205Z to 2027-01-02T14:08:32.621Z, HTTP 200, SHA-256 cbe492ffc2cf0f341beb013e96f0d1411ad790710cff29a8f59bd5c0228dd124
+Page 5: 2027-01-02T14:08:32.626Z to 2027-01-02T14:08:32.990Z, HTTP 200, SHA-256 82ec867d73eeb120f36b9312497218287c2a36c4061482ba702ed95f398981d1
+Private snapshot SHA-256 (uncompressed): 769067320e01a7d4b2e18316b220ed06c0f813e83a857f785148f337e948ed96
