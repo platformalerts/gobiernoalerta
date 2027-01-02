@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141018274_FOLLOW_chuecanatalia_Virgen_Pilar_cadc33d4ef66
+Change: FOLLOW (inferred from account IDs)
+Source: @chuecanatalia (ID 1090647522425622529) https://x.com/chuecanatalia
+Target: @Virgen_Pilar (ID 1860664544) https://x.com/Virgen_Pilar
+X account fields (JSON extract): {"id":"1860664544","name":"Virgen del Pilar","username":"Virgen_Pilar"}
+Observed at (UTC): 2027-01-02T14:10:18.274Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 388
+GET https://api.twitter.com/2/users/1090647522425622529/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T11:40:09.561Z to 2027-01-02T11:40:09.878Z, HTTP 200, SHA-256 08a0fc045377ce9421f492f262d36075462dc1c2dabe0ae6aeebb6a0bac69e9c
+Private snapshot SHA-256 (uncompressed): 1188eb035937a8ddaa4c34d70b4f8d3c9cda139e3a902177bc857a4844e0620f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 389
+GET https://api.twitter.com/2/users/1090647522425622529/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T14:10:17.999Z to 2027-01-02T14:10:18.274Z, HTTP 200, SHA-256 c14799cd9c52f21162da5550f6966bf0a11525564a8893d0203ce50c4953fd65
+Private snapshot SHA-256 (uncompressed): 8a4c57da67e6a420b9c30029255587f9202cb24044bde52866c52554d3df9cc0
