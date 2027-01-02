@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 154812133_FOLLOW_voxdavidgarcia_Ana_Karenina___dc1f1bfede57
+Change: FOLLOW (inferred from account IDs)
+Source: @voxdavidgarcia (ID 1107360054993477632) https://x.com/voxdavidgarcia
+Target: @Ana_Karenina__ (ID 1294711097971347462) https://x.com/Ana_Karenina__
+X account fields (JSON extract): {"id":"1294711097971347462","name":"Ana Karenina 🇪🇸 🇮🇱","username":"Ana_Karenina__"}
+Observed at (UTC): 2027-01-02T15:48:12.133Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2872
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T10:08:17.826Z to 2027-01-02T10:08:18.202Z, HTTP 200, SHA-256 59e4ba0ed9a175225dd2682fd9a5615e17624abd77fb5f8551604217ee44e307
+Page 2: 2027-01-02T10:08:18.207Z to 2027-01-02T10:08:18.559Z, HTTP 200, SHA-256 e24169ef11e86621d2cc9997a35ce3ec9a2fadad2f52a101d7cb477abad48a71
+Page 3: 2027-01-02T10:08:18.568Z to 2027-01-02T10:08:19.022Z, HTTP 200, SHA-256 4e3dd13560ce1d641ea878ac327846e9de0359855f345e8d4f042e4e23c6b538
+Private snapshot SHA-256 (uncompressed): 33133d68bd4efaa8f1c9ad4e3806d0a2e031fcdd518be283967dbab2fbf922a0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2873
+GET https://api.twitter.com/2/users/1107360054993477632/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T15:48:10.729Z to 2027-01-02T15:48:11.175Z, HTTP 200, SHA-256 e02743bb32a0246fdb348e04ba82e8fcefba8c494d72b0991f9732f87258ebcd
+Page 2: 2027-01-02T15:48:11.179Z to 2027-01-02T15:48:11.712Z, HTTP 200, SHA-256 0710a5e43398ca2321d8d5195e02d6620cf1f2e69b2992a0668acc61b3fa0b99
+Page 3: 2027-01-02T15:48:11.720Z to 2027-01-02T15:48:12.133Z, HTTP 200, SHA-256 b7b6f548edd7dc6f89cc814f8b1e03fd822b269e86ebe75f4c3245237c0ff005
+Private snapshot SHA-256 (uncompressed): 8569df23671eac9701d570fa2c97b55554011f4f2eab93cdf538cd10e8f6858c
