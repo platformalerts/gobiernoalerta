@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161908520_FOLLOW_psibpsoe_GemmaMarchena_7644cd17ebcb.txt
+Original SHA-256: 088f6a8902fc406c40f85ea1590dda0e95a34abf33eb1a3dc852a3d8cc06a001
+Change: FOLLOW @psibpsoe (ID 36335926) -> @GemmaMarchena (ID 242240839)
+Original observation (UTC): 2027-01-02T16:19:08.520Z
+Verified at (UTC): 2027-01-02T16:49:17.792Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T16:19:13.491Z
+Profile response SHA-256: a6141201f1e6ce27edc00e7d4609ada9153a651fc16673169692652c7fe51253
+Latest visible post (UTC): 2027-01-02T00:54:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1541
+GET https://api.twitter.com/2/users/36335926/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T16:49:17.122Z to 2027-01-02T16:49:17.497Z, HTTP 200, SHA-256 3a00609bc2a5f41b7167ddf481ebe483f7c3eb74eded45bc374e4c8e1afadec9
+Page 2: 2027-01-02T16:49:17.500Z to 2027-01-02T16:49:17.792Z, HTTP 200, SHA-256 d899eb21be247e7f6f5f169638fa76054089497f88c8ae4509a175bf31842eb5
+Private snapshot SHA-256 (uncompressed): 59e3a20947c3ba338ca236f6b6288582f740320307bde4931b75065ef11c8412
