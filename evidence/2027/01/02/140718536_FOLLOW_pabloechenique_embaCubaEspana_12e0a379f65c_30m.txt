@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140718536_FOLLOW_pabloechenique_embaCubaEspana_12e0a379f65c.txt
+Original SHA-256: 659d667e5878c7dce263fa87630f89746234565fb9a291ec678fcc43ca48f02f
+Change: FOLLOW @pabloechenique (ID 25555639) -> @embaCubaEspana (ID 3130741565)
+Original observation (UTC): 2027-01-02T14:07:18.536Z
+Verified at (UTC): 2027-01-02T14:37:29.118Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T14:07:26.048Z
+Profile response SHA-256: 077486a8cbb65964b801e4b517d28a7324a386a0bbed436e56b2469e4d045685
+Latest visible post (UTC): 2027-01-01T12:18:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2601
+GET https://api.twitter.com/2/users/25555639/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T14:37:27.857Z to 2027-01-02T14:37:28.389Z, HTTP 200, SHA-256 dce53ab95e2a10fa014dcef8ac33c0c5efa263b9ff15abe4ca475c22df4843e0
+Page 2: 2027-01-02T14:37:28.391Z to 2027-01-02T14:37:28.772Z, HTTP 200, SHA-256 966bc33e9dee6019824844bc4e3be177aac47667cf03eaa2c50a3422008ce88a
+Page 3: 2027-01-02T14:37:28.776Z to 2027-01-02T14:37:29.118Z, HTTP 200, SHA-256 1be3394b0f1505f58d75d9be9aa92afca3636f75ad370de06529819a465ae7d9
+Private snapshot SHA-256 (uncompressed): 9ff7f47e1dd6794cbfbb4957cba1dfdfeeed0ee78cf8062f241d1000f36a11a8
