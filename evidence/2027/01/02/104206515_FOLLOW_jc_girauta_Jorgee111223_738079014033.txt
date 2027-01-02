@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 104206515_FOLLOW_jc_girauta_Jorgee111223_738079014033
+Change: FOLLOW (inferred from account IDs)
+Source: @jc_girauta (ID 1833826504737738752) https://x.com/jc_girauta
+Target: @Jorgee111223 (ID 2084932079066742784) https://x.com/Jorgee111223
+X account fields (JSON extract): {"id":"2084932079066742784","name":"🄹🄾🅁🄶🄴🇪🇸💚✝️","username":"Jorgee111223"}
+Observed at (UTC): 2027-01-02T10:42:06.515Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 930
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T01:58:00.291Z to 2027-01-02T01:58:00.674Z, HTTP 200, SHA-256 ec3882288fa098ba7876942fe8ddf07296ce1db32fc399232bc4a0b1b34b7b3c
+Private snapshot SHA-256 (uncompressed): 9530a59febad3f19de27f0fe332a69c7c5901d9543da873cee3fb1544e148b33
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 931
+GET https://api.twitter.com/2/users/1833826504737738752/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T10:42:06.165Z to 2027-01-02T10:42:06.515Z, HTTP 200, SHA-256 a738e6b8430bef67d502033fdcf7180f8493c600cc2ac848a96f143cc07ca9d3
+Private snapshot SHA-256 (uncompressed): 06eb8e278e954358e37b753adaabb266e61152a69d3e46e371a80593761721fb
